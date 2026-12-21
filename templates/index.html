@@ -1,0 +1,138 @@
+{% extends "base.html" %}
+
+{% block title %}Questões 1ª Fase OAB (FGV) | OABQ{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <div>
+        <h1>Questões OAB — 1ª Fase (Banca FGV)</h1>
+        <p class="subtitle">{{ edital_info.exame }} · 20 disciplinas · Casos práticos com 4 alternativas (A–D)</p>
+    </div>
+</div>
+
+<!-- Stats -->
+<div class="stats-grid">
+    <div class="stat-card">
+        <div class="stat-number">{{ stats.total }}</div>
+        <div class="stat-label">Total de Questões</div>
+    </div>
+    <div class="stat-card stat-easy">
+        <div class="stat-number">{{ stats.faceis }}</div>
+        <div class="stat-label">Fáceis</div>
+    </div>
+    <div class="stat-card stat-medium">
+        <div class="stat-number">{{ stats.medias }}</div>
+        <div class="stat-label">Médias</div>
+    </div>
+    <div class="stat-card stat-hard">
+        <div class="stat-number">{{ stats.dificeis }}</div>
+        <div class="stat-label">Difíceis</div>
+    </div>
+    <div class="stat-card stat-topics">
+        <div class="stat-number">{{ stats.topicos }}</div>
+        <div class="stat-label">Tópicos ({{ stats.disciplinas }} Áreas)</div>
+    </div>
+</div>
+
+<!-- Filtros -->
+<search>
+    <form method="GET" action="{{ url_for('index') }}" class="filter-form">
+        <div class="filter-row">
+            <div class="search-box">
+                <label for="filtro-q" class="visually-hidden">Buscar por enunciado, artigo, súmula ou tema</label>
+                <input type="search" id="filtro-q" name="q" value="{{ busca }}"
+                       autocorrect="off" spellcheck="false"
+                       placeholder="Buscar por caso prático, artigo, súmula..." class="search-input" style="padding-left:14px;">
+            </div>
+
+            <div>
+                <label for="filtro-area" class="visually-hidden">Filtrar por disciplina da OAB</label>
+                <select id="filtro-area" name="area" class="filter-select">
+                    <option value="">Todas as disciplinas</option>
+                    {% for a in areas %}
+                        <option value="{{ a.value }}" {% if area == a.value %}selected{% endif %}>{{ a.value }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div>
+                <label for="filtro-topico" class="visually-hidden">Filtrar por tópico do edital</label>
+                <select id="filtro-topico" name="topico" class="filter-select">
+                    <option value="">Todos os tópicos</option>
+                    {% for t in topicos %}
+                        <option value="{{ t.id }}" {% if topico_id == t.id %}selected{% endif %}>{{ t.nome }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div>
+                <label for="filtro-nivel" class="visually-hidden">Filtrar por nível de dificuldade</label>
+                <select id="filtro-nivel" name="nivel" class="filter-select">
+                    <option value="">Todos os níveis</option>
+                    <option value="facil" {% if nivel == 'facil' %}selected{% endif %}>Fácil</option>
+                    <option value="medio" {% if nivel == 'medio' %}selected{% endif %}>Médio</option>
+                    <option value="dificil" {% if nivel == 'dificil' %}selected{% endif %}>Difícil</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Filtrar</button>
+            {% if busca or area or topico_id or nivel %}
+                <a href="{{ url_for('index') }}" class="btn btn-ghost">Limpar</a>
+            {% endif %}
+        </div>
+    </form>
+</search>
+
+<!-- Lista de questões -->
+{% if questoes %}
+    <div class="questoes-list">
+        {% for q in questoes %}
+        <article class="questao-card">
+            <a href="{{ url_for('ver_questao', id=q.id) }}" style="display:block;color:inherit;text-decoration:none;">
+                <div class="questao-header">
+                    <div class="questao-meta">
+                        <span class="badge badge-nivel badge-{{ q.nivel.value }}">
+                            {% if q.nivel.value == 'facil' %}Fácil{% elif q.nivel.value == 'medio' %}Médio{% else %}Difícil{% endif %}
+                        </span>
+                        <span class="badge badge-area">{{ q.area.value }}</span>
+                        {% if q.ano %}<span class="badge badge-ano">{{ q.ano }}</span>{% endif %}
+                        {% for t in q.topicos %}
+                            <span class="badge badge-topico">{{ t.nome }}</span>
+                        {% endfor %}
+                    </div>
+                    <span class="questao-id">#{{ q.id }}</span>
+                </div>
+                {% if q.vinheta %}
+                    <p class="questao-vinheta">{{ q.vinheta }}</p>
+                {% endif %}
+                <p class="questao-enunciado">{{ q.enunciado[:220] }}{% if q.enunciado|length > 220 %}…{% endif %}</p>
+                <div class="questao-footer">
+                    {% if q.fonte %}<span class="questao-fonte">{{ q.fonte }}</span>{% endif %}
+                </div>
+            </a>
+        </article>
+        {% endfor %}
+    </div>
+
+    <!-- Paginação -->
+    {% if total_pages > 1 %}
+    <nav class="pagination" aria-label="Paginação">
+        {% if page > 1 %}
+            <a href="?page={{ page - 1 }}&q={{ busca }}&area={{ area }}&topico={{ topico_id or '' }}&nivel={{ nivel }}" class="page-btn">← Anterior</a>
+        {% endif %}
+        <span class="page-info">Página {{ page }} de {{ total_pages }} ({{ total }} questões)</span>
+        {% if page < total_pages %}
+            <a href="?page={{ page + 1 }}&q={{ busca }}&area={{ area }}&topico={{ topico_id or '' }}&nivel={{ nivel }}" class="page-btn">Próxima →</a>
+        {% endif %}
+    </nav>
+    {% else %}
+        <p class="result-count">{{ total }} questão{% if total != 1 %}ões{% endif %} encontrada{% if total != 1 %}s{% endif %}</p>
+    {% endif %}
+{% else %}
+    <div class="empty-state">
+        <div class="empty-icon" aria-hidden="true">⚖️</div>
+        <h2>Nenhuma questão encontrada</h2>
+        <p>Tente ajustar os filtros ou <a href="{{ url_for('nova_questao') }}">adicione uma nova questão OAB/FGV</a>.</p>
+    </div>
+{% endif %}
+{% endblock %}

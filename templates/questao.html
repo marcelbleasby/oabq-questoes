@@ -1,0 +1,135 @@
+{% extends "base.html" %}
+
+{% block title %}Questão #{{ questao.id }} — {{ questao.area.value }} | OABQ{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <div>
+        <a href="{{ url_for('index') }}" class="back-link">← Voltar para questões</a>
+        <h1>Questão #{{ questao.id }}</h1>
+    </div>
+    <div class="page-actions">
+        <a href="{{ url_for('editar_questao', id=questao.id) }}" class="btn btn-ghost">Editar</a>
+        <form method="POST" action="{{ url_for('excluir_questao', id=questao.id) }}" onsubmit="return confirm('Excluir esta questão?')">
+            <button type="submit" class="btn btn-danger">Excluir</button>
+        </form>
+    </div>
+</div>
+
+<div class="questao-detail">
+    <!-- Metadados -->
+    <div class="meta-badges">
+        <span class="badge badge-nivel badge-{{ questao.nivel.value }}">
+            {% if questao.nivel.value == 'facil' %}Fácil{% elif questao.nivel.value == 'medio' %}Médio{% else %}Difícil{% endif %}
+        </span>
+        <a href="{{ url_for('index', area=questao.area.value) }}" class="badge badge-area badge-link">{{ questao.area.value }}</a>
+        {% if questao.ano %}<span class="badge badge-ano">{{ questao.ano }}</span>{% endif %}
+        {% for t in questao.topicos %}
+            <a href="{{ url_for('index', topico=t.id) }}" class="badge badge-topico badge-link">{{ t.nome }}</a>
+        {% endfor %}
+    </div>
+
+    <!-- Tema / Contexto -->
+    {% if questao.vinheta %}
+    <div class="vinheta-box">
+        <div class="vinheta-label">Tema / Contexto Jurídico</div>
+        <p>{{ questao.vinheta }}</p>
+    </div>
+    {% endif %}
+
+    <!-- Enunciado -->
+    <div class="enunciado-box">
+        <p>{{ questao.enunciado }}</p>
+    </div>
+
+    <!-- Alternativas -->
+    <div class="alternativas">
+        <h2>Selecione uma alternativa (A, B, C ou D)</h2>
+        <div class="alternativas-list" id="alternativas-container" style="margin-top:12px;">
+            {% for alt in questao.alternativas %}
+            <button type="button" class="alternativa js-alternativa" data-correta="{{ 'true' if alt.is_correta else 'false' }}">
+                <span class="alt-letra">{{ alt.letra }}</span>
+                <span class="alt-texto">{{ alt.texto }}</span>
+                <span class="alt-badge-correta" style="display: none;">CORRETA</span>
+                <span class="alt-badge-errada" style="display: none;">INCORRETA</span>
+            </button>
+            {% endfor %}
+        </div>
+    </div>
+
+    <!-- Comentário/Justificativa -->
+    {% if questao.comentario %}
+    <div class="comentario-box blur-box" id="comentario">
+        <div class="comentario-label">Gabarito Comentado / Fundamentação Jurídica</div>
+        <div class="blur-overlay" id="blur-overlay-msg">Selecione uma alternativa para ver a fundamentação jurídica</div>
+        <p id="comentario-texto" style="filter: blur(4px); user-select:none;">{{ questao.comentario }}</p>
+    </div>
+    {% endif %}
+
+    <!-- Referências -->
+    {% if questao.referencias %}
+    <div class="referencias-box">
+        <h3>Dispositivos Legais e Jurisprudência</h3>
+        <ul>
+            {% for ref in questao.referencias %}
+            <li>
+                {% if ref.titulo %}<strong>{{ ref.titulo }}</strong>{% endif %}
+                {% if ref.autores %} — {{ ref.autores }}{% endif %}
+                {% if ref.pagina %}, {{ ref.pagina }}{% endif %}
+                {% if ref.url %} · <a href="{{ ref.url }}" target="_blank" rel="noopener noreferrer">Link ↗</a>{% endif %}
+            </li>
+            {% endfor %}
+        </ul>
+    </div>
+    {% endif %}
+
+    <div class="card-footer-info">
+        {% if questao.fonte %}<span>Fonte: {{ questao.fonte }}</span>{% endif %}
+        {% if questao.url_origem %}<span><a href="{{ questao.url_origem }}" target="_blank" rel="noopener noreferrer">Origem ↗</a></span>{% endif %}
+        {% if questao.created_at %}<span>Adicionada em {{ questao.created_at.strftime('%d/%m/%Y') }}</span>{% endif %}
+    </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const alternativas = document.querySelectorAll('.js-alternativa');
+    let respondida = false;
+
+    alternativas.forEach(alt => {
+        alt.addEventListener('click', function() {
+            if (respondida) return;
+            respondida = true;
+
+            const isCorreta = this.getAttribute('data-correta') === 'true';
+
+            if (isCorreta) {
+                this.classList.add('alternativa-correta');
+                this.querySelector('.alt-badge-correta').style.display = 'inline-block';
+            } else {
+                this.classList.add('alternativa-errada');
+                this.querySelector('.alt-badge-errada').style.display = 'inline-block';
+
+                alternativas.forEach(a => {
+                    if (a.getAttribute('data-correta') === 'true') {
+                        a.classList.add('alternativa-correta');
+                        a.querySelector('.alt-badge-correta').style.display = 'inline-block';
+                    }
+                });
+            }
+
+            const comentarioBox = document.getElementById('comentario');
+            if (comentarioBox) {
+                comentarioBox.classList.remove('blur-box');
+                const overlay = document.getElementById('blur-overlay-msg');
+                if (overlay) overlay.style.display = 'none';
+                const pText = document.getElementById('comentario-texto');
+                if (pText) {
+                    pText.style.filter = 'none';
+                    pText.style.userSelect = 'auto';
+                }
+            }
+        });
+    });
+});
+</script>
+{% endblock %}

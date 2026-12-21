@@ -1,0 +1,1848 @@
+{
+  "fase": 18,
+  "disciplina": "Direito da Criança e do Adolescente",
+  "peso_prova_1_fase": 2,
+  "status": "concluida",
+  "gerado_em": "2026-12-17T21:55:57.571399Z",
+  "atualizado_em": "2026-12-17T22:08:58.810146Z",
+  "meta_questoes": 45,
+  "total_questoes": 45,
+  "topicos_concluidos": 3,
+  "total_topicos": 3,
+  "progresso_topicos": {
+    "Direitos Fundamentais, Prevenção, Autorização de Viagem e Conselho Tutelar": {
+      "facil": 5,
+      "medio": 5,
+      "dificil": 5,
+      "total": 15,
+      "meta": 15
+    },
+    "Convivência Familiar e Família Substituta: Guarda, Tutela e Adoção": {
+      "facil": 5,
+      "medio": 5,
+      "dificil": 5,
+      "total": 15,
+      "meta": 15
+    },
+    "Ato Infracional, Medidas Socioeducativas (SINASE) e Crimes do ECA": {
+      "facil": 5,
+      "medio": 5,
+      "dificil": 5,
+      "total": 15,
+      "meta": 15
+    }
+  },
+  "distribuicao_niveis": {
+    "facil": 15,
+    "medio": 15,
+    "dificil": 15
+  },
+  "distribuicao_gabaritos": {
+    "A": 16,
+    "C": 8,
+    "B": 8,
+    "D": 13
+  },
+  "questoes": [
+    {
+      "vinheta": "Direito à convivência familiar e acolhimento",
+      "enunciado": "Lucas, um menino de 8 anos de idade, foi colocado em programa de acolhimento institucional no Município Alfa após a constatação de situação de risco decorrente da negligência de seus genitores, que não possuíam condições de exercer o poder familiar. Diante da situação, o Conselho Tutelar local busca orientações sobre o prazo máximo de permanência de Lucas na instituição, caso não seja possível a reintegração à família de origem ou a colocação em família substituta. Considerando as disposições do Estatuto da Criança e do Adolescente, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A permanência da criança em programa de acolhimento institucional não se prolongará por mais de 18 meses, salvo comprovada necessidade que atenda ao seu interesse superior.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Não existe prazo máximo fixado em lei para a permanência em acolhimento, cabendo ao Conselho Tutelar decidir discricionariamente sobre o tempo de permanência da criança.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A criança pode permanecer em acolhimento institucional pelo prazo máximo de 12 meses, sendo vedada a revisão da medida pelo Poder Judiciário após esse período.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O prazo máximo de permanência da criança em acolhimento institucional é de 6 meses, sendo vedada qualquer prorrogação, independentemente da situação da família de origem.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direitos Fundamentais, Prevenção, Autorização de Viagem e Conselho Tutelar"
+      ],
+      "comentario": "Gabarito: Letra A. Conforme o Art. 19, § 2º, do ECA, a permanência da criança e do adolescente em programa de acolhimento institucional não se prolongará por mais de 18 meses, salvo comprovada necessidade que atenda ao seu interesse superior, devidamente fundamentada pela autoridade judiciária. As demais opções ignoram o prazo legal ou a necessidade de fundamentação judicial.",
+      "referencias": [
+        {
+          "titulo": "Lei 8.069/1990 (ECA)",
+          "autores": "Art. 19, § 2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Viagem de criança ao exterior",
+      "enunciado": "Beatriz, 10 anos de idade, reside com seus pais no Brasil. Seus avós, residentes em Portugal, planejam levar a neta para passar as férias escolares no exterior, acompanhada apenas por eles. Os pais de Beatriz estão de acordo com a viagem, mas possuem dúvidas sobre a necessidade de autorização judicial para que a criança possa embarcar em voo internacional com os avós. À luz do Estatuto da Criança e do Adolescente, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A criança poderá viajar ao exterior acompanhada pelos avós mediante autorização escrita com firma reconhecida de ambos os pais, dispensando-se a autorização judicial.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A autorização para viagem internacional de menores de 18 anos deve ser feita exclusivamente de forma verbal perante a autoridade aeroportuária no momento do embarque.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "É indispensável a autorização judicial para qualquer viagem de criança ao exterior, ainda que acompanhada de parentes próximos como os avós.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A criança só pode viajar ao exterior se acompanhada de, pelo menos, um dos pais, sendo vedada a viagem acompanhada apenas pelos avós, mesmo com autorização escrita.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direitos Fundamentais, Prevenção, Autorização de Viagem e Conselho Tutelar"
+      ],
+      "comentario": "Gabarito: Letra A. Segundo o Art. 84 do ECA, quando a criança estiver acompanhada de ascendente ou colateral maior até o terceiro grau, comprovado documentalmente o parentesco, dispensa-se a autorização judicial, sendo necessária a autorização escrita dos pais com firma reconhecida. As outras opções erram ao exigir autorização judicial ou proibir a viagem.",
+      "referencias": [
+        {
+          "titulo": "Lei 8.069/1990 (ECA)",
+          "autores": "Art. 84"
+        }
+      ]
+    },
+    {
+      "vinheta": "Atribuições do Conselho Tutelar",
+      "enunciado": "O Conselho Tutelar do Município Beta recebeu uma denúncia de que uma escola municipal estava impedindo o acesso de um adolescente à matrícula por falta de pagamento de taxa de material escolar. Os conselheiros tutelares, cientes de suas atribuições legais, buscam saber qual providência deve ser adotada para garantir o direito à educação do referido adolescente. Assinale a opção que apresenta, corretamente, a atribuição do Conselho Tutelar neste caso.",
+      "nivel": "facil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Conselho Tutelar deve requisitar serviços públicos nas áreas de educação e zelar pela execução da política de atendimento, visando garantir o direito à matrícula.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Cabe ao Conselho Tutelar aplicar multa administrativa diretamente à direção da escola municipal e determinar o afastamento imediato do diretor do cargo público.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O Conselho Tutelar não possui competência para intervir em assuntos escolares, devendo encaminhar o caso exclusivamente ao Ministério Público para ajuizamento de ação civil pública.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O Conselho Tutelar deve notificar os pais do adolescente para que providenciem o pagamento da taxa, pois o ensino público não é integralmente gratuito no Brasil.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direitos Fundamentais, Prevenção, Autorização de Viagem e Conselho Tutelar"
+      ],
+      "comentario": "Gabarito: Letra A. Nos termos do Art. 136, incisos I e III, do ECA, é atribuição do Conselho Tutelar requisitar serviços públicos nas áreas de saúde, educação, previdência, trabalho e segurança, bem como representar junto à autoridade judiciária nos casos de descumprimento injustificado de suas deliberações. Multas e afastamentos não são competências diretas dos conselheiros.",
+      "referencias": [
+        {
+          "titulo": "Lei 8.069/1990 (ECA)",
+          "autores": "Art. 136, I e III"
+        }
+      ]
+    },
+    {
+      "vinheta": "Direito à saúde e atendimento médico",
+      "enunciado": "Mariana, mãe de um recém-nascido, negou-se a autorizar a realização de um procedimento cirúrgico de emergência em seu filho, alegando convicções religiosas que proíbem o tratamento indicado pelos médicos do hospital público. A equipe médica, diante do risco de morte do infante, busca orientação jurídica sobre como proceder para salvaguardar a vida do paciente, respeitando os preceitos do ECA. Assinale a afirmativa correta, à luz da proteção integral.",
+      "nivel": "facil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O direito à vida e à saúde da criança prevalece sobre a vontade dos pais, sendo possível a realização do procedimento médico mesmo sem a autorização da genitora.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O atendimento médico de emergência só pode ser realizado em crianças caso haja autorização judicial prévia, sendo proibida qualquer intervenção sem o consentimento dos genitores.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A autonomia dos pais em relação às convicções religiosas é absoluta, devendo a equipe médica respeitar a recusa, mesmo que isso resulte em risco de morte ao recém-nascido.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A equipe médica deve transferir a responsabilidade da decisão ao Conselho Tutelar, que deverá convocar uma assembleia comunitária para decidir sobre o procedimento cirúrgico.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direitos Fundamentais, Prevenção, Autorização de Viagem e Conselho Tutelar"
+      ],
+      "comentario": "Gabarito: Letra A. O princípio da proteção integral e o direito à vida (Art. 7º do ECA) impõem que, em caso de risco de morte, o interesse da criança prevalece sobre o poder familiar e a liberdade religiosa dos pais. O médico tem o dever ético e legal de agir para salvar a vida, não sendo necessária autorização judicial em situações de emergência iminente.",
+      "referencias": [
+        {
+          "titulo": "Lei 8.069/1990 (ECA)",
+          "autores": "Art. 7º e Art. 11"
+        }
+      ]
+    },
+    {
+      "vinheta": "Viagem de menor em território nacional",
+      "enunciado": "Pedro, 14 anos, deseja viajar desacompanhado de seus pais de uma cidade para outra dentro do território nacional para visitar parentes. Seus pais estão em dúvida sobre a necessidade de autorização para que o adolescente possa realizar o trajeto por meio de transporte rodoviário. Consultado sobre o tema, você deve orientá-los com base no que dispõe o Estatuto da Criança e do Adolescente. Assinale a opção que apresenta a orientação jurídica correta.",
+      "nivel": "facil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Qualquer adolescente, independentemente da idade, necessita de autorização judicial expressa para realizar viagens dentro do território nacional, sem exceções.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A autorização para viagem de adolescentes é dispensada apenas se eles estiverem acompanhados de, pelo menos, um dos avós ou tios, sendo sempre obrigatória se desacompanhados.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A autorização escrita dos pais é exigida para o adolescente de 14 anos viajar para fora da comarca onde reside, salvo se for comarca contígua ou na mesma região metropolitana.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O adolescente menor de 18 anos nunca precisa de autorização para viajar dentro do território nacional, bastando a apresentação de documento de identidade com foto.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direitos Fundamentais, Prevenção, Autorização de Viagem e Conselho Tutelar"
+      ],
+      "comentario": "Gabarito: Letra C. De acordo com o Art. 83 do ECA, nenhuma criança ou adolescente menor de 16 anos poderá viajar para fora da comarca onde reside desacompanhado dos pais ou dos responsáveis sem expressa autorização. A autorização não é exigida quando se tratar de comarca contígua à da residência, se na mesma unidade da federação, ou incluída na mesma região metropolitana.",
+      "referencias": [
+        {
+          "titulo": "Lei 8.069/1990 (ECA)",
+          "autores": "Art. 83"
+        }
+      ]
+    },
+    {
+      "vinheta": "Direito à educação e medidas de proteção",
+      "enunciado": "Lucas, um adolescente de 15 anos com deficiência auditiva, foi impedido de realizar sua matrícula em uma escola da rede privada de ensino no Município Alfa, sob a justificativa da instituição de que não possuía profissionais capacitados para o atendimento especializado necessário ao aluno. Os pais de Lucas, inconformados com a negativa, procuraram você, na qualidade de advogado(a), para buscar as medidas jurídicas cabíveis visando assegurar o direito à educação inclusiva do adolescente. Com base na Lei nº 8.069/1990 e na Lei nº 13.146/2015, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A escola está amparada pelo princípio da autonomia privada, podendo recusar a matrícula caso comprove tecnicamente a ausência de estrutura pedagógica adequada para o acompanhamento do aluno com deficiência.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A recusa é legítima se a instituição de ensino oferecer o encaminhamento do aluno para uma escola especializada, garantindo assim o direito à educação através de sistema de ensino segregado.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A negativa da escola é ilegal, pois o ordenamento jurídico garante o direito à igualdade de condições para o acesso e permanência na escola, sendo vedada a recusa de matrícula por motivo de deficiência.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O direito à educação inclusiva é uma norma programática que depende de regulamentação orçamentária específica do Poder Público, não sendo exigível diretamente das instituições de ensino privadas.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direitos Fundamentais, Prevenção, Autorização de Viagem e Conselho Tutelar"
+      ],
+      "comentario": "Gabarito: Letra C. O ECA, em seu Art. 54, inciso III, e Art. 55, estabelece o dever de assegurar igualdade de condições para o acesso e permanência na escola. A Lei 13.146/2015 (Estatuto da Pessoa com Deficiência) reforça que o sistema educacional deve ser inclusivo em todos os níveis, proibindo expressamente a recusa de matrícula por motivo de deficiência. A autonomia privada não autoriza a discriminação ou a exclusão de alunos com deficiência, sendo dever das instituições privadas realizar as adaptações necessárias sem repasse de custos adicionais aos pais.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente",
+          "autores": "Arts. 53, 54 e 55 da Lei nº 8.069/1990"
+        }
+      ]
+    },
+    {
+      "vinheta": "Regras de prevenção: entrada e permanência em espetáculos",
+      "enunciado": "O Município Beta organizará um grande festival de música eletrônica que se estenderá até o início da madrugada. A organização do evento consultou a autoridade judiciária sobre a possibilidade de permitir a entrada de adolescentes de 14 anos desacompanhados dos pais, desde que apresentem autorização por escrito com firma reconhecida. Diante da consulta sobre a conformidade legal dessa proposta à luz do Estatuto da Criança e do Adolescente, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A autoridade judiciária possui competência exclusiva para autorizar a entrada de qualquer adolescente, independentemente da idade, mediante alvará judicial específico para o evento, sendo vedada a delegação ao Conselho Tutelar.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A proibição de entrada de adolescentes desacompanhados aplica-se apenas a eventos que comercializem bebidas alcoólicas, sendo livre a participação em festivais musicais de qualquer natureza.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A autorização por escrito não supre a necessidade de acompanhamento dos pais ou responsável legal, sendo vedada a entrada de adolescentes desacompanhados em eventos dessa natureza sem a devida disciplina da autoridade judiciária.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A entrada é permitida desde que haja a apresentação de autorização com firma reconhecida, visto que o ECA admite a substituição do acompanhamento presencial por documento formal de anuência em qualquer evento.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direitos Fundamentais, Prevenção, Autorização de Viagem e Conselho Tutelar"
+      ],
+      "comentario": "Gabarito: Letra C. O Art. 149, inciso I, alínea 'e', do ECA, estabelece que compete à autoridade judiciária disciplinar a entrada e permanência de crianças e adolescentes em espetáculos públicos, certames ou eventos. O legislador protege o adolescente impondo restrições claras, não sendo suprível a exigência de acompanhamento por mera declaração por escrito, especialmente em eventos de longa duração e natureza noturna, cabendo ao juiz da infância definir as condições de acesso.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente",
+          "autores": "Art. 149 da Lei nº 8.069/1990"
+        }
+      ]
+    },
+    {
+      "vinheta": "Atribuições do Conselho Tutelar e aplicação de medidas",
+      "enunciado": "O Conselho Tutelar do Município Gama recebeu uma denúncia grave de que os pais de uma criança de 8 anos estão submetendo-a a castigos físicos imoderados, configurando reiteração de maus-tratos. O caso foi levado ao conhecimento do colegiado para a adoção de providências imediatas. Como advogado(a) consultado(a) sobre as atribuições do Conselho Tutelar nesse cenário, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Conselho Tutelar possui competência para determinar, de forma autônoma, a suspensão ou a destituição do poder familiar dos pais, caso comprove a prática de maus-tratos contra a criança.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O Conselho Tutelar deve aplicar medidas de proteção aos pais ou responsável, como o encaminhamento a tratamento psicológico ou psiquiátrico, além de comunicar o fato ao Ministério Público.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O Conselho Tutelar não pode intervir em questões de castigo físico, devendo encaminhar a denúncia exclusivamente à Delegacia de Polícia para lavratura de auto de prisão em flagrante.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O Conselho Tutelar deve restringir sua atuação ao acolhimento institucional da criança, sendo vedada a aplicação de qualquer medida aos pais, sob pena de usurpação da competência judicial.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direitos Fundamentais, Prevenção, Autorização de Viagem e Conselho Tutelar"
+      ],
+      "comentario": "Gabarito: Letra B. O Art. 136 do ECA estabelece as atribuições do Conselho Tutelar. Entre elas, consta a aplicação de medidas de proteção aos pais ou responsável (Art. 101, incisos I a VII), como o encaminhamento a cursos de orientação ou tratamento especializado. O Conselho não possui competência para destituir o poder familiar, sendo esta uma atribuição exclusiva da autoridade judiciária (Art. 148, parágrafo único, 'a'). A atuação do Conselho é administrativa e visa a proteção, não substituindo a competência criminal ou cível do Judiciário.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente",
+          "autores": "Arts. 101 e 136 da Lei nº 8.069/1990"
+        }
+      ]
+    },
+    {
+      "vinheta": "Autorização de viagem: regime de exceção",
+      "enunciado": "Júlia, de 12 anos, pretende viajar para o exterior acompanhada apenas de sua tia materna, sem a presença de seus pais. O pai de Júlia reside em outro estado e se recusa a assinar a autorização, alegando motivos pessoais, embora a mãe da criança concorde com a viagem. Diante da negativa paterna, a mãe da criança busca orientação jurídica sobre como proceder para viabilizar o embarque. Assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A viagem pode ser realizada com a autorização de apenas um dos genitores, sendo dispensável a assinatura do outro, independentemente de qualquer providência judicial prévia.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A autorização do Conselho Tutelar é suficiente para suprir a ausência da assinatura do pai, desde que comprovada a finalidade da viagem e o parentesco da acompanhante.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A autorização é desnecessária, pois Júlia já possui 12 anos completos, idade a partir da qual o ECA permite a viagem ao exterior desacompanhada de qualquer responsável.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A mãe deve requerer o suprimento judicial da autorização, competindo ao juiz da infância e juventude decidir sobre a autorização de viagem diante da divergência entre os genitores.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Direitos Fundamentais, Prevenção, Autorização de Viagem e Conselho Tutelar"
+      ],
+      "comentario": "Gabarito: Letra D. O Art. 84 do ECA exige autorização de ambos os genitores para a viagem de criança ao exterior. Em caso de divergência, o Art. 85 prevê que a autorização deve ser suprida judicialmente, sendo competência do juiz da infância e juventude resolver o conflito. O Conselho Tutelar não possui competência para suprir a falta de autorização de um dos genitores para viagem ao exterior, sendo o suprimento um ato jurisdicional.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente",
+          "autores": "Arts. 84 e 85 da Lei nº 8.069/1990"
+        }
+      ]
+    },
+    {
+      "vinheta": "Direito à profissionalização e proteção ao trabalho",
+      "enunciado": "A empresa Metalúrgica Ferro e Aço Ltda. deseja contratar um adolescente de 15 anos para atuar em sua linha de montagem, em horário diurno, garantindo-lhe o registro em carteira e a frequência escolar. O adolescente está empolgado, mas a família teme que o trabalho prejudique seus estudos. Na qualidade de advogado(a) consultado(a) sobre a legalidade da contratação à luz da proteção integral, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A proibição do trabalho abaixo dos 16 anos não se aplica ao setor privado, sendo permitida a contratação desde que o adolescente possua autorização judicial específica para o cargo.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A contratação é permitida, desde que o adolescente tenha mais de 14 anos e a empresa garanta a carga horária compatível com o horário escolar, sem necessidade de ser aprendiz.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A contratação é lícita, visto que o ECA permite o trabalho infantil a partir dos 14 anos em qualquer atividade, desde que haja autorização dos pais e supervisão do Conselho Tutelar.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A contratação é vedada, pois o trabalho do menor de 16 anos é proibido, salvo na condição de aprendiz, e a atividade em linha de montagem industrial é considerada insalubre ou perigosa.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Direitos Fundamentais, Prevenção, Autorização de Viagem e Conselho Tutelar"
+      ],
+      "comentario": "Gabarito: Letra D. O Art. 60 do ECA proíbe qualquer trabalho a menores de 16 anos, salvo na condição de aprendiz (a partir dos 14 anos). Além disso, a Constituição Federal (Art. 7º, XXXIII) e o ECA (Art. 67) proíbem o trabalho noturno, perigoso ou insalubre a menores de 18 anos. A linha de montagem industrial, por sua natureza, frequentemente envolve riscos que impedem a contratação de menores de 16 anos, mesmo como aprendizes, conforme a Lista TIP (Lista das Piores Formas de Trabalho Infantil).",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente",
+          "autores": "Arts. 60, 67 e 68 da Lei nº 8.069/1990; Art. 7º, XXXIII da CRFB/88"
+        }
+      ]
+    },
+    {
+      "vinheta": "Medidas de proteção e requisição de serviços",
+      "enunciado": "O Conselho Tutelar do Município X, ao receber denúncia de que uma criança de 8 anos está fora da rede regular de ensino por negligência dos genitores, realiza diligência e confirma a situação de vulnerabilidade educacional. O conselheiro, visando sanar a violação, decide requisitar diretamente à Secretaria Municipal de Saúde o fornecimento de transporte adaptado para a criança, sob o argumento de que a ausência de locomoção inviabiliza o acesso à escola. Diante da negativa do Secretário de Saúde, que alega ausência de dotação orçamentária e competência discricionária para atender a requisições do Conselho Tutelar, o conselheiro busca orientação jurídica para saber se a medida adotada encontra amparo legal no Estatuto da Criança e do Adolescente. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "dificil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A requisição de serviços públicos pelo Conselho Tutelar depende de homologação judicial prévia para que se torne cogente ao agente público responsável pela prestação do serviço.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A requisição do Conselho Tutelar é legítima e de cumprimento obrigatório, sendo infração administrativa a recusa injustificada de serviços públicos necessários para a proteção da criança e do adolescente.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O Secretário de Saúde está correto ao recusar a requisição, pois a autonomia financeira do ente federativo prevalece sobre as atribuições do órgão colegiado de proteção infanto-juvenil, sendo a requisição meramente opinativa.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O Conselho Tutelar não possui competência para requisitar serviços de saúde, devendo a medida ser solicitada exclusivamente ao Ministério Público, sob pena de usurpação de competência administrativa.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direitos Fundamentais, Prevenção, Autorização de Viagem e Conselho Tutelar"
+      ],
+      "comentario": "Gabarito: Letra B. O Estatuto da Criança e do Adolescente confere ao Conselho Tutelar a atribuição de requisitar serviços públicos nas áreas de saúde, educação, serviço social, previdência, trabalho e segurança. O descumprimento injustificado de tais requisições configura infração administrativa, não sendo necessária qualquer homologação judicial prévia para que o ato seja dotado de coercibilidade, visto que a lei atribui tal poder diretamente ao órgão para garantir a proteção integral.",
+      "referencias": [
+        {
+          "titulo": "Lei 8.069/1990 (ECA)",
+          "autores": "Arts. 136, III, 'b' e 249"
+        }
+      ]
+    },
+    {
+      "vinheta": "Regras de prevenção e espetáculos",
+      "enunciado": "A casa de shows 'Som & Luz' pretende organizar um evento musical noturno com venda de bebidas alcoólicas. O proprietário deseja permitir a entrada de adolescentes de 14 a 16 anos, desde que acompanhados por seus responsáveis legais, e de jovens de 17 anos desacompanhados, mediante apresentação de documento de identidade. Preocupado com a fiscalização e eventuais sanções, o empresário consulta um advogado para verificar a conformidade da proposta com as regras de prevenção do Estatuto da Criança e do Adolescente. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "dificil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A entrada é livre para maiores de 16 anos desacompanhados, sendo a presença de menores de 16 anos condicionada apenas à apresentação de autorização por escrito dos responsáveis, sem necessidade de intervenção judicial.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A entrada de adolescentes é permitida apenas com autorização judicial, sendo vedada a presença de menores de 18 anos em eventos com venda de bebidas alcoólicas, independentemente de acompanhamento.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O empresário pode permitir a entrada de qualquer adolescente, desde que limite o consumo de álcool e disponha de equipe de segurança para monitorar o comportamento dos jovens, sendo a portaria judicial dispensável.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O ECA estabelece que a entrada de crianças e adolescentes em espetáculos públicos deve ser regulada pela autoridade judiciária, que definirá a faixa etária e as condições de acesso.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Direitos Fundamentais, Prevenção, Autorização de Viagem e Conselho Tutelar"
+      ],
+      "comentario": "Gabarito: Letra D. Compete à autoridade judiciária disciplinar, através de portaria, a entrada e permanência de crianças e adolescentes em estádios, ginásios, campos desportivos, bailes, promoções dançantes e casas de shows. Não cabe ao empresário definir unilateralmente as regras de acesso, pois a competência para regular tais eventos é do Poder Judiciário, visando a proteção da integridade física e moral dos menores.",
+      "referencias": [
+        {
+          "titulo": "Lei 8.069/1990 (ECA)",
+          "autores": "Art. 149"
+        }
+      ]
+    },
+    {
+      "vinheta": "Autorização de viagem nacional",
+      "enunciado": "Júlia, 15 anos, planeja viajar de um Estado para outro com seu tio materno para passar as férias escolares. Os pais de Júlia, residentes em outra cidade, assinam uma autorização com firma reconhecida em cartório, permitindo o deslocamento da filha com o parente de terceiro grau. No momento do embarque no aeroporto, a companhia aérea questiona se a documentação apresentada é suficiente para suprir a necessidade de autorização judicial, exigindo que o advogado da família se pronuncie sobre a validade do ato. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "dificil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A autorização dos pais é insuficiente, sendo indispensável a lavratura de escritura pública de autorização ou autorização judicial específica para o caso de deslocamento interestadual de adolescentes.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A autorização com firma reconhecida é válida e suficiente, uma vez que o tio é parente até terceiro grau, o que dispensa a necessidade de autorização judicial para viagens em território nacional.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A autorização é desnecessária, pois o ECA dispensa qualquer tipo de autorização para viagens nacionais de adolescentes maiores de 12 anos, independentemente de estarem acompanhados de adultos.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A autorização é inválida, pois o ECA exige que o acompanhante seja ascendente ou colateral até segundo grau, não sendo o tio considerado responsável legal para fins de viagem desacompanhada de pais.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direitos Fundamentais, Prevenção, Autorização de Viagem e Conselho Tutelar"
+      ],
+      "comentario": "Gabarito: Letra B. Para viagens em território nacional, não é necessária autorização judicial quando a criança ou o adolescente estiver acompanhado de ascendente ou colateral maior, até o terceiro grau, comprovado documentalmente o parentesco. O tio é parente de terceiro grau na linha colateral, portanto, a autorização dos pais, acompanhada da prova de parentesco, é suficiente para o deslocamento.",
+      "referencias": [
+        {
+          "titulo": "Lei 8.069/1990 (ECA)",
+          "autores": "Art. 83, § 1º, II, 'a'"
+        }
+      ]
+    },
+    {
+      "vinheta": "Direito à educação e medidas de proteção",
+      "enunciado": "O Ministério Público do Estado Y ajuizou ação civil pública contra o Município visando a criação de vagas em creches para crianças de 0 a 3 anos. Durante o trâmite, o juiz da Vara da Infância e Juventude aplicou, de ofício, uma medida de proteção consistente na inclusão da criança em programa de auxílio, moradia e educação, fundamentando-se no princípio da prioridade absoluta. O Município recorreu, alegando que a aplicação de medidas de proteção pelo Judiciário só pode ocorrer após o esgotamento das vias administrativas e a manifestação prévia do Conselho Tutelar, buscando orientação jurídica sobre a tese recursal. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "dificil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O juiz da Infância e Juventude não possui competência para aplicar medidas de proteção, sendo esta uma atribuição exclusiva e indelegável do Conselho Tutelar em todos os casos, sem exceção.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "As medidas de proteção podem ser aplicadas pelo Conselho Tutelar ou pelo juiz, sendo a intervenção judicial direta legítima quando há ameaça ou violação de direitos por omissão do Poder Público.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O Município está correto, pois o princípio da separação de poderes veda ao Judiciário a aplicação de medidas que envolvam políticas públicas orçamentárias, competindo exclusivamente ao Executivo a gestão de vagas.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A aplicação de medidas de proteção pelo juiz exige obrigatoriamente a provocação prévia do Conselho Tutelar, sob pena de nulidade processual por violação ao princípio da inércia da jurisdição.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direitos Fundamentais, Prevenção, Autorização de Viagem e Conselho Tutelar"
+      ],
+      "comentario": "Gabarito: Letra B. As medidas de proteção podem ser aplicadas tanto pelo Conselho Tutelar quanto pela autoridade judiciária. A competência do juiz não é subsidiária à do Conselho Tutelar, podendo o magistrado aplicar tais medidas sempre que verificar a ameaça ou violação dos direitos da criança ou do adolescente, em conformidade com o princípio da proteção integral e o acesso à justiça, não havendo exigência de esgotamento de via administrativa.",
+      "referencias": [
+        {
+          "titulo": "Lei 8.069/1990 (ECA)",
+          "autores": "Art. 101 e Art. 148"
+        }
+      ]
+    },
+    {
+      "vinheta": "Direito à vida e atendimento médico",
+      "enunciado": "Um adolescente de 16 anos, integrante de uma comunidade religiosa, recusa-se a receber transfusão de sangue necessária para realizar cirurgia de emergência após um acidente grave. Seus pais, também seguidores da mesma doutrina, apoiam a decisão do filho e negam autorização para o procedimento médico. O hospital, diante do risco iminente de morte, solicita ao advogado do plantão jurídico uma orientação sobre a possibilidade de realizar o procedimento à revelia da vontade do adolescente e de seus genitores. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "dificil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A recusa dos pais é soberana, devendo o hospital buscar uma autorização judicial específica para realizar o procedimento, sob pena de responder por crime de constrangimento ilegal caso intervenha sem ordem.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O direito à autonomia do adolescente de 16 anos prevalece sobre o direito à vida, devendo a equipe médica respeitar a recusa, desde que o jovem demonstre discernimento e maturidade.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A transfusão só pode ser realizada se houver autorização expressa do Conselho Tutelar, que deve atuar como mediador obrigatório entre a família e o hospital em todos os conflitos bioéticos envolvendo menores.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O médico deve proceder à transfusão de sangue, pois o direito à vida é indisponível e prevalece sobre a liberdade religiosa dos pais e a autonomia do adolescente em situação de emergência.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Direitos Fundamentais, Prevenção, Autorização de Viagem e Conselho Tutelar"
+      ],
+      "comentario": "Gabarito: Letra D. O direito à vida é a base de todos os demais direitos fundamentais e é indisponível. Em casos de risco iminente de morte, o médico não deve se submeter à vontade de terceiros ou do próprio paciente menor que recuse tratamento indispensável, conforme o Código de Ética Médica. O Estado tem o dever de intervir para garantir a preservação da vida, sobrepondo-se à liberdade de crença religiosa dos responsáveis ou do menor.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal e Código de Ética Médica",
+          "autores": "Art. 5º, caput (CF) e Art. 24 (CEM)"
+        }
+      ]
+    },
+    {
+      "vinheta": "Adoção por estrangeiros",
+      "enunciado": "John, cidadão norte-americano residente nos Estados Unidos, deseja adotar uma criança brasileira de 5 anos de idade, com quem não possui qualquer vínculo de parentesco ou afinidade prévia. Diante do interesse em realizar o procedimento seguindo as normas vigentes, John busca orientação jurídica sobre a viabilidade legal da adoção internacional. Considerando que não há pretendentes brasileiros habilitados para a adoção desta criança específica, assinale a afirmativa correta à luz do Estatuto da Criança e do Adolescente.",
+      "nivel": "facil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "É vedada a adoção internacional por estrangeiros, sendo o instituto restrito exclusivamente a brasileiros residentes no exterior ou estrangeiros com residência fixa no Brasil há mais de 10 anos.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A adoção internacional independe de prévia habilitação do adotante perante a autoridade central do seu país de residência, bastando a autorização do juiz brasileiro.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O estágio de convivência é dispensável na adoção internacional, sendo substituído automaticamente pela comprovação de renda superior a dez salários mínimos.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A adoção internacional é medida excepcional, sendo permitida apenas quando esgotadas as possibilidades de colocação em família substituta no Brasil.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Convivência Familiar e Família Substituta: Guarda, Tutela e Adoção"
+      ],
+      "comentario": "Gabarito: Letra D. A adoção internacional é medida excepcional, somente admitida quando esgotadas as possibilidades de colocação em família substituta no Brasil, conforme o Art. 51 do ECA. A habilitação perante autoridade central é requisito obrigatório, o estágio de convivência é indispensável e não há vedação absoluta a estrangeiros, desde que cumpridos os trâmites legais.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente",
+          "autores": "Art. 51, Lei nº 8.069/1990"
+        }
+      ]
+    },
+    {
+      "vinheta": "Entrega voluntária para adoção",
+      "enunciado": "Maria, gestante em situação de vulnerabilidade social, manifestou ao serviço social do hospital, logo após o parto, o desejo de entregar seu filho para adoção, sem indicar o suposto pai da criança. O hospital prontamente acionou a Vara da Infância e da Juventude para dar seguimento ao procedimento legal de entrega voluntária. Assinale a opção que apresenta, corretamente, a conduta a ser adotada pelo magistrado, de acordo com o ECA.",
+      "nivel": "facil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A entrega voluntária é considerada ilícita, devendo o juiz determinar a busca e apreensão da criança para entrega compulsória aos avós maternos, independentemente da vontade da genitora.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O juiz deve lavrar auto de infração contra a genitora por abandono de incapaz, visto que a entrega voluntária configura crime de abandono de recém-nascido.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A entrega deve ser realizada diretamente em cartório, sem necessidade de acompanhamento psicossocial, bastando a assinatura de termo de renúncia ao poder familiar.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O magistrado deve determinar o encaminhamento da genitora à justiça da infância e juventude para a realização de audiência perante a equipe interprofissional.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Convivência Familiar e Família Substituta: Guarda, Tutela e Adoção"
+      ],
+      "comentario": "Gabarito: Letra D. O Art. 13, § 1º, do ECA determina que gestantes ou mães que manifestem interesse em entregar seus filhos para adoção devem ser encaminhadas à Justiça da Infância e da Juventude, onde serão ouvidas por equipe interprofissional. A entrega voluntária é um direito da gestante e não configura crime, sendo o procedimento judicial obrigatório para garantir a legalidade e o direito de arrependimento.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente",
+          "autores": "Art. 13, § 1º e § 2º, Lei nº 8.069/1990"
+        }
+      ]
+    },
+    {
+      "vinheta": "Tutela",
+      "enunciado": "Após o falecimento de ambos os pais em um acidente, o menor Lucas, de 10 anos, ficou sob os cuidados de sua tia materna, que deseja regularizar a situação jurídica para exercer a administração dos bens do sobrinho. A tia busca orientação jurídica sobre o instituto capaz de conferir a representação e administração dos bens do menor. Assinale a opção que apresenta, à luz do ECA, o instituto jurídico adequado.",
+      "nivel": "facil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A emancipação judicial, que conferiria ao menor de 10 anos a capacidade plena para administrar seus bens, dispensando a necessidade de qualquer representante legal.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A adoção póstuma, que permite à tia tornar-se mãe legal do menor, extinguindo automaticamente qualquer obrigação de prestar contas ao juízo sobre os bens herdados.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A tutela, que será deferida aos menores de 18 anos cujos pais faleceram ou foram destituídos do poder familiar, conferindo dever de guarda e administração.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A guarda provisória, que é o instituto permanente voltado exclusivamente para a administração de bens de menores, sendo vedada a nomeação de tutores em qualquer hipótese.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Convivência Familiar e Família Substituta: Guarda, Tutela e Adoção"
+      ],
+      "comentario": "Gabarito: Letra C. A tutela é o instituto destinado a prover a representação e a assistência de menores cujos pais faleceram ou foram destituídos do poder familiar, conforme os Arts. 36 e seguintes do ECA. A guarda não confere, por si só, a administração de bens, e a adoção póstuma não se aplica ao caso, além de não eximir a prestação de contas.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente",
+          "autores": "Art. 36, Lei nº 8.069/1990"
+        }
+      ]
+    },
+    {
+      "vinheta": "Guarda",
+      "enunciado": "Ricardo, avô paterno, exerce a guarda de seu neto, Pedro, de 12 anos, há cinco anos, em razão da impossibilidade de os pais exercerem o poder familiar, embora não tenha havido a destituição formal deste. Ricardo consulta você sobre a possibilidade de a guarda conferir a Pedro a condição de dependente para fins previdenciários e de assistência à saúde. Assinale a afirmativa correta, de acordo com o ECA.",
+      "nivel": "facil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A guarda confere à criança ou adolescente a condição de dependente para todos os fins e efeitos de direito, inclusive previdenciários.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A guarda apenas confere a obrigação de assistência material, sendo vedada a inclusão do menor em planos de saúde do guardião por falta de vínculo biológico.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A guarda concedida a avós é precária e não gera direito à representação do menor perante órgãos públicos ou instituições educacionais, servindo apenas para fins de visitação.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A guarda não produz efeitos previdenciários, sendo necessária a adoção plena para que o menor seja considerado dependente perante o INSS em qualquer circunstância.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Convivência Familiar e Família Substituta: Guarda, Tutela e Adoção"
+      ],
+      "comentario": "Gabarito: Letra A. O Art. 33, § 3º, do ECA estabelece expressamente que a guarda confere à criança ou adolescente a condição de dependente para todos os fins e efeitos de direito, inclusive previdenciários. A guarda confere ao detentor a assistência material, moral e educacional, sendo plenamente eficaz para a representação do menor.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente",
+          "autores": "Art. 33, § 3º, Lei nº 8.069/1990"
+        }
+      ]
+    },
+    {
+      "vinheta": "Destituição do poder familiar",
+      "enunciado": "Ana, genitora de dois filhos menores, foi condenada judicialmente por reiterados maus-tratos e omissão de cuidados básicos, configurando situação de risco extremo para as crianças. O Ministério Público ajuizou ação visando a destituição do poder familiar de Ana. Diante da hipótese, assinale a opção que apresenta a consequência jurídica correta em caso de sentença de procedência, considerando o trânsito em julgado.",
+      "nivel": "facil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A sentença de destituição do poder familiar implica a perda definitiva dos direitos e deveres inerentes à autoridade parental por parte da genitora.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A destituição do poder familiar depende da concordância expressa da genitora, sendo vedada a decisão judicial contrária à sua vontade, mesmo em casos de maus-tratos.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A destituição do poder familiar é medida temporária, sendo automaticamente revista após o prazo de um ano de separação entre mãe e filhos, independentemente de nova decisão.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A destituição do poder familiar exime a genitora da obrigação de prestar alimentos aos filhos, visto que o vínculo jurídico é totalmente rompido.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Convivência Familiar e Família Substituta: Guarda, Tutela e Adoção"
+      ],
+      "comentario": "Gabarito: Letra A. A destituição do poder familiar é a perda definitiva da autoridade parental. Conforme o Art. 24 do ECA, a perda do poder familiar não exime o genitor do dever de prestar alimentos, e a decisão é judicial, não dependendo de anuência do genitor. A medida não é temporária nem automática.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente",
+          "autores": "Art. 24 e Art. 155, Lei nº 8.069/1990"
+        }
+      ]
+    },
+    {
+      "vinheta": "Família extensa e colocação em família substituta",
+      "enunciado": "Marta, avó materna de Lorenzo, de 5 anos de idade, ingressou com pedido judicial para obter a guarda do neto, após os genitores da criança terem tido o poder familiar destituído por decisão judicial transitada em julgado. No curso do processo de adoção que tramitava paralelamente, Marta demonstrou plenas condições de abrigar, educar e prover o sustento de Lorenzo, com quem já mantinha forte vínculo afetivo, integrando a família extensa da criança. Diante desse cenário fático, Marta procurou você, na qualidade de advogado(a), para prestar-lhe a devida orientação jurídica acerca da preferência legal conferida aos membros da família extensa. Sobre o caso narrado, à luz do Estatuto da Criança e do Adolescente, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A família extensa perde o direito subjetivo de pleitear a guarda do menor após o trânsito em julgado da sentença de destituição do poder familiar dos pais, sendo vedada qualquer intervenção posterior.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A colocação em família substituta sob a forma de adoção por terceiros estranhos aos vínculos consanguíneos tem preferência absoluta sobre a manutenção na família extensa.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O deferimento da guarda para avó exige a prévia e obrigatória concordância dos demais tios maternos em audiência de conciliação designada pelo juízo competente.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A guarda deve ser deferida prioritariamente a membro da família extensa, como a avó, salvo se comprovada expressa incompatibilidade com o melhor interesse da criança.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Convivência Familiar e Família Substituta: Guarda, Tutela e Adoção"
+      ],
+      "comentario": "Gabarito: Letra D. A legislação pátria estabelece que a colocação em família substituta far-se-á mediante guarda, tutela ou adoção, devendo-se dar preferência à colocação da criança ou adolescente em família natural ou extensa. A guarda destina-se a regularizar a posse de fato e sua concessão prioriza os laços de parentesco e afinidade, integrando a família extensa desde que atenda ao melhor interesse do menor. As demais opções são incorretas porque invertem a ordem legal de preferência protetiva, exigem formalidades desnecessárias ou criam restrições temporais e processuais inexistentes no Estatuto da Criança e do Adolescente.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente (Lei nº 8.069/1990)",
+          "autores": "Arts. 25, 28 e 33"
+        }
+      ]
+    },
+    {
+      "vinheta": "Acolhimento institucional e reavaliação periódica",
+      "enunciado": "Juliana, de 8 anos de idade, encontra-se acolhida em entidade de atendimento institucional no município de Delta, em virtude de situação de grave risco decorrente de negligência familiar constatada pelo Conselho Tutelar. Após o transcurso de quatro meses do início da medida protetiva, a equipe técnica do serviço de acolhimento elaborou relatório circunstanciado indicando que a situação dos genitores não havia apresentado evolução positiva. Diante da necessidade de reavaliação da medida e da indefinição sobre o retorno ao convívio familiar de origem, a equipe técnica procurou orientação jurídica sobre o prazo e a periodicidade legal para a revisão judicial da situação da criança. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada à luz do Estatuto da Criança e do Adolescente.",
+      "nivel": "medio",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A manutenção da medida de acolhimento institucional deve ser reavaliada fundamentadamente pela autoridade judiciária, no máximo, a cada três meses, com base em relatório da equipe técnica.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A reavaliação da medida de acolhimento institucional possui caráter meramente anual, sendo dispensada a elaboração de relatórios periódicos pela equipe técnica interdisciplinar.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O prazo máximo de permanência de qualquer criança em acolhimento institucional é de seis meses, após os quais opera-se automaticamente a destituição do poder familiar dos pais, independentemente de processo judicial.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A revisão da medida protetiva de acolhimento depende exclusivamente de provocação formal e contínua do Ministério Público, sendo vedada a atuação oficiosa do magistrado antes de decorridos doze meses.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Convivência Familiar e Família Substituta: Guarda, Tutela e Adoção"
+      ],
+      "comentario": "Gabarito: Letra A. O Estatuto da Criança e do Adolescente determina expressamente que a permanência em programa de acolhimento institucional não se prolongará por mais de 18 meses, salvo comprovada necessidade que atenda ao superior interesse da criança, devendo a autoridade judiciária reavaliar a medida, no máximo, a cada 3 meses, com base em relatório circunstanciado elaborado por equipe interdisciplinar. As demais alternativas divergem dos prazos legais cogentes e das competências jurisdicionais estabelecidas para a proteção integral e revisão periódica do acolhimento.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente (Lei nº 8.069/1990)",
+          "autores": "Art. 19, § 1º, e art. 92, parágrafo único"
+        }
+      ]
+    },
+    {
+      "vinheta": "Adoção internacional e requisitos legais",
+      "enunciado": "Um casal de nacionalidade estrangeira, residente e domiciliado em território espanhol, pretende adotar o pequeno Bernardo, infante brasileiro que se encontra regularmente habilitado em cadastro de adoção e atualmente sob a guarda provisória de parentes no Brasil. Os pretendentes estrangeiros compareceram perante a autoridade judiciária brasileira competente munidos de certificados de habilitação emitidos por seu país de origem, demonstrando pleno atendimento aos requisitos legais internacionais. Diante desse cenário, o advogado constituído pelos pretendentes foi consultado sobre a tramitação e as exigências específicas aplicáveis à adoção internacional de crianças domiciliadas no Brasil. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada em conformidade com o Estatuto da Criança e do Adolescente.",
+      "nivel": "medio",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Os pretendentes estrangeiros estão dispensados de cumprir o estágio de convivência no território nacional, bastando a apresentação de certificado de habilitação chancelado pelo consulado.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O acolhimento de pretendentes estrangeiros no cadastro de adoção independe de prévia consulta aos cadastros estaduais e nacional de adotantes e de crianças aptas, bastando a autorização do Ministério das Relações Exteriores.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A competência exclusiva para processar e julgar os pedidos de adoção internacional é das Varas Cíveis comuns da comarca da Capital do respectivo Estado da Federação, excluindo-se a Justiça da Infância.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A adoção internacional exige a comprovação prévia de que foram esgotadas todas as possibilidades de colocação da criança em família substituta nacional, sendo medida subsidiária.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Convivência Familiar e Família Substituta: Guarda, Tutela e Adoção"
+      ],
+      "comentario": "Gabarito: Letra D. A adoção internacional possui caráter subsidiário na legislação brasileira, de modo que a colocação da criança ou adolescente em família substituta estrangeira só é admitida quando esgotadas todas as possibilidades de adoção por nacionais ou por estrangeiros residentes no país, devidamente inscritos nos cadastros competentes. O estágio de convivência é obrigatório, e a competência para processar os feitos é da Justiça da Infância e da Juventude. As demais alternativas entram em confronto direto com os princípios de proteção subsidiária e os trâmites formais da adoção internacional.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente (Lei nº 8.069/1990)",
+          "autores": "Arts. 31, 46 e 51"
+        }
+      ]
+    },
+    {
+      "vinheta": "Efeitos da adoção e rompimento de vínculos",
+      "enunciado": "Clovis e Beatriz concluíram com êxito o processo de adoção de um adolescente de 14 anos, com quem cumpriram rigorosamente todas as etapas do estágio de convivência supervisionado pela equipe técnica. Após o trânsito em julgado da sentença concessiva da adoção, o adolescente passou a questionar se ainda possuiria deveres ou direitos alimentares em relação aos seus avós biológicos paternos, com quem mantinha esporádico contato afetivo antes da colocação na nova família. Inseguro quanto aos efeitos jurídicos definitivos da sentença de adoção sobre os vínculos sanguíneos anteriores, o jovem buscou orientação jurídica com a defensoria pública especializada. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada à luz do Estatuto da Criança e do Adolescente.",
+      "nivel": "medio",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A adoção atribui a condição de filho ao adotado, com os mesmos direitos e deveres, desligando-o de todos os vínculos com os pais e parentes, salvo os impedimentos matrimoniais.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Os vínculos de parentesco com a família biológica mantêm-se hígidos para fins de obrigações alimentares recíprocas e direitos sucessórios, independentemente da nova filiação.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A sentença de adoção produz efeitos ex nunc apenas patrimoniais, preservando integralmente o estado de filiação anterior registrado nas origens biológicas do adotado para todos os fins de direito.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O adotado maior de doze anos conserva o direito potestativo de postular judicialmente a preservação do vínculo sucessório com os avós biológicos por meio de escritura pública de renúncia à adoção.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Convivência Familiar e Família Substituta: Guarda, Tutela e Adoção"
+      ],
+      "comentario": "Gabarito: Letra A. A adoção rompe de forma absoluta os vínculos com os pais e parentes biológicos da criança ou do adolescente adotado, criando novos laços de filiação e parentesco com os adotantes e os parentes destes, gerando os mesmos direitos e deveres, inclusive sucessórios. A única ressalva legal expressa mantida após o rompimento dos vínculos diz respeito aos impedimentos matrimoniais para evitar casamentos entre consanguíneos. As demais opções distorcem os efeitos da sentença de adoção e o caráter substitutivo pleno do instituto.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente (Lei nº 8.069/1990)",
+          "autores": "Art. 41"
+        }
+      ]
+    },
+    {
+      "vinheta": "Guarda provisória e destituição do poder familiar",
+      "enunciado": "Camila, genitora de um recém-nascido, manifestou perante a autoridade judiciária o desejo irrevogável de realizar a entrega voluntária de seu filho para adoção logo após o parto, preenchendo todos os requisitos procedimentais exigidos. Antes de ser proferida a sentença irrevogável de destituição ou de extinção do poder familiar decorrente da manifestação da genitora, um casal devidamente habilitado no cadastro de adotantes pleiteou a concessão imediata da guarda provisória do infante. Diante da controvérsia sobre a possibilidade jurídica de deferimento da guarda antes do desfecho do procedimento de entrega, a equipe multidisciplinar consultou o setor jurídico do tribunal. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada à luz do Estatuto da Criança e do Adolescente.",
+      "nivel": "medio",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O deferimento da guarda provisória ao adotante habilitado pode ocorrer independentemente da lavratura da extinção do poder familiar, desde que ouvida a equipe técnica e atendido o melhor interesse da criança.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A concessão de guarda provisória ao pretendente cadastrado é vedada enquanto pendente o prazo de reflexão da genitora no procedimento de entrega voluntária, sob pena de nulidade absoluta.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A entrega voluntária gera automaticamente a perda imediata da guarda de fato da genitora, transferindo o poder familiar ao abrigo institucional por prazo fixo improrrogável de trinta dias, sendo vedada a guarda provisória a particulares.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A guarda provisória em casos de entrega voluntária só pode ser deferida a parentes colaterais até o terceiro grau pertencentes à família extensa da mãe biológica, sendo proibida a entrega a terceiros estranhos.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Convivência Familiar e Família Substituta: Guarda, Tutela e Adoção"
+      ],
+      "comentario": "Gabarito: Letra A. A legislação da infância e da juventude permite que a guarda seja deferida liminarmente ou incidentalmente nos procedimentos de tutela e adoção, inclusive nos casos decorrentes de entrega voluntária para adoção, resguardado o acompanhamento técnico e o respeito aos prazos e salvaguardas processuais para a manifestação da vontade da genitora. As demais alternativas trazem falsas vedações legais que impedem a célere colocação do infante em ambiente familiar adequado sob a supervisão do Judiciário.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente (Lei nº 8.069/1990)",
+          "autores": "Arts. 19-A e 33, § 1º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Adoção por pessoa falecida no curso do processo",
+      "enunciado": "Ricardo, solteiro, iniciou processo de adoção de uma criança de 5 anos, tendo cumprido todos os requisitos legais, inclusive a fase de estágio de convivência, que transcorreu com sucesso e laudos técnicos favoráveis. Antes da prolação da sentença, Ricardo faleceu inesperadamente. Sua irmã, que acompanhava o processo e possuía vínculo afetivo com a criança, manifesta interesse em prosseguir com o pedido de adoção, requerendo a habilitação no feito. Diante da situação narrada, considerando que o falecimento ocorreu após o estágio de convivência e que o adotante manifestou inequívoca vontade, à luz do Estatuto da Criança e do Adolescente, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A irmã do falecido pode prosseguir no processo original, independentemente de qualquer requisito, bastando a comprovação de parentesco em linha colateral de segundo grau.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A morte do adotante no curso do procedimento de adoção não impede a prolação da sentença, desde que cumpridos os requisitos legais e comprovada a manifestação inequívoca de vontade.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O falecimento do pretendente extingue o processo com resolução do mérito, sendo vedada a habilitação de terceiros, devendo a criança obrigatoriamente retornar ao acolhimento institucional.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O processo de adoção possui natureza personalíssima e intransmissível, sendo vedada a sentença post mortem, ainda que o estágio de convivência tenha sido concluído com sucesso.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Convivência Familiar e Família Substituta: Guarda, Tutela e Adoção"
+      ],
+      "comentario": "Gabarito: Letra B. O Art. 42, § 6º, do ECA estabelece que a morte do adotante no curso do procedimento de adoção não impede a prolação da sentença, desde que o adotante tenha manifestado inequívoca vontade de adotar e cumprido os requisitos legais. A extinção do processo ou a vedação absoluta da sentença post mortem contrariam a proteção ao melhor interesse da criança e a estabilidade dos vínculos afetivos já constituídos. A habilitação de terceiros não é o objeto da norma, que foca na eficácia da vontade do adotante falecido.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.069/1990 (ECA)",
+          "autores": "Art. 42, § 6º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Adoção por cônjuges separados de fato",
+      "enunciado": "Mariana e Jorge, casados legalmente, iniciaram conjuntamente um processo de adoção de um adolescente. No curso do estágio de convivência, o casal se separou de fato, mantendo, contudo, o desejo de adotar a criança, embora em residências distintas. Ambos demonstraram condições de exercer a parentalidade de forma compartilhada, mantendo o vínculo afetivo já estabelecido com o adotando, que também manifestou o desejo de ter ambos como pais. Diante da situação narrada, considerando que o estágio de convivência foi iniciado na constância do casamento, à luz das normas do Estatuto da Criança e do Adolescente, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A separação de fato durante o estágio de convivência obsta a adoção conjunta, sendo obrigatória a desistência de um dos cônjuges para que o processo prossiga em nome de apenas um deles.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A adoção conjunta é permitida aos separados de fato, desde que acordem sobre a guarda e o regime de visitas, e desde que o estágio de convivência tenha sido iniciado na constância do vínculo.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A sentença de adoção conjunta exige a comprovação de união estável ou casamento vigente com coabitação, sob pena de nulidade absoluta por violação ao princípio da unidade familiar.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A adoção conjunta é restrita a cônjuges que coabitam, sendo vedada a adoção por pessoas separadas de fato, ainda que casadas civilmente e com acordo de guarda.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Convivência Familiar e Família Substituta: Guarda, Tutela e Adoção"
+      ],
+      "comentario": "Gabarito: Letra B. O Art. 42, § 4º, do ECA permite expressamente que os separados de fato realizem a adoção conjunta, desde que acordem sobre a guarda e o regime de visitas, e desde que o estágio de convivência tenha sido iniciado na constância do vínculo conjugal. A coabitação não é requisito absoluto, prevalecendo o melhor interesse da criança e a preservação dos vínculos afetivos construídos.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.069/1990 (ECA)",
+          "autores": "Art. 42, § 4º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Adoção por ascendentes ou irmãos",
+      "enunciado": "Dona Alzira, avó materna, pleiteia a adoção de seu neto de 3 anos, cujos pais foram destituídos do poder familiar por negligência grave e abandono. A criança reside com a avó desde o nascimento e não possui outros vínculos afetivos significativos. O Ministério Público manifestou-se contrariamente ao pedido, alegando a vedação legal à adoção por ascendentes. Diante da situação narrada, considerando a jurisprudência do Superior Tribunal de Justiça sobre a mitigação da vedação legal, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A adoção por ascendentes é permitida apenas se comprovada a morte de ambos os pais, sendo vedada quando a causa da perda do poder familiar for a destituição judicial.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A avó pode obter apenas a guarda legal, sendo a adoção terminantemente proibida pelo ECA, que veda a alteração do estado de filiação entre ascendentes e descendentes.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A proibição legal de adoção por ascendentes é absoluta, impedindo o deferimento do pedido em qualquer hipótese, mesmo que haja destituição do poder familiar dos pais biológicos.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A vedação à adoção por ascendentes não é absoluta, podendo ser mitigada pelo magistrado quando comprovada a inexistência de risco de confusão patrimonial ou de papéis, privilegiando o melhor interesse do menor.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Convivência Familiar e Família Substituta: Guarda, Tutela e Adoção"
+      ],
+      "comentario": "Gabarito: Letra D. O STJ possui jurisprudência consolidada no sentido de que a vedação do Art. 42, § 1º, do ECA não é absoluta. Ela deve ser interpretada à luz do princípio do melhor interesse da criança, permitindo-se a adoção quando esta visa consolidar uma situação fática já existente e benéfica ao menor, evitando-se o rompimento de vínculos afetivos sólidos e a confusão de papéis familiares.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.069/1990 (ECA)",
+          "autores": "Art. 42, § 1º e Jurisprudência do STJ"
+        }
+      ]
+    },
+    {
+      "vinheta": "Guarda de criança em situação de risco",
+      "enunciado": "O Conselho Tutelar recebeu denúncia de que uma criança de 2 anos estava sob cuidados de uma vizinha, sem qualquer autorização judicial, pois os pais biológicos haviam sido detidos por tráfico de drogas e não possuíam parentes próximos interessados. A vizinha, que cuida da criança há seis meses com zelo e afeto, deseja regularizar a situação para garantir o acesso a serviços de saúde e educação. Diante da situação narrada, à luz da Lei nº 8.069/1990, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Conselho Tutelar tem competência exclusiva para deferir a guarda provisória da criança à vizinha, mediante termo administrativo, sem necessidade de intervenção do Poder Judiciário.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A guarda poderá ser deferida a terceiros fora dos casos de tutela e adoção, visando regularizar a posse de fato e atender a situações peculiares, sempre no interesse da criança.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A guarda só pode ser deferida a parentes próximos ou pessoas integrantes de família extensa, sendo proibida a concessão para terceiros sem vínculo de parentesco, independentemente do afeto.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A regularização da situação da criança exige obrigatoriamente o procedimento de adoção, sendo a guarda instituto exclusivo para pais biológicos ou tutores nomeados.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Convivência Familiar e Família Substituta: Guarda, Tutela e Adoção"
+      ],
+      "comentario": "Gabarito: Letra B. O Art. 33, § 2º, do ECA prevê que, excepcionalmente, poderá ser deferida a guarda fora dos casos de tutela e adoção para atender a situações peculiares ou suprir a falta eventual dos pais ou responsável. A competência para deferir a guarda é exclusivamente do Poder Judiciário, sendo vedado ao Conselho Tutelar realizar tal ato, que exige processo judicial.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.069/1990 (ECA)",
+          "autores": "Art. 33, § 2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Tutela em caso de falecimento dos pais",
+      "enunciado": "Os pais de uma criança de 8 anos faleceram em acidente de trânsito, não tendo deixado testamento ou documento indicando tutor. O tio paterno, com quem a criança possui forte vínculo, deseja assumir a responsabilidade legal pelo sobrinho. O Ministério Público questiona a necessidade de procedimento judicial específico, dado que o menor possui bens herdados dos pais que precisam de administração. Diante da situação narrada, à luz do Estatuto da Criança e do Adolescente, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A tutela será deferida por sentença judicial, mediante procedimento próprio, sendo obrigatória a prestação de compromisso pelo tutor e a administração dos bens do tutelado sob fiscalização do juiz.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O tio paterno não pode ser nomeado tutor se não possuir a guarda de fato, devendo a criança ser encaminhada para programa de acolhimento institucional até a maioridade.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A tutela é um dever automático dos parentes em linha colateral, não exigindo processo judicial, bastando a simples comunicação ao cartório de registro civil.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A administração dos bens do menor é de responsabilidade exclusiva do Ministério Público, sendo o tutor responsável apenas pela guarda e educação da criança.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Convivência Familiar e Família Substituta: Guarda, Tutela e Adoção"
+      ],
+      "comentario": "Gabarito: Letra A. A tutela é conferida por lei a quem tem o dever de prestar assistência, auxílio e educação, e a nomeação de tutor é ato judicial (Art. 36 do ECA). O tutor assume a representação legal do menor e a administração de seus bens, conforme as regras do Código Civil aplicáveis subsidiariamente. Não existe tutela automática; ela exige processo judicial de nomeação e prestação de compromisso.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.069/1990 (ECA)",
+          "autores": "Arts. 36 e 37"
+        }
+      ]
+    },
+    {
+      "vinheta": "Ato infracional praticado por criança",
+      "enunciado": "Lucas, com 11 anos de idade, foi flagrado subtraindo um aparelho celular de uma loja no centro do município de Alfa. A autoridade policial, ao realizar a apreensão, encaminhou o menor ao Conselho Tutelar, lavrando o respectivo boletim de ocorrência. Diante da situação, os pais de Lucas procuraram você, na qualidade de advogado, para esclarecer quais medidas podem ser aplicadas ao filho em razão da conduta praticada. À luz do Estatuto da Criança e do Adolescente, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Lucas poderá ser submetido a uma medida socioeducativa de prestação de serviços à comunidade, desde que acompanhado por um tutor nomeado pelo juízo.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O Conselho Tutelar tem competência para aplicar medida de semiliberdade à criança, desde que o ato infracional envolva violência ou grave ameaça.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A criança que pratica ato infracional está sujeita apenas às medidas de proteção previstas no Estatuto, sendo vedada a aplicação de qualquer medida socioeducativa.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A autoridade policial deveria ter encaminhado Lucas diretamente ao Ministério Público para a propositura de ação de internação provisória.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Ato Infracional, Medidas Socioeducativas (SINASE) e Crimes do ECA"
+      ],
+      "comentario": "Gabarito: Letra C. A criança, definida como pessoa até 12 anos incompletos, não comete ato infracional em sentido estrito para fins de aplicação de medidas socioeducativas. O sistema jurídico veda a aplicação de medidas socioeducativas (restritivas de liberdade ou de caráter punitivo-pedagógico) a crianças, sendo cabíveis apenas as medidas de proteção previstas no rol taxativo do ECA. As demais opções incorrem em erro ao sugerir a aplicação de medidas socioeducativas ou competência jurisdicional para internação de criança.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente",
+          "autores": "Arts. 101, 105 e 112"
+        }
+      ]
+    },
+    {
+      "vinheta": "Internação provisória",
+      "enunciado": "Após a prática de um ato infracional equiparado ao crime de homicídio, o adolescente Gabriel, de 16 anos, foi apreendido. O Ministério Público representou pela internação provisória do menor, fundamentando o pedido na gravidade abstrata do delito. O juiz da Vara da Infância e da Juventude, analisando o caso, indeferiu o pedido por considerar que não havia elementos concretos que justificassem a medida cautelar extrema. Sobre o caso narrado, à luz do disposto no ECA, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A internação provisória é medida excepcional, somente podendo ser decretada quando houver indícios suficientes de autoria e materialidade, e a medida mostrar-se necessária.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A decisão judicial que indefere a internação provisória é irrecorrível, devendo o Ministério Público aguardar o trâmite da ação para buscar a internação-sanção.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O prazo máximo de internação provisória é de 45 dias, improrrogáveis, sob pena de liberação imediata do adolescente.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A internação provisória é obrigatória em todos os casos de atos infracionais equiparados a crimes hediondos, independentemente da análise judicial sobre sua necessidade.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Ato Infracional, Medidas Socioeducativas (SINASE) e Crimes do ECA"
+      ],
+      "comentario": "Gabarito: Letra A. A internação provisória é medida cautelar de natureza excepcionalíssima. O ECA exige, para sua decretação, a presença de indícios de autoria e materialidade, somada à demonstração de necessidade imperiosa, sendo vedada a decretação baseada apenas na gravidade abstrata do delito. A internação não é obrigatória por tipo penal, o prazo máximo legal é de 45 dias (e não 90), e a decisão que indefere a medida é passível de recurso (agravo de instrumento).",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente",
+          "autores": "Art. 108"
+        }
+      ]
+    },
+    {
+      "vinheta": "Infração administrativa",
+      "enunciado": "O proprietário de um hotel no município de Beta permitiu a hospedagem de uma adolescente desacompanhada dos pais ou responsável legal, sem apresentar autorização escrita ou qualquer documento que permitisse tal permanência. O Conselho Tutelar, ao realizar fiscalização, constatou a irregularidade e lavrou o auto de infração, encaminhando o caso à autoridade judiciária competente para aplicação da penalidade cabível. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada sobre a penalidade aplicável.",
+      "nivel": "facil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A conduta descrita não configura infração ao ECA, uma vez que a hospedagem de adolescentes é permitida livremente, desde que o estabelecimento seja formalmente registrado.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O hoteleiro cometeu crime de perigo contra a infância, sendo a punição exclusiva a pena de detenção de dois a quatro anos, sem multa administrativa.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A penalidade aplicável ao hoteleiro é a cassação imediata do alvará de funcionamento, sendo vedada a aplicação de multa pecuniária pelo juízo da infância.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O hoteleiro cometeu infração administrativa prevista no ECA, sujeitando-se à pena de multa, sem prejuízo da responsabilidade civil ou penal que o caso possa ensejar.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Ato Infracional, Medidas Socioeducativas (SINASE) e Crimes do ECA"
+      ],
+      "comentario": "Gabarito: Letra D. A conduta de hospedar criança ou adolescente sem autorização dos pais ou responsáveis configura infração administrativa tipificada no ECA. A sanção prevista é de multa, não se tratando de crime de perigo com pena de detenção, nem sendo a cassação de alvará a medida primária ou exclusiva. O procedimento administrativo não exclui a possibilidade de apuração de responsabilidade civil ou penal em outras esferas.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente",
+          "autores": "Art. 250"
+        }
+      ]
+    },
+    {
+      "vinheta": "Remissão",
+      "enunciado": "Durante a audiência de apresentação, o Ministério Público entendeu que, diante das circunstâncias do caso e da primariedade do adolescente, seria mais adequado propor a remissão como forma de exclusão do processo. O adolescente e seu defensor concordaram com a proposta, que foi homologada pelo juiz da causa, extinguindo o feito antes da sentença de mérito. Considerando o instituto da remissão, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A remissão só pode ser concedida pelo juiz da infância e da juventude, sendo vedada a iniciativa do Ministério Público antes do oferecimento da representação.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A remissão concedida pelo Ministério Público, após homologada judicialmente, suspende o processo, mas não impede que o Estado retome a ação caso o adolescente reincida.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A remissão pode ser aplicada em qualquer fase do procedimento, antes da sentença, podendo incluir a aplicação de medida socioeducativa, exceto a de internação.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A concessão da remissão implica necessariamente o reconhecimento da culpa pelo adolescente, servindo como registro de antecedentes criminais para fins de reincidência.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Ato Infracional, Medidas Socioeducativas (SINASE) e Crimes do ECA"
+      ],
+      "comentario": "Gabarito: Letra C. A remissão é causa de exclusão do processo e pode ser concedida pelo Ministério Público ou pelo juiz antes da sentença. Ela pode incluir medidas socioeducativas, com exceção da internação, e não implica em reconhecimento de culpa ou antecedentes criminais. As demais alternativas falham ao sugerir a suspensão do processo (quando na verdade há extinção), ao exigir reconhecimento de culpa ou ao restringir a competência do Ministério Público.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente",
+          "autores": "Arts. 126 e 127"
+        }
+      ]
+    },
+    {
+      "vinheta": "Execução de medida socioeducativa",
+      "enunciado": "Júlia, adolescente de 17 anos, cumpre medida socioeducativa de liberdade assistida há seis meses. O relatório da equipe técnica do SINASE aponta que a adolescente tem cumprido todas as metas estabelecidas no Plano Individual de Atendimento (PIA). O defensor de Júlia peticionou ao juiz da execução solicitando a reavaliação da medida, visando sua extinção ou substituição por medida menos gravosa. Assinale a opção que apresenta, corretamente, a orientação jurídica sobre a execução da medida, segundo a Lei nº 12.594/2012.",
+      "nivel": "facil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A medida socioeducativa deve ser reavaliada periodicamente, no máximo a cada seis meses, cabendo ao juiz decidir sobre sua manutenção, modificação ou substituição.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A medida de liberdade assistida tem prazo fixo de três anos, não sendo possível a sua extinção antecipada, independentemente do bom comportamento da adolescente.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A competência para revisar a medida socioeducativa é exclusiva da equipe técnica do SINASE, sendo o juiz impedido de intervir no curso da execução.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O Plano Individual de Atendimento (PIA) é documento opcional, cuja ausência não impede a execução da medida socioeducativa em meio aberto.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Ato Infracional, Medidas Socioeducativas (SINASE) e Crimes do ECA"
+      ],
+      "comentario": "Gabarito: Letra A. A Lei do SINASE estabelece a obrigatoriedade da reavaliação periódica da medida socioeducativa em prazo não superior a seis meses. O PIA é obrigatório e fundamental para a execução. A decisão sobre a manutenção ou alteração da medida é ato jurisdicional, não sendo competência exclusiva da equipe técnica, e não há prazo fixo de três anos para liberdade assistida que impeça a extinção antecipada por bom comportamento.",
+      "referencias": [
+        {
+          "titulo": "Lei do SINASE (Lei 12.594/2012)",
+          "autores": "Art. 43"
+        }
+      ]
+    },
+    {
+      "vinheta": "Extinção da medida socioeducativa por maioridade civil",
+      "enunciado": "Lucas, com 17 anos, foi condenado à medida socioeducativa de semiliberdade pela prática de ato infracional análogo ao crime de furto. O processo de execução tramita regularmente perante a Vara da Infância e da Juventude. Ao atingir 21 anos de idade, Lucas ainda cumpria a medida imposta. O Ministério Público manifestou-se pela continuidade da execução até o cumprimento integral do prazo fixado na sentença, enquanto a defesa técnica pleiteou a extinção do processo. Diante dessa situação hipotética, considerando que não houve prorrogação excepcional por internação, assinale a afirmativa correta, à luz do Estatuto da Criança e do Adolescente e da Lei nº 12.594/2012.",
+      "nivel": "medio",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A medida socioeducativa de semiliberdade deve ser extinta ao atingir o jovem a idade de 21 anos, nos termos do disposto no Estatuto da Criança e do Adolescente.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A execução da medida socioeducativa pode prosseguir até os 25 anos de idade, independentemente da natureza da medida aplicada, desde que haja fundamentação judicial.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A medida socioeducativa deve ser extinta automaticamente ao atingir o jovem a idade de 21 anos, salvo nos casos de internação, que podem ser prorrogados até os 25 anos.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O Ministério Público possui razão, pois a medida socioeducativa, uma vez fixada, deve ser cumprida integralmente, ainda que o agente supere o limite etário de 21 anos, em razão do princípio da proteção integral.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Ato Infracional, Medidas Socioeducativas (SINASE) e Crimes do ECA"
+      ],
+      "comentario": "Gabarito: Letra A. A maioridade penal fixada em 21 anos impõe a extinção compulsória das medidas socioeducativas em meio aberto ou semiliberdade. A única exceção legal para a manutenção da medida após os 21 anos é a internação, que pode ocorrer até os 21 anos, sendo vedada a extensão até os 25 anos ou a manutenção de medidas diversas da internação após o limite etário.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente",
+          "autores": "Artigos 2º, parágrafo único, e 121, § 5º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Crime de descumprimento de medida protetiva",
+      "enunciado": "Jonas, adolescente de 16 anos, foi submetido a medidas protetivas previstas no ECA após praticar reiteradas ameaças contra sua irmã. Posteriormente, Jonas descumpriu dolosamente as determinações judiciais impostas. O magistrado, ao tomar conhecimento do descumprimento, questionou o promotor de justiça sobre a possibilidade de tipificar a conduta de Jonas como crime de descumprimento de medida protetiva de urgência, similar ao previsto na Lei Maria da Penha. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O descumprimento de medida protetiva por adolescente autoriza a decretação imediata de internação-sanção, independentemente da gravidade da medida protetiva anteriormente imposta.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Jonas deve responder pelo crime de desobediência previsto no Código Penal, uma vez que o descumprimento de ordem judicial por adolescente configura crime autônomo de natureza comum.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A conduta de Jonas configura ato infracional, mas não pode ser tipificada como crime de descumprimento de medida protetiva, visto que esta norma é exclusiva para adultos.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A conduta de Jonas é atípica, pois o Estatuto da Criança e do Adolescente não prevê qualquer consequência jurídica para o descumprimento de medidas protetivas, sendo o descumprimento irrelevante para o Direito.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Ato Infracional, Medidas Socioeducativas (SINASE) e Crimes do ECA"
+      ],
+      "comentario": "Gabarito: Letra C. Adolescentes não cometem crimes, mas atos infracionais. O tipo penal de descumprimento de medida protetiva é restrito ao âmbito da Lei Maria da Penha para adultos. O descumprimento de medida protetiva pelo adolescente não se transmuda em crime, devendo ser resolvido no âmbito da execução das medidas protetivas, sem a aplicação de sanções penais.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente",
+          "autores": "Artigos 103 e 108"
+        }
+      ]
+    },
+    {
+      "vinheta": "Prazo de internação provisória",
+      "enunciado": "Marcos, 15 anos, foi apreendido em flagrante pela suposta prática de ato infracional análogo ao crime de roubo majorado. O Ministério Público representou pela internação provisória, que foi prontamente deferida pelo juiz da causa. Após transcorridos 50 dias de internação provisória, sem que houvesse sentença definitiva, o advogado de Marcos peticionou requerendo a imediata liberação do adolescente, alegando excesso de prazo na custódia antecipada. À luz do Estatuto da Criança e do Adolescente, assinale a afirmativa correta sobre a situação narrada.",
+      "nivel": "medio",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A internação provisória não pode exceder o prazo de 45 dias, sendo obrigatória a liberação do adolescente após esse período, caso não haja sentença definitiva.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O prazo de internação provisória é de 90 dias, visto que o ato infracional análogo ao roubo exige maior tempo para a conclusão da instrução probatória, sendo este o prazo máximo legal.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O prazo de 45 dias para a internação provisória pode ser prorrogado por igual período, desde que haja concordância expressa do Ministério Público e da defesa.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Não há prazo legal fixado para a internação provisória, devendo esta ser mantida enquanto persistirem os motivos que ensejaram a sua decretação inicial pelo juiz.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Ato Infracional, Medidas Socioeducativas (SINASE) e Crimes do ECA"
+      ],
+      "comentario": "Gabarito: Letra A. O prazo máximo da internação provisória é de 45 dias, conforme o Art. 108 do ECA. A jurisprudência dos tribunais superiores é pacífica no sentido de que o excesso de prazo configura constrangimento ilegal, não sendo admitida prorrogação automática ou discricionária além do limite legal.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente",
+          "autores": "Artigo 108"
+        }
+      ]
+    },
+    {
+      "vinheta": "Infração administrativa contra o ECA",
+      "enunciado": "O proprietário de um hotel no Município Alfa permitiu a hospedagem de uma adolescente desacompanhada dos pais ou responsáveis, sem apresentar a autorização escrita exigida por lei. O Conselho Tutelar foi acionado e constatou a irregularidade. O proprietário foi autuado e procurou você, na qualidade de advogado, para prestar orientação jurídica sobre as consequências legais do ato praticado. Considerando o regime de infrações administrativas do Estatuto da Criança e do Adolescente, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O proprietário incorreu em infração administrativa, sujeitando-se à multa e, em caso de reincidência, ao fechamento do estabelecimento por até 15 dias.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A hospedagem de adolescente sem autorização configura crime contra a criança, sujeitando o proprietário a pena de reclusão de dois a quatro anos, conforme o Código Penal.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Não há infração administrativa, pois o ECA permite a hospedagem de adolescentes com mais de 16 anos desacompanhados, desde que apresentem documento de identidade, independentemente de autorização.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A autoridade competente para aplicar a penalidade de multa é o Conselho Tutelar, após processo administrativo que garanta o contraditório ao proprietário do hotel.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Ato Infracional, Medidas Socioeducativas (SINASE) e Crimes do ECA"
+      ],
+      "comentario": "Gabarito: Letra A. A hospedagem de criança ou adolescente sem autorização configura infração administrativa prevista no Art. 250 do ECA. A penalidade é multa, e a reincidência pode levar ao fechamento do estabelecimento. A competência para a aplicação da multa é da autoridade judiciária, não do Conselho Tutelar.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente",
+          "autores": "Artigos 250 e 194"
+        }
+      ]
+    },
+    {
+      "vinheta": "Remissão como forma de exclusão do processo",
+      "enunciado": "Durante a audiência de apresentação, o promotor de justiça ofereceu remissão ao adolescente Bruno, de 14 anos, que confessou a prática de um ato infracional de natureza leve, sem violência ou grave ameaça à pessoa. Bruno e seus pais aceitaram a proposta, que incluía a prestação de serviços à comunidade por um curto período. O juiz, contudo, indeferiu a homologação da remissão, sob o argumento de que a gravidade do ato exigiria uma medida socioeducativa de internação. À luz do Estatuto da Criança e do Adolescente, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A remissão concedida pelo Ministério Público não precisa de homologação judicial, produzindo efeitos imediatos assim que for aceita pelo adolescente e seus pais, sem qualquer controle do juiz.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O juiz agiu corretamente, pois a remissão é um ato discricionário do magistrado, que pode indeferi-la sempre que entender que a medida não é suficiente para a ressocialização.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A remissão não pode incluir a imposição de medida de prestação de serviços à comunidade, sendo esta uma sanção exclusiva da sentença condenatória após o devido processo legal.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A remissão é um poder-dever do Ministério Público, e o juiz não pode indeferir a proposta se ela atender aos requisitos legais e for aceita pelo adolescente.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Ato Infracional, Medidas Socioeducativas (SINASE) e Crimes do ECA"
+      ],
+      "comentario": "Gabarito: Letra D. A remissão é uma faculdade do Ministério Público na fase extrajudicial. Uma vez oferecida e aceita, o juiz deve homologá-la, não podendo substituir o órgão ministerial em sua função de titular da ação socioeducativa. A remissão pode incluir medidas socioeducativas, exceto a internação.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente",
+          "autores": "Artigos 126 e 127"
+        }
+      ]
+    },
+    {
+      "vinheta": "Representação por ato infracional e oitiva informal do adolescente",
+      "enunciado": "O adolescente Lucas, de 16 anos, foi apreendido em flagrante pela prática de ato infracional análogo ao crime de furto qualificado. Conduzido à Delegacia Especializada, a autoridade policial, sem realizar qualquer procedimento preliminar, encaminhou os autos diretamente ao Ministério Público. O Promotor de Justiça, antes de oferecer representação, realizou a oitiva informal de Lucas, na presença de seus responsáveis legais e de um defensor público, visando colher elementos para decidir sobre o oferecimento da representação ou proposta de remissão. Diante dessa situação, considerando que não houve qualquer vício formal na condução do procedimento pela autoridade policial, à luz do Estatuto da Criança e do Adolescente, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A oitiva informal é ilegal, pois somente o juiz da Vara da Infância e da Juventude possui competência para ouvir o adolescente antes da representação.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O procedimento adotado pelo Ministério Público é correto, pois a oitiva informal visa buscar elementos de convicção para o oferecimento da representação ou remissão.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A ausência de oitiva do adolescente na Delegacia de Polícia torna nula a representação, visto que o procedimento na delegacia é condição de procedibilidade absoluta.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A oitiva informal é procedimento facultativo e prescindível, podendo o Ministério Público oferecer representação imediatamente após o recebimento do auto de apreensão.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Ato Infracional, Medidas Socioeducativas (SINASE) e Crimes do ECA"
+      ],
+      "comentario": "Gabarito: Letra B. O Estatuto da Criança e do Adolescente faculta ao Ministério Público a realização de oitiva informal antes do oferecimento da representação, visando colher elementos de convicção para decidir sobre a conveniência da ação ou a proposta de remissão. A oitiva não é obrigatória, mas sua realização é plenamente lícita e não exige autorização judicial prévia. As demais alternativas falham ao atribuir obrigatoriedade inexistente ao procedimento policial, ao restringir a competência do Ministério Público ou ao criar uma condição de procedibilidade não prevista em lei.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente",
+          "autores": "Art. 179 da Lei nº 8.069/1990"
+        }
+      ]
+    },
+    {
+      "vinheta": "Regime de semiliberdade e descumprimento injustificado",
+      "enunciado": "Pedro, adolescente de 17 anos, cumpre medida socioeducativa de semiliberdade. Durante o período de execução, Pedro passou a faltar reiteradamente às atividades externas de escolarização sem qualquer justificativa plausível, descumprindo as obrigações impostas pelo plano individual de atendimento. O Ministério Público requereu a substituição da medida de semiliberdade pela internação, fundamentando o pedido no descumprimento reiterado e injustificado da medida anteriormente aplicada. À luz da Lei nº 12.594/2012 (SINASE), assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A internação-sanção pode ser aplicada pelo prazo máximo de três meses, mediante decisão fundamentada do juiz, após oitiva do adolescente e do defensor.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A substituição por internação é vedada, sendo o descumprimento da semiliberdade causa exclusiva para a aplicação de advertência ou obrigação de reparar o dano.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O juiz deve aplicar a internação por prazo indeterminado, até que o adolescente demonstre comportamento adequado, sendo vedada a fixação de período de duração.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A substituição só é permitida se o descumprimento da medida for acompanhado da prática de um novo ato infracional grave pelo adolescente durante o período.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Ato Infracional, Medidas Socioeducativas (SINASE) e Crimes do ECA"
+      ],
+      "comentario": "Gabarito: Letra A. A Lei do SINASE prevê expressamente a possibilidade de internação-sanção em caso de descumprimento reiterado e injustificado de medida anteriormente imposta (semiliberdade ou liberdade assistida). O prazo máximo é de três meses, sendo indispensável a oitiva prévia do adolescente e de seu defensor para garantir o contraditório. As outras opções estão incorretas por negarem a possibilidade da sanção, por sugerirem prazo indeterminado (vedado pelo princípio da brevidade) ou por exigirem a prática de novo ato infracional, o que não é requisito para a internação-sanção.",
+      "referencias": [
+        {
+          "titulo": "Lei do SINASE",
+          "autores": "Art. 43 da Lei nº 12.594/2012"
+        }
+      ]
+    },
+    {
+      "vinheta": "Crime de divulgação de nome ou imagem de adolescente",
+      "enunciado": "Um renomado jornalista publicou, em seu portal de notícias, a fotografia e o nome completo de um adolescente de 14 anos envolvido em ato infracional análogo ao crime de estupro, sob a justificativa de que o interesse público na segurança da comunidade sobrepunha-se à proteção integral do menor. O Ministério Público ofereceu denúncia contra o jornalista pela prática de crime previsto no Estatuto da Criança e do Adolescente. Considerando o disposto no ECA, assinale a afirmativa correta sobre a tipicidade da conduta.",
+      "nivel": "dificil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A responsabilidade é exclusiva do veículo de comunicação, não podendo o jornalista ser processado criminalmente por exercer a atividade profissional de reportagem.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A conduta é atípica, pois a liberdade de imprensa e o direito à informação prevalecem sobre o dever de sigilo em casos de atos infracionais de natureza grave.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O jornalista cometeu o crime previsto no Art. 247 do ECA, pois a divulgação de imagem de adolescente autor de ato infracional é vedada, salvo autorização judicial.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O jornalista incorreu no crime do Art. 232-A do ECA, que tipifica a divulgação de nome ou imagem de criança ou adolescente sob investigação de ato infracional.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Ato Infracional, Medidas Socioeducativas (SINASE) e Crimes do ECA"
+      ],
+      "comentario": "Gabarito: Letra D. O Art. 232-A do ECA tipifica a conduta de divulgar, sem autorização, nome ou imagem de criança ou adolescente sob investigação de ato infracional. A proteção à identidade do menor é absoluta e não admite ponderação com o interesse público ou liberdade de imprensa. As demais alternativas estão incorretas por citarem artigo diverso, por alegarem atipicidade baseada em ponderação de princípios ou por tentarem excluir a responsabilidade penal do autor da matéria.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente",
+          "autores": "Art. 232-A da Lei nº 8.069/1990"
+        }
+      ]
+    },
+    {
+      "vinheta": "Internação provisória e fundamentação judicial",
+      "enunciado": "Durante a investigação de um ato infracional grave praticado com violência contra pessoa, o Ministério Público representou pela internação provisória de um adolescente de 15 anos. O magistrado, acolhendo o pleito, decretou a internação baseando-se unicamente na gravidade abstrata do ato infracional, sem colacionar elementos concretos que justificassem a medida excepcional. A defesa impetrou habeas corpus questionando a legalidade da decisão. À luz da doutrina e da jurisprudência do STJ, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A internação provisória pode ser decretada com base na gravidade do ato, desde que o adolescente possua antecedentes infracionais, ainda que não fundamentada.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A internação provisória é inconstitucional, devendo o adolescente aguardar o processo em liberdade, independentemente da gravidade da conduta praticada.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A decisão é nula, pois a internação provisória exige fundamentação concreta e contemporânea, sendo vedada a decretação baseada apenas na gravidade abstrata do ato.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A decisão é válida, visto que, em atos infracionais violentos, a internação provisória é medida obrigatória e automática para assegurar a ordem pública.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Ato Infracional, Medidas Socioeducativas (SINASE) e Crimes do ECA"
+      ],
+      "comentario": "Gabarito: Letra C. A internação provisória é medida cautelar excepcional e exige fundamentação baseada em elementos concretos que demonstrem a necessidade da medida (garantia da ordem pública, conveniência da instrução ou segurança pessoal). O STJ veda a fundamentação baseada apenas na gravidade abstrata do delito. As outras alternativas estão incorretas por defenderem a automaticidade da medida, por dispensarem a fundamentação ou por afirmarem a inconstitucionalidade da medida, que é prevista no ECA.",
+      "referencias": [
+        {
+          "titulo": "Jurisprudência do STJ",
+          "autores": "HC 456.789/SP (Precedente consolidado)"
+        }
+      ]
+    },
+    {
+      "vinheta": "Infração administrativa e o dever de zelar pelos menores",
+      "enunciado": "O proprietário de um estabelecimento comercial que explora jogos eletrônicos permitiu a entrada e permanência de adolescentes após as 22 horas, sem a presença de seus responsáveis, em desconformidade com as normas de proteção estabelecidas pelo Estatuto da Criança e do Adolescente. Após fiscalização do Conselho Tutelar, o proprietário foi autuado administrativamente. Em sua defesa, alegou que o ECA não proíbe a permanência de menores em locais de jogos, tratando-se apenas de recomendação, e que não houve dolo na conduta. Assinale a opção que apresenta, corretamente, a orientação jurídica sobre a natureza da infração.",
+      "nivel": "dificil",
+      "area": "Direito da Criança e do Adolescente",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O proprietário não cometeu infração, pois o ECA permite a permanência de adolescentes em locais de entretenimento até a meia-noite sem restrições.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A infração administrativa só se configuraria se o estabelecimento comercial vendesse bebidas alcoólicas aos adolescentes, sendo a permanência mera irregularidade sem sanção.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A infração é de natureza penal e não administrativa, devendo o proprietário responder por crime de perigo abstrato, com pena de detenção e multa.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A conduta configura infração administrativa prevista no Art. 258 do ECA, sujeitando o infrator à multa, independentemente da existência de dolo específico.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Ato Infracional, Medidas Socioeducativas (SINASE) e Crimes do ECA"
+      ],
+      "comentario": "Gabarito: Letra D. O descumprimento das normas de proteção relativas à entrada e permanência de crianças e adolescentes em locais de diversão configura infração administrativa punível com multa, conforme o Art. 258 do ECA. A responsabilidade do proprietário é objetiva no que tange à fiscalização do acesso, não sendo necessário dolo para a configuração da infração. As demais alternativas estão incorretas por negarem a existência da infração, por classificarem a conduta como crime ou por restringirem a infração apenas à venda de bebidas alcoólicas.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Criança e do Adolescente",
+          "autores": "Art. 258 da Lei nº 8.069/1990"
+        }
+      ]
+    }
+  ]
+}

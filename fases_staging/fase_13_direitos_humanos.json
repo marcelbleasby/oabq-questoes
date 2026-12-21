@@ -1,0 +1,1241 @@
+{
+  "fase": 13,
+  "disciplina": "Direitos Humanos",
+  "peso_prova_1_fase": 2,
+  "status": "concluida",
+  "gerado_em": "2026-12-17T21:55:57.138682Z",
+  "atualizado_em": "2026-12-17T21:58:04.150762Z",
+  "meta_questoes": 30,
+  "total_questoes": 30,
+  "topicos_concluidos": 2,
+  "total_topicos": 2,
+  "progresso_topicos": {
+    "Sistema Global e Sistema Interamericano de Direitos Humanos": {
+      "facil": 5,
+      "medio": 5,
+      "dificil": 5,
+      "total": 15,
+      "meta": 15
+    },
+    "Incorporação de Tratados e Proteção de Grupos Vulneráveis": {
+      "facil": 5,
+      "medio": 5,
+      "dificil": 5,
+      "total": 15,
+      "meta": 15
+    }
+  },
+  "distribuicao_niveis": {
+    "facil": 10,
+    "medio": 10,
+    "dificil": 10
+  },
+  "distribuicao_gabaritos": {
+    "C": 10,
+    "A": 7,
+    "B": 9,
+    "D": 4
+  },
+  "questoes": [
+    {
+      "vinheta": "Declaração Universal dos Direitos Humanos",
+      "enunciado": "A Assembleia Geral da Organização das Nações Unidas adotou em 1948 um marco histórico para a proteção internacional da dignidade humana. Determinada faculdade de direito promoveu um seminário acadêmico para debater a natureza jurídica e os efeitos desse documento fundante no direito interno dos Estados soberanos. Considerando a ausência de ratificação formal como tratado internacional, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A Declaração Universal dos Direitos Humanos possui natureza de tratado internacional rígido, exigindo ratificação formal pelo Poder Legislativo de cada país para gerar obrigações jurídicas vinculantes imediatas.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O documento aprovado em 1948 restringe-se exclusivamente à proteção dos direitos de cidadania dos Estados-membros fundadores do sistema global, excluindo os países em desenvolvimento de sua incidência direta.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A Declaração Universal dos Direitos Humanos consagra um rol de direitos fundamentais dotados de universalidade, consubstanciando uma recomendação solene da Assembleia Geral da ONU com inegável força moral e expansão normativa global.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A Declaração Universal dos Direitos Humanos tem eficácia jurídica idêntica a uma resolução de caráter administrativo interno, sem qualquer repercussão sobre a interpretação dos direitos constitucionais internos.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Sistema Global e Sistema Interamericano de Direitos Humanos"
+      ],
+      "comentario": "Gabarito: Letra C. A Declaração Universal dos Direitos Humanos (DUDH), adotada pela Resolução 217 A (III) da Assembleia Geral da ONU em 10 de dezembro de 1948, não possui a natureza de tratado internacional propriamente dito, mas de uma recomendação solene. Contudo, ao longo dos anos, seus princípios consolidaram-se como normas consuetudinárias internacionais e integraram o jus cogens, possuindo enorme força moral e jurídica na interpretação dos direitos fundamentais ao redor do globo. As demais opções são incorretas por tratarem a Declaração como tratado sujeito a ratificação legislativa restrita, por limitarem indevidamente seu escopo subjetivo ou por negarem sua inegável repercussão hermenêutica no direito constitucional contemporâneo.",
+      "referencias": [
+        {
+          "titulo": "Declaração Universal dos Direitos Humanos",
+          "autores": "Resolução 217 A (III) da Assembleia Geral da ONU"
+        }
+      ]
+    },
+    {
+      "vinheta": "Pacto Internacional de Direitos Civis e Políticos",
+      "enunciado": "O Estado Beta ratificou formalmente o Pacto Internacional de Direitos Civis e Políticos (PIDCP). Durante uma crise de segurança pública, autoridades governamentais pretenderam suspender garantias processuais fundamentais. Considerando que o Estado Beta não se encontra em estado de guerra ou emergência pública proclamada oficialmente, assinale a opção que apresenta, corretamente, a orientação jurídica prestada sobre a possibilidade de derrogação de direitos.",
+      "nivel": "facil",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Pacto permite a suspensão de obrigações em situações excepcionais de emergência, desde que tal medida não viole direitos absolutos e intangíveis, como o direito à vida e a vedação à tortura.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A suspensão de direitos garantidos pelo Pacto é inadmissível em qualquer hipótese, mesmo em situações excepcionais de emergência pública que ameacem a vida da nação.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A suspensão de garantias pelo Estado Beta somente é válida se aprovada por maioria qualificada de organização supranacional regional, sem participação do sistema global da ONU.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O Poder Executivo estadual possui discricionariedade absoluta para suspender quaisquer direitos civis e políticos mediante simples decreto, independentemente de comunicação prévia aos órgãos internacionais.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Sistema Global e Sistema Interamericano de Direitos Humanos"
+      ],
+      "comentario": "Gabarito: Letra A. Nos termos do Artigo 4º do Pacto Internacional de Direitos Civis e Políticos (PIDCP), nos casos em que uma situação excepcional ameace a vida da nação e cuja existência seja proclamada oficialmente, os Estados Partes poderão tomar medidas que derroguem as suas obrigações decorrentes do pacto, mas apenas na estrita medida exigida pela situação e desde que tais medidas não sejam incompatíveis com as suas outras obrigações de direito internacional e não entrañem discriminação alguma fundada em raça, cor, sexo, língua, religião ou origem social. Além disso, existem direitos que não podem ser derrogados em hipótese alguma (núcleo duro intransigível), a exemplo do direito à vida, proibição de tortura, entre outros. A assertiva correta reflete exatamente essa possibilidade restrita e condicionada.",
+      "referencias": [
+        {
+          "titulo": "Pacto Internacional de Direitos Civis e Políticos (PIDCP)",
+          "autores": "Artigo 4º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Pacto Internacional de Direitos Econômicos, Sociais e Culturais",
+      "enunciado": "O Estado Gama é signatário do Pacto Internacional de Direitos Econômicos, Sociais e Culturais (PIDESC). Determinados grupos da sociedade civil questionaram judicialmente a falta de implementação imediata de políticas públicas integrais relativas à moradia adequada e à seguridade social plena. Considerando a natureza das obrigações previstas no Artigo 2º do referido Pacto, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Pacto Internacional de Direitos Econômicos, Sociais e Culturais possui eficácia meramente programática interna, desprovida de qualquer vinculação jurídica ou dever estatal de adimplemento.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "As obrigações assumidas pelo Estado no PIDESC possuem caráter de realização progressiva, condicionadas aos recursos disponíveis, sem prejuízo do núcleo mínimo intangível de dignidade.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O PIDESC consagra obrigações de cumprimento imediato e absoluto, exigindo a entrega integral e incondicional de prestações materiais estatais logo após a ratificação.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A tutela dos direitos sociais no âmbito do PIDESC exclui qualquer forma de cooperação internacional, recaindo o ônus financeiro unicamente sobre os municípios locais.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Sistema Global e Sistema Interamericano de Direitos Humanos"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme o Artigo 2º, item 1, do Pacto Internacional de Direitos Econômicos, Sociais e Culturais (PIDESC), cada Estado Parte compromete-se a adotar medidas, tanto por esforço próprio como mediante cooperação e assistência internacionais, especialmente econômicas e técnicas, até o máximo de seus recursos disponíveis, que visem assegurar progressivamente a plena efetividade dos direitos reconhecidos no pacto. A jurisprudência e a doutrina internacional destacam a noção de realização progressiva, ressalvando a proibição de retrocesso social e a obrigação de garantir um núcleo mínimo vital. As demais alternativas distorcem a natureza progressiva ou negam a obrigatoriedade jurídica do pacto.",
+      "referencias": [
+        {
+          "titulo": "Pacto Internacional de Direitos Econômicos, Sociais e Culturais (PIDESC)",
+          "autores": "Artigo 2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Convenção Americana sobre Direitos Humanos",
+      "enunciado": "A Convenção Americana sobre Direitos Humanos (Pacto de São José da Costa Rica) estabelece os parâmetros fundamentais de proteção no âmbito do Sistema Interamericano. Em um caso concreto, discutia-se a possibilidade de restrição legal ao exercício de determinados direitos protegidos pelo pacto em razão de interesse público. Considerando a exigência de reserva legal e finalidade, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A Convenção veda expressamente a imposição de qualquer restrição legal aos direitos nela previstos, ainda que haja justificativa fundamentada na proteção da ordem democrática.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Quaisquer direitos previstos na Convenção Americana podem ser livremente abolidos por ato administrativo unilateral do Poder Executivo em momentos de crise política interna.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "As restrições permitidas aos direitos e liberdades consagrados na Convenção devem ser estabelecidas por leis necessárias para assegurar a segurança nacional, a ordem pública ou a saúde e a moral públicas.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "As limitações aos direitos protegidos podem ser decretadas por autoridades policiais municipais, dispensando a exigência de lei formal aprovada pelo Poder Legislativo.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Sistema Global e Sistema Interamericano de Direitos Humanos"
+      ],
+      "comentario": "Gabarito: Letra C. O Artigo 30 da Convenção Americana sobre Direitos Humanos (Pacto de São José da Costa Rica) estabelece que as restrições permitidas, de acordo com esta Convenção, ao gozo e exercício dos direitos e liberdades nela reconhecidos não podem ser aplicadas senão de acordo com leis que forem expedidas por motivos de interesse geral e com o propósito para o qual foram estabelecidas. Além disso, o Artigo 32 prevê os deveres das pessoas e os limites gerais decorrentes dos direitos dos demais, da segurança de todos e das justas exigências do bem comum, em uma sociedade democrática. As demais opções são falsas por permitirem abolições por via administrativa, vedarem totalmente restrições ou dispensarem a exigência de lei formal.",
+      "referencias": [
+        {
+          "titulo": "Convenção Americana sobre Direitos Humanos (Pacto de São José da Costa Rica)",
+          "autores": "Artigos 30 e 32"
+        }
+      ]
+    },
+    {
+      "vinheta": "Comissão e Corte Interamericana de Direitos Humanos",
+      "enunciado": "O Sistema Interamericano de Direitos Humanos é composto pela Comissão Interamericana e pela Corte Interamericana. Um grupo de peticionários alegou graves violações de direitos humanos atribuídas ao Estado Delta, buscando acionar diretamente a jurisdição contenciosa da Corte Interamericana. Considerando as regras de admissibilidade e competência previstas na Convenção Americana, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A jurisdição contenciosa da Corte Interamericana de Direitos Humanos pode ser acionada diretamente por qualquer cidadão ou ONG, sem a necessidade de submissão prévia da petição à Comissão.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A Corte Interamericana possui competência exclusiva e originária para investigar denúncias de particulares, não possuindo a Comissão qualquer atribuição de análise prévia de admissibilidade.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A Comissão Interamericana possui competência para receber petições de particulares, sendo o esgotamento do procedimento perante ela um requisito essencial para a submissão de um caso à Corte.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Tanto a Comissão quanto a Corte Interamericana possuem funções jurisdicionais idênticas, podendo ambas aplicar sanções pecuniárias diretas e imediatas aos Estados violadores.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Sistema Global e Sistema Interamericano de Direitos Humanos"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme a Convenção Americana sobre Direitos Humanos, o Sistema Interamericano possui uma arquitetura dual bem definida. A Comissão Interamericana de Direitos Humanos (CIDH) tem o mandato de promover a observância e a defesa dos direitos humanos e atua como filtro e instância prévia de análise de petições individuais. Os particulares ou grupos de pessoas não podem submeter casos diretamente à Corte Interamericana; apenas os Estados Partes e a Comissão têm o direito de submeter um caso à decisão da Corte (Artigo 61 da CADH), sendo indispensável o trâmite prévio perante a Comissão. As demais alternativas divergem frontalmente das regras procedimentais da Convenção.",
+      "referencias": [
+        {
+          "titulo": "Convenção Americana sobre Direitos Humanos (Pacto de São José da Costa Rica)",
+          "autores": "Artigos 41, 44 e 61"
+        }
+      ]
+    },
+    {
+      "vinheta": "Protocolo Facultativo ao PIDCP",
+      "enunciado": "O Estado Beta, signatário do Pacto Internacional de Direitos Civis e Políticos (PIDCP), ratificou também o seu Primeiro Protocolo Facultativo. Após exaurir todos os recursos internos disponíveis em seu país, considerando que o procedimento atendeu a todos os requisitos de tempestividade e forma, um grupo de cidadãos que alega violação de direitos fundamentais previstos no Pacto pretende levar a denúncia ao Comitê de Direitos Humanos da ONU.\n\nO grupo de cidadãos busca sua consultoria jurídica para esclarecer sobre a viabilidade e os requisitos para o processamento de tal comunicação individual perante o Comitê, especificamente quanto à admissibilidade da demanda.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "medio",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A comunicação individual deve ser apresentada obrigatoriamente por intermédio de advogado devidamente constituído com procuração pública, sob pena de inadmissibilidade liminar pela Secretaria do Comitê de Direitos Humanos.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O Comitê não considerará nenhuma comunicação que seja anônima ou que constitua abuso do direito de submissão de tais comunicações ou que seja incompatível com as disposições do Pacto.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O Comitê de Direitos Humanos é competente para analisar comunicações individuais contra qualquer Estado-membro da ONU, independentemente da ratificação prévia do Primeiro Protocolo Facultativo pelo Estado denunciado.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O esgotamento dos recursos internos é uma regra flexível, podendo o Comitê admitir a comunicação mesmo sem a tentativa prévia de revisão judicial interna, caso a violação seja considerada pelo peticionário como de extrema gravidade.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Sistema Global e Sistema Interamericano de Direitos Humanos"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme o Artigo 3º do Primeiro Protocolo Facultativo ao PIDCP, o Comitê deve considerar inadmissível qualquer comunicação que seja anônima ou que constitua abuso do direito de apresentar tais comunicações ou que seja incompatível com as disposições do Pacto. A competência do Comitê exige obrigatoriamente a ratificação do Protocolo pelo Estado e o esgotamento dos recursos internos é requisito essencial, não sendo flexível para casos de suposta extrema gravidade.",
+      "referencias": [
+        {
+          "titulo": "Primeiro Protocolo Facultativo ao Pacto Internacional de Direitos Civis e Políticos",
+          "autores": "Artigo 3º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Comissão Interamericana de Direitos Humanos",
+      "enunciado": "A Associação de Defesa de Minorias (ADM) apresentou uma petição à Comissão Interamericana de Direitos Humanos alegando que o Estado X violou direitos consagrados na Convenção Americana de Direitos Humanos. O Estado X, em sua defesa preliminar, arguiu que a petição é inadmissível pois o peticionário não exauriu os recursos da jurisdição interna, havendo previsão legal expressa de tais recursos no ordenamento pátrio.\n\nDiante da controvérsia sobre a necessidade de esgotamento dos recursos internos, a ADM solicita esclarecimentos sobre as hipóteses de dispensa dessa exigência, previstas taxativamente na Convenção Americana de Direitos Humanos (Pacto de São José da Costa Rica).\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "medio",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A dispensa de esgotamento de recursos internos ocorre de forma automática se o Estado denunciado não apresentar resposta à petição inicial no prazo fatal de 30 dias após a notificação formal.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O esgotamento de recursos internos é sempre dispensado quando a petição for apresentada por uma organização não governamental sem fins lucrativos legalmente constituída, independentemente da legislação interna do Estado.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A exigência de esgotamento de recursos internos não se aplica quando não houver na legislação do Estado em questão o devido processo legal para a proteção do direito violado.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A Comissão Interamericana de Direitos Humanos possui discricionariedade absoluta e ilimitada para dispensar o esgotamento de recursos internos, não estando vinculada a nenhuma hipótese taxativa prevista na Convenção.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Sistema Global e Sistema Interamericano de Direitos Humanos"
+      ],
+      "comentario": "Gabarito: Letra C. O Artigo 46, inciso 2, da Convenção Americana de Direitos Humanos estabelece que a regra de esgotamento de recursos internos não se aplica quando: a) a legislação interna não confira o devido processo legal para a proteção do direito; b) não se tenha dado ao lesado acesso aos recursos da jurisdição interna; ou c) houver demora injustificada na decisão sobre os referidos recursos.",
+      "referencias": [
+        {
+          "titulo": "Convenção Americana sobre Derechos Humanos (Pacto de São José da Costa Rica)",
+          "autores": "Artigo 46, §2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Competência da Corte Interamericana",
+      "enunciado": "O Estado Y foi demandado perante a Corte Interamericana de Direitos Humanos por violações sistemáticas de direitos humanos. Durante o trâmite processual, comprovou-se que o ato violador gerador da demanda iniciou-se em data anterior à ratificação da Convenção Americana e à aceitação da competência da Corte pelo referido Estado, prolongando-se no tempo.\n\nO Procurador-Geral do Estado Y deseja saber se a Corte pode exercer sua competência contenciosa para apreciar fatos ocorridos com tal característica, fundamentando-se nos princípios de direito internacional público.\n\nSobre o caso narrado, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A Corte Interamericana possui competência retroativa ilimitada e originária, podendo julgar qualquer violação de direitos humanos desde a criação da Organização dos Estados Americanos (OEA).",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A ratificação da Convenção Americana implica renúncia automática a qualquer regra de irretroatividade ou imunidade de jurisdição, tornando o Estado responsável perante a Corte por todos os atos praticados desde a sua independência política.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A Corte não é competente para apreciar fatos ocorridos antes da data em que o Estado ratificou a Convenção ou aceitou a competência da Corte, salvo se a violação for continuada ou permanente.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A competência da Corte para analisar fatos pretéritos é definida de forma puramente discricionária pelo Secretário-Geral da OEA, que pode autorizar o julgamento a pedido exclusivo da Comissão Interamericana.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Sistema Global e Sistema Interamericano de Direitos Humanos"
+      ],
+      "comentario": "Gabarito: Letra C. A jurisprudência consolidada da Corte Interamericana de Direitos Humanos e os princípios gerais de direito internacional estabelecem que os tratados não possuem efeito retroativo. A Corte só é competente para fatos ocorridos após a ratificação da Convenção ou a aceitação de sua competência pelo Estado, exceto em casos de violações continuadas ou permanentes que se iniciaram antes e se estenderam após a data da referida ratificação.",
+      "referencias": [
+        {
+          "titulo": "Jurisprudência da Corte Interamericana de Direitos Humanos",
+          "autores": "Princípio da Irretroatividade dos Tratados"
+        }
+      ]
+    },
+    {
+      "vinheta": "PIDESC e Direitos Econômicos",
+      "enunciado": "Um grupo de trabalhadores rurais no Estado Z alega que o governo local reduziu drasticamente os investimentos em saúde e educação, comprometendo o nível mínimo de subsistência e o direito à educação das crianças da região. O grupo pretende invocar o Pacto Internacional de Direitos Econômicos, Sociais e Culturais (PIDESC), considerando a capacidade econômica atual do Estado.\n\nVocê é consultado sobre a natureza das obrigações assumidas pelos Estados-partes no PIDESC, especialmente no que tange à implementação progressiva desses direitos e o que se espera dos Estados na alocação de recursos.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "medio",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Cada Estado-parte se compromete a adotar medidas até o máximo dos seus recursos disponíveis, a fim de assegurar progressivamente o pleno exercício dos direitos reconhecidos no Pacto.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O PIDESC impõe obrigações de resultado imediato e absoluto, proibindo formalmente qualquer redução orçamentária em políticas públicas de saúde e educação, sob pena de sanções econômicas diretas pelo Conselho de Segurança da ONU.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Os Estados-partes estão expressamente desobrigados de implementar os direitos sociais do PIDESC caso comprovem documentalmente que o seu Produto Interno Bruto (PIB) per capita é inferior à média mundial estipulada pelo Banco Mundial.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A implementação dos direitos previstos no PIDESC é de natureza puramente facultativa, dependendo exclusivamente da discricionariedade política de cada governo local, sem que haja qualquer forma de controle externo por órgãos internacionais.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Sistema Global e Sistema Interamericano de Direitos Humanos"
+      ],
+      "comentario": "Gabarito: Letra A. O Artigo 2º do PIDESC estabelece a obrigação de 'realização progressiva', reconhecendo que a plena efetivação dos direitos pode não ocorrer de imediato, mas exige que o Estado utilize o 'máximo dos recursos disponíveis' para alcançar tal objetivo, vedando retrocessos sociais injustificados.",
+      "referencias": [
+        {
+          "titulo": "Pacto Internacional de Direitos Econômicos, Sociais e Culturais",
+          "autores": "Artigo 2º, item 1"
+        }
+      ]
+    },
+    {
+      "vinheta": "Direitos Civis e Políticos - PIDCP",
+      "enunciado": "O Estado W, em meio a uma grave crise política institucional, suspendeu formalmente o direito de reunião pacífica e restringiu a liberdade de expressão de opositores sob o argumento de 'estado de emergência' decretado nos estritos termos de sua Constituição interna. Lideranças políticas locais buscam sua orientação sobre a compatibilidade dessas restrições com o Pacto Internacional de Direitos Civis e Políticos (PIDCP).\n\nO cliente indaga se o Estado pode derrogar direitos fundamentais e quais são os limites expressos previstos no Direito Internacional dos Direitos Humanos para tais medidas excepcionais.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "medio",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Em situações excepcionais, o Estado pode adotar medidas que derroguem obrigações previstas no Pacto, desde que estritamente exigidas pela situação e não incompatíveis com outras obrigações internacionais.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O Pacto Internacional de Direitos Civis e Políticos consagra um rol absoluto de direitos, não permitindo, sob nenhuma hipótese jurídica ou fática, a derrogação de qualquer direito, nem mesmo em estados de emergência pública declarados.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A derrogação de direitos fundamentais em estado de emergência opera-se de forma automática e independe de qualquer notificação formal aos demais Estados-partes do Pacto ou ao Secretário-Geral da Organização das Nações Unidas.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O direito de reunião pacífica e a liberdade de expressão são direitos absolutos e insuscetíveis de derrogação pelo PIDCP, sendo proibida qualquer restrição estatal a tais prerrogativas, mesmo em casos de guerra ou perigo público iminente.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Sistema Global e Sistema Interamericano de Direitos Humanos"
+      ],
+      "comentario": "Gabarito: Letra A. O Artigo 4º do PIDCP permite a derrogação de certas obrigações em situações de emergência pública que ameacem a existência da nação, desde que as medidas sejam estritamente necessárias, não discriminatórias e comunicadas aos demais Estados-partes por intermédio do Secretário-Geral da ONU. Contudo, o mesmo artigo elenca direitos que são inderrogáveis (como o direito à vida e a proibição de tortura), e a derrogação não pode violar outras normas de direito internacional.",
+      "referencias": [
+        {
+          "titulo": "Pacto Internacional de Direitos Civis e Políticos",
+          "autores": "Artigo 4º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Protocolo Adicional à Convenção Americana (Protocolo de San Salvador)",
+      "enunciado": "O Estado Beta, signatário da Convenção Americana sobre Direitos Humanos, ratificou o Protocolo Adicional em matéria de Direitos Econômicos, Sociais e Culturais (Protocolo de San Salvador). Em decorrência de uma grave crise fiscal, o Estado suspendeu unilateralmente a gratuidade do ensino superior público, alegando impossibilidade orçamentária e necessidade de priorizar direitos civis básicos. A Associação de Estudantes do Estado Beta, inconformada, busca orientação jurídica sobre a possibilidade de levar o caso ao Sistema Interamericano, especificamente sobre a exigibilidade judicial das normas contidas no referido Protocolo. À luz do Protocolo de San Salvador, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Protocolo veda expressamente qualquer petição individual perante a Comissão Interamericana, restringindo a atuação do Sistema Interamericano ao envio de informes pelos Estados-Partes e recomendações genéricas da Assembleia Geral da OEA.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A exigibilidade dos direitos sociais previstos no Protocolo é absoluta e idêntica à dos direitos civis, permitindo que a Corte Interamericana condene o Estado diretamente por violação ao direito à educação, independentemente de esgotamento de instâncias.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O Protocolo de San Salvador permite a petição individual perante a Comissão Interamericana apenas em relação aos direitos à educação e à liberdade sindical, sendo os demais direitos passíveis apenas de monitoramento via relatórios periódicos.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O Protocolo de San Salvador não possui eficácia jurídica vinculante no plano internacional, funcionando apenas como um instrumento de soft law que orienta políticas públicas sem gerar deveres de prestação ao Estado.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Sistema Global e Sistema Interamericano de Direitos Humanos"
+      ],
+      "comentario": "Gabarito: Letra C. O Protocolo de San Salvador estabelece, em seu Artigo 19, que a petição individual perante a Comissão Interamericana é cabível apenas para violações aos direitos à educação e à liberdade sindical. Os demais direitos sociais são monitorados por meio de um sistema de relatórios periódicos. A tese de vedação total de petição é incorreta, assim como a tese de equiparação absoluta à exigibilidade dos direitos civis ou a natureza de soft law do instrumento.",
+      "referencias": [
+        {
+          "titulo": "Protocolo Adicional à Convenção Americana sobre Direitos Humanos em matéria de Direitos Econômicos, Sociais e Culturais (Protocolo de San Salvador)",
+          "autores": "Artigo 19"
+        }
+      ]
+    },
+    {
+      "vinheta": "Medidas Cautelares da CIDH",
+      "enunciado": "Após a eclosão de um conflito armado interno no Estado Gama, centenas de jornalistas passaram a sofrer ameaças de morte e perseguições sistemáticas por agentes estatais e milícias. O Estado, embora ciente, mantém-se inerte, recusando-se a implementar qualquer programa de proteção a esses profissionais. Diante da urgência do risco de dano irreparável, um grupo de ONGs deseja acionar o Sistema Interamericano para a adoção de medidas imediatas, sem aguardar o trâmite exaustivo de uma petição principal que levaria anos para conclusão. Considerando o Regulamento da Comissão Interamericana de Direitos Humanos, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A Comissão pode solicitar ao Estado a adoção de medidas cautelares em situações de gravidade e urgência, mesmo que não exista um processo principal em curso perante a Comissão, visando prevenir danos irreparáveis às pessoas.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "As medidas cautelares só podem ser solicitadas pela Comissão após a admissibilidade formal da petição principal, sendo vedada a concessão em caráter liminar antes do contraditório do Estado perante o Sistema.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A competência para solicitar medidas cautelares é exclusiva da Corte Interamericana, cabendo à Comissão apenas encaminhar o pedido para análise de mérito, sem poder requisitar medidas urgentes aos Estados-Membros.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O Estado é obrigado a cumprir as medidas cautelares sob pena de sanções econômicas automáticas impostas pelo Conselho Permanente da OEA, que possui poder de polícia internacional para intervir no território nacional.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Sistema Global e Sistema Interamericano de Direitos Humanos"
+      ],
+      "comentario": "Gabarito: Letra A. Conforme o Artigo 25 do Regulamento da CIDH, a Comissão possui competência autônoma para solicitar medidas cautelares em situações de gravidade e urgência, independentemente da existência de petição principal. As demais teses falham ao condicionar a medida à admissibilidade, atribuir competência exclusiva à Corte ou prever sanções econômicas automáticas inexistentes no sistema.",
+      "referencias": [
+        {
+          "titulo": "Regulamento da Comissão Interamericana de Direitos Humanos",
+          "autores": "Artigo 25"
+        }
+      ]
+    },
+    {
+      "vinheta": "Pacto Internacional de Direitos Civis e Políticos (PIDCP)",
+      "enunciado": "O Estado Delta, visando combater uma onda de desinformação que, segundo o governo, ameaçava a segurança nacional, editou uma lei permitindo a detenção administrativa por até 90 dias de qualquer indivíduo que publicasse conteúdo considerado 'falso' ou 'subversivo' em redes sociais, sem a necessidade de ordem judicial prévia ou controle de legalidade. Um grupo de advogados questiona a compatibilidade dessa lei com o Pacto Internacional de Direitos Civis e Políticos (PIDCP), do qual Delta é signatário. A consulta jurídica visa entender os limites impostos pelo tratado à restrição de direitos civis. À luz do PIDCP, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O PIDCP não regula a detenção administrativa, sendo um tratado exclusivo para crimes comuns, o que permite ao Estado regular livremente medidas cautelares de natureza política ou administrativa sem interferência internacional.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O PIDCP permite a suspensão total de garantias judiciais em casos de ameaça à segurança nacional, desde que decretada pelo Poder Executivo, prevalecendo a soberania do Estado sobre as normas convencionais de direitos humanos.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A restrição à liberdade de expressão para fins de segurança nacional é absoluta e discricionária, não estando sujeita a qualquer controle de proporcionalidade ou necessidade por parte dos órgãos internacionais de supervisão.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A detenção administrativa sem controle judicial fere o PIDCP, que garante a qualquer pessoa detida o direito de ser conduzida sem demora à presença de um juiz e de ter a legalidade da prisão revisada por tribunal.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Sistema Global e Sistema Interamericano de Direitos Humanos"
+      ],
+      "comentario": "Gabarito: Letra D. O Artigo 9º, item 3, do PIDCP impõe o controle judicial imediato sobre qualquer detenção. A tese de suspensão total de garantias por ato do Executivo, a discricionariedade absoluta na restrição de expressão ou a exclusão da detenção administrativa do escopo do tratado são interpretações contrárias à jurisprudência e ao texto do Pacto.",
+      "referencias": [
+        {
+          "titulo": "Pacto Internacional de Direitos Civis e Políticos",
+          "autores": "Artigo 9º, item 3"
+        }
+      ]
+    },
+    {
+      "vinheta": "PIDESC - Obrigações dos Estados",
+      "enunciado": "O Estado Épsilon, enfrentando uma grave crise habitacional, decidiu reduzir drasticamente o orçamento destinado a políticas de moradia popular. Para justificar a medida, o governo afirmou que o Pacto Internacional de Direitos Econômicos, Sociais e Culturais (PIDESC) não impõe obrigações imediatas de resultado, mas apenas metas programáticas que podem ser postergadas indefinidamente conforme a discricionariedade do gestor. Organizações da sociedade civil procuram você para esclarecer se o Estado pode retroceder em políticas de direitos sociais já implementadas. Considerando o PIDESC e a doutrina sobre a vedação ao retrocesso, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O PIDESC impõe apenas obrigações de meio, de modo que o Estado é totalmente livre para revogar programas sociais existentes, sem necessidade de provar a escassez de recursos ou a existência de alternativas menos gravosas.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A obrigação de 'realização progressiva' prevista no PIDESC significa que o Estado não tem dever algum de proteger direitos econômicos enquanto não atingir um patamar de desenvolvimento econômico elevado, desobrigando-o de gastos sociais.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A proibição de retrocesso social impede que o Estado adote medidas que prejudiquem a proteção de direitos sociais já assegurados, salvo se houver justificativa robusta baseada na totalidade dos recursos disponíveis e após análise de impacto.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O PIDESC não pode ser invocado perante instâncias judiciais para impedir retrocessos, visto que se trata de uma norma de natureza meramente programática e sem eficácia direta no ordenamento jurídico interno dos Estados-Partes.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Sistema Global e Sistema Interamericano de Direitos Humanos"
+      ],
+      "comentario": "Gabarito: Letra C. O princípio da vedação ao retrocesso, derivado do Artigo 2º do PIDESC, estabelece uma presunção contra medidas regressivas. O Estado deve justificar qualquer retrocesso com base na escassez de recursos e na ausência de alternativas. As demais alternativas negam a força vinculante ou a natureza das obrigações contidas no Pacto.",
+      "referencias": [
+        {
+          "titulo": "Pacto Internacional de Direitos Econômicos, Sociais e Culturais",
+          "autores": "Artigo 2º, item 1"
+        }
+      ]
+    },
+    {
+      "vinheta": "Competência Contenciosa da Corte Interamericana",
+      "enunciado": "O Estado Zeta, após anos de litígio perante a Comissão Interamericana, teve um caso de graves violações de direitos humanos submetido à Corte Interamericana. O Estado, inconformado com a decisão de mérito, argumenta que a Corte não possui competência para julgar o caso, pois o Estado não ratificou a cláusula facultativa de aceitação da competência obrigatória da Corte no momento da ratificação da Convenção Americana. Você é consultado sobre a validade desse argumento e a natureza da competência da Corte Interamericana no caso concreto. À luz da Convenção Americana sobre Direitos Humanos, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A competência da Corte Interamericana para casos contenciosos exige que o Estado tenha reconhecido expressamente tal competência, seja por declaração específica ou por cláusula de aceitação incondicional no momento da ratificação.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A competência da Corte é automática para todos os Estados que ratificam a Convenção Americana, não sendo necessária qualquer declaração adicional de aceitação, pois a adesão ao tratado implica aceitação plena de todo o sistema.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A Corte Interamericana possui competência universal sobre todos os Estados do continente americano, independentemente da ratificação da Convenção Americana, em razão do caráter costumeiro das normas de direitos humanos.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O Estado, ao ser demandado, pode revogar unilateralmente sua aceitação à competência da Corte com efeito retroativo, extinguindo imediatamente qualquer processo em curso que ainda não tenha transitado em julgado.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Sistema Global e Sistema Interamericano de Direitos Humanos"
+      ],
+      "comentario": "Gabarito: Letra A. Nos termos do Artigo 62 da CADH, a competência da Corte não é automática, dependendo de declaração de reconhecimento. A tese de competência automática, universal ou de revogação retroativa com extinção de processos em curso são juridicamente insustentáveis perante o sistema interamericano.",
+      "referencias": [
+        {
+          "titulo": "Convenção Americana sobre Direitos Humanos (Pacto de San José)",
+          "autores": "Artigo 62"
+        }
+      ]
+    },
+    {
+      "vinheta": "Status Normativo dos Tratados de Direitos Humanos e Emenda Constitucional",
+      "enunciado": "A República Federativa do Brasil celebrou e promulgou formalmente um novo tratado internacional de direitos humanos, o qual foi aprovado, em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros. O tratado não possui cláusulas que o tornem incompatível com o texto constitucional originário. Diante dessa situação hipotética, assinale a afirmativa correta sobre a hierarquia aplicável ao referido tratado.",
+      "nivel": "facil",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O ato internacional ingressa no ordenamento jurídico brasileiro com força de lei complementar, exigindo quórum de maioria absoluta para sua aprovação em ambas as Casas do Congresso.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O tratado, independentemente do quórum de aprovação, possui sempre status de lei ordinária, submetendo-se ao controle de constitucionalidade concentrado pelo Supremo Tribunal Federal.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Os tratados sobre direitos humanos possuem status infralegal, sendo hierarquicamente inferiores aos decretos regulamentares expedidos pelo Poder Executivo Federal.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O tratado aprovado pelo quórum qualificado de três quintos, em dois turnos, em ambas as Casas do Congresso Nacional, possui hierarquia constitucional, equiparando-se às emendas constitucionais.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Incorporação de Tratados e Proteção de Grupos Vulneráveis"
+      ],
+      "comentario": "Gabarito: Letra D. Conforme o Artigo 5º, § 3º, da Constituição Federal de 1988, os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em dois turnos, em cada Casa do Congresso Nacional, por três quintos dos votos dos respectivos membros, serão equivalentes às emendas constitucionais. As demais alternativas estão incorretas pois atribuem status de lei ordinária, lei complementar ou infralegal, ignorando a regra especial de equiparação constitucional trazida pela Emenda Constitucional nº 45/2004.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil de 1988",
+          "autores": "Art. 5º, § 3º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Incidente de Deslocamento de Competência para a Justiça Federal",
+      "enunciado": "Determinada grave violação de direitos humanos praticada por agentes estatais ocorreu em um município brasileiro, gerando repercussão internacional e evidente inércia das autoridades locais na apuração célere e imparcial dos fatos. Diante do risco de responsabilização internacional do Estado brasileiro, o Procurador-Geral da República decide atuar. Considerando que o caso se encontra em fase de inquérito policial, assinale a opção que apresenta, corretamente, a orientação jurídica sobre o instrumento constitucional cabível para transferir a competência do julgamento para a Justiça Federal.",
+      "nivel": "facil",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O deslocamento de competência penal deve ser requerido diretamente ao Tribunal de Justiça do respectivo Estado Federado, que possui a atribuição exclusiva de declinar sua própria jurisdição criminal.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O Procurador-Geral da República poderá suscitar, perante o Superior Tribunal de Justiça, o Incidente de Deslocamento de Competência para a Justiça Federal, em qualquer fase do inquérito policial ou processo.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A competência para processar e julgar graves violações de direitos humanos é exclusiva do Tribunal de Justiça, sendo vedada constitucionalmente qualquer forma de deslocamento para a esfera federal.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A transferência de competência para a Justiça Federal exige ajuizamento de Ação Direta de Inconstitucionalidade perante o Supremo Tribunal Federal, visando anular a competência da justiça estadual.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Incorporação de Tratados e Proteção de Grupos Vulneráveis"
+      ],
+      "comentario": "Gabarito: Letra B. O Incidente de Deslocamento de Competência (IDC), previsto no Artigo 109, § 5º, da Constituição Federal, constitui ferramenta para evitar a impunidade em casos de graves violações de direitos humanos. Ele é suscitado pelo Procurador-Geral da República perante o Superior Tribunal de Justiça (STJ) em qualquer fase do inquérito policial ou do processo. As demais opções são incorretas pois apontam órgãos incompetentes (TJ) ou vias processuais inadequadas (ADI) para o deslocamento de competência.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil de 1988",
+          "autores": "Art. 109, § 5º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Direitos das Pessoas com Deficiência e Adaptação Razoável",
+      "enunciado": "Marcos, pessoa com deficiência visual severa, foi aprovado em concurso público para provimento de cargo efetivo em autarquia federal. Ao iniciar o exercício, a chefia imediata negou-lhe a disponibilização de softwares leitores de tela, sob a justificativa de ausência de previsão orçamentária imediata. Considerando que a autarquia possui orçamento anual aprovado e que a adaptação é indispensável para o exercício das funções, assinale a opção que indica, corretamente, a tese jurídica aplicável à luz da Convenção da ONU sobre os Direitos das Pessoas com Deficiência.",
+      "nivel": "facil",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O acesso de pessoas com deficiência ao serviço público restringe-se às vagas reservadas em cotas, não gerando para o órgão deveres de adaptação tecnológica após a investidura no cargo.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A conduta da autarquia configura recusa de adaptação razoável, prática que consubstancia discriminação com base na deficiência, vedada pela Convenção incorporada com status constitucional.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "As normas da Convenção sobre os Direitos das Pessoas com Deficiência possuem natureza meramente recomendatória, não vinculando a administração pública brasileira até que sejam transpostas por lei ordinária.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A negativa da administração pública é legítima, pois o princípio da reserva do possível autoriza a supressão de direitos fundamentais de servidores com deficiência em caso de escassez orçamentária.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Incorporação de Tratados e Proteção de Grupos Vulneráveis"
+      ],
+      "comentario": "Gabarito: Letra B. A Convenção da ONU sobre os Direitos das Pessoas com Deficiência foi aprovada pelo rito do art. 5º, § 3º, da CF, possuindo status constitucional. O conceito de 'adaptação razoável' é central, significando as modificações e ajustes necessários para garantir o exercício dos direitos humanos. Recusar a adaptação razoável configura discriminação. As demais assertivas erram ao invocar a reserva do possível de forma absoluta ou ao negar o status constitucional e a eficácia imediata da Convenção.",
+      "referencias": [
+        {
+          "titulo": "Convenção sobre os Direitos das Pessoas com Deficiência (Decreto nº 6.949/2009)",
+          "autores": "Artigos 2º e 5º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Proteção aos Povos Indígenas e Direitos Originários",
+      "enunciado": "Uma comunidade indígena tradicional, localizada em área de floresta amazônica, sofre pressões de invasão ilegal por garimpeiros em terras tradicionalmente ocupadas. Os líderes relatam a omissão dos órgãos federais na proteção do território demarcado. Considerando a proteção constitucional conferida aos povos indígenas, assinale a premissa correta sobre a natureza jurídica dos direitos territoriais indígenas.",
+      "nivel": "facil",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A exploração de recursos minerais em terras indígenas é permitida livremente pelos ocupantes, desde que haja autorização de órgãos estaduais de meio ambiente, sem necessidade de consulta federal.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A propriedade das terras tradicionalmente ocupadas pelos índios pertence aos Estados-membros, cabendo à União apenas a fiscalização ambiental, sem dever de proteção possessória.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Os índios possuem direitos originários sobre as terras que tradicionalmente ocupam, competindo à União demarcá-las e proteger todos os seus bens, sendo nulos os atos que tenham por objeto a ocupação e o domínio dessas terras.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Os direitos territoriais indígenas são precários e extinguem-se automaticamente caso a comunidade abandone o nomadismo e passe a adotar hábitos da sociedade urbana.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Incorporação de Tratados e Proteção de Grupos Vulneráveis"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme o Artigo 231 da Constituição Federal, são reconhecidos aos índios os direitos originários sobre as terras que tradicionalmente ocupam, sendo da União o dever de demarcá-las e protegê-las. Os atos de ocupação ou exploração por terceiros são nulos e extintos de efeitos jurídicos. As alternativas falsas distorcem a titularidade das terras, ignoram a competência da União e admitem absurdos jurídicos como a extinção de direitos por aculturação.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil de 1988",
+          "autores": "Artigo 231"
+        }
+      ]
+    },
+    {
+      "vinheta": "Proteção Internacional de Refugiados e Garantias Fundamentais",
+      "enunciado": "Um cidadão estrangeiro ingressou legalmente no território brasileiro e, diante de fundados temores de perseguição em seu país de origem, formalizou pedido de reconhecimento da condição de refugiado perante o CONARE. Enquanto o processo administrativo tramitava, a autoridade policial emitiu ordem de deportação sumária sob o argumento de expiração de visto. Assinale a opção que apresenta, corretamente, a orientação jurídica sobre a situação do estrangeiro.",
+      "nivel": "facil",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O status de refugiado no Brasil é condicionado à existência de tratado de reciprocidade diplomática, não sendo garantido a estrangeiros de países que não possuem acordos com o Brasil.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O pedido de reconhecimento da condição de refugiado suspende os procedimentos de expulsão ou deportação até decisão definitiva do órgão competente, em respeito ao princípio do non-refoulement.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A competência para processar e decidir sobre o refúgio político de estrangeiros é exclusiva do Poder Judiciário, sendo o CONARE um órgão meramente consultivo sem poder decisório.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A deportação sumária por expiração de visto prevalece sobre o pedido de refúgio, devendo o estrangeiro ser retirado do país imediatamente, podendo recorrer apenas após o retorno ao país de origem.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Incorporação de Tratados e Proteção de Grupos Vulneráveis"
+      ],
+      "comentario": "Gabarito: Letra B. Nos termos da Lei nº 9.474/1997, o pedido de reconhecimento da condição de refugiado suspende os procedimentos de expulsão ou deportação em curso, consagrando o princípio do non-refoulement (proibição de devolução forçada). As alternativas falsas trazem inverdades jurídicas como a supremacia da deportação, a exigência de reciprocidade inexistente na lei de refúgio ou a falsa exclusividade do Judiciário no processamento administrativo.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.474/1997 (Estatuto dos Refugiados)",
+          "autores": "Artigo 44"
+        }
+      ]
+    },
+    {
+      "vinheta": "Controle de Convencionalidade e Leis Internas",
+      "enunciado": "O Estado Beta promulgou lei ordinária dispondo sobre normas de direito civil que, em tese, entram em conflito com preceitos protetivos estabelecidos em tratado internacional de direitos humanos ratificado pelo Brasil com o rito ordinário, portanto dotado de status supralegal.\n\nUm grupo de cidadãos, inconformado com a aplicação da lei interna em detrimento do pacto internacional, procurou o escritório de advocacia em que você atua para obter orientação sobre a compatibilidade das normas.\n\nDiante dessa situação hipotética, considerando o entendimento pacificado pelo Supremo Tribunal Federal, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Os tratados internacionais de direitos humanos possuem sempre força equivalente a emenda constitucional, paralisando automaticamente a eficácia de qualquer lei infraconstitucional preexistente.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A lei interna ordinária posterior que contrarie tratado internacional de direitos humanos de status supralegal tem sua eficácia paralisada, inaugurando o controle de convencionalidade.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A lei interna contrária a tratado de direitos humanos com status supralegal é tida como inconstitucional originariamente, devendo ser declarada nula por meio de controle concentrado.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O tratado internacional aprovado pelo rito ordinário revoga expressamente a legislação interna conflitante, operando efeitos derrogatórios idênticos aos de uma lei complementar.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Incorporação de Tratados e Proteção de Grupos Vulneráveis"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme a jurisprudência pacificada do Supremo Tribunal Federal, os tratados e convenções internacionais de direitos humanos que não forem aprovados pelo rito qualificado do art. 5º, § 3º, da Constituição Federal possuem status supralegal. Isso significa que eles paralisam a eficácia das leis infraconstitucionais com eles conflitantes, sejam anteriores ou posteriores, inaugurando o chamado controle de convencionalidade, sem importar em declaração de inconstitucionalidade ou revogação formal imediata, mas sim em ineficácia da norma interna incompatível. As demais opções erram ao atribuir status constitucional absoluto, revogação expressa ou nulidade originária por inconstitucionalidade estritu sensu.",
+      "referencias": [
+        {
+          "titulo": "Supremo Tribunal Federal - RE 466.343 / STF",
+          "autores": "Jurisprudência Vinculante sobre Status Supralegal"
+        }
+      ]
+    },
+    {
+      "vinheta": "Igualdade Racial e Ações Afirmativas",
+      "enunciado": "A sociedade empresária Horizonte Ltda., vencedora de licitação pública federal para a prestação de serviços de tecnologia, instituiu internamente um plano de equidade racial prevendo reserva de cargos de liderança para pessoas negras, respaldada expressamente em diretrizes do Estatuto da Igualdade Racial.\n\nUm empregado branco ajuizou reclamação interna alegando violação ao princípio da isonomia, sob o argumento de que a reserva institucionalizada configuraria discriminação reversa sem respaldo em lei federal expressa.\n\nProcurado pela diretoria da empresa para emitir parecer sobre a legalidade da medida adotada, assinale a opção que expressa a orientação jurídica correta.",
+      "nivel": "medio",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A adoção de ações afirmativas por entes privados encontra amparo legal no Estatuto da Igualdade Racial, desde que voltadas à correção de desigualdades e à promoção da igualdade de oportunidades.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O plano de equidade racial viola o princípio da igualdade formal perante a lei, consubstanciando prática discriminatória direta passível de sanção administrativa imediata pelos órgãos de controle.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A medida é juridicamente ilegítima, pois o Estatuto da Igualdade Racial veda expressamente a adoção de ações afirmativas por entidades privadas sem prévia chancela do Ministério do Trabalho.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "As cotas e ações afirmativas baseadas em raça ou cor são restritas exclusivamente aos órgãos da administração pública direta, indireta e fundacional, sendo vedadas na iniciativa privada.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Incorporação de Tratados e Proteção de Grupos Vulneráveis"
+      ],
+      "comentario": "Gabarito: Letra A. Nos termos da Lei nº 12.288/2010 (Estatuto da Igualdade Racial), as ações afirmativas constituem programas e medidas especiais adoptados pelo Estado e pela iniciativa privada para a correção das desigualdades raciais e a promoção da igualdade de oportunidades. Portanto, a empresa atua em conformidade com o ordenamento ao instituir políticas de inclusão. As demais opções falham ao restringir as ações afirmativas apenas ao setor público ou afirmar que há proibição na iniciativa privada.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 12.288/2010 (Estatuto da Igualdade Racial)",
+          "autores": "Artigos 3º e 4º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Pessoas com Deficiência e Empregabilidade",
+      "enunciado": "A sociedade empresária Alfa, com duzentos e cinquenta empregados em seu quadro efetivo, deixou de preencher a porcentagem legal exigida de vagas reservadas para pessoas com deficiência ou beneficiários reabilitados da Previdência Social, sob a alegação de insucesso nos processos seletivos públicos realizados, sem a adoção prévia de adaptações razoáveis ou busca ativa.\n\nO Ministério do Trabalho autuou a empresa e a submeteu a procedimento fiscalizatório, culminando em autos de infração. A diretoria da empresa buscou assessoria jurídica para saber se a justificativa de ausência de candidatos aptos afasta integralmente a exigibilidade da cota legal.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O percentual de reserva legal para empresas de médio porte pode ser reduzido pela metade por meio de convenção coletiva de trabalho devidamente homologada pelo sindicato da categoria.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A dificuldade de recrutamento não desonera a empresa do dever de implementar adaptações razoáveis e buscar ativamente o preenchimento das vagas conforme a Lei Brasileira de Inclusão.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A fiscalização trabalhista não possui competência para autuar empresas pelo descumprimento de cotas de inclusão, cabendo tal prerrogativa exclusiva ao Ministério Público do Trabalho.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A dispensa do cumprimento da cota é automática e definitiva sempre que a empresa comprovar, mediante certidão negativa, a falta absoluta de inscritos nos canais oficiais de recrutamento.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Incorporação de Tratados e Proteção de Grupos Vulneráveis"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme a Lei Brasileira de Inclusão (Lei nº 13.146/2015) e a jurisprudência trabalhista consolidada, a empresa tem o dever legal de preencher suas vagas com pessoas com deficiência ou reabilitados, sendo ineficaz a mera alegação genérica de insucesso em seleções sem a comprovação de esforço efetivo e adoção de adaptações razoáveis e acessibilidade. As demais alternativas trazem preceitos falsos sobre dispensa automática, flexibilização por acordo coletivo e competência fiscalizatória.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 13.146/2015 (Estatuto da Pessoa com Deficiência)",
+          "autores": "Artigo 93 da Lei nº 8.213/91 c/c LBI"
+        }
+      ]
+    },
+    {
+      "vinheta": "Proteção de Povos Indígenas e Terras Tradicionais",
+      "enunciado": "A comunidade indígena Delta habita tradicionalmente uma porção de terra localizada no interior do Estado Alfa. Ocorre que o Poder Executivo estadual editou decreto autorizando a concessão de licença ambiental para exploração madeireira por terceiros em parte dessa área, cuja ocupação tradicional é incontroversa, embora ainda não homologada formalmente pelo Presidente da República.\n\nAs lideranças da comunidade Delta procuraram a Defensoria Pública da União para suspender os efeitos do decreto estadual e salvaguardar seus direitos territoriais originários.\n\nCom base na ordem constitucional e nos tratados internacionais aplicáveis, como a Convenção 169 da OIT, assinale a opção correta.",
+      "nivel": "medio",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A exploração econômica de terras indígenas não demarcadas formalmente é de competência concorrente entre os Estados-membros e a União, suprindo a exigência de consulta prévia.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O decreto estadual é plenamente válido enquanto a terra não for registrada no Serviço de Registro de Imóveis competente em nome da Fundação Nacional dos Povos Indígenas.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A Convenção 169 da OIT possui eficácia meramente programática, não gerando obrigações de paralisação de licenciamentos ambientais estaduais em áreas de ocupação tradicional.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O direito originário sobre as terras tradicionais independe de homologação formal, gerando o dever estatal de proteção contra atos lesivos de entes federados estaduais.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Incorporação de Tratados e Proteção de Grupos Vulneráveis"
+      ],
+      "comentario": "Gabarito: Letra D. Segundo o art. 231 da Constituição Federal e a jurisprudência do STF, os índios possuem direitos originários sobre as terras que tradicionalmente ocupam, sendo a demarcação ato declaratório, e não constitutivo de direitos. Além disso, a Convenção 169 da OIT (status supralegal) assegura o respeito às terras tradicionais e o direito à consulta prévia, livre e informada. As alternativas incorretas violam o caráter originário da posse indígena e a hierarquia protetiva das normas internacionais.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal de 1988 e Convenção 169 da OIT",
+          "autores": "Artigo 231 da CF/88"
+        }
+      ]
+    },
+    {
+      "vinheta": "Proteção Internacional de Refugiados e Garantias",
+      "enunciado": "Kofi, cidadão estrangeiro, ingressou no território brasileiro postulando formalmente o reconhecimento da condição de refugiado perante o Comitê Nacional para os Refugiados (CONARE), sob o fundamento de fundados temores de perseguição por motivos políticos em seu país de origem.\n\nAntes da decisão definitiva do CONARE, a autoridade policial competente instaurou procedimento de expulsão com base em decreto sumário, visando à repatriação imediata do requerente, sem observar o trâmite ordinário do pleito migratório.\n\nDiante da situação fática apresentada, e consultado por Kofi, assinale a opção que indica a orientação jurídica adequada à luz da Lei nº 9.474/1997.",
+      "nivel": "medio",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O estrangeiro perde o direito de suspensão da expulsão caso não obtenha refúgio na primeira fase de análise sumária realizada pela Polícia Federal.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A expulsão de estrangeiro requerente de refúgio é permitida se a autoridade policial comprovar risco iminente à ordem pública interna do Estado brasileiro.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O pedido de refúgio suspende automaticamente os procedimentos de expulsão ou extradição até que haja uma decisão definitiva em última instância administrativa.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A pendência de análise pelo CONARE impede apenas a deportação por irregularidade migratória, não gerando efeitos protetivos contra medidas de expulsão ou extradição.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Incorporação de Tratados e Proteção de Grupos Vulneráveis"
+      ],
+      "comentario": "Gabarito: Letra C. Nos termos do art. 44 da Lei nº 9.474/1997, a formulação do pedido de reconhecimento da condição de refugiado suspende qualquer procedimento de expulsão ou extradição pendente contra o solicitante, até que haja decisão definitiva do CONARE. As demais alternativas divergem frontalmente do estatuto legal dos refugiados no Brasil, que garante a suspensão de medidas expulsórias durante o trâmite do pleito.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.474/1997 (Estatuto dos Refugiados)",
+          "autores": "Artigo 44"
+        }
+      ]
+    },
+    {
+      "vinheta": "Protocolo de San Salvador e justiciabilidade direta",
+      "enunciado": "A Associação de Defesa dos Direitos Sociais (ADDS) pretende ajuizar uma ação visando garantir a efetividade do direito à saúde e à educação, fundamentando seu pedido diretamente no Protocolo Adicional à Convenção Americana sobre Direitos Humanos em Matéria de Direitos Econômicos, Sociais e Culturais (Protocolo de San Salvador). O departamento jurídico da associação questiona se, sob a ótica da jurisprudência do Supremo Tribunal Federal e das normas de incorporação de tratados internacionais, o referido instrumento possui força normativa suficiente para fundamentar, isoladamente, a exigibilidade judicial de prestações sociais ou se a sua natureza é meramente programática. Assinale a opção que apresenta, corretamente, a orientação jurídica sobre o status do Protocolo de San Salvador.",
+      "nivel": "dificil",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O referido tratado possui natureza meramente programática e política, não sendo dotado de eficácia jurídica para fundamentar ações judiciais, servindo apenas como diretriz interpretativa para políticas públicas governamentais sem qualquer força vinculante.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O Protocolo de San Salvador possui status supralegal, integrando o ordenamento brasileiro abaixo da Constituição, mas acima das leis ordinárias, permitindo a invocação de seus dispositivos em face de normas internas contrárias.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O Protocolo de San Salvador possui status de lei ordinária, uma vez que a ratificação de tratados internacionais de direitos humanos no Brasil, independentemente do rito de aprovação, sempre resulta em norma com hierarquia de lei ordinária.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Por tratar de direitos sociais, o Protocolo de San Salvador possui status de emenda constitucional, uma vez que todo tratado internacional que verse sobre direitos humanos é automaticamente equiparado às emendas constitucionais pelo rito do Art. 5º, § 3º, da Constituição Federal.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Incorporação de Tratados e Proteção de Grupos Vulneráveis"
+      ],
+      "comentario": "Gabarito: Letra B. O STF consolidou o entendimento de que os tratados de direitos humanos ratificados sem o rito do Art. 5º, § 3º, da CF possuem status supralegal. O Protocolo de San Salvador não foi aprovado pelo quórum qualificado de emenda constitucional, logo, não possui status de emenda, mas sim supralegal, o que autoriza o controle de convencionalidade de leis que o contrariem. As demais alternativas falham ao atribuir status de emenda constitucional (que exige rito especial), natureza meramente programática (negando a eficácia supralegal) ou status de lei ordinária (ignorando a hierarquia supralegal reconhecida pelo STF).",
+      "referencias": [
+        {
+          "titulo": "RE 466.343/SP",
+          "autores": "Supremo Tribunal Federal"
+        }
+      ]
+    },
+    {
+      "vinheta": "Convenção da ONU sobre Direitos das Pessoas com Deficiência e Status Constitucional",
+      "enunciado": "O Estado Beta editou uma lei estadual que restringia a contratação de pessoas com deficiência intelectual em cargos de apoio administrativo, sob a justificativa de preservação da eficiência do serviço público. Uma entidade de defesa dos direitos humanos consultou você sobre a possibilidade de questionar a validade dessa norma frente à Convenção Internacional sobre os Direitos das Pessoas com Deficiência, visto que o referido tratado foi internalizado no Brasil seguindo o rito do Art. 5º, § 3º, da Constituição Federal. À luz do sistema de controle de constitucionalidade e convencionalidade, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O controle de convencionalidade é um instituto autônomo e distinto do controle de constitucionalidade, sendo vedada a utilização da Convenção para fins de declaração de inconstitucionalidade da lei estadual em qualquer hipótese.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A lei estadual é inconstitucional, pois a Convenção possui status de emenda constitucional, servindo como parâmetro de controle concentrado de constitucionalidade perante o STF.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A lei estadual é válida, pois tratados internacionais, ainda que de direitos humanos, possuem status apenas supralegal, não podendo invalidar leis estaduais que possuam fundamento constitucional.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A Convenção possui status de lei complementar, sendo hierarquicamente superior às leis ordinárias, mas inferior à Constituição, o que impede o controle concentrado de constitucionalidade.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Incorporação de Tratados e Proteção de Grupos Vulneráveis"
+      ],
+      "comentario": "Gabarito: Letra B. A Convenção sobre os Direitos das Pessoas com Deficiência foi o primeiro tratado internacional aprovado pelo rito do Art. 5º, § 3º, da CF, adquirindo status de emenda constitucional. Portanto, normas infraconstitucionais que a contrariem são inconstitucionais, sendo passíveis de controle concentrado. As demais alternativas estão incorretas pois negam o status de emenda constitucional, confundem a hierarquia com lei complementar ou negam a possibilidade de controle de constitucionalidade.",
+      "referencias": [
+        {
+          "titulo": "Decreto Legislativo nº 186/2008",
+          "autores": "Congresso Nacional"
+        }
+      ]
+    },
+    {
+      "vinheta": "Igualdade Racial e Tratados Internacionais",
+      "enunciado": "A Convenção Internacional sobre a Eliminação de todas as Formas de Discriminação Racial foi ratificada pelo Brasil em 1968. Recentemente, um grupo de juristas propôs uma ação civil pública questionando a validade de uma norma municipal que impunha barreiras indiretas ao acesso de grupos étnicos a determinados espaços de lazer. O Município alegou que a Convenção citada, por ser anterior à Constituição de 1988, não poderia ser utilizada como parâmetro de controle de convencionalidade ou constitucionalidade, possuindo eficácia meramente persuasiva. Diante dessa situação, assinale a afirmativa correta quanto ao valor jurídico da mencionada Convenção.",
+      "nivel": "dificil",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Tratados de direitos humanos ratificados antes da Constituição de 1988 possuem status de lei ordinária, pois a Constituição de 1988 não recepcionou tratados anteriores com status supralegal.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A Convenção perdeu sua validade jurídica com a promulgação da Constituição de 1988, devendo ser integralmente reincorporada ao ordenamento jurídico para possuir eficácia normativa vinculante no plano interno.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Apenas os tratados de direitos humanos ratificados após o advento da Emenda Constitucional 45/2004 possuem status supralegal, sendo os anteriores equiparados a atos meramente administrativos sem força de lei.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A Convenção possui status supralegal, servindo como parâmetro para o controle de convencionalidade, independentemente de ter sido ratificada antes ou depois da Constituição de 1988.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Incorporação de Tratados e Proteção de Grupos Vulneráveis"
+      ],
+      "comentario": "Gabarito: Letra D. O STF reconheceu a natureza supralegal de todos os tratados de direitos humanos ratificados pelo Brasil, independentemente da data de ratificação. Assim, a Convenção sobre a Eliminação de Discriminação Racial possui status supralegal, podendo ser utilizada no controle de convencionalidade das leis internas. As demais alternativas estão incorretas ao limitar a eficácia supralegal a tratados posteriores à CF/88 ou à EC 45/2004, ou ao sugerir a perda de validade.",
+      "referencias": [
+        {
+          "titulo": "RE 466.343/SP",
+          "autores": "Supremo Tribunal Federal"
+        }
+      ]
+    },
+    {
+      "vinheta": "Proteção de Refugiados e Garantias Processuais",
+      "enunciado": "O Estado brasileiro, por meio do Comitê Nacional para os Refugiados (CONARE), indeferiu o pedido de refúgio de um cidadão estrangeiro sem a devida notificação por escrito e sem a oportunidade de exercer o contraditório, sob o argumento de que a decisão possuía caráter discricionário e de soberania nacional. O estrangeiro, assistido por uma organização de direitos humanos, busca orientação sobre a possibilidade de utilizar a Convenção das Nações Unidas relativa ao Estatuto dos Refugiados de 1951 como fundamento para anular o ato administrativo por violação ao devido processo legal. À luz da proteção aos refugiados, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O ato é passível de anulação, pois o devido processo legal é uma garantia fundamental assegurada também aos estrangeiros, sendo a Convenção de 1951 um parâmetro de convencionalidade para o procedimento administrativo.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A Convenção de 1951 não possui força normativa interna para anular atos administrativos, servindo apenas para guiar a cooperação internacional entre os países signatários em casos de crise migratória sem eficácia direta.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A decisão do CONARE é soberana e não se submete a controle judicial, uma vez que a política de concessão de refúgio é ato discricionário do Poder Executivo, insuscetível de qualquer controle pelo Poder Judiciário.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O estrangeiro não possui direito ao contraditório em processos de refúgio, visto que a condição de refugiado é um benefício concedido pelo Estado e não um direito subjetivo garantido por tratado internacional ou pela Constituição.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Incorporação de Tratados e Proteção de Grupos Vulneráveis"
+      ],
+      "comentario": "Gabarito: Letra A. O devido processo legal é uma garantia fundamental aplicável a todos que se encontram no território nacional, inclusive estrangeiros. O refúgio, embora envolva soberania, deve respeitar os princípios do contraditório e da ampla defesa, garantidos pela Constituição e pelos tratados de direitos humanos ratificados pelo Brasil. As demais alternativas falham ao alegar soberania absoluta, ausência de direito ao contraditório ou falta de força normativa da Convenção.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.474/1997",
+          "autores": "Estatuto do Refugiado"
+        }
+      ]
+    },
+    {
+      "vinheta": "Povos Indígenas e Convenção 169 da OIT",
+      "enunciado": "Uma empresa de mineração obteve licença ambiental para explorar recursos minerais em área próxima a uma reserva indígena, sem que houvesse a realização de consulta prévia, livre e informada aos povos originários afetados, conforme preconizado pela Convenção 169 da OIT. O Ministério Público Federal ajuizou ação civil pública visando a suspensão da licença. A empresa argumenta que a Convenção 169 da OIT possui status de lei ordinária e não pode se sobrepor às normas nacionais de licenciamento ambiental vigentes. Sobre a hierarquia e a aplicabilidade da Convenção 169 da OIT, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direitos Humanos",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O direito à consulta prévia, previsto na Convenção 169, é uma norma programática que exige regulamentação por lei complementar para ser aplicada, não tendo eficácia imediata no ordenamento jurídico brasileiro.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A Convenção 169 da OIT não se aplica ao caso, pois o licenciamento ambiental é matéria de competência exclusiva dos órgãos estaduais, não se submetendo a tratados internacionais de direitos humanos ratificados pelo Brasil.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A Convenção 169 da OIT possui status supralegal, obrigando o Estado a respeitar a consulta prévia, livre e informada, independentemente de previsão específica na legislação ambiental interna.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A Convenção 169 da OIT possui status de lei ordinária, devendo ser interpretada de forma restritiva, não podendo prevalecer sobre a legislação ambiental nacional que não exige consulta prévia em todos os casos.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Incorporação de Tratados e Proteção de Grupos Vulneráveis"
+      ],
+      "comentario": "Gabarito: Letra C. A Convenção 169 da OIT, como tratado de direitos humanos ratificado, possui status supralegal no Brasil. A jurisprudência dos tribunais superiores reconhece a obrigatoriedade da consulta prévia, livre e informada aos povos indígenas em casos de impacto em suas terras, sendo um dever que decorre diretamente do tratado. As demais alternativas estão incorretas ao atribuir status de lei ordinária, classificar como norma programática sem eficácia ou negar a aplicabilidade do tratado ao licenciamento ambiental.",
+      "referencias": [
+        {
+          "titulo": "Convenção 169 da OIT",
+          "autores": "Organização Internacional do Trabalho"
+        }
+      ]
+    }
+  ]
+}

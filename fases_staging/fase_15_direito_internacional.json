@@ -1,0 +1,1241 @@
+{
+  "fase": 15,
+  "disciplina": "Direito Internacional",
+  "peso_prova_1_fase": 2,
+  "status": "concluida",
+  "gerado_em": "2026-12-17T21:55:57.362844Z",
+  "atualizado_em": "2026-12-17T22:02:03.101766Z",
+  "meta_questoes": 30,
+  "total_questoes": 30,
+  "topicos_concluidos": 2,
+  "total_topicos": 2,
+  "progresso_topicos": {
+    "Direito Internacional Público, Tratados e Condição Jurídica do Estrangeiro": {
+      "facil": 5,
+      "medio": 5,
+      "dificil": 5,
+      "total": 15,
+      "meta": 15
+    },
+    "Direito Internacional Privado, Homologação de Sentença e Cooperação": {
+      "facil": 5,
+      "medio": 5,
+      "dificil": 5,
+      "total": 15,
+      "meta": 15
+    }
+  },
+  "distribuicao_niveis": {
+    "facil": 10,
+    "medio": 10,
+    "dificil": 10
+  },
+  "distribuicao_gabaritos": {
+    "D": 5,
+    "A": 10,
+    "B": 9,
+    "C": 6
+  },
+  "questoes": [
+    {
+      "vinheta": "Extradição e Lei de Migração",
+      "enunciado": "Hans, nacional alemão, reside legalmente no Brasil há dez anos. Recentemente, o governo da Alemanha solicitou ao Estado brasileiro a extradição de Hans, sob a acusação de ter cometido um crime de homicídio qualificado em Berlim, antes de sua vinda para o território nacional. O Ministério da Justiça encaminhou o processo ao Supremo Tribunal Federal. Hans, que não é brasileiro nato nem naturalizado, procurou você, na qualidade de advogado(a), para esclarecer se o fato de possuir residência fixa no Brasil impede o trâmite do processo. À luz da Lei nº 13.445/2017 e da Constituição Federal, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A extradição é vedada, uma vez que a residência legal do estrangeiro no Brasil por prazo superior a cinco anos confere imunidade absoluta contra qualquer pedido de extradição formulado por Estado estrangeiro.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O processo de extradição deve ser imediatamente arquivado, pois o princípio da dupla tipicidade veda a extradição de estrangeiros residentes no país por crimes cometidos antes da imigração.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A extradição depende obrigatoriamente de autorização prévia do Congresso Nacional, que deve avaliar a conveniência política da entrega do estrangeiro antes da análise jurídica do Supremo Tribunal Federal.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A extradição é possível, pois a residência fixa no Brasil não impede o deferimento do pedido extradicional, desde que observados os requisitos legais e a inexistência de impedimentos constitucionais específicos.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Público, Tratados e Condição Jurídica do Estrangeiro"
+      ],
+      "comentario": "Gabarito: Letra D. A residência fixa ou o tempo de permanência no Brasil não constituem causas impeditivas para a extradição de estrangeiros. O ordenamento jurídico brasileiro veda a extradição de brasileiros natos e, em regra, de naturalizados (salvo exceções constitucionais), mas não confere imunidade a estrangeiros residentes. A extradição é um procedimento de cooperação jurídica internacional que tramita perante o STF, não dependendo de autorização do Congresso Nacional, e o princípio da dupla tipicidade exige apenas que o fato seja crime em ambos os Estados, não impedindo a extradição por crimes pretéritos à imigração.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 13.445/2017",
+          "autores": "Artigos 81 e seguintes"
+        }
+      ]
+    },
+    {
+      "vinheta": "Imunidade de Jurisdição",
+      "enunciado": "O Estado estrangeiro Delta locou um imóvel de propriedade de um cidadão brasileiro em Brasília para servir de residência oficial de seu Cônsul. Após dois anos de vigência do contrato, o Estado Delta deixou de pagar os aluguéis, acumulando um débito vultoso. O proprietário do imóvel pretende ingressar com uma ação de cobrança em face do Estado Delta perante a Justiça brasileira. Considerando a jurisprudência consolidada do Supremo Tribunal Federal sobre a imunidade de jurisdição, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A competência para processar ações contra Estados estrangeiros é exclusiva do Superior Tribunal de Justiça, devendo o proprietário apresentar petição inicial diretamente àquela Corte Superior.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A imunidade de jurisdição é absoluta em contratos de natureza imobiliária, impedindo o ajuizamento da ação pelo proprietário brasileiro, ainda que o contrato tenha sido celebrado no Brasil.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O Estado estrangeiro possui imunidade absoluta de jurisdição, sendo vedado ao Judiciário brasileiro processar ou julgar qualquer causa em que o Estado estrangeiro figure no polo passivo da demanda.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A imunidade de jurisdição dos Estados estrangeiros não é absoluta, sendo possível o ajuizamento de ações de natureza cível e trabalhista contra o Estado estrangeiro perante o Judiciário brasileiro.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Público, Tratados e Condição Jurídica do Estrangeiro"
+      ],
+      "comentario": "Gabarito: Letra D. O STF abandonou a teoria da imunidade absoluta, adotando a teoria da imunidade relativa. Estados estrangeiros podem ser demandados no Brasil em causas de natureza cível (como contratos de locação) e trabalhista. A competência para processar tais ações é da Justiça de primeiro grau (Justiça Federal ou Estadual, conforme o caso), e não do STJ. A imunidade não é absoluta, logo, não há óbice ao processamento da ação de cobrança.",
+      "referencias": [
+        {
+          "titulo": "Jurisprudência do STF",
+          "autores": "RE 222.368"
+        }
+      ]
+    },
+    {
+      "vinheta": "Convenção de Viena de 1969",
+      "enunciado": "O Brasil e o Estado Alfa celebram um tratado internacional sobre cooperação tecnológica. Durante a fase de negociação, o representante do Estado Alfa, plenamente autorizado, assina o texto do tratado ad referendum. Após o retorno ao seu país, o Estado Alfa decide que não ratificará o tratado, comunicando oficialmente o Brasil de sua intenção de não se tornar parte do acordo internacional. Diante da consulta sobre as obrigações do Estado Alfa à luz da Convenção de Viena sobre o Direito dos Tratados de 1969, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Estado que assinou o tratado tem a obrigação de abster-se de atos que frustrem o objeto e a finalidade do tratado até que manifeste a intenção de não ser parte.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A assinatura do tratado gera a obrigação imediata de cumprimento integral de todas as cláusulas, independentemente de ratificação, uma vez que o representante possuía plenos poderes.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A assinatura de um tratado internacional não produz qualquer efeito jurídico, sendo a ratificação o único ato capaz de gerar obrigações internacionais para o Estado signatário.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O Estado signatário pode desvincular-se da assinatura apenas mediante o pagamento de indenização prévia ao outro Estado, sob pena de violação do princípio pacta sunt servanda.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Público, Tratados e Condição Jurídica do Estrangeiro"
+      ],
+      "comentario": "Gabarito: Letra A. Nos termos do Artigo 18 da Convenção de Viena de 1969, a assinatura de um tratado impõe ao Estado o dever de boa-fé, obrigando-o a abster-se de atos que frustrem o objeto e a finalidade do tratado até que o Estado manifeste sua intenção de não se tornar parte. A assinatura, por si só, não obriga ao cumprimento integral das cláusulas (que depende da ratificação), nem exige indenização para a desistência, mas cria esse dever de não frustração do objeto.",
+      "referencias": [
+        {
+          "titulo": "Convenção de Viena sobre o Direito dos Tratados",
+          "autores": "Artigo 18"
+        }
+      ]
+    },
+    {
+      "vinheta": "Direito do Mar",
+      "enunciado": "Um navio de bandeira do Estado estrangeiro Gama navega pelo Mar Territorial brasileiro em trânsito inofensivo. Durante a passagem, a tripulação realiza atividades de pesquisa científica sem autorização prévia das autoridades brasileiras. Diante da violação das normas brasileiras e da Convenção das Nações Unidas sobre o Direito do Mar (CNUDM), você é consultado sobre a natureza da passagem realizada pelo navio. Assinale a afirmativa correta sobre a situação do navio de bandeira estrangeira.",
+      "nivel": "facil",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A passagem permanece inofensiva independentemente das atividades realizadas, desde que o navio não utilize armamentos ou provoque danos físicos à infraestrutura portuária do Estado costeiro.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A passagem deixa de ser considerada inofensiva se o navio realizar qualquer atividade de pesquisa ou levantamento sem a autorização do Estado costeiro durante o trânsito.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O navio estrangeiro possui imunidade absoluta no mar territorial, não podendo ser fiscalizado pelo Estado costeiro, ainda que realize atividades contrárias à segurança nacional.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A realização de pesquisa científica é permitida livremente a qualquer navio estrangeiro no mar territorial, sendo desnecessária autorização prévia do Estado costeiro.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Público, Tratados e Condição Jurídica do Estrangeiro"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme o Artigo 19 da CNUDM, a passagem é inofensiva desde que não seja prejudicial à paz, à boa ordem ou à segurança do Estado costeiro. O referido artigo lista taxativamente atividades que retiram o caráter de 'inofensiva' da passagem, incluindo expressamente a realização de atividades de pesquisa ou levantamento. Portanto, ao realizar pesquisa sem autorização, o navio perde o direito ao trânsito inofensivo.",
+      "referencias": [
+        {
+          "titulo": "Convenção das Nações Unidas sobre o Direito do Mar (CNUDM)",
+          "autores": "Artigo 19"
+        }
+      ]
+    },
+    {
+      "vinheta": "Medidas de Compulsória na Lei de Migração",
+      "enunciado": "Juan, imigrante com situação migratória irregular no Brasil, foi notificado para deixar o país voluntariamente. Após o transcurso do prazo concedido para a saída voluntária, Juan permaneceu no território nacional sem regularizar sua situação. Diante da inércia de Juan, as autoridades migratórias brasileiras pretendem aplicar uma medida de retirada compulsória. À luz da Lei nº 13.445/2017, assinale a afirmativa correta sobre a medida administrativa adequada.",
+      "nivel": "facil",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A medida aplicável é a repatriação, que ocorre quando o imigrante é impedido de ingressar no Brasil e é devolvido ao país de origem por decisão da autoridade migratória.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A medida cabível é a expulsão, que consiste na retirada compulsória do imigrante que cometeu infração administrativa de menor gravidade, sendo esta a única forma de saída forçada.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A medida de retirada compulsória adequada é a deportação, aplicada ao imigrante que permanece no país após o prazo de saída voluntária ou que entra irregularmente.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O Estado brasileiro não pode aplicar qualquer medida de retirada compulsória, devendo obrigatoriamente conceder a naturalização extraordinária a qualquer estrangeiro que resida no país por mais de um ano.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Público, Tratados e Condição Jurídica do Estrangeiro"
+      ],
+      "comentario": "Gabarito: Letra C. A Lei de Migração (Lei nº 13.445/2017) distingue as medidas de retirada compulsória: a deportação é a medida administrativa aplicada ao imigrante que permanece no país após o prazo de saída voluntária ou que entra irregularmente. A expulsão é medida mais severa, aplicada em casos de condenação criminal ou risco à segurança nacional. A repatriação ocorre na fronteira, impedindo o ingresso. Não há obrigatoriedade de naturalização para estrangeiros em situação irregular.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 13.445/2017",
+          "autores": "Artigos 49 e 50"
+        }
+      ]
+    },
+    {
+      "vinheta": "Nacionalidade e aquisição de bens por estrangeiros",
+      "enunciado": "Hans, cidadão alemão residente na Alemanha, pretende adquirir uma extensa área de terras rurais no interior do Estado de Mato Grosso para fins de exploração pecuária. O imóvel situa-se em área considerada indispensável à segurança nacional. Considerando que o imóvel possui área superior a 3 módulos de exploração indefinida e que a aquisição não se enquadra em projetos de reforma agrária, Hans busca consultoria jurídica sobre a viabilidade da aquisição à luz da Lei nº 5.709/1971 e da Constituição Federal. Assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A aquisição de imóvel rural por estrangeiro residente no exterior depende de prévia autorização do órgão competente e sujeita-se às restrições legais relativas à localização em áreas indispensáveis à segurança nacional.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A restrição à aquisição de terras por estrangeiros aplica-se exclusivamente a pessoas jurídicas com capital majoritariamente estrangeiro, não alcançando pessoas físicas residentes fora do território nacional, que possuem liberdade plena de aquisição.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Estrangeiros podem adquirir livremente imóveis rurais no Brasil, equiparando-se aos brasileiros natos para fins de propriedade imobiliária, sem necessidade de autorização ou limites de área, em observância ao princípio da isonomia.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "É vedada de forma absoluta a aquisição de qualquer imóvel rural por pessoa física estrangeira, sendo o negócio jurídico nulo de pleno direito, independentemente de autorização governamental.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Público, Tratados e Condição Jurídica do Estrangeiro"
+      ],
+      "comentario": "Gabarito: Letra A. A Lei nº 5.709/1971 estabelece um regime de controle administrativo para a aquisição de imóveis rurais por estrangeiros, exigindo autorização em casos específicos e impondo restrições em áreas de segurança nacional. Não há proibição absoluta, mas sim um controle estatal. As demais alternativas estão incorretas pois sugerem a inexistência de controle, a equiparação irrestrita ou a exclusão indevida das pessoas físicas do âmbito de incidência da norma.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 5.709/1971",
+          "autores": "Artigos 1º e 2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Convenção de Viena sobre o Direito dos Tratados",
+      "enunciado": "O Estado de Zênite e o Estado de Nadir celebraram um tratado internacional sobre cooperação tecnológica. Durante a fase de negociação, o representante de Zênite, por erro de tradução, acreditou que uma cláusula específica conferia isenção fiscal total, quando, na verdade, o texto original em idioma estrangeiro previa apenas isenção parcial. Após a ratificação e entrada em vigor do tratado, o governo de Zênite constatou o equívoco e pretende invocar o erro como fundamento para invalidar o seu consentimento. Com base na Convenção de Viena sobre o Direito dos Tratados de 1969, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Um Estado pode invocar o erro como vício do consentimento quando este se referir a um fato ou situação cuja existência esse Estado supunha existir no momento da celebração e que constituía base essencial do seu consentimento.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O erro de tradução é considerado um vício sanável apenas por meio de retificação diplomática, sendo vedada a invocação de invalidade do consentimento, visto que a ratificação convalida qualquer defeito formal anterior.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A invalidade do consentimento por erro só pode ser arguida se o Estado prejudicado demonstrar que houve dolo ou corrupção por parte do outro Estado signatário, sendo o erro unilateral insuficiente para invalidar o tratado.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O erro de direito, consubstanciado na interpretação equivocada de normas internacionais, é causa absoluta de nulidade de qualquer tratado, operando efeitos ex tunc independentemente da essencialidade do erro para o consentimento.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Público, Tratados e Condição Jurídica do Estrangeiro"
+      ],
+      "comentario": "Gabarito: Letra A. A Convenção de Viena de 1969, em seu Artigo 48, dispõe que um Estado pode invocar erro em um tratado como causa de invalidade de seu consentimento se o erro se referir a um fato ou situação que o Estado supunha existir no momento da celebração e que constituía uma base essencial do seu consentimento. As demais alternativas falham ao exigir requisitos não previstos na Convenção ou ao confundir os institutos de erro, dolo e nulidade absoluta.",
+      "referencias": [
+        {
+          "titulo": "Convenção de Viena sobre o Direito dos Tratados",
+          "autores": "Artigo 48"
+        }
+      ]
+    },
+    {
+      "vinheta": "Imunidade de Jurisdição e Execução",
+      "enunciado": "A Organização Internacional de Fomento (OIF) possui sede no Brasil e mantém contratos de locação de diversos imóveis para o funcionamento de seus escritórios. Em um desses contratos, houve inadimplemento de aluguéis e taxas condominiais por parte da OIF. A empresa locadora ingressou com ação de cobrança contra a OIF. A organização defende-se alegando imunidade de jurisdição absoluta, sustentando que nenhum ato praticado por ela pode ser submetido ao Poder Judiciário brasileiro. Diante dessa situação e do entendimento consolidado do STF sobre a matéria, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A imunidade de jurisdição é absoluta e abrange todos os atos praticados pela organização, inclusive aqueles de natureza comercial ou civil, garantindo a independência necessária para o exercício de suas funções institucionais.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A imunidade de jurisdição das organizações internacionais é relativa, não alcançando os atos de natureza privada, como os contratos de locação celebrados com particulares no território nacional.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O Poder Judiciário brasileiro é absolutamente incompetente para julgar qualquer demanda contra organizações internacionais, devendo o feito ser extinto sem resolução do mérito e remetido ao Ministério das Relações Exteriores.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A organização internacional goza de imunidade apenas em relação a atos de império, sendo vedada a execução judicial de dívidas, mesmo que a organização tenha renunciado expressamente à imunidade em cláusula contratual específica.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Público, Tratados e Condição Jurídica do Estrangeiro"
+      ],
+      "comentario": "Gabarito: Letra B. O STF consolidou o entendimento de que a imunidade de jurisdição de Estados estrangeiros e organizações internacionais não é absoluta, sendo relativa quando se trata de atos de gestão (atos de natureza privada/comercial). Portanto, a organização pode ser demandada em juízo por questões contratuais de aluguel. As demais alternativas incorrem em erro ao defender a tese da imunidade absoluta ou a incompetência absoluta do Judiciário.",
+      "referencias": [
+        {
+          "titulo": "Jurisprudência do STF",
+          "autores": "Tema 944 e RE 222.368"
+        }
+      ]
+    },
+    {
+      "vinheta": "Direito do Mar",
+      "enunciado": "Um navio mercante estrangeiro navegava pelo Mar Territorial brasileiro em direção a um porto estrangeiro. Durante o trajeto, a tripulação realizou atividades de pesquisa científica marinha sem autorização prévia das autoridades brasileiras, violando as normas da Convenção das Nações Unidas sobre o Direito do Mar (CNUDM). A Marinha do Brasil interceptou a embarcação. Sobre o caso, considerando as normas da CNUDM, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Pesquisas científicas são permitidas durante a passagem inocente, desde que o navio não pare ou ancore, sendo a interceptação pelo Estado costeiro considerada um ato ilícito internacional.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A passagem inocente permite a realização de qualquer atividade a bordo, desde que não haja descarga de poluentes ou ameaça direta ao uso da força contra o Estado costeiro, sendo a pesquisa científica permitida.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A navegação realizada perde o caráter de passagem inocente, pois a realização de atividades de pesquisa científica sem autorização do Estado costeiro é considerada prejudicial à paz, à boa ordem ou à segurança do Estado.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O navio mercante goza de imunidade total no Mar Territorial, sendo vedado ao Estado costeiro qualquer ato de fiscalização ou interceptação, sob pena de violação da soberania do Estado de bandeira.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Público, Tratados e Condição Jurídica do Estrangeiro"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme a CNUDM, a passagem é inocente desde que não seja prejudicial à paz, à boa ordem ou à segurança do Estado costeiro. O Artigo 19 da Convenção lista diversas atividades que, se realizadas, retiram o caráter de 'inocente' da passagem, incluindo a realização de atividades de pesquisa ou levantamento sem autorização. As demais alternativas estão incorretas ao ampliar indevidamente o conceito de passagem inocente ou ao negar o poder de polícia do Estado costeiro.",
+      "referencias": [
+        {
+          "titulo": "CNUDM",
+          "autores": "Artigos 17 e 19"
+        }
+      ]
+    },
+    {
+      "vinheta": "Lei de Migração: Expulsão",
+      "enunciado": "Mateo, nacional de um país vizinho, foi condenado criminalmente no Brasil por tráfico de drogas, com sentença transitada em julgado. Após o cumprimento de parte da pena, o Ministério da Justiça instaurou procedimento administrativo para sua expulsão do território nacional. Mateo alega que não pode ser expulso, pois possui uma filha brasileira, nascida em território nacional, que depende economicamente dele para sua subsistência. À luz da Lei nº 13.445/2017 (Lei de Migração), assinale a afirmativa correta sobre a possibilidade de expulsão.",
+      "nivel": "medio",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A expulsão não será efetivada se o migrante tiver filho brasileiro que dependa economicamente ou sob sua guarda, independentemente da natureza do crime praticado.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A expulsão só é vedada se o filho brasileiro for menor de idade e estiver sob a guarda exclusiva do genitor estrangeiro, não se aplicando se houver outro genitor brasileiro presente no país.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A existência de filho brasileiro não impede a expulsão, pois a condenação por tráfico de drogas é causa que autoriza a expulsão compulsória, prevalecendo o interesse público sobre os laços familiares.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A expulsão é medida discricionária que independe de fatores familiares, cabendo ao Poder Executivo decidir pela conveniência do ato, sendo a proteção familiar apenas uma recomendação e não um impedimento legal.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Público, Tratados e Condição Jurídica do Estrangeiro"
+      ],
+      "comentario": "Gabarito: Letra A. A Lei de Migração (Lei nº 13.445/2017), em seu Artigo 45, inciso II, estabelece que não será expulso o migrante que tenha filho brasileiro que dependa economicamente ou sob sua guarda. Essa proteção visa resguardar o núcleo familiar, sendo uma garantia expressa na legislação que não admite exceção baseada na natureza do crime. As demais alternativas falham ao ignorar a vedação legal expressa ou ao criar requisitos não previstos na lei.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 13.445/2017",
+          "autores": "Artigo 45, II"
+        }
+      ]
+    },
+    {
+      "vinheta": "Reservas em tratados internacionais",
+      "enunciado": "O Estado Beta, signatário da Convenção de Viena sobre o Direito dos Tratados de 1969, pretende aderir a um tratado multilateral de proteção ambiental que não dispõe sobre reservas. O Estado Beta deseja formular uma reserva que exclua a aplicação de um artigo específico do tratado, sob o argumento de que tal dispositivo conflita com sua política interna. Considerando que o tratado é omisso quanto à admissibilidade de reservas, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A formulação da reserva exige a concordância unânime de todos os Estados signatários do tratado, sob pena de nulidade absoluta do instrumento de adesão depositado pelo Estado Beta.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A reserva formulada pelo Estado Beta produzirá efeitos imediatos para todos os Estados signatários, independentemente de qualquer manifestação, por se tratar de ato soberano de política interna.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O Estado Beta está proibido de formular reservas, pois a ausência de cláusula expressa no tratado sobre a matéria veda automaticamente qualquer restrição à aplicação de seus termos.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A reserva é admissível desde que não seja incompatível com o objeto e a finalidade do tratado, sendo considerada aceita pelos outros Estados se não houver objeção no prazo de doze meses.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Público, Tratados e Condição Jurídica do Estrangeiro"
+      ],
+      "comentario": "Gabarito: Letra D. Conforme os Artigos 19 e 20 da Convenção de Viena sobre o Direito dos Tratados (1969), um Estado pode formular uma reserva salvo se esta for proibida pelo tratado ou incompatível com seu objeto e finalidade. Na omissão do tratado, se um Estado não objetar a reserva no prazo de doze meses após a notificação, considera-se que a aceitou. As demais opções falham ao exigir unanimidade, prever efeitos automáticos sem aceitação ou vedar reservas por omissão do texto.",
+      "referencias": [
+        {
+          "titulo": "Convenção de Viena sobre o Direito dos Tratados",
+          "autores": "Artigos 19 e 20"
+        }
+      ]
+    },
+    {
+      "vinheta": "Imunidade de jurisdição e atos de gestão",
+      "enunciado": "A República de Ômega, por intermédio de sua embaixada, firmou contrato de prestação de serviços de conservação e limpeza com a empresa brasileira Limpeza Total Ltda. Após seis meses de vigência, a República de Ômega interrompeu os pagamentos, alegando dificuldades orçamentárias, o que levou a empresa a ajuizar uma ação de cobrança perante a Justiça Federal brasileira. Em sua defesa, a República de Ômega invocou a imunidade de jurisdição absoluta. Considerando a jurisprudência consolidada do Supremo Tribunal Federal sobre o tema, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A imunidade de jurisdição dos Estados estrangeiros não é absoluta, sendo reconhecida a jurisdição brasileira em casos de atos de gestão, como contratos de natureza comercial ou trabalhista.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A imunidade de jurisdição apenas é afastada se houver renúncia expressa e escrita por parte do chefe da missão diplomática, sob pena de nulidade da citação.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A Justiça Federal é incompetente para julgar o caso, devendo a demanda ser processada perante a Corte Internacional de Justiça, dada a natureza de direito internacional público da lide.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O Estado estrangeiro goza de imunidade absoluta de jurisdição em qualquer hipótese, cabendo à empresa buscar a reparação exclusivamente por meio de vias diplomáticas.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Público, Tratados e Condição Jurídica do Estrangeiro"
+      ],
+      "comentario": "Gabarito: Letra A. O STF consolidou o entendimento de que a imunidade de jurisdição dos Estados estrangeiros é relativa. Em contratos de natureza comercial (atos de gestão), o Estado estrangeiro não goza de imunidade, podendo ser demandado perante o Poder Judiciário brasileiro, diferentemente dos atos de império. As demais opções incorrem em erro ao defender a imunidade absoluta, exigir renúncia expressa para atos de gestão ou deslocar a competência para tribunais internacionais.",
+      "referencias": [
+        {
+          "titulo": "Jurisprudência do STF",
+          "autores": "RE 222.368"
+        }
+      ]
+    },
+    {
+      "vinheta": "Lei de Migração: Repatriação",
+      "enunciado": "Hans, nacional de um país europeu, tentou ingressar no território brasileiro por meio de um aeroporto internacional sem apresentar o visto necessário e com passaporte vencido. O agente da Polícia Federal, ao realizar o controle migratório, constatou a irregularidade e impediu a entrada de Hans no país. O estrangeiro, inconformado, alegou que possuía recursos financeiros suficientes para sua estadia e que desejava solicitar refúgio no Brasil. Sobre o instituto da repatriação à luz da Lei nº 13.445/2017, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A repatriação é medida administrativa de impedimento de ingresso em território nacional, aplicada ao estrangeiro que não preenche os requisitos de entrada, ressalvado o direito de solicitar refúgio.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O estrangeiro que possui recursos financeiros suficientes não pode ser submetido à repatriação, devendo a autoridade migratória conceder visto de cortesia para regularizar sua situação.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A repatriação equivale à expulsão, sendo exigível o devido processo legal com contraditório e ampla defesa antes da efetivação da medida pela autoridade policial.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A repatriação é vedada pela Lei de Migração, devendo o estrangeiro ser encaminhado para um procedimento de deportação, que é a única medida cabível para casos de irregularidade no ingresso.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Público, Tratados e Condição Jurídica do Estrangeiro"
+      ],
+      "comentario": "Gabarito: Letra A. Conforme o Art. 49 da Lei 13.445/2017, a repatriação é o procedimento de impedimento de entrada de pessoa em território nacional que não atenda aos requisitos de ingresso. O § 1º ressalva expressamente que a repatriação não se aplica a quem manifeste intenção de solicitar refúgio. As demais opções erram ao confundir repatriação com expulsão, criar requisitos financeiros inexistentes para a medida ou afirmar que a repatriação é vedada.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 13.445/2017 (Lei de Migração)",
+          "autores": "Artigo 49"
+        }
+      ]
+    },
+    {
+      "vinheta": "Direito do Mar: Zona Econômica Exclusiva",
+      "enunciado": "O Estado Zeta, signatário da Convenção das Nações Unidas sobre o Direito do Mar (CNUDM), pretende realizar atividades de pesquisa científica marinha e exploração de recursos vivos em uma área situada a 150 milhas náuticas de sua linha de base. Um Estado vizinho alega que Zeta não possui competência para explorar tais recursos, argumentando que a área em questão está fora do mar territorial e deve ser considerada alto-mar. Considerando as disposições da CNUDM, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A exploração de recursos vivos na Zona Econômica Exclusiva depende de autorização prévia e expressa do Tribunal Internacional do Direito do Mar.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O Estado Zeta possui direitos soberanos para fins de exploração, aproveitamento, conservação e gestão dos recursos naturais na Zona Econômica Exclusiva, que se estende até 200 milhas náuticas.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A área situada a 150 milhas náuticas é considerada alto-mar, sendo proibida a exploração exclusiva de recursos por parte de qualquer Estado costeiro.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O Estado Zeta apenas possui jurisdição sobre os recursos minerais do solo e subsolo marinho, não possuindo qualquer direito sobre os recursos vivos situados na coluna d'água.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Público, Tratados e Condição Jurídica do Estrangeiro"
+      ],
+      "comentario": "Gabarito: Letra B. Nos termos dos Artigos 56 e 57 da CNUDM, o Estado costeiro tem, na sua Zona Econômica Exclusiva (que se estende até 200 milhas náuticas das linhas de base), direitos soberanos para fins de exploração e aproveitamento, conservação e gestão dos recursos naturais, tanto vivos como não vivos. As demais opções erram ao classificar a área como alto-mar, limitar a jurisdição apenas a recursos minerais ou exigir autorização judicial internacional para o exercício de direitos soberanos.",
+      "referencias": [
+        {
+          "titulo": "Convenção das Nações Unidas sobre o Direito do Mar",
+          "autores": "Artigos 56 e 57"
+        }
+      ]
+    },
+    {
+      "vinheta": "Nacionalidade e perda da nacionalidade brasileira",
+      "enunciado": "Lucas, brasileiro nato, adquiriu voluntariamente a nacionalidade de um país estrangeiro após o processo de naturalização, em razão de ter contraído matrimônio com uma cidadã daquele país e fixado residência permanente no exterior. O Ministério da Justiça, ao tomar conhecimento do fato, notificou Lucas sobre a perda da sua nacionalidade brasileira, fundamentando a decisão na aquisição voluntária de outra nacionalidade. À luz da Constituição Federal de 1988 e da Emenda Constitucional nº 131/2023, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Lucas perderá a nacionalidade brasileira apenas se for comprovado que a naturalização foi um ato para fins de fuga de sanções penais, mantendo-se a nacionalidade em situações de casamento.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A perda da nacionalidade brasileira por aquisição voluntária de outra nacionalidade foi suprimida pela EC 131/2023, sendo permitida a dupla nacionalidade em todos os casos de naturalização voluntária.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A perda da nacionalidade brasileira permanece como regra automática para o brasileiro que adquire outra nacionalidade voluntariamente, salvo se houver tratado de reciprocidade.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A perda da nacionalidade brasileira exige processo administrativo com contraditório, sendo obrigatória para brasileiros natos que optam por exercer direitos políticos no Estado estrangeiro.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Público, Tratados e Condição Jurídica do Estrangeiro"
+      ],
+      "comentario": "Gabarito: Letra B. A Emenda Constitucional nº 131/2023 alterou o Art. 12, § 4º, da Constituição Federal. Atualmente, a aquisição voluntária de nacionalidade estrangeira não implica mais a perda da nacionalidade brasileira, salvo em situações de cancelamento de naturalização por decisão judicial ou pedido voluntário de perda da nacionalidade. As demais opções sustentam a manutenção da perda automática ou condicionam a perda a critérios que não mais fundamentam a exclusão da nacionalidade brasileira.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil",
+          "autores": "Artigo 12, § 4º (com redação dada pela EC 131/2023)"
+        }
+      ]
+    },
+    {
+      "vinheta": "Competência Internacional Concorrente",
+      "enunciado": "A sociedade empresária brasileira 'TechSolutions Ltda.' celebrou um contrato de prestação de serviços com a empresa 'Norte Corp.', sediada no Canadá. O contrato estipulava que a execução dos serviços ocorreria integralmente em solo brasileiro. Diante de um inadimplemento contratual por parte da empresa canadense, a 'TechSolutions Ltda.' pretende ajuizar uma ação de cobrança no Poder Judiciário brasileiro. Considerando que não há cláusula de eleição de foro exclusivo estrangeiro, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Judiciário brasileiro é absolutamente incompetente, uma vez que a empresa ré possui sede no exterior, sendo o foro do domicílio do réu o único cabível para qualquer demanda.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A competência para julgar o litígio é exclusiva do tribunal canadense, visto que a ré é pessoa jurídica constituída e sediada em território estrangeiro, impedindo o ajuizamento no Brasil.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A jurisdição brasileira só poderia ser exercida caso houvesse previsão expressa de foro de eleição brasileiro no contrato, sendo vedada a propositura sem tal cláusula.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A autoridade judiciária brasileira é competente para processar e julgar o caso, tendo em vista que a obrigação deve ser satisfeita no Brasil.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Privado, Homologação de Sentença e Cooperação"
+      ],
+      "comentario": "Gabarito: Letra D. O Código de Processo Civil estabelece que a autoridade judiciária brasileira é competente quando o fundamento seja oriundo de obrigação a ser cumprida no Brasil, tratando-se de hipótese de competência concorrente. Não se aplica aqui a competência exclusiva, que é restrita a casos como imóveis situados no Brasil ou inventários de bens aqui situados, permitindo o ajuizamento no Brasil mesmo com réu domiciliado no exterior.",
+      "referencias": [
+        {
+          "titulo": "Código de Processo Civil",
+          "autores": "Art. 21, inciso II"
+        }
+      ]
+    },
+    {
+      "vinheta": "Homologação de Decisão Estrangeira",
+      "enunciado": "Após litígio familiar resolvido em tribunal da França, o Sr. Pierre obteve uma sentença definitiva que fixou a guarda de seus filhos menores. Desejando que a decisão produza efeitos no Brasil, ele busca orientação sobre o procedimento necessário para conferir eficácia ao ato judicial francês. O cliente indaga se a simples apresentação da sentença traduzida perante o cartório brasileiro é suficiente para que ele possa exercer o direito de guarda conforme decidido no exterior. À luz do sistema jurídico brasileiro, assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "facil",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O procedimento de homologação deve ser realizado diretamente perante o Supremo Tribunal Federal, que detém a competência originária para validar atos judiciais estrangeiros de qualquer natureza.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A sentença estrangeira somente terá eficácia no Brasil após ser submetida ao procedimento de homologação perante o Superior Tribunal de Justiça.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A sentença estrangeira produz efeitos imediatos no Brasil, dispensando qualquer procedimento de homologação, bastando a tradução juramentada do documento para sua execução direta.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A validade da sentença estrangeira no Brasil depende exclusivamente de registro junto ao Ministério das Relações Exteriores, sendo desnecessária a intervenção do Poder Judiciário.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Privado, Homologação de Sentença e Cooperação"
+      ],
+      "comentario": "Gabarito: Letra B. A Constituição Federal, em seu art. 105, inciso I, alínea 'i', estabelece que compete ao Superior Tribunal de Justiça processar e julgar a homologação de decisões estrangeiras, sendo requisito indispensável para que tais decisões produzam efeitos no Brasil. Não há eficácia imediata ou competência de outros órgãos para este ato.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal de 1988",
+          "autores": "Art. 105, I, 'i'"
+        }
+      ]
+    },
+    {
+      "vinheta": "Lei Aplicável a Obrigações",
+      "enunciado": "Júlia, cidadã brasileira residente na Itália, celebrou um contrato de compra e venda de um veículo com um vendedor italiano em Roma. O contrato não continha cláusula elegendo qual legislação seria aplicada em caso de inadimplemento. O veículo apresentou vícios ocultos e Júlia pretende ajuizar uma ação indenizatória. Ela consulta você sobre qual lei deverá reger as obrigações decorrentes desse contrato, considerando que o negócio foi celebrado e deveria ser cumprido em território italiano. Sobre o caso narrado, à luz do disposto na Lei de Introdução às Normas do Direito Brasileiro (LINDB), assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Aplica-se obrigatoriamente a lei brasileira, por ser Júlia nacional do Brasil, prevalecendo o critério da nacionalidade das partes sobre o local da celebração.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A lei do país em que se constituírem as obrigações será a aplicada para qualificar e reger as obrigações decorrentes do contrato.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A lei aplicável será a lei do domicílio do vendedor, por ser este o critério principal e absoluto estabelecido pela LINDB para contratos celebrados no exterior.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A lei aplicável será definida pelo juiz do foro onde for proposta a ação, aplicando-se sempre a Lex Fori em todos os contratos internacionais, independentemente da origem da obrigação.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Privado, Homologação de Sentença e Cooperação"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme a LINDB, art. 9º, caput, para qualificar e reger as obrigações, aplicar-se-á a lei do país em que se constituírem. O parágrafo 2º reforça que a obrigação resultante do contrato reputa-se constituída no lugar em que residir o proponente. A nacionalidade ou a Lex Fori não são os critérios determinantes para a lei de regência contratual.",
+      "referencias": [
+        {
+          "titulo": "LINDB",
+          "autores": "Art. 9º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Competência Internacional Exclusiva",
+      "enunciado": "Um imóvel residencial situado em Salvador, Bahia, é objeto de disputa sucessória entre herdeiros que residem em diferentes países. Um dos interessados pretende ajuizar a ação de inventário e partilha de bens no exterior, onde reside atualmente. Você é consultado sobre a viabilidade de essa ação tramitar perante autoridade judiciária estrangeira, considerando a localização do bem imóvel objeto da herança. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A competência é concorrente, podendo o inventário ser processado em qualquer país onde um dos herdeiros possua residência habitual, desde que haja acordo entre eles.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A competência para o inventário é definida exclusivamente pelo domicílio do falecido, sendo irrelevante a localização dos bens imóveis inventariados para fins de competência internacional.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A autoridade judiciária brasileira tem competência exclusiva para conhecer de ações relativas a imóveis situados no Brasil.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "As partes podem eleger, por meio de escritura pública, o foro estrangeiro para processar o inventário de bens situados no território nacional, afastando a jurisdição brasileira.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Privado, Homologação de Sentença e Cooperação"
+      ],
+      "comentario": "Gabarito: Letra C. O Código de Processo Civil, em seu art. 23, inciso I, estabelece que compete à autoridade judiciária brasileira, com exclusão de qualquer outra, conhecer de ações relativas a imóveis situados no Brasil. Trata-se de competência absoluta, não sendo possível a eleição de foro estrangeiro ou a tramitação em jurisdição diversa.",
+      "referencias": [
+        {
+          "titulo": "Código de Processo Civil",
+          "autores": "Art. 23, I"
+        }
+      ]
+    },
+    {
+      "vinheta": "Cooperação Jurídica Internacional",
+      "enunciado": "Em um processo judicial em trâmite na Alemanha, é necessária a citação de um réu residente no Brasil. A autoridade alemã encaminha o pedido de cooperação para que o ato processual seja realizado por meio de carta rogatória. O magistrado brasileiro recebe o pedido e questiona se a execução da medida depende de algum procedimento específico de validação antes de ser cumprida pelo oficial de justiça. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada sobre a necessidade de homologação de carta rogatória.",
+      "nivel": "facil",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A carta rogatória, para ser cumprida no Brasil, deve ser submetida ao procedimento de exequatur perante o Superior Tribunal de Justiça.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A competência para homologar carta rogatória é do Tribunal de Justiça do Estado onde o réu for localizado, em razão da competência residual estadual para atos de citação.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "As cartas rogatórias possuem eficácia imediata no Brasil, dispensando qualquer juízo de delibação ou homologação por parte de tribunais superiores para o seu cumprimento.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A carta rogatória deve ser homologada pelo Conselho Nacional de Justiça antes de ser encaminhada ao juízo de primeira instância para o seu cumprimento, visando garantir a celeridade.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Privado, Homologação de Sentença e Cooperação"
+      ],
+      "comentario": "Gabarito: Letra A. A carta rogatória, para produzir efeitos no Brasil, necessita de juízo de delibação (exequatur), competência que é atribuída ao Superior Tribunal de Justiça, conforme disposto no art. 105, I, 'i', da Constituição Federal. Não há competência de tribunais estaduais ou do CNJ para este procedimento.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal de 1988",
+          "autores": "Art. 105, I, 'i'"
+        }
+      ]
+    },
+    {
+      "vinheta": "Aplicação da lei estrangeira e ônus da prova",
+      "enunciado": "A sociedade empresária 'TechSolutions S.A.', com sede em São Paulo, celebrou contrato de desenvolvimento de software com a empresa 'Nórdica AB', sediada em Estocolmo. O contrato, redigido em língua inglesa, estipula que, em caso de litígio, o direito sueco deverá reger a relação jurídica, tendo as partes eleito o foro do Brasil para dirimir eventuais controvérsias. Instaurada demanda judicial no Brasil para cobrança de valores, a 'Nórdica AB' invoca dispositivo específico do Código Civil sueco para afastar a multa contratual. O juiz da causa, contudo, entende que a parte que invoca o direito estrangeiro deve provar o teor e a vigência da norma, o que não foi feito tempestivamente pela ré. Considerando que não houve convenção processual sobre a prova do direito estrangeiro, assinale a afirmativa correta à luz da LINDB.",
+      "nivel": "medio",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A ausência de prova do direito sueco implica a aplicação imediata da lei do domicílio do autor, por analogia aos critérios de conexão previstos para obrigações contratuais.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A parte que invoca o direito estrangeiro deve provar o teor e a vigência da norma, podendo o juiz determinar a apresentação de documentos comprobatórios ou solicitar auxílio a órgãos especializados.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O juiz é obrigado a conhecer o direito estrangeiro se este tiver sido eleito pelas partes como lei regente do contrato, presumindo-se a vigência da norma sem necessidade de prova documental.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O juiz pode determinar, de ofício, que a parte apresente o texto da lei estrangeira, mas não pode solicitar auxílio de órgãos diplomáticos para a verificação de sua vigência.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Privado, Homologação de Sentença e Cooperação"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme o Art. 14 da LINDB, a parte que invoca o direito estrangeiro deve provar o texto e a vigência da norma. O mesmo dispositivo faculta ao magistrado determinar a apresentação de documentos ou solicitar auxílio a autoridades centrais ou órgãos especializados para tal verificação. Não há dispensa de prova, nem obrigatoriedade de conhecimento de ofício pelo magistrado, tampouco presunção de vigência.",
+      "referencias": [
+        {
+          "titulo": "Lei de Introdução às Normas do Direito Brasileiro",
+          "autores": "Artigo 14"
+        }
+      ]
+    },
+    {
+      "vinheta": "Auxílio direto em matéria de cooperação jurídica",
+      "enunciado": "O Ministério da Justiça do Brasil recebeu uma solicitação da autoridade central da França visando a colheita de prova testemunhal no Brasil, em processo cível em trâmite na cidade de Lyon. O pedido foi encaminhado diretamente ao juízo federal competente da localidade onde a testemunha reside, sem passar pela via da carta rogatória convencional. O advogado da parte interessada questiona a validade do procedimento, alegando que a ausência de exequatur do Superior Tribunal de Justiça invalidaria qualquer ato praticado pelo juízo local, sob pena de violação à soberania nacional. Considerando que o ato não envolve medida coercitiva, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O procedimento de auxílio direto é restrito a matérias de natureza penal, sendo vedada sua aplicação para colheita de provas em processos cíveis entre partes privadas.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Toda forma de cooperação jurídica internacional que envolva a produção de provas no Brasil exige, obrigatoriamente, a homologação prévia do STJ para produzir efeitos.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O auxílio direto, quando não importar em medidas coercitivas, dispensa o exequatur do Superior Tribunal de Justiça, sendo o procedimento plenamente válido no ordenamento brasileiro.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A autoridade central francesa deveria ter encaminhado o pedido diretamente ao STF, órgão competente para processar e julgar o auxílio direto em cooperação internacional.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Privado, Homologação de Sentença e Cooperação"
+      ],
+      "comentario": "Gabarito: Letra C. O auxílio direto, conforme arts. 28 e 29 do CPC, não depende de exequatur do STJ quando não envolver medida coercitiva. A cooperação jurídica internacional, quando não exige a homologação de decisão estrangeira ou a concessão de exequatur em carta rogatória, é processada por meio de auxílio direto, simplificando a celeridade processual. O STJ não é o órgão competente para o auxílio direto, que é processado perante o juízo competente.",
+      "referencias": [
+        {
+          "titulo": "Código de Processo Civil",
+          "autores": "Artigos 28 e 29"
+        }
+      ]
+    },
+    {
+      "vinheta": "Conceito de ordem pública no reconhecimento de sentenças",
+      "enunciado": "Uma sentença proferida por tribunal estrangeiro condenou um cidadão brasileiro ao pagamento de indenização decorrente de danos morais por fatos ocorridos no exterior. O beneficiário da sentença buscou a homologação perante o Superior Tribunal de Justiça para que o título pudesse ser executado no Brasil. O Ministério Público Federal, em seu parecer, manifestou-se contra a homologação, argumentando que o valor da condenação é excessivo e que a sentença estrangeira, embora formalmente perfeita, ofende a ordem pública brasileira por permitir o enriquecimento sem causa do autor. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada sobre a homologação de decisão estrangeira.",
+      "nivel": "medio",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A homologação deve ser negada caso a sentença ofenda a ordem pública, mas o STJ não pode revisar o mérito da decisão estrangeira durante o procedimento homologatório.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A homologação de decisão estrangeira é um ato de jurisdição voluntária que dispensa a citação da parte contrária, prevalecendo a cooperação internacional sobre o contraditório.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O conceito de ordem pública é restrito à observância das citações e intimações, sendo vedada sua utilização para barrar decisões que gerem resultados financeiros desproporcionais.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O STJ deve realizar a reavaliação do mérito da decisão estrangeira para verificar se o valor da indenização guarda proporcionalidade com a realidade socioeconômica brasileira.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Privado, Homologação de Sentença e Cooperação"
+      ],
+      "comentario": "Gabarito: Letra A. A homologação de decisão estrangeira pelo STJ (art. 961 do CPC) limita-se ao exame dos requisitos formais. O STJ não revisa o mérito da causa. A ofensa à ordem pública é um dos motivos para a denegação da homologação, mas tal análise não autoriza o tribunal a substituir o juízo estrangeiro na valoração das provas ou do quantum indenizatório, mantendo-se a vedação ao reexame de mérito.",
+      "referencias": [
+        {
+          "titulo": "Código de Processo Civil",
+          "autores": "Artigos 961 a 965"
+        }
+      ]
+    },
+    {
+      "vinheta": "Elemento de conexão: Sucessão e bens",
+      "enunciado": "Joaquim, cidadão português residente no Brasil há 20 anos, faleceu deixando bens imóveis situados em Lisboa e bens móveis situados em São Paulo. O inventário foi aberto no Brasil, onde ele mantinha seu domicílio e centro de vida. Os herdeiros de Joaquim divergem sobre qual legislação deve reger a sucessão dos bens móveis e imóveis. Considerando que não há testamento e que a lei brasileira é a lei do domicílio do falecido, assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "medio",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A lei brasileira, por ser o local do último domicílio do falecido, rege a sucessão de todos os bens, móveis e imóveis, independentemente de sua localização geográfica.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A sucessão dos bens móveis será regida pela lei do domicílio do falecido, enquanto a dos bens imóveis será regida pela lei do local da situação dos bens.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A lei da nacionalidade do falecido rege a sucessão de todos os bens, móveis ou imóveis, em atenção ao princípio da unidade sucessória previsto na legislação brasileira.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A sucessão é sempre regida pela lei do local onde o óbito foi registrado, garantindo assim a prevalência da norma do lugar do evento sobre as normas do domicílio.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Privado, Homologação de Sentença e Cooperação"
+      ],
+      "comentario": "Gabarito: Letra B. O Art. 5º da LINDB estabelece que a sucessão por morte obedece à lei do país em que domiciliado o defunto (para bens móveis). Contudo, o Art. 10, § 1º, da LINDB determina que a sucessão de bens imóveis situados no Brasil será feita em benefício do cônjuge ou dos filhos brasileiros, sempre que não lhes seja mais favorável a lei pessoal do de cujus, seguindo a regra da lex rei sitae para a sucessão imobiliária em geral.",
+      "referencias": [
+        {
+          "titulo": "Lei de Introdução às Normas do Direito Brasileiro",
+          "autores": "Artigo 5º e 10"
+        }
+      ]
+    },
+    {
+      "vinheta": "Competência internacional concorrente",
+      "enunciado": "A empresa 'Logística Global Ltda.', sediada no Rio de Janeiro, contratou a transportadora 'TransMar' para realizar o transporte de mercadorias entre Santos e Buenos Aires. O contrato foi assinado na Argentina e previa que qualquer disputa seria resolvida pelo foro de Buenos Aires. Ocorre que a 'Logística Global Ltda.' sofreu prejuízos graves e decidiu ajuizar a ação indenizatória no Brasil, alegando que o descumprimento ocorreu em território brasileiro e que a empresa ré possui filial em território nacional. A 'TransMar' contesta, alegando incompetência do juízo brasileiro em razão da cláusula de eleição de foro estrangeiro. Considerando que a ação foi proposta no Brasil, assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "medio",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Judiciário brasileiro possui competência concorrente, sendo possível o ajuizamento da ação no Brasil, visto que a ré possui filial no país e a obrigação deveria ser cumprida aqui.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A competência internacional brasileira é vedada em contratos internacionais de transporte de mercadorias, devendo a demanda ser obrigatoriamente resolvida por arbitragem internacional.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O Judiciário brasileiro é incompetente para julgar o caso, pois a eleição de foro estrangeiro em contrato internacional é absoluta e vincula as partes, impedindo o ajuizamento no Brasil.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A competência é exclusiva do foro de Buenos Aires, devendo o magistrado brasileiro extinguir o processo sem resolução de mérito, independentemente de qualquer provocação da ré.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Privado, Homologação de Sentença e Cooperação"
+      ],
+      "comentario": "Gabarito: Letra A. O art. 21 do CPC prevê que a autoridade judiciária brasileira é competente quando o réu for domiciliado no Brasil ou quando a obrigação deva ser cumprida no Brasil. Trata-se de competência concorrente. A cláusula de eleição de foro estrangeiro não impede o ajuizamento da ação no Brasil se houver critério de conexão que justifique a competência concorrente brasileira, não sendo a eleição de foro absoluta para afastar a jurisdição nacional.",
+      "referencias": [
+        {
+          "titulo": "Código de Processo Civil",
+          "autores": "Artigo 21"
+        }
+      ]
+    },
+    {
+      "vinheta": "Qualificação jurídica e lei aplicável a bens móveis em trânsito",
+      "enunciado": "A sociedade empresária Logística Global S.A., sediada no Brasil, adquiriu uma carga de componentes eletrônicos de um fornecedor japonês. A mercadoria foi despachada de Tóquio com destino ao Porto de Santos, estando sob regime de transporte marítimo internacional durante a transação. No curso do transporte, surgiu uma disputa sobre a titularidade dos bens e a validade de garantias reais constituídas sobre a carga. O contrato de compra e venda é omisso quanto à lei aplicável, e as partes divergem sobre qual legislação deve reger a qualificação dos bens para fins de garantia. Diante dessa situação hipotética, à luz do disposto na Lei de Introdução às Normas do Direito Brasileiro (LINDB), assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Os bens móveis que os interessados mantiverem ou perderem, estando em trânsito, consideram-se situados no lugar em que forem destinados, aplicando-se a lei do local de destino para fins de qualificação e garantias.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A lei aplicável à disputa será a lei do local da sede da sociedade adquirente, uma vez que o Brasil é o local onde se processará a liquidação do contrato e a transferência definitiva da posse.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A lei aplicável à qualificação dos bens e aos direitos reais sobre eles incidentes é a lei do local de embarque da mercadoria, por ser o local onde se iniciou a execução da obrigação contratual de entrega.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Os bens móveis que os interessados mantiverem ou perderem, estando em trânsito, consideram-se situados no domicílio do proprietário, aplicando-se a lei do local onde este possuir sua sede principal de negócios.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Privado, Homologação de Sentença e Cooperação"
+      ],
+      "comentario": "Gabarito: Letra A. Conforme o Art. 8º, § 2º, da LINDB, os bens móveis que os interessados mantiverem ou perderem, estando em trânsito, consideram-se situados no lugar em que forem destinados. As demais alternativas apresentam elementos de conexão incorretos, como o domicílio do proprietário ou o local de embarque, que não possuem previsão legal para a qualificação de bens em trânsito.",
+      "referencias": [
+        {
+          "titulo": "Lei de Introdução às Normas do Direito Brasileiro",
+          "autores": "Art. 8º, § 2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Prova e aplicação de lei estrangeira",
+      "enunciado": "Um litígio envolvendo uma herança transnacional tramita perante o Poder Judiciário brasileiro. A parte interessada pretende invocar a aplicação do direito alemão para sustentar a validade de um testamento lavrado em Berlim, argumentando que a lei estrangeira rege a capacidade do testador. O magistrado brasileiro determina que a parte que invocou o direito estrangeiro comprove o teor e a vigência da referida norma, sob pena de não aplicação. A parte, contudo, alega que o juiz deve conhecer o direito estrangeiro de ofício, sem necessidade de prova documental. Diante dessa situação hipotética, à luz do disposto na LINDB, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O juiz brasileiro, no exercício da jurisdição, tem o dever de conhecer o direito estrangeiro de ofício, aplicando-o independentemente de provocação ou prova do conteúdo pelas partes litigantes.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A prova da lei estrangeira é dispensável quando se tratar de direito de Estado com o qual o Brasil mantém tratado de cooperação jurídica, bastando a indicação do dispositivo legal correspondente.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O ônus de provar o direito estrangeiro incumbe exclusivamente ao Ministério Público, na qualidade de fiscal da ordem jurídica, não podendo o magistrado atribuir tal encargo às partes do processo.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O juiz, ou a autoridade incumbida de aplicar o direito estrangeiro, poderá exigir da parte que o invoca prova do texto e da vigência da lei, sendo vedada a aplicação caso não provada.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Privado, Homologação de Sentença e Cooperação"
+      ],
+      "comentario": "Gabarito: Letra D. De acordo com o Art. 14 da LINDB, não há dever de conhecimento de ofício da lei estrangeira pelo magistrado. A lei estabelece expressamente que o juiz ou autoridade poderá exigir da parte que a invoca a prova do texto e da vigência da lei, sendo um ônus probatório atribuído a quem alega o direito, não havendo presunção de conhecimento pelo juízo nem atribuição exclusiva ao Ministério Público.",
+      "referencias": [
+        {
+          "titulo": "Lei de Introdução às Normas do Direito Brasileiro",
+          "autores": "Art. 14"
+        }
+      ]
+    },
+    {
+      "vinheta": "Limites à aplicação de lei estrangeira: Ordem Pública",
+      "enunciado": "A sociedade empresária TechSolutions, com sede no Brasil, celebrou contrato de prestação de serviços com uma empresa sediada no país X. O contrato previa a aplicação da lei do país X para dirimir controvérsias e permitia cláusulas de rescisão unilateral sem qualquer aviso prévio ou indenização. Após o rompimento abrupto do vínculo, a TechSolutions busca reparação no Brasil. A contraparte invoca a lei estrangeira para validar a rescisão. O advogado da TechSolutions sustenta que a aplicação dessa norma violaria a ordem pública brasileira, face aos princípios da boa-fé e da função social do contrato. Diante dessa situação hipotética, à luz do disposto na LINDB, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A autonomia da vontade prevalece sobre a ordem pública em contratos internacionais, impedindo o Judiciário brasileiro de afastar lei estrangeira eleita pelas partes, sob pena de violação ao princípio do pacta sunt servanda.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "As leis, atos e sentenças de outro país, bem como quaisquer declarações de vontade, não terão eficácia no Brasil quando ofenderem a soberania nacional, a ordem pública e os bons costumes.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O controle de ordem pública sobre lei estrangeira é realizado exclusivamente pelo Superior Tribunal de Justiça no momento da homologação de sentença, sendo vedado ao juiz de primeiro grau recusar aplicação.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A ordem pública, para fins de exclusão de lei estrangeira, restringe-se exclusivamente aos princípios constitucionais expressos, não alcançando conceitos abertos como bons costumes ou princípios contratuais de boa-fé.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Privado, Homologação de Sentença e Cooperação"
+      ],
+      "comentario": "Gabarito: Letra B. O Art. 17 da LINDB estabelece que as leis, atos e sentenças de outro país, bem como as declarações de vontade, não terão eficácia no Brasil quando ofenderem a soberania nacional, a ordem pública e os bons costumes. A ordem pública atua como um filtro necessário para evitar que normas estrangeiras colidam com os valores fundamentais do ordenamento jurídico brasileiro, não sendo a autonomia da vontade absoluta nem restrita apenas a princípios constitucionais expressos.",
+      "referencias": [
+        {
+          "titulo": "Lei de Introdução às Normas do Direito Brasileiro",
+          "autores": "Art. 17"
+        }
+      ]
+    },
+    {
+      "vinheta": "Competência Internacional Concorrente e Exclusiva",
+      "enunciado": "Um cidadão italiano, residente e domiciliado em São Paulo, faleceu deixando um imóvel situado em Roma e uma conta bancária em um banco brasileiro. Seus herdeiros, residentes em diferentes países, iniciaram inventário judicial no Brasil, pretendendo incluir o imóvel situado na Itália no monte mor. O advogado dos herdeiros consultou você sobre a possibilidade de o Poder Judiciário brasileiro processar e julgar o inventário relativo ao imóvel situado no exterior, considerando a residência do falecido no Brasil. Diante dessa situação hipotética, à luz do disposto no Código de Processo Civil (CPC), assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A competência para o inventário é concorrente, podendo o Judiciário brasileiro decidir sobre a totalidade dos bens, desde que haja anuência expressa de todos os herdeiros, ainda que residentes no estrangeiro.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O inventário de bens situados no exterior deve ser processado exclusivamente perante a autoridade judiciária do país onde se localiza o imóvel, sendo nula qualquer decisão brasileira que disponha sobre ele.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A autoridade judiciária brasileira tem competência exclusiva para inventariar os bens situados no Brasil, mas não possui competência para inventariar bens imóveis situados fora do território nacional.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A autoridade judiciária brasileira é competente para processar e julgar o inventário, inclusive quanto ao imóvel situado no exterior, uma vez que o falecido possuía domicílio no Brasil no momento do óbito.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Privado, Homologação de Sentença e Cooperação"
+      ],
+      "comentario": "Gabarito: Letra C. O Art. 23, inciso II, do CPC, estabelece que compete à autoridade judiciária brasileira, com exclusividade, proceder à confirmação de testamento particular e ao inventário e à partilha de bens situados no Brasil. Logo, o Judiciário brasileiro não possui competência para inventariar bens imóveis situados no exterior, tratando-se de competência exclusiva para bens no território nacional, independentemente do domicílio do falecido.",
+      "referencias": [
+        {
+          "titulo": "Código de Processo Civil",
+          "autores": "Art. 23, II"
+        }
+      ]
+    },
+    {
+      "vinheta": "Auxílio direto e cooperação jurídica internacional",
+      "enunciado": "Em um processo cível em trâmite na França, a autoridade judiciária francesa necessita realizar a oitiva de uma testemunha residente em Curitiba. O pedido de cooperação não se enquadra nas hipóteses de carta rogatória, seguindo o rito do auxílio direto, conforme tratado internacional vigente entre os dois países. O Ministério da Justiça e Segurança Pública, após receber a solicitação, encaminha o pedido ao juízo federal competente para o cumprimento. O advogado da testemunha questiona a necessidade de homologação pelo Superior Tribunal de Justiça (STJ) antes do cumprimento do ato. Diante dessa situação hipotética, à luz do disposto no Código de Processo Civil (CPC), assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Internacional",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O auxílio direto exige a homologação pelo STJ apenas quando envolver a oitiva de testemunhas, sendo desnecessária para outras medidas como a coleta de documentos ou informações bancárias.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A competência para o processamento e homologação de auxílio direto, por se tratar de matéria internacional, é exclusiva do Supremo Tribunal Federal, que deve validar o pedido antes do envio ao juízo local.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O auxílio direto, quando não importar em execução de decisão estrangeira, prescinde de homologação pelo Superior Tribunal de Justiça, sendo o pedido cumprido diretamente pelo juízo competente.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Todo e qualquer ato de cooperação jurídica internacional que envolva autoridade judiciária estrangeira deve ser submetido à homologação prévia do STJ, sob pena de nulidade absoluta do ato instrutório.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Internacional Privado, Homologação de Sentença e Cooperação"
+      ],
+      "comentario": "Gabarito: Letra C. O Art. 28 do CPC dispõe que o auxílio direto terá andamento nos casos previstos em tratado e quando a medida não decorrer diretamente de decisão proferida por autoridade jurisdicional estrangeira a ser submetida a juízo de delibação no Brasil. Como não se trata de execução de sentença, não há necessidade de homologação pelo STJ para a prática de atos instrutórios, sendo o procedimento simplificado.",
+      "referencias": [
+        {
+          "titulo": "Código de Processo Civil",
+          "autores": "Art. 28 e Art. 30"
+        }
+      ]
+    }
+  ]
+}

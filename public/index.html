@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="OABQ — Acervo comentando de questões inéditas e Simulado de 80 questões por Seed para a 1ª Fase da OAB no padrão da banca FGV (48º Exame de Ordem Unificado).">
+    <title>OABQ — Caderno de Questões e Simulado OAB (48º Exame FGV)</title>
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('oabq_theme');
+                var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+                var theme = saved || (prefersDark ? 'dark' : 'light');
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (_) {}
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <!-- Definições reutilizáveis de ícones vetoriais (traço uniforme 1.8px) -->
+    <svg xmlns="http://www.w3.org/2000/svg" style="display:none;" aria-hidden="true">
+        <symbol id="ico-scales" viewBox="0 0 24 24">
+            <path d="M12 3v18M5 21h14M4 7h16"/>
+            <path d="M6 7l-3 7a3.5 3.5 0 0 0 7 0L7 7"/>
+            <path d="M17 7l-3 7a3.5 3.5 0 0 0 7 0l-3-7"/>
+        </symbol>
+        <symbol id="ico-copy" viewBox="0 0 24 24">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+        </symbol>
+        <symbol id="ico-check" viewBox="0 0 24 24">
+            <polyline points="20 6 9 17 4 12"/>
+        </symbol>
+        <symbol id="ico-link" viewBox="0 0 24 24">
+            <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+            <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+        </symbol>
+        <symbol id="ico-external" viewBox="0 0 24 24">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+            <polyline points="15 3 21 3 21 9"/>
+            <line x1="10" y1="14" x2="21" y2="3"/>
+        </symbol>
+        <symbol id="ico-sun" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+        </symbol>
+        <symbol id="ico-moon" viewBox="0 0 24 24">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </symbol>
+        <symbol id="ico-scissors" viewBox="0 0 24 24">
+            <circle cx="6" cy="6" r="3"/>
+            <circle cx="6" cy="18" r="3"/>
+            <line x1="20" y1="4" x2="8.12" y2="15.88"/>
+            <line x1="14.47" y1="14.48" x2="20" y2="20"/>
+            <line x1="8.12" y1="8.12" x2="12" y2="12"/>
+        </symbol>
+        <symbol id="ico-flag" viewBox="0 0 24 24">
+            <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/>
+            <line x1="4" y1="22" x2="4" y2="15"/>
+        </symbol>
+        <symbol id="ico-shuffle" viewBox="0 0 24 24">
+            <polyline points="16 3 21 3 21 8"/>
+            <line x1="4" y1="20" x2="21" y2="3"/>
+            <polyline points="21 16 21 21 16 21"/>
+            <line x1="15" y1="15" x2="21" y2="21"/>
+            <line x1="4" y1="4" x2="9" y2="9"/>
+        </symbol>
+        <symbol id="ico-search" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8"/>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </symbol>
+        <symbol id="ico-alert" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="12" y1="8" x2="12" y2="12"/>
+            <line x1="12" y1="16" x2="12.01" y2="16"/>
+        </symbol>
+        <symbol id="ico-arrow-left" viewBox="0 0 24 24">
+            <line x1="19" y1="12" x2="5" y2="12"/>
+            <polyline points="12 19 5 12 12 5"/>
+        </symbol>
+        <symbol id="ico-arrow-right" viewBox="0 0 24 24">
+            <line x1="5" y1="12" x2="19" y2="12"/>
+            <polyline points="12 5 19 12 12 19"/>
+        </symbol>
+        <symbol id="ico-check-circle" viewBox="0 0 24 24">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+            <polyline points="22 4 12 14.01 9 11.01"/>
+        </symbol>
+        <symbol id="ico-x-circle" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="15" y1="9" x2="9" y2="15"/>
+            <line x1="9" y1="9" x2="15" y2="15"/>
+        </symbol>
+        <symbol id="ico-pause" viewBox="0 0 24 24">
+            <rect x="6" y="4" width="4" height="16" rx="1"/>
+            <rect x="14" y="4" width="4" height="16" rx="1"/>
+        </symbol>
+        <symbol id="ico-trash" viewBox="0 0 24 24">
+            <polyline points="3 6 5 6 21 6"/>
+            <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/>
+            <path d="M10 11v6M14 11v6"/>
+            <path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/>
+        </symbol>
+        <symbol id="ico-more" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="1"/>
+            <circle cx="19" cy="12" r="1"/>
+            <circle cx="5" cy="12" r="1"/>
+        </symbol>
+        <symbol id="ico-book" viewBox="0 0 24 24">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+        </symbol>
+        <symbol id="ico-clipboard" viewBox="0 0 24 24">
+            <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/>
+            <rect x="8" y="2" width="8" height="4" rx="1" ry="1"/>
+            <path d="M9 14l2 2 4-4"/>
+        </symbol>
+    </svg>
+
+    <header class="site-header">
+        <a href="#home-heading" class="skip-link visually-hidden">Pular para o conteúdo principal</a>
+        <nav class="navbar" aria-label="Principal">
+            <a href="/" id="brand-home-link" class="nav-brand">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg class="icon-svg"><use href="#ico-scales"/></svg>
+                </span>
+                <span class="brand-text">
+                    <span class="brand-name">OABQ</span>
+                    <span class="brand-edition">48º Exame de Ordem · Banca FGV</span>
+                </span>
+            </a>
+
+            <div class="nav-tabs" role="group" aria-label="Modo de estudo">
+                <button type="button" id="nav-btn-banco" class="nav-mode-btn" aria-current="page">
+                    <svg class="icon-svg icon-svg-sm" aria-hidden="true"><use href="#ico-book"/></svg>
+                    <span class="label-long">Caderno de questões</span>
+                    <span class="label-short">Questões</span>
+                </button>
+                <button type="button" id="nav-btn-simulado" class="nav-mode-btn">
+                    <svg class="icon-svg icon-svg-sm" aria-hidden="true"><use href="#ico-clipboard"/></svg>
+                    <span class="label-long">Simulado completo</span>
+                    <span class="label-short">Simulado</span>
+                </button>
+            </div>
+
+            <div class="nav-utils">
+                <a href="https://s.oab.org.br/arquivos/2026/09/fb43fb37-838e-4d33-a863-99fa1f98b921.pdf"
+                   target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm"
+                   aria-label="Edital oficial do 48º Exame (abre em nova aba)">
+                    <span>Edital</span>
+                    <svg class="icon-svg icon-svg-sm" aria-hidden="true"><use href="#ico-external"/></svg>
+                </a>
+                <button type="button" id="btn-theme-toggle" class="btn btn-ghost icon-btn"
+                        aria-label="Alternar tema de leitura" aria-pressed="false">
+                    <svg id="theme-icon-moon" class="icon-svg" aria-hidden="true"><use href="#ico-moon"/></svg>
+                    <svg id="theme-icon-sun" class="icon-svg" aria-hidden="true" hidden><use href="#ico-sun"/></svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content" class="main-content">
+        <div id="live-status" class="visually-hidden" role="status" aria-live="polite"></div>
+
+        <!-- VISÃO 1: ACERVO DE QUESTÕES -->
+        <div id="home-view" class="view active">
+            <div class="masthead">
+                <div class="masthead-copy">
+                    <h1 id="home-heading" tabindex="-1">Caderno de questões da 1ª Fase da OAB</h1>
+                    <p class="subtitle">Resolva casos práticos inéditos no estilo da FGV. Assim que você responde, aparece o gabarito comentado com a base legal — organizado pelo programa do 48º Exame de Ordem.</p>
+                </div>
+                <div>
+                    <button type="button" id="cta-open-simulado" class="btn btn-primary btn-lg">
+                        <svg class="icon-svg" aria-hidden="true"><use href="#ico-clipboard"/></svg>
+                        <span>Fazer um simulado completo</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Sumário Contábil do Acervo -->
+            <div class="ledger-bar" aria-label="Resumo do acervo">
+                <div class="ledger-item">
+                    <span class="ledger-value" id="stat-total">—</span>
+                    <span>questões no acervo</span>
+                </div>
+                <span class="ledger-divider" aria-hidden="true"></span>
+                <div class="ledger-item">
+                    <span class="ledger-value" id="stat-topicos">—</span>
+                    <span>tópicos em 20 disciplinas</span>
+                </div>
+                <span class="ledger-divider" aria-hidden="true"></span>
+                <div class="ledger-item">
+                    <span class="ledger-dot dot-easy" aria-hidden="true"></span>
+                    <span class="ledger-value" id="stat-faceis">—</span>
+                    <span>fáceis</span>
+                </div>
+                <div class="ledger-item">
+                    <span class="ledger-dot dot-medium" aria-hidden="true"></span>
+                    <span class="ledger-value" id="stat-medias">—</span>
+                    <span>médias</span>
+                </div>
+                <div class="ledger-item">
+                    <span class="ledger-dot dot-hard" aria-hidden="true"></span>
+                    <span class="ledger-value" id="stat-dificeis">—</span>
+                    <span>difíceis</span>
+                </div>
+                <div class="ledger-progress" id="ledger-progress" hidden>
+                    <span class="ledger-progress-label">Seu progresso</span>
+                    <span><strong class="tabular" id="stat-resolvidas">0</strong> resolvidas</span>
+                    <span aria-hidden="true">·</span>
+                    <span><strong class="tabular" id="stat-aproveitamento">0%</strong> de acertos</span>
+                </div>
+            </div>
+
+            <!-- Índice Rápido das 20 Disciplinas -->
+            <div class="categorias-panel">
+                <div class="categorias-panel-header">
+                    <h2>Estudar por disciplina</h2>
+                    <button type="button" id="btn-toggle-categorias" class="btn btn-ghost btn-sm"
+                            aria-expanded="true" aria-controls="categorias-grid">
+                        Recolher disciplinas
+                    </button>
+                </div>
+                <div id="categorias-grid" class="categorias-grid"></div>
+            </div>
+
+            <!-- Busca e Filtros -->
+            <search>
+                <form id="filter-form" class="search-controls" action="/" method="GET">
+                    <div class="field-group search-field">
+                        <label for="search-input">Busca por termo, artigo ou súmula</label>
+                        <input type="search" id="search-input" name="q"
+                               autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="search"
+                               placeholder="Ex.: súmula vinculante, usucapião, art. 28-A..." />
+                    </div>
+
+                    <div class="field-group">
+                        <label for="area-filter">Disciplina</label>
+                        <select id="area-filter" name="area">
+                            <option value="">Todas as 20 disciplinas</option>
+                        </select>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="topico-filter">Tópico do edital</label>
+                        <select id="topico-filter" name="topico">
+                            <option value="">Todos os 88 tópicos</option>
+                        </select>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="nivel-filter">Dificuldade</label>
+                        <select id="nivel-filter" name="nivel">
+                            <option value="">Todas</option>
+                            <option value="facil">Fácil</option>
+                            <option value="medio">Médio</option>
+                            <option value="dificil">Difícil</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-actions">
+                        <button type="submit" class="btn btn-primary">Filtrar</button>
+                        <button type="button" id="btn-clear-filters" class="btn btn-ghost" hidden>Limpar filtros</button>
+                    </div>
+                </form>
+            </search>
+
+            <div class="results-toolbar">
+                <span id="results-summary" class="tabular">Carregando acervo...</span>
+            </div>
+
+            <div id="questoes-list-container" class="questoes-list">
+                <div class="loading-state">
+                    <div class="spinner" aria-hidden="true"></div>
+                    <p>Carregando caderno de questões...</p>
+                </div>
+            </div>
+
+            <nav class="pagination-controls" id="pagination" aria-label="Paginação de questões" hidden>
+                <button type="button" id="btn-first" aria-label="Ir para a primeira página">Primeira</button>
+                <button type="button" id="btn-prev">Anterior</button>
+                <span id="page-info"></span>
+                <button type="button" id="btn-next">Próxima</button>
+                <button type="button" id="btn-last" aria-label="Ir para a última página">Última</button>
+            </nav>
+        </div>
+
+        <!-- VISÃO 2: LEITURA E RESOLUÇÃO DE QUESTÃO INDIVIDUAL -->
+        <div id="detail-view" class="view" hidden>
+            <div class="detail-topbar">
+                <a href="#home-view" class="back-link" id="btn-voltar">
+                    <svg class="icon-svg icon-svg-sm" aria-hidden="true"><use href="#ico-arrow-left"/></svg>
+                    <span>Voltar para o caderno</span>
+                </a>
+                <div class="detail-seq-nav">
+                    <button type="button" id="btn-detail-prev" class="btn btn-ghost btn-sm" aria-label="Questão anterior">
+                        <svg class="icon-svg icon-svg-sm" aria-hidden="true"><use href="#ico-arrow-left"/></svg>
+                        <span>Anterior</span>
+                    </button>
+                    <button type="button" id="btn-detail-next" class="btn btn-ghost btn-sm" aria-label="Próxima questão">
+                        <span>Próxima</span>
+                        <svg class="icon-svg icon-svg-sm" aria-hidden="true"><use href="#ico-arrow-right"/></svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="detail-heading">
+                <div>
+                    <p id="detail-position" class="detail-position tabular"></p>
+                    <h2 id="detail-title" class="page-title" tabindex="-1">Questão</h2>
+                </div>
+                <span class="kbd-hint">Atalhos: <kbd>A</kbd>–<kbd>D</kbd> responder · <kbd>←</kbd> <kbd>→</kbd> navegar · <kbd>Esc</kbd> voltar</span>
+            </div>
+
+            <div id="detail-error" class="flash flash-error" role="alert" hidden></div>
+            <div class="questao-detail" id="detail-content"></div>
+        </div>
+
+        <!-- VISÃO 3: SIMULADO DE 80 QUESTÕES POR SEED -->
+        <div id="simulado-view" class="view" hidden>
+            <div id="simulado-setup-panel">
+                <div class="masthead">
+                    <div class="masthead-copy">
+                        <h2 id="simulado-heading" class="page-title" tabindex="-1">Simulado completo da 1ª Fase</h2>
+                        <p class="subtitle">80 questões distribuídas pelas 20 disciplinas na mesma proporção da prova da FGV. Para ser aprovado na 1ª Fase, você precisa de 40 acertos.</p>
+                    </div>
+                </div>
+
+                <!-- Atalho para o simulado em andamento mais recente -->
+                <div id="simulado-saved-banner" class="saved-simulado-banner" hidden>
+                    <div>
+                        <strong id="saved-banner-title">Você tem um simulado em andamento</strong>
+                        <p id="saved-banner-desc" class="subtitle" style="margin-top:2px;"></p>
+                    </div>
+                    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                        <button type="button" id="btn-resume-simulado" class="btn btn-primary">Continuar simulado</button>
+                        <button type="button" id="btn-discard-saved" class="btn btn-ghost">Descartar</button>
+                    </div>
+                </div>
+
+                <form id="simulado-form" class="simulado-setup-card">
+                    <fieldset class="mode-fieldset">
+                        <legend><span class="step-num" aria-hidden="true">1</span> Como você quer fazer?</legend>
+                        <div class="radio-options">
+                            <div class="radio-card">
+                                <input type="radio" id="modo-prova" name="modo" value="prova" checked />
+                                <label for="modo-prova">
+                                    <strong>Modo prova · 5 horas</strong>
+                                    <span>Como no dia do exame: você pode trocar respostas e revisar tudo. O gabarito aparece só quando você entregar.</span>
+                                </label>
+                            </div>
+                            <div class="radio-card">
+                                <input type="radio" id="modo-treino" name="modo" value="treino" />
+                                <label for="modo-treino">
+                                    <strong>Modo estudo · com correção na hora</strong>
+                                    <span>Depois de cada resposta, você vê se acertou e lê o comentário com a base legal.</span>
+                                </label>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <div class="field-group setup-nivel">
+                        <label for="simulado-nivel-select"><span class="step-num" aria-hidden="true">2</span> Nível de dificuldade</label>
+                        <select id="simulado-nivel-select" name="nivel" class="sim-select" aria-describedby="nivel-help">
+                            <option value="misto">Igual à prova da FGV (20 fáceis, 40 médias, 20 difíceis)</option>
+                            <option value="todos">Sorteio livre entre todos os níveis</option>
+                            <option value="facil">Só questões fáceis</option>
+                            <option value="medio">Só questões médias</option>
+                            <option value="dificil">Só questões difíceis</option>
+                        </select>
+                        <span id="nivel-help" class="form-hint">Cada simulado gerado fica salvo em "Seus simulados", logo abaixo, para você continuar ou refazer depois.</span>
+                    </div>
+
+                    <div id="simulado-setup-error" class="flash flash-error" role="alert" hidden></div>
+
+                    <div class="setup-actions">
+                        <button type="submit" id="btn-iniciar-simulado" class="btn btn-primary btn-lg">
+                            Começar simulado
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Simulados gerados (registrados em cookie neste navegador) -->
+                <section id="simulados-list-card" class="simulados-card" aria-labelledby="simulados-list-title" hidden>
+                    <div class="simulados-card-header">
+                        <h3 id="simulados-list-title">Seus simulados</h3>
+                        <span id="simulados-count" class="form-hint"></span>
+                    </div>
+                    <ul id="simulados-list" class="simulados-list"></ul>
+                    <button type="button" id="btn-toggle-all-simulados" class="btn btn-ghost btn-sm" aria-expanded="false" hidden></button>
+                </section>
+            </div>
+
+            <!-- EXECUÇÃO DA PROVA DE 80 QUESTÕES -->
+            <div id="simulado-runner-panel" hidden>
+                <div class="sim-topbar">
+                    <button type="button" id="btn-back-sim-setup" class="btn btn-ghost btn-sm"
+                            aria-label="Sair do simulado (suas respostas ficam salvas)">
+                        <svg class="icon-svg icon-svg-sm" aria-hidden="true"><use href="#ico-arrow-left"/></svg>
+                        <span class="sm-sr-only">Sair</span>
+                    </button>
+
+                    <div class="sim-progress-wrap">
+                        <label for="sim-progress-bar" id="sim-progress-text">0 de 80</label>
+                        <progress id="sim-progress-bar" max="80" value="0"></progress>
+                    </div>
+
+                    <div class="sim-timer-group">
+                        <span id="sim-timer" class="sim-timer" role="timer" aria-label="Tempo restante de prova">05:00:00</span>
+                        <button type="button" id="btn-pause-timer" class="btn btn-ghost btn-sm" aria-pressed="false">
+                            <svg class="icon-svg icon-svg-sm" aria-hidden="true"><use href="#ico-pause"/></svg>
+                            <span class="js-pause-label sm-sr-only">Pausar</span>
+                        </button>
+                    </div>
+
+                    <details class="sim-more" id="sim-more">
+                        <summary class="btn btn-ghost btn-sm">
+                            <svg class="icon-svg icon-svg-sm" aria-hidden="true"><use href="#ico-more"/></svg>
+                            <span class="sm-sr-only">Opções</span>
+                        </summary>
+                        <div class="sim-more-panel">
+                            <p id="active-sim-label" class="sim-more-label">Simulado</p>
+                            <div class="sim-more-actions">
+                                <span id="active-seed-url" class="visually-hidden"></span>
+                                <span class="copy-wrap">
+                                    <button type="button" class="copy-btn" command="--copy" commandfor="active-seed-url" aria-label="Copiar link deste simulado para abrir em outro aparelho">
+                                        <svg class="icon-svg icon-svg-sm icon-copy" aria-hidden="true"><use href="#ico-link"/></svg>
+                                        <svg class="icon-svg icon-svg-sm icon-check" aria-hidden="true"><use href="#ico-check"/></svg>
+                                        <span>Copiar link</span>
+                                    </button>
+                                    <span class="copy-tip" role="status"></span>
+                                </span>
+                            </div>
+                            <button type="button" id="btn-repeat-same-seed" class="btn btn-ghost btn-sm">Recomeçar do zero</button>
+                            <span id="active-assinatura" hidden></span>
+                        </div>
+                    </details>
+
+                    <button type="button" id="btn-finish-simulado" class="btn btn-primary btn-sm">Entregar e corrigir</button>
+                </div>
+
+                <!-- Boletim de Desempenho Final -->
+                <div id="simulado-result-banner" class="sim-result-banner" tabindex="-1" hidden></div>
+
+                <div class="sim-workspace">
+                    <div id="sim-question-container" class="sim-question-card"></div>
+
+                    <aside class="sim-map-card" aria-label="Folha de respostas das 80 questões">
+                        <div class="sim-map-header">
+                            <h3>Folha de respostas</h3>
+                            <button type="button" id="btn-next-unanswered" class="btn btn-ghost btn-sm" style="min-block-size:30px;padding:0 8px;font-size:0.76rem;">
+                                Próxima em branco
+                            </button>
+                        </div>
+
+                        <div id="sim-map-filters" class="sim-map-filters" role="group" aria-label="Destacar questões na folha">
+                            <button type="button" class="map-filter-btn" data-map-filter="all" aria-pressed="true">Todas</button>
+                            <button type="button" class="map-filter-btn" data-map-filter="blank" aria-pressed="false">Em branco</button>
+                            <button type="button" class="map-filter-btn" data-map-filter="flagged" aria-pressed="false">Revisar</button>
+                            <button type="button" class="map-filter-btn js-graded-only" data-map-filter="wrong" aria-pressed="false" hidden>Erros</button>
+                            <button type="button" class="map-filter-btn js-graded-only" data-map-filter="correct" aria-pressed="false" hidden>Acertos</button>
+                        </div>
+
+                        <div class="sim-map-legend">
+                            <span class="legend-item"><span class="legend-swatch swatch-answered" aria-hidden="true"></span>Marcada</span>
+                            <span class="legend-item"><span class="legend-swatch swatch-flagged" aria-hidden="true"></span>Revisar</span>
+                            <span class="legend-item"><span class="legend-swatch swatch-correct" aria-hidden="true"></span>Acerto</span>
+                            <span class="legend-item"><span class="legend-swatch swatch-wrong" aria-hidden="true"></span>Erro</span>
+                        </div>
+
+                        <div id="sim-map-grid" class="sim-map-grid"></div>
+                    </aside>
+                </div>
+            </div>
+        </div>
+
+        <!-- Diálogo: Confirmar exclusão de questão -->
+        <dialog id="delete-dialog" class="confirm-dialog" aria-labelledby="delete-dialog-title">
+            <h3 id="delete-dialog-title">Excluir esta questão do acervo?</h3>
+            <p id="delete-dialog-desc">A questão, suas alternativas e o gabarito comentado serão removidos permanentemente do banco de dados.</p>
+            <div class="dialog-actions">
+                <button type="button" id="btn-cancel-delete" class="btn btn-ghost">Cancelar</button>
+                <button type="button" id="btn-confirm-delete" class="btn btn-danger">Excluir questão</button>
+            </div>
+        </dialog>
+
+        <!-- Diálogo: Confirmar entrega ou reinício do Simulado -->
+        <dialog id="simulado-confirm-dialog" class="confirm-dialog" aria-labelledby="sim-dialog-title">
+            <h3 id="sim-dialog-title">Entregar simulado?</h3>
+            <p id="sim-dialog-desc"></p>
+            <div class="dialog-actions">
+                <button type="button" id="btn-sim-dialog-cancel" class="btn btn-ghost">Voltar para a prova</button>
+                <button type="button" id="btn-sim-dialog-confirm" class="btn btn-primary">Confirmar</button>
+            </div>
+        </dialog>
+    </main>
+
+    <footer class="footer">
+        <p>OABQ — Caderno de Questões e Simulador da 1ª Fase OAB (48º Exame de Ordem Unificado · Banca FGV)</p>
+    </footer>
+
+    <script src="static/app.js"></script>
+</body>
+</html>

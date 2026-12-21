@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="OABQ — Repositório e gerador de questões para a 1ª Fase da OAB no padrão FGV (48º Exame de Ordem Unificado)">
+    <title>{% block title %}OABQ — Questões OAB · FGV (48º Exame){% endblock %}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <a href="#main-content" class="skip-link visually-hidden">Pular para o conteúdo principal</a>
+        <nav class="navbar" aria-label="Principal">
+            <div class="nav-brand">
+                <span class="brand-icon" aria-hidden="true">⚖️</span>
+                <span class="brand-name">OABQ</span>
+                <span class="brand-tag">FGV · 48º EXAME</span>
+            </div>
+            <div class="nav-links">
+                <a href="{{ url_for('index') }}" class="nav-link {% if request.endpoint == 'index' %}active{% endif %}">
+                    Questões
+                </a>
+                <a href="{{ url_for('listar_topicos') }}" class="nav-link {% if request.endpoint == 'listar_topicos' %}active{% endif %}">
+                    Disciplinas &amp; Tópicos
+                </a>
+                <a href="{{ edital_info.url_edital }}" target="_blank" rel="noopener noreferrer" class="nav-link">
+                    Edital PDF ↗
+                </a>
+                <a href="{{ url_for('nova_questao') }}" class="btn btn-primary">
+                    + Nova Questão
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content" class="main-content">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                <div class="flash-messages" role="status" aria-live="polite">
+                {% for category, message in messages %}
+                    <div class="flash flash-{{ category }}">{{ message }}</div>
+                {% endfor %}
+                </div>
+            {% endif %}
+        {% endwith %}
+
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="footer">
+        <p>OABQ — Repositório e Gerador de Questões OAB · Padrão FGV ({{ edital_info.exame }})</p>
+    </footer>
+</body>
+</html>

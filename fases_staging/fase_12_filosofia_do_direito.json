@@ -1,0 +1,1241 @@
+{
+  "fase": 12,
+  "disciplina": "Filosofia do Direito",
+  "peso_prova_1_fase": 2,
+  "status": "concluida",
+  "gerado_em": "2026-12-17T19:42:22.161834Z",
+  "atualizado_em": "2026-12-17T19:55:32.053805Z",
+  "meta_questoes": 30,
+  "total_questoes": 30,
+  "topicos_concluidos": 2,
+  "total_topicos": 2,
+  "progresso_topicos": {
+    "Jusnaturalismo, Positivismo Jurídico e Pós-Positivismo": {
+      "facil": 5,
+      "medio": 5,
+      "dificil": 5,
+      "total": 15,
+      "meta": 15
+    },
+    "Teoria da Norma, Hermenêutica Jurídica e Justiça": {
+      "facil": 5,
+      "medio": 5,
+      "dificil": 5,
+      "total": 15,
+      "meta": 15
+    }
+  },
+  "distribuicao_niveis": {
+    "facil": 10,
+    "medio": 10,
+    "dificil": 10
+  },
+  "distribuicao_gabaritos": {
+    "D": 7,
+    "B": 12,
+    "C": 4,
+    "A": 7
+  },
+  "questoes": [
+    {
+      "vinheta": "Jusnaturalismo clássico e a lei eterna",
+      "enunciado": "Tomás de Aquino, em sua Suma Teológica, estabelece uma hierarquia entre os tipos de lei que regem a conduta humana, diferenciando a lei eterna, a lei natural e a lei humana. O Município Alfa pretende editar uma norma que autoriza a prática de atos contrários à preservação da vida, sob o argumento de que a soberania legislativa local permite tal desvio. Um grupo de juristas, fundamentado na obra tomista, questiona a validade ética e jurídica dessa proposição legislativa. À luz da filosofia de Tomás de Aquino, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A lei natural é uma construção social mutável, devendo a lei humana ajustar-se às conveniências políticas do momento, independentemente da moralidade ou da finalidade comum da sociedade.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A lei eterna é inacessível à razão humana, razão pela qual a lei humana deve ignorar qualquer referência à moralidade, focando-se estritamente na eficácia coercitiva do poder estatal.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A lei humana é autônoma e absoluta, prevalecendo sobre qualquer preceito da lei natural, uma vez que a validade da norma jurídica depende exclusivamente da vontade do legislador soberano.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A lei humana só possui caráter de lei na medida em que deriva da lei natural, sendo que, se em algo se desvia da lei natural, já não será lei, mas uma corrupção da lei.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Jusnaturalismo, Positivismo Jurídico e Pós-Positivismo"
+      ],
+      "comentario": "Gabarito: Letra D. Para Tomás de Aquino, a lei humana é uma derivação da lei natural. Se uma norma humana contradiz a lei natural, ela perde sua obrigatoriedade moral, sendo considerada uma corrupção da lei. As demais alternativas confundem a hierarquia tomista ao sugerir autonomia absoluta ou a mutabilidade da lei natural como simples conveniência política.",
+      "referencias": [
+        {
+          "titulo": "Suma Teológica",
+          "autores": "Tomás de Aquino"
+        }
+      ]
+    },
+    {
+      "vinheta": "Positivismo normativista de Hans Kelsen",
+      "enunciado": "O Estado Beta promulga uma lei que estabelece uma sanção para condutas consideradas imorais pela maioria da população, embora tais condutas não infrinjam normas constitucionais pré-existentes. O advogado de uma associação civil, adepto do positivismo jurídico de Hans Kelsen, é consultado sobre a validade dessa norma, especificamente sobre a necessidade de fundamentação moral para o direito positivo. Com base na Teoria Pura do Direito de Kelsen, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O direito deve ser interpretado como um ramo da sociologia, sendo a validade da norma dependente de sua aceitação e eficácia social perante o corpo eleitoral do Estado.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A validade de uma norma jurídica é independente de sua justiça ou moralidade, residindo exclusivamente no fato de ter sido produzida conforme um procedimento estabelecido pela norma fundamental.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A norma jurídica somente é válida se estiver em conformidade com os valores morais predominantes na sociedade, sob pena de ser considerada uma norma inválida no ordenamento jurídico.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A norma fundamental é, por natureza, um preceito de justiça universal que obriga o legislador a produzir normas que respeitem a dignidade humana acima de qualquer procedimento formal.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Jusnaturalismo, Positivismo Jurídico e Pós-Positivismo"
+      ],
+      "comentario": "Gabarito: Letra B. Kelsen defende a pureza metódica do Direito, separando-o da moral e da sociologia. A validade de uma norma é puramente formal, decorrendo da cadeia de validade que remonta à norma fundamental (Grundnorm), sem exigir qualquer conteúdo de justiça.",
+      "referencias": [
+        {
+          "titulo": "Teoria Pura do Direito",
+          "autores": "Hans Kelsen"
+        }
+      ]
+    },
+    {
+      "vinheta": "Pós-positivismo e a ponderação de princípios",
+      "enunciado": "No Estado Gama, o Poder Judiciário enfrenta um conflito entre o direito à liberdade de expressão de um jornalista e o direito à honra de um agente público, ambos previstos na Constituição. O magistrado responsável pelo caso, alinhado ao pós-positivismo jurídico de Robert Alexy, decide resolver a lide utilizando a técnica da ponderação para determinar qual princípio deve prevalecer no caso concreto. À luz da teoria dos princípios de Robert Alexy, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Princípios são normas que estabelecem deveres definitivos, de modo que, na colisão entre dois princípios, um deve ser invalidado pelo outro, retirando-o do ordenamento jurídico vigente.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Princípios são mandamentos de otimização que devem ser realizados na maior medida possível, dentro das possibilidades jurídicas e fáticas, exigindo a ponderação em caso de colisão.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A ponderação é uma técnica vedada no pós-positivismo, pois o juiz deve aplicar a regra de subsunção absoluta, ignorando a colisão entre princípios constitucionais por serem normas de igual hierarquia.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A colisão de princípios deve ser resolvida exclusivamente por critérios cronológicos ou hierárquicos, sendo vedado ao magistrado realizar qualquer juízo de valor sobre o peso dos princípios.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Jusnaturalismo, Positivismo Jurídico e Pós-Positivismo"
+      ],
+      "comentario": "Gabarito: Letra B. Robert Alexy define princípios como mandamentos de otimização. Diferente das regras, que se aplicam pela subsunção, os princípios exigem ponderação em caso de colisão, sem que um anule a validade do outro. As demais alternativas confundem princípios com regras ou negam a essência da teoria alexyana.",
+      "referencias": [
+        {
+          "titulo": "Teoria dos Direitos Fundamentais",
+          "autores": "Robert Alexy"
+        }
+      ]
+    },
+    {
+      "vinheta": "Contratualismo de Thomas Hobbes",
+      "enunciado": "A sociedade do Estado Delta vive um período de profunda instabilidade social e violência, onde não há leis eficazes que garantam a segurança dos indivíduos, remetendo ao conceito hobbesiano de estado de natureza. Os cidadãos decidem, então, transferir todo o seu poder a um soberano, mediante um contrato social, para que este garanta a paz e a segurança, renunciando à sua liberdade absoluta. Sobre a concepção de Estado em Thomas Hobbes, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O contrato social hobbesiano prevê a separação dos poderes como forma de garantir a liberdade dos indivíduos contra as arbitrariedades do soberano, preservando direitos inatos.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O pacto social é um instrumento para superar o estado de natureza, marcado pela guerra de todos contra todos, instituindo um soberano com poder indivisível e absoluto.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O estado de natureza é descrito por Hobbes como um paraíso de liberdade e cooperação, onde o contrato social surge apenas para organizar a distribuição de terras e riquezas.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O soberano é uma parte integrante do contrato social, sendo que, caso ele descumpra as cláusulas pactuadas, os súditos possuem o direito legítimo de resistência e rebelião.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Jusnaturalismo, Positivismo Jurídico e Pós-Positivismo"
+      ],
+      "comentario": "Gabarito: Letra B. Hobbes defende que o estado de natureza é insuportável (guerra de todos contra todos). O contrato social transfere o poder a um soberano (Leviatã), cujo poder é absoluto e indivisível. O soberano não é parte do contrato, portanto, os súditos não podem romper o pacto sob pretexto de descumprimento.",
+      "referencias": [
+        {
+          "titulo": "Leviatã",
+          "autores": "Thomas Hobbes"
+        }
+      ]
+    },
+    {
+      "vinheta": "Ronald Dworkin e a integridade do Direito",
+      "enunciado": "No julgamento de um caso complexo, o juiz do Estado Epsilon se depara com uma lacuna na legislação escrita, não havendo regra específica que resolva a controvérsia sobre direitos sucessórios de uniões afetivas. O advogado de uma das partes invoca a teoria de Ronald Dworkin, argumentando que o magistrado deve decidir com base em princípios que fundamentam o ordenamento jurídico, e não apenas em regras explícitas. À luz da filosofia de Ronald Dworkin, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Na ausência de regras expressas, o magistrado possui total discricionariedade para decidir conforme sua conveniência pessoal, agindo como um legislador subsidiário na ausência de lei.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O Direito não se resume a regras, devendo ser interpretado como um sistema que inclui princípios que conferem integridade e coerência à prática jurídica em casos difíceis.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Os princípios são normas de caráter secundário que apenas devem ser utilizados para auxiliar na interpretação de regras, nunca possuindo força normativa para fundamentar uma decisão judicial.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O positivismo jurídico de Dworkin sustenta que, quando não há regra clara, o juiz deve declarar o 'non liquet', abstendo-se de julgar até que o Poder Legislativo crie a norma.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Jusnaturalismo, Positivismo Jurídico e Pós-Positivismo"
+      ],
+      "comentario": "Gabarito: Letra B. Dworkin critica a discricionariedade judicial do positivismo (como a de Hart). Para ele, mesmo em casos difíceis (hard cases), o juiz deve buscar a única resposta correta baseada nos princípios que conferem integridade ao Direito. O juiz não cria lei, mas declara o direito existente em princípios.",
+      "referencias": [
+        {
+          "titulo": "Levando os Direitos a Sério",
+          "autores": "Ronald Dworkin"
+        }
+      ]
+    },
+    {
+      "vinheta": "Jusnaturalismo clássico em Aristóteles",
+      "enunciado": "O Município Alfa pretende implementar uma política pública de distribuição de terras baseada estritamente na capacidade produtiva de cada cidadão, argumentando que a justiça distributiva exige que os bens sejam alocados conforme o mérito individual de cada um para o bem da pólis. Um grupo de juristas locais questiona se tal critério é compatível com a visão aristotélica de justiça, buscando entender como a virtude e o mérito se conectam com a distribuição de honras e bens na obra 'Ética a Nicômaco'. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A justiça distributiva aristotélica preceitua a igualdade aritmética absoluta, devendo todos os cidadãos receberem exatamente a mesma porção de bens, independentemente de sua contribuição ou virtude pública.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A teoria aristotélica estabelece que o mérito é um critério subjetivo e irrelevante para a distribuição de honras, devendo o Estado pautar-se exclusivamente pela necessidade econômica dos indivíduos.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Para Aristóteles, a justiça distributiva exige que a repartição dos bens ocorra proporcionalmente ao mérito de cada um, de modo que pessoas desiguais não recebam partes iguais, sob pena de injustiça.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Aristóteles defende que a justiça distributiva é um conceito puramente convencional, sendo a vontade do governante o único critério legítimo para determinar a alocação de recursos entre os cidadãos.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Jusnaturalismo, Positivismo Jurídico e Pós-Positivismo"
+      ],
+      "comentario": "Gabarito: Letra C. Aristóteles, na 'Ética a Nicômaco', define a justiça distributiva como aquela que se aplica à repartição de honras, riquezas ou outros bens divisíveis, devendo seguir uma proporção geométrica baseada no mérito. A igualdade, para o estagirita, consiste em tratar desiguais de forma desigual na medida de sua desigualdade. As demais alternativas falham ao confundir justiça distributiva com justiça corretiva, que é aritmética, ou ao negar a centralidade do mérito na doutrina aristotélica.",
+      "referencias": [
+        {
+          "titulo": "Ética a Nicômaco",
+          "autores": "Aristóteles"
+        }
+      ]
+    },
+    {
+      "vinheta": "Positivismo Jurídico de H.L.A. Hart",
+      "enunciado": "A sociedade empresária Beta adota um código de conduta interno que seus funcionários devem seguir. O departamento jurídico da empresa discute se essas normas internas podem ser consideradas 'Direito' sob a ótica de H.L.A. Hart, focando na distinção entre regras primárias e secundárias. O consultor jurídico da empresa explica que, para Hart, a existência de um sistema jurídico depende da união de tipos específicos de regras que conferem obrigatoriedade ao conjunto normativo. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada à luz da teoria de Hart.",
+      "nivel": "medio",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A regra de reconhecimento é um conceito dispensável em sociedades complexas, bastando a aceitação tácita dos súditos para que qualquer ordem emitida pelo soberano seja considerada norma jurídica.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Um sistema jurídico existe quando as regras primárias de obrigação são sustentadas por regras secundárias de reconhecimento, alteração e julgamento, permitindo a identificação e modificação do sistema.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Para Hart, a validade de uma norma jurídica deriva obrigatoriamente de sua conformidade com princípios morais universais, sendo o conteúdo do direito intrinsecamente ligado à justiça e à ética.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O direito é definido exclusivamente pela ameaça de sanção física, sendo as regras de obrigação meramente conselhos de prudência que não necessitam de regras secundárias para sua validade.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Jusnaturalismo, Positivismo Jurídico e Pós-Positivismo"
+      ],
+      "comentario": "Gabarito: Letra B. Hart, em 'O Conceito de Direito', supera a visão de Austin, que via o direito como comando do soberano, ao introduzir a união entre regras primárias, que impõem deveres, e regras secundárias, que conferem poderes. A regra de reconhecimento é o critério fundamental para identificar quais normas pertencem ao sistema. As demais opções descrevem visões voluntaristas ou jusnaturalistas que Hart explicitamente rejeita.",
+      "referencias": [
+        {
+          "titulo": "O Conceito de Direito",
+          "autores": "H.L.A. Hart"
+        }
+      ]
+    },
+    {
+      "vinheta": "Pós-positivismo e a Teoria de Robert Alexy",
+      "enunciado": "O Tribunal de Justiça do Estado X enfrenta um caso onde o direito fundamental à liberdade de expressão colide com o direito à honra e à imagem de um parlamentar. O relator do acórdão utiliza a teoria de Robert Alexy para solucionar o conflito. O magistrado argumenta que não se trata de uma antinomia clássica onde uma norma invalida a outra, mas de uma colisão que deve ser resolvida através da 'Lei da Ponderação'. Assinale a opção que descreve corretamente a aplicação da teoria de Alexy ao caso.",
+      "nivel": "medio",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Princípios são normas de caráter absoluto, de modo que, havendo colisão, o magistrado deve declarar a inconstitucionalidade da norma que restringe o exercício do direito fundamental em questão.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A colisão entre princípios deve ser resolvida pela ponderação, onde se atribui um peso a cada princípio no caso concreto, sacrificando um em benefício do outro sem invalidar a norma.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Conflitos entre princípios devem ser solucionados exclusivamente por critérios formais, como a hierarquia constitucional ou o princípio da especialidade, sendo vedada a valoração subjetiva pelo magistrado.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A colisão entre princípios é resolvida pela aplicação da cláusula de validade, na qual o princípio com maior densidade normativa anula o princípio inferior, retirando-o do ordenamento jurídico.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Jusnaturalismo, Positivismo Jurídico e Pós-Positivismo"
+      ],
+      "comentario": "Gabarito: Letra B. Robert Alexy, em 'Teoria dos Direitos Fundamentais', distingue regras, que são mandamentos definitivos, de princípios, que são mandamentos de otimização. Regras colidentes exigem a invalidação de uma delas; princípios colidentes exigem ponderação, onde um princípio cede espaço ao outro no caso concreto, sem que o princípio preterido seja considerado inválido no sistema jurídico.",
+      "referencias": [
+        {
+          "titulo": "Teoria dos Direitos Fundamentais",
+          "autores": "Robert Alexy"
+        }
+      ]
+    },
+    {
+      "vinheta": "Contratualismo de John Locke",
+      "enunciado": "Em um debate acadêmico, discute-se a legitimidade do Estado na proteção da propriedade privada. O debatedor afirma que, segundo John Locke, o governo existe primordialmente para preservar os direitos naturais dos indivíduos, que já possuíam existência antes da formação da sociedade política. O debatedor questiona quais seriam os fundamentos dessa teoria contratualista e a extensão do poder do soberano perante os indivíduos. Assinale a opção que apresenta, corretamente, a fundamentação lockeana.",
+      "nivel": "medio",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O contrato social lockeano tem por finalidade a proteção da vida, da liberdade e da propriedade, sendo o poder do governante limitado pelo consentimento e pela lei natural.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Para Locke, a propriedade privada é uma criação do Estado, não existindo direitos naturais antes da constituição da sociedade política e da promulgação das leis positivas pelo legislador.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O pacto de união estabelecido por Locke transfere todos os direitos individuais ao soberano, que possui autoridade absoluta e irrevogável para garantir a paz e a segurança social.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O estado de natureza lockeano é descrito como uma guerra de todos contra todos, onde a ausência de um poder central impede qualquer forma de cooperação ou direito pré-estatal.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Jusnaturalismo, Positivismo Jurídico e Pós-Positivismo"
+      ],
+      "comentario": "Gabarito: Letra A. John Locke, no 'Segundo Tratado sobre o Governo Civil', defende que o Estado é um instrumento para proteger direitos naturais como a vida, a liberdade e a propriedade. Diferente de Hobbes, Locke sustenta que o poder do soberano é limitado e condicionado ao consentimento dos governados, sendo legítima a resistência caso o poder seja exercido de forma arbitrária ou contrária aos fins do pacto.",
+      "referencias": [
+        {
+          "titulo": "Segundo Tratado sobre o Governo Civil",
+          "autores": "John Locke"
+        }
+      ]
+    },
+    {
+      "vinheta": "Jusnaturalismo de Tomás de Aquino",
+      "enunciado": "A Faculdade de Direito Y promove um seminário sobre a hierarquia das leis. Um estudante pergunta como a 'Lei Humana' deve se relacionar com a 'Lei Eterna' e a 'Lei Natural', citando a classificação elaborada por Tomás de Aquino na 'Suma Teológica'. O professor explica que, para o pensamento tomista, a legitimidade da lei humana está intrinsecamente ligada à sua derivação de uma ordem superior. Assinale a opção que apresenta, corretamente, a visão de Tomás de Aquino.",
+      "nivel": "medio",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A lei humana é uma derivação da lei natural, possuindo força de lei apenas se estiver de acordo com a razão e com a justiça, perdendo o caráter de lei caso se torne uma corrupção da norma.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A lei humana é totalmente independente da lei natural, sendo a vontade do príncipe a fonte última de validade, independentemente de qualquer critério moral ou ético prévio.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A lei eterna é inacessível à razão humana, sendo a lei humana a única norma que deve orientar a conduta dos cidadãos, sem qualquer necessidade de fundamento metafísico.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Tomás de Aquino defende que a lei natural é mutável e subjetiva, devendo o legislador adaptar a lei humana conforme as conveniências políticas de cada época e lugar específico.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Jusnaturalismo, Positivismo Jurídico e Pós-Positivismo"
+      ],
+      "comentario": "Gabarito: Letra A. Para Tomás de Aquino, a lei humana é uma aplicação da lei natural. Se a lei humana se afasta da lei natural, ela é considerada uma 'perversão da lei' e não obriga em consciência. O pensamento tomista integra a razão humana à ordem divina, sustentando que a justiça é o critério de validade da norma jurídica, rejeitando a ideia de que a lei positiva seja independente de critérios morais.",
+      "referencias": [
+        {
+          "titulo": "Suma Teológica",
+          "autores": "Tomás de Aquino"
+        }
+      ]
+    },
+    {
+      "vinheta": "Contratualismo de Immanuel Kant",
+      "enunciado": "O Estado Beta, em um ímpeto de reforma administrativa, propõe uma lei que permite ao Chefe do Executivo restringir certas liberdades individuais sem processo legislativo, sob o argumento de que a 'felicidade do povo' é o fim supremo do Direito. Um grupo de cidadãos questiona a constitucionalidade da norma, invocando a autonomia da vontade e a dignidade humana como limites inegociáveis à autoridade estatal. Considerando que a norma não possui cláusula de vigência temporária e não houve trânsito em julgado de decisão judicial sobre o tema, você é consultado sobre a compatibilidade dessa proposta com a filosofia política de Immanuel Kant. O cliente indaga se a busca pela felicidade pode ser o fundamento legitimador da legislação, segundo a doutrina kantiana. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A legitimidade do Direito kantiano deriva da utilidade social, permitindo que o legislador substitua a autonomia individual pela vontade estatal sempre que houver necessidade de ordem pública, sendo o contrato social um instrumento de gestão utilitarista.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Para Kant, o contrato social é um mero dispositivo de conveniência política, autorizando o soberano a dispor sobre direitos fundamentais sem restrições, contanto que o governo seja eleito pelo voto direto.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A proposta do Estado Beta é legítima, pois para Kant o soberano possui o dever de promover a felicidade geral, podendo restringir liberdades individuais quando o bem-estar coletivo for prioritário, independentemente de processo legislativo.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O Direito, para Kant, deve ser guiado pelo imperativo categórico, sendo ilegítima a imposição de uma visão de felicidade pelo Estado, pois o Direito visa garantir a coexistência das liberdades individuais.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Jusnaturalismo, Positivismo Jurídico e Pós-Positivismo"
+      ],
+      "comentario": "Gabarito: Letra D. Kant defende, em sua Metafísica dos Costumes, que o Direito é o conjunto de condições sob as quais o arbítrio de um pode ser conciliado com o arbítrio de outro segundo uma lei universal de liberdade. O Estado não pode impor uma concepção paternalista de felicidade, pois isso violaria a autonomia dos indivíduos, que devem ser tratados como fins em si mesmos e não como meios para um fim estatal. As demais alternativas falham ao atribuir a Kant uma visão utilitarista ou paternalista do Estado, o que é frontalmente combatido pelo autor.",
+      "referencias": [
+        {
+          "titulo": "Metafísica dos Costumes",
+          "autores": "Immanuel Kant"
+        }
+      ]
+    },
+    {
+      "vinheta": "Positivismo Normativista de H.L.A. Hart",
+      "enunciado": "No Município Alfa, uma norma municipal impõe uma sanção administrativa sem que exista qualquer regra de reconhecimento prévia ou procedimento estabelecido em lei superior, gerando insegurança jurídica. O Executivo local argumenta que, diante do silêncio da lei, o administrador pode agir discricionariamente para suprir lacunas, baseando-se em sua própria interpretação do interesse público. Considerando que não há norma de competência delegada e o ato não possui caráter de urgência, você deve fundamentar sua resposta na teoria do positivismo jurídico de H.L.A. Hart, especificamente sobre a estrutura do sistema jurídico. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "dificil",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A discricionariedade apontada pelo Executivo é a característica definidora do positivismo hartiano, que prioriza a vontade do aplicador da lei em detrimento da estrutura de regras impostas ao sistema, dispensando a regra de reconhecimento.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A validade jurídica exige a existência de regras secundárias, notadamente a regra de reconhecimento, que confere autoridade às normas primárias, sendo o ato municipal nulo por falta de fundamento normativo.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O ato é válido, pois Hart reconhece que, na ausência de regras, a discricionariedade do administrador se torna a fonte primária de validade jurídica, superando a necessidade de normas secundárias de adjudicação.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A validade do ato municipal decorre da norma fundamental kelseniana, que, independentemente de regras secundárias de Hart, autoriza qualquer ato administrativo que vise ao bem-estar da coletividade por meio de discricionariedade absoluta.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Jusnaturalismo, Positivismo Jurídico e Pós-Positivismo"
+      ],
+      "comentario": "Gabarito: Letra B. H.L.A. Hart, em 'O Conceito de Direito', sustenta que um sistema jurídico é a união de regras primárias e secundárias. A regra de reconhecimento é a norma secundária fundamental que determina os critérios de validade das normas primárias. Sem essa base normativa, não há sistema jurídico, sendo, portanto, nulo o ato que carece de suporte em regra válida do ordenamento. As demais alternativas erram ao confundir a discricionariedade hartiana (restrita à textura aberta da linguagem) com um poder discricionário absoluto e sem base normativa.",
+      "referencias": [
+        {
+          "titulo": "O Conceito de Direito",
+          "autores": "H.L.A. Hart"
+        }
+      ]
+    },
+    {
+      "vinheta": "Pós-positivismo e a Teoria de Robert Alexy",
+      "enunciado": "O Tribunal de Justiça do Estado Gama enfrenta um conflito entre o direito à liberdade de expressão e o direito à proteção da honra em um caso de repercussão nacional. O relator propõe a aplicação da técnica da ponderação, sustentando que os direitos fundamentais, em caso de colisão, devem ser sopesados para determinar o peso de cada um na circunstância concreta. Considerando que a decisão não possui caráter definitivo e está sujeita a recurso, você é chamado a emitir um parecer sobre a aplicação dessa técnica à luz da teoria de Robert Alexy. O tribunal questiona se a ponderação é um método arbitrário ou se obedece a critérios racionais de fundamentação. Sobre o caso narrado, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A ponderação é regida pela Lei do Peso, que exige a análise da intensidade da interferência, da importância do princípio oposto e da segurança da premissa fática, garantindo racionalidade ao sopesamento.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Alexy defende que, diante de princípios em conflito, o juiz deve sempre priorizar o direito à liberdade de expressão, por ser este o princípio que sustenta a estrutura democrática do Estado, independentemente de qualquer análise de peso.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A ponderação é considerada por Alexy como um método puramente subjetivo e intuitivo, pois não existem critérios lógicos para comparar princípios, sendo a decisão judicial um ato de vontade puramente discricionário do julgador.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A colisão de direitos fundamentais deve ser resolvida pela aplicação estrita da regra da subsunção, sendo a ponderação uma técnica restrita à interpretação de normas infraconstitucionais de caráter administrativo e sem valor constitucional.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Jusnaturalismo, Positivismo Jurídico e Pós-Positivismo"
+      ],
+      "comentario": "Gabarito: Letra A. Robert Alexy, em 'Teoria dos Direitos Fundamentais', propõe a ponderação como um procedimento racional de decisão, estruturado pela Lei do Peso. A ponderação não é arbitrária, pois exige que o juiz justifique o peso atribuído aos princípios em conflito com base em critérios objetivos de intensidade de interferência e importância da proteção. As demais alternativas falham ao negar a natureza racional da ponderação ou ao sugerir a subsunção como método para colisão de princípios.",
+      "referencias": [
+        {
+          "titulo": "Teoria dos Direitos Fundamentais",
+          "autores": "Robert Alexy"
+        }
+      ]
+    },
+    {
+      "vinheta": "Jusnaturalismo de Thomas Hobbes",
+      "enunciado": "Em uma obra clássica, o autor discorre sobre a natureza humana e a necessidade de um poder soberano absoluto para evitar a 'guerra de todos contra todos'. O Estado, criado por meio de um pacto de submissão, tem como finalidade precípua a preservação da vida e a garantia da paz social, sendo a vontade do soberano a própria fonte da lei civil. Considerando que o contrato não prevê cláusulas de revogação e que o soberano detém o monopólio da força, um grupo de estudiosos debate se o súdito possui o direito de resistência contra o soberano caso este não cumpra o objetivo de garantir a segurança. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "dificil",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Hobbes defende que o pacto social é revogável a qualquer tempo pela vontade da maioria, permitindo que os súditos destituam o soberano caso este não promova a felicidade pública ou o bem-estar social.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O direito de resistência em Hobbes é restrito à hipótese de o soberano ameaçar diretamente a vida do súdito, pois a preservação da própria vida é a base do pacto social.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A resistência ao soberano é absoluta e incondicional em Hobbes, uma vez que a autoridade estatal é meramente precária e depende da aprovação constante dos cidadãos para se manter legítima no exercício do poder.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O súdito possui um amplo direito de resistência sempre que o soberano editar leis contrárias aos interesses econômicos, pois a propriedade privada é um direito natural inalienável e superior ao Estado em qualquer circunstância.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Jusnaturalismo, Positivismo Jurídico e Pós-Positivismo"
+      ],
+      "comentario": "Gabarito: Letra B. Em 'Leviatã', Hobbes estabelece que o objetivo do pacto é a segurança. Embora o poder do soberano seja absoluto, o súdito mantém o direito natural de se defender caso o soberano tente matá-lo, pois o indivíduo não pode abrir mão do direito à sua própria vida, que é o motivo original da celebração do contrato. As alternativas incorretas atribuem a Hobbes um direito de resistência amplo ou democrático, o que contradiz a natureza absoluta do soberano hobbesiano.",
+      "referencias": [
+        {
+          "titulo": "Leviatã",
+          "autores": "Thomas Hobbes"
+        }
+      ]
+    },
+    {
+      "vinheta": "Ronald Dworkin e a Integridade do Direito",
+      "enunciado": "O Supremo Tribunal Federal, em um caso complexo envolvendo a interpretação de uma cláusula constitucional aberta, deve decidir entre duas teses: uma baseada na vontade original dos constituintes e outra focada na integridade do sistema, buscando a melhor interpretação que torne o Direito o 'melhor que pode ser'. Considerando que não há precedente vinculante sobre o tema e o caso não possui trânsito em julgado, você é consultado sobre a abordagem de Ronald Dworkin para esse dilema interpretativo. O cliente quer saber se, para Dworkin, o juiz possui total liberdade para criar novos direitos ou se ele está vinculado a algum padrão de coerência. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A teoria da integridade exige que o juiz siga estritamente a vontade do legislador original (intencionalismo), ignorando o contexto social atual e os princípios morais que permeiam o ordenamento jurídico vigente.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O juiz deve buscar a interpretação que garanta a integridade do Direito, tratando o ordenamento como um conjunto coerente de princípios, o que limita a discricionariedade judicial por meio da coerência com o passado institucional.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Dworkin defende que o juiz deve atuar como um legislador, criando direitos novos com base em sua convicção pessoal e metas políticas, visto que o Direito é uma construção subjetiva sem vínculos com o passado institucional.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Para Dworkin, casos difíceis são resolvidos pelo exercício de discricionariedade forte, onde o juiz tem poder total para decidir com base em razões utilitaristas, desvinculado de princípios ou de qualquer coerência sistêmica.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Jusnaturalismo, Positivismo Jurídico e Pós-Positivismo"
+      ],
+      "comentario": "Gabarito: Letra B. Ronald Dworkin, em 'Levando os Direitos a Sério' e 'O Império do Direito', rejeita a ideia de discricionariedade judicial forte. O juiz deve buscar a 'única resposta correta' através da integridade, que exige que a decisão seja coerente com os princípios que dão sentido ao sistema jurídico, sendo o Direito uma prática interpretativa que busca o melhor ajuste e a melhor justificação moral. As alternativas incorretas descrevem o juiz como um legislador ou defensor da discricionariedade, o que Dworkin refuta.",
+      "referencias": [
+        {
+          "titulo": "O Império do Direito",
+          "autores": "Ronald Dworkin"
+        }
+      ]
+    },
+    {
+      "vinheta": "Teoria da Norma - Validade, Vigência e Eficácia (Norberto Bobbio)",
+      "enunciado": "A sociedade empresária Horizonte Ltda., sediada no Município Alfa, celebrou um contrato comercial com cláusulas complexas. Durante a execução da avença, de caráter contínuo e duração superior a cinco anos, surgiu uma divergência interpretativa entre os sócios a respeito de uma norma jurídica federal que regulamenta o setor, publicada regularmente há três meses.\n\nDiante da controvérsia e buscando compreender se a referida norma estaria apta a produzir efeitos jurídicos concretos no ordenamento pátrio, os diretores procuraram você para, na qualidade de advogado, prestar a devida orientação jurídica com base na Teoria do Ordenamento Jurídico.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "facil",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A eficácia jurídica de uma norma designa a sua aptidão para produzir efeitos jurídicos e concretizar direitos e obrigações, podendo ocorrer de forma independente da sua validade formal e material.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A vigência denota a existência temporal da norma, enquanto a eficácia consubstancia a aptidão para produzir efeitos, sendo conceitos distintos na teoria tridimensional e estrutural do direito.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A validade formal de uma norma jurídica assegura automaticamente a sua eficácia social plena, independentemente do comportamento prático dos destinatários perante o comando normativo.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A eficácia social e a validade normativa constituem o mesmo atributo jurídico, de modo que toda norma formalmente válida possui, por força de lei, plena eficácia social imediata.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Teoria da Norma, Hermenêutica Jurídica e Justiça"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme a Teoria do Ordenamento Jurídico consolidada na dogmática jurídica e na obra de Norberto Bobbio, vigência, validade e eficácia são critérios distintos. A vigência refere-se à existência temporal da norma (desde sua publicação até eventual revogação); a validade diz respeito à sua conformidade formal e material com as normas superiores do ordenamento; e a eficácia consubstancia a aptidão para produzir efeitos jurídicos, ou a efetiva observância pelos destinatários. As demais opções erram ao confundir esses planos normativos autônomos, afirmando erroneamente que validade implica eficácia automática ou que eficácia e validade seriam o mesmo atributo.",
+      "referencias": [
+        {
+          "titulo": "Teoria do Ordenamento Jurídico",
+          "autores": "Norberto Bobbio"
+        }
+      ]
+    },
+    {
+      "vinheta": "Teoria da Justiça - John Rawls",
+      "enunciado": "Mariana, estudante de Direito, debate com seus colegas sobre os fundamentos éticos que legitimam a distribuição de bens e encargos sociais em uma sociedade democrática contemporânea. Ela sustenta que as instituições básicas devem assegurar a igualdade equitativa de oportunidades e proteger as liberdades fundamentais de todos.\n\nPara fundamentar sua argumentação teórica perante o grupo, Mariana recorre à célebre obra filosófica que introduz os conceitos de 'véu da ignorância' e da 'posição original'.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O princípio da diferença, formulado por John Rawls, admite desigualdades socioeconômicas desde que estas resultem em vantagens compensatórias para os membros menos favorecidos da sociedade.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O utilitarismo rawlsiano prioriza o bem-estar da maioria da população, desconsiderando as garantias individuais básicas daqueles que se encontram em posição de vulnerabilidade.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A posição original sob o véu da ignorância visa maximizar a utilidade agregada total da comunidade, sacrificando liberdades individuais em prol do crescimento econômico global.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A justiça como equidade estabelece que a distribuição de recursos públicos deve ser estritamente igualitária em termos absolutos, vedando qualquer tipo de desigualdade de renda.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Teoria da Norma, Hermenêutica Jurídica e Justiça"
+      ],
+      "comentario": "Gabarito: Letra A. A teoria da justiça como equidade de John Rawls estrutura-se em dois princípios fundamentais: o princípio das liberdades iguais para todos e o princípio socioeconômico, que engloba a igualdade equitativa de oportunidades e o princípio da diferença. Este último estipula que eventuais desigualdades econômicas e sociais só são justas se gerarem benefícios compensatórios para os menos favorecidos. As demais alternativas distorcem a teoria rawlsiana ao confundi-la com o utilitarismo, ou ao defenderem uma igualdade absoluta incompatível com a própria estrutura do princípio da diferença.",
+      "referencias": [
+        {
+          "titulo": "Uma Teoria da Justiça",
+          "autores": "John Rawls"
+        }
+      ]
+    },
+    {
+      "vinheta": "Solução de Antinomias Jurídicas (Norberto Bobbio)",
+      "enunciado": "O Estado Alfa promulgou recentemente duas leis ordinárias válidas e vigentes que disciplinam de maneira diametralmente oposta a concessão de determinado benefício fiscal no âmbito de sua competência legislativa concorrente. A primeira norma é especial e foi publicada em momento anterior, ao passo que a segunda norma é geral, sobreveio de forma posterior e não contém cláusula expressa de revogação da legislação anterior.\n\nDiante da divergência intransponível entre os comandos normativos aplicáveis ao seu caso, a sociedade empresária interessada procurou o setor jurídico para entender qual critério hermenêutico deve ser adotado.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "facil",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A antinomia de segundo grau estabelecida entre o critério cronológico e o critério da especialidade comporta soluções variadas, prevalecendo na doutrina tradicional a regra de que a lei especial derroga a geral, mesmo sendo anterior.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A lei posterior geral prevalece automaticamente sobre a lei anterior especial, tendo em vista que a vontade do legislador recente expressa a soberania popular em grau superior.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A antinomia deve ser resolvida mediante a aplicação exclusiva do critério cronológico, revogando-se integralmente a norma anterior por ser incompatível com o diploma posterior.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O conflito normativo gerado entre a lei especial anterior e a lei geral posterior exige a ponderação principiológica, pois o critério hierárquico é inaplicável na hipótese.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Teoria da Norma, Hermenêutica Jurídica e Justiça"
+      ],
+      "comentario": "Gabarito: Letra A. Conforme a teoria das antinomias de Norberto Bobbio, o confronto entre o critério cronológico (lei posterior derroga anterior) e o critério da especialidade (lei especial derroga geral) quando se trata de uma lei especial anterior e uma lei geral posterior gera uma antinomia de segundo grau. A doutrina tradicional e majoritária estabelece que o critério da especialidade prevalece sobre o cronológico, de modo que a lei especial anterior continua a reger a matéria específica, não sendo revogada pela lei geral posterior, salvo expressa manifestação em contrário. As demais opções incorrem em erro ao aplicar erroneamente a revogação cronológica ou descartar a regra da especialidade.",
+      "referencias": [
+        {
+          "titulo": "Teoria do Ordenamento Jurídico",
+          "autores": "Norberto Bobbio"
+        }
+      ]
+    },
+    {
+      "vinheta": "Utilitarismo e Justiça (Jeremy Bentham e John Stuart Mill)",
+      "enunciado": "Durante uma conferência acadêmica sobre os fundamentos filosóficos do direito positivo, o expositor debatia os critérios que devem orientar o legislador na criação de leis justas. O palestrante defendeu que a bondade ou a justiça de uma norma jurídica devem ser aferidas primordialmente por sua capacidade de maximizar o bem-estar e a felicidade geral da coletividade afetada, sem prejuízo da ponderação quantitativa das consequências.\n\nDiante dessa premissa filosófica fundamentada na tradição utilitarista clássica, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A vertente utilitarista restringe a validade de qualquer norma jurídica à proteção absoluta e incondicional dos direitos subjetivos individuais contra as decisões da maioria.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O critério de justiça utilitarista baseia-se na intuição deontológica pura, desconsiderando por completo as consequências práticas e sociais decorrentes da aplicação das leis.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A filosofia utilitarista rejeita qualquer cálculo quantitativo ou qualitativo de consequências, priorizando dogmaticamente a moralidade intrínseca dos atos individuais.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O utilitarismo fundamenta a justiça na maximização da utilidade coletiva, entendida como a promoção do maior prazer e a redução da dor para o maior número de indivíduos.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Teoria da Norma, Hermenêutica Jurídica e Justiça"
+      ],
+      "comentario": "Gabarito: Letra D. O utilitarismo, cujos principais expoentes são Jeremy Bentham e John Stuart Mill, é uma teoria teleológica e consequencialista que define a justiça e a moralidade de uma ação ou norma com base na sua utilidade, consubstanciada na maximização do bem-estar, do prazer e da felicidade para o maior número possível de pessoas. As demais alternativas estão incorretas porque o utilitarismo não protege direitos subjetivos de forma absoluta contra a maioria, não adota uma postura deontológica pura (como Kant) e baseia-se justamente no cálculo de consequências.",
+      "referencias": [
+        {
+          "titulo": "Uma Introdução aos Princípios da Moral e da Legislação",
+          "autores": "Jeremy Bentham"
+        }
+      ]
+    },
+    {
+      "vinheta": "Integração e Hermenêutica Jurídica (Miguel Reale)",
+      "enunciado": "Um magistrado do Estado Beta deparou-se com uma controvérsia inédita submetida à sua jurisdição, na qual a legislação vigente apresentava uma clara lacuna normativa, sem que houvesse transcurso de prazo decadencial ou preclusão processual. Para solucionar o caso concreto com justiça e segurança jurídica, o juiz valeu-se da analogia e dos princípios gerais do direito, conforme preconiza a Teoria Tridimensional do Direito.\n\nDiante dessa situação hipotética, assinale a afirmativa correta sobre a integração das lacunas e a hermenêutica jurídica na perspectiva de Miguel Reale.",
+      "nivel": "facil",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A lacuna normativa evidencia a incompletude lógica do ordenamento jurídico em si, exigindo a criação de nova lei pelo Poder Judiciário por meio de analogia estrita.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A equidade constitui um método de interpretação literal que dispensa o recurso aos valores sociais, restringindo-se à aplicação mecânica do texto legal preexistente.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O ordenamento jurídico é considerado completo em termos institucionais, cabendo ao intérprete utilizar métodos de integração, como a analogia e a equidade, para preencher lacunas técnicas.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A tridimensionalidade do direito restringe-se ao plano puramente normativo, ignorando os fatos sociais e os valores éticos na tarefa de colmatação das lacunas.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Teoria da Norma, Hermenêutica Jurídica e Justiça"
+      ],
+      "comentario": "Gabarito: Letra C. Na perspectiva da Teoria Tridimensional do Direito de Miguel Reale, o ordenamento jurídico é um sistema dinâmico e aberto, considerado completo em sua unidade institucional, embora apresente lacunas técnicas que devem ser integradas pelo aplicador do direito por meio de métodos como a analogia, os costumes e os princípios gerais do direito (além da equidade quando autorizada). As demais alternativas são falsas porque o ordenamento não é logicamente incompleto a ponto de falhar em sua totalidade, a equidade não se restringe à interpretação literal e a tridimensionalidade engloba fato, valor e norma.",
+      "referencias": [
+        {
+          "titulo": "Lições Preliminares de Direito",
+          "autores": "Miguel Reale"
+        }
+      ]
+    },
+    {
+      "vinheta": "Interpretação e Argumentação Jurídica - Tópica e Retórica",
+      "enunciado": "A Teoria da Argumentação Jurídica de Theodor Viehweg resgata a Tópica como uma técnica de pensamento voltada para o problema, em que as premissas não são dadas de antemão de forma axiomática, mas buscadas a partir do repertório de opiniões aceitas (topoi) no contexto social.\n\nEm um julgamento complexo perante o Tribunal de Justiça do Estado Alfa, regido pela legislação processual civil vigente e envolvendo a ponderação entre a liberdade de expressão e a proteção da honra em redes sociais, o relator fundamentou expressamente sua decisão com base nos consensos sociais vigentes e nos lugares comuns da argumentação jurídica prática.\n\nDiante dessa situação hipotética e à luz da hermenêutica filosófica, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A decisão fundamentada na Tópica demonstra que o raciocínio jurídico é um pensamento a partir de problemas, no qual as premissas normativas e fáticas são construídas dialeticamente no caso concreto.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A argumentação jurídica baseada em topoi descarta por completo a necessidade de fundamentação normativa, limitando-se a apelos emocionais e retóricos sem vínculo com o sistema.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O método tópico restringe a atividade hermenêutica à dedução lógica silogística estrita, desconsiderando os valores sociais e os consensos práticos presentes na comunidade.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O uso da Tópica jurídica pressupõe a existência de um sistema axiomático fechado, onde todas as soluções já se encontram previamente dadas no ordenamento jurídico positivo.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Teoria da Norma, Hermenêutica Jurídica e Justiça"
+      ],
+      "comentario": "Gabarito: Letra A. A Tópica jurídica, conforme teorizada por Theodor Viehweg, caracteriza-se como um estilo de pensamento orientado para o problema, contrapondo-se ao sistema dedutivo axiomático estrito. Nela, o intérprete busca nos 'topoi' os argumentos necessários para a construção da solução justa no caso concreto, construindo dialeticamente as premissas. As demais proposições estão incorretas porque a Tópica rejeita o formalismo silogístico puro, não dispensa o vínculo sistêmico e afasta a ideia de um sistema axiomático fechado.",
+      "referencias": [
+        {
+          "titulo": "Tópica e Jurisprudência",
+          "autores": "Theodor Viehweg"
+        }
+      ]
+    },
+    {
+      "vinheta": "Teoria da Justiça - John Rawls e o Véu da Ignorância",
+      "enunciado": "“Imagine que aqueles que se envolvem na cooperação social escolhem juntos, em um ato conjunto, os princípios que devem atribuir os direitos e deveres básicos e determinar a divisão dos benefícios sociais.”\n(RAWLS, John. Uma Teoria da Justiça)\n\nA sociedade empresária Horizonte Ltda., por meio de deliberação formalizada em seu estatuto social, discute internamente um novo plano de distribuição de lucros e remuneração de seus colaboradores, buscando adotar critérios estritamente justos que seriam aprovados por todos, caso os envolvidos desconhecessem antecipadamente suas futuras posições de poder e salários na empresa.\n\nDiante dessa situação hipotética, à luz da Teoria da Justiça de John Rawls, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O modelo rawlsiano exige a maximização utilitarista da felicidade geral, ainda que isso implique sacrifício de direitos fundamentais de minorias vulneráveis na estrutura corporativa.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Os princípios de justiça de Rawls são incompatíveis com qualquer forma de desigualdade econômica, exigindo a absoluta paridade remuneratória em quaisquer circunstâncias produtivas.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Sob o véu da ignorância, os indivíduos escolheriam princípios que assegurem igualdade equitativa de oportunidades e que permitam desigualdades socioeconômicas apenas se estas resultarem em benefícios para os membros menos favorecidos.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A justiça, na perspectiva contratualista de Rawls, é definida estritamente pelo mérito individual pretérito e pela produtividade histórica de cada agente no mercado.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Teoria da Norma, Hermenêutica Jurídica e Justiça"
+      ],
+      "comentario": "Gabarito: Letra C. Segundo a teoria da justiça como equidade de John Rawls, o artifício do 'véu da ignorância' garante que as partes escolham princípios imparciais. Destaca-se o princípio da diferença, que tolera desigualdades sociais e econômicas desde que estas redundem em benefício para os membros menos favorecidos da sociedade. As demais alternativas falham ao confundir o contratualismo rawlsiano com o utilitarismo, pregar igualdade absoluta sem exceções ou fundamentar a justiça no mérito produtivo estrito.",
+      "referencias": [
+        {
+          "titulo": "Uma Teoria da Justiça",
+          "autores": "John Rawls"
+        }
+      ]
+    },
+    {
+      "vinheta": "Validade, Vigência e Eficácia - Norberto Bobbio",
+      "enunciado": "O Município Beta promulgou uma lei complementar dispondo sobre diretrizes urbanísticas específicas, cumprindo rigorosamente todos os trâmites formais de aprovação, sanção e publicação exigidos pela Lei Orgânica local. Contudo, devido à complexidade técnica dos novos sistemas de licenciamento eletrônico exigidos, a norma permaneceu inexequível na prática durante o primeiro ano completo de vigência, sem que nenhum órgão administrativo conseguisse aplicá-la.\n\nDiante desse impasse institucional e buscando compreender o fenômeno jurídico sob a ótica tridimensional da norma, o prefeito consultou a procuradoria municipal.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada à luz da Teoria do Ordenamento Jurídico de Norberto Bobbio.",
+      "nivel": "medio",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A vigência de uma norma jurídica está condicionada estritamente à sua plena eficácia estatística, não subsistindo preceito legal válido que não seja cumprido espontaneamente pela população.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A falta de aplicação prática imediata acarreta a nulidade retroativa da lei, fulminando automaticamente sua validade jurídica desde o momento da publicação oficial.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A norma em questão possui vigência e validade formal garantidas pelo procedimento legislativo regular, embora careça temporariamente de eficácia fática devido à inoperância operacional dos órgãos competentes.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A eficácia social e a validade formal constituem um único conceito normativo, de modo que a inobservância empírica de uma lei equivale juridicamente à sua revogação tácita.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Teoria da Norma, Hermenêutica Jurídica e Justiça"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme a distinção clássica de Norberto Bobbio, validade, vigência e eficácia são critérios distintos. A validade/vigência refere-se à existência formal da norma no ordenamento, criada pelo órgão competente segundo o procedimento adequado, enquanto a eficácia diz respeito à sua efetiva aplicação e cumprimento na realidade social. A ausência momentânea de eficácia não corrói automaticamente a validade formal da lei.",
+      "referencias": [
+        {
+          "titulo": "Teoria do Ordenamento Jurídico",
+          "autores": "Norberto Bobbio"
+        }
+      ]
+    },
+    {
+      "vinheta": "Integração e Hermenêutica Jurídica - Miguel Reale",
+      "enunciado": "Durante a análise de uma demanda civil complexa, o magistrado titular de uma Vara Cível deparou-se com uma lacuna legislativa acerca de nova modalidade contratual digital, inexistindo previsão expressa na legislação regente. Para solucionar a controvérsia, aplicou a analogia e os princípios gerais do direito, articulando a norma ao contexto axiológico e social da época.\n\nInconformada com o resultado, a parte vencida sustentou em recurso que o juiz teria extrapolado sua função ao atuar como legislador positivo, desrespeitando o positivismo kelseniano estrito.\n\nDiante da situação fática narrada e sob a perspectiva da Teoria Tridimensional do Direito de Miguel Reale, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A atuação integrativa do magistrado reflete a correta compreensão da tridimensionalidade jurídica, articulando fato, valor e norma na superação das lacunas sem se distanciar da concretude axiológica da experiência.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A integração de lacunas por analogia viola o princípio da separação de poderes, uma vez que a dimensão normativa do direito é autossuficiente e hermética, vedando qualquer atividade criativa do juiz.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O ordenamento jurídico é um sistema puramente lógico e estático, cujas lacunas devem ser preenchidas exclusivamente por decretos regulamentares do Poder Executivo, sendo defeso ao Judiciário integrar normas.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A Teoria Tridimensional restringe o conceito de direito à norma escrita, considerando os fatos econômicos e sociais elementos irrelevantes para a interpretação e a aplicação judicial.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Teoria da Norma, Hermenêutica Jurídica e Justiça"
+      ],
+      "comentario": "Gabarito: Letra A. Para Miguel Reale, o Direito não se reduz à norma posta, constituindo uma realidade tridimensional dinâmica que integra fato, valor e norma. Diante de lacunas, o intérprete não atua como legislador arbitrário, mas realiza a integração buscando a harmonia axiológica do ordenamento diante do fato social subjacente. As demais opções incorrem em equívocos ao defenderem o fechamento hermético do positivismo estrito ou a exclusão dos fatos e valores.",
+      "referencias": [
+        {
+          "titulo": "Lições Preliminares de Direito",
+          "autores": "Miguel Reale"
+        }
+      ]
+    },
+    {
+      "vinheta": "Utilitarismo e Justiça - Jeremy Bentham e John Stuart Mill",
+      "enunciado": "Em um debate legislativo sobre a destinação de verbas públicas em um grande município, dois vereadores sustentavam posições divergentes amparadas em correntes filosófico-jurídicas distintas. O primeiro defendia a alocação de recursos em prol do maior bem-estar quantitativo para o maior número absoluto de cidadãos. O segundo, alinhado a uma vertente utilitarista reformulada, argumentava que certas liberdades individuais e prazeres de ordem superior, como a cultura e a educação básica, possuem valor qualitativo intrínseco que não pode ser soterrado por meros cálculos quantitativos de massa.\n\nDiante dessa situação hipotética, com base nas vertentes do utilitarismo clássico e refinado, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Tanto Bentham quanto Mill defendem que a justiça distributiva deve basear-se em direitos naturais inalienáveis, rejeitando por completo qualquer critério de maximização da utilidade social.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Jeremy Bentham recusa a mensuração matemática do prazer, sustentando que a justiça decorre unicamente de imperativos categóricos formais independentes das consequências práticas.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O utilitarismo de John Stuart Mill restringe a felicidade coletiva à satisfação de impulsos puramente materiais e econômicos, desprezando a educação e a cultura como fins públicos.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O utilitarismo quantitativo de Jeremy Bentham equipara todas as formas de prazer, enquanto John Stuart Mill introduz a distinção qualitativa entre os prazeres, valorizando aspectos morais e intelectuais superiores.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Teoria da Norma, Hermenêutica Jurídica e Justiça"
+      ],
+      "comentario": "Gabarito: Letra D. Historicamente, Jeremy Bentham fundou o utilitarismo quantitativo, defendendo que a utilidade é mensurável de forma homogênea (o maior bem para o maior número). Em contrapartida, John Stuart Mill refinou a teoria ao introduzir a distinção qualitativa entre prazeres inferiores e superiores. As demais alternativas estão incorretas porque o utilitarismo repudia direitos naturais abstratos e imperativos categóricos formais, focando essencialmente nas consequências e na utilidade.",
+      "referencias": [
+        {
+          "titulo": "O Utilitarismo",
+          "autores": "John Stuart Mill e Jeremy Bentham"
+        }
+      ]
+    },
+    {
+      "vinheta": "Teoria da Norma - Eficácia Social e Vigência (Hans Kelsen e Norberto Bobbio)",
+      "enunciado": "O Estado Alfa promulgou recentemente uma lei de estrito controle ambiental que estabelecia obrigações drásticas e imediatas para indústrias de pequeno porte, prevendo severas sanções pecuniárias para os infratores. No entanto, por absoluta falta de regulamentação técnica de órgãos fiscalizadores e ausência de aparelhamento estatal, a norma tornou-se letra morta na prática cotidiana, jamais sendo aplicada ou observada espontaneamente pela sociedade, sem que tenha ocorrido qualquer ato legislativo posterior de revogação.\n\nDiante do impasse operacional e da insegurança jurídica generalizada instalada no setor produtivo local, a federação das indústrias procurou você para, na qualidade de advogado(a), prestar a devida orientação jurídica acerca da distinção entre a existência formal e a efetividade social da referida norma.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "dificil",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A inobservância cotidiana e a total falta de aplicação estatal acarretam a revogação tácita imediata da lei por desuso, fazendo com que perca automaticamente sua validade originária perante o ordenamento jurídico.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A norma em questão possui vigência formal por ter integrado o ordenamento após o devido processo legislativo, mas carece de eficácia social, demonstrando a cisão entre a validade lógico-jurídica e a efetividade sociológica.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A eficácia social plena de uma norma jurídica constitui requisito prévio e indispensável para a sua vigência formal, razão pela qual a lei nunca chegou a ingressar validamente no sistema normativo.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A ausência de aplicação prática contínua elimina retroativamente a coercibilidade do preceito legal, transformando-o em mera recomendação moral destituída de qualquer relevância para a teoria do direito.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Teoria da Norma, Hermenêutica Jurídica e Justiça"
+      ],
+      "comentario": "Gabarito: Letra B. A questão aborda a tridimensionalidade e a distinção clássica da Teoria do Direito (reforçada por Norberto Bobbio e Hans Kelsen) entre validade (existência formal no ordenamento jurídico), vigência (dimensão temporal da norma) e eficácia (efetividade social ou cumprimento espontâneo/aplicação pelos órgãos estatais). Uma norma pode ser perfeitamente válida e vigente, mesmo que careça de eficácia social, pois a validade decorre do procedimento formal de criação, enquanto a eficácia refere-se à sua incidência na realidade fática. A tese de que a lei perde a validade por desuso é falsa no direito brasileiro, onde o costume contra legem não revoga leis, exigindo-se sempre expressa revogação por outra norma posterior. Da mesma forma, a eficácia social não é condição prévia para a vigência.",
+      "referencias": [
+        {
+          "titulo": "Teoria da Norma Jurídica",
+          "autores": "Norberto Bobbio"
+        }
+      ]
+    },
+    {
+      "vinheta": "Hermenêutica e Argumentação Jurídica - Tópica e Retórica (Theodor Viehweg e Chaïm Perelman)",
+      "enunciado": "Em um tribunal de apelação do Estado Beta, o relator de um litígio civil complexo fundamentou sua decisão de maneira estritamente dedutiva, partindo de premissas legais abstratas e universais, recusando-se a examinar os argumentos tópicos, os valores sociais envolvidos e as peculiaridades retóricas apresentadas pelas partes sob o argumento de que a subsunção lógica pura esgotaria o papel jurisdicional.\n\nInconformada com a negativa de debate sobre os tópicos centrais da controvérsia, a defesa técnica interpôs recurso alegando a insuficiência do modelo estritamente formalista e postulando a adoção de uma perspectiva tópico-retórica na argumentação jurídica, em conformidade com as diretrizes teóricas contemporâneas.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A retórica jurídica tem por objetivo único a obtenção de consensos unânimes e irrestritos, desconsiderando a pluralidade de opiniões e a necessidade de justificação racional das decisões judiciais.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A tópica jurídica, resgatada por Theodor Viehweg, caracteriza-se como um pensamento de problemas voltado à busca de premissas aceitáveis, contrapondo-se ao dogmatismo puramente dedutivo diante de casos difíceis.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A argumentação retórica descrita por Chaïm Perelman restringe-se exclusivamente à demonstração lógica formal, na qual a persuasão do auditório universal depende de cálculos matemáticos de veracidade.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O modelo subsuntivo dedutivo é o único método compatível com o Estado Democrático de Direito, sendo expressamente vedado ao magistrado o uso de argumentos tópicos baseados em valores extrajurídicos.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Teoria da Norma, Hermenêutica Jurídica e Justiça"
+      ],
+      "comentario": "Gabarito: Letra B. A Teoria da Argumentação Jurídica contemporânea, especialmente através de Theodor Viehweg (Tópica e Jurisprudência) e Chaïm Perelman (Nova Retórica), demonstra que o raciocínio jurídico nos casos difíceis (hard cases) não se reduz a uma mera subsunção silogística dedutiva. A tópica é um pensamento orientado a problemas, onde o intérprete parte de pontos de vista aceitáveis (tópicos) para fundamentar suas decisões. As demais alternativas falham ao restringir a retórica à demonstração matemática, vedar o uso de valores ou exigir consensos unânimes impossíveis.",
+      "referencias": [
+        {
+          "titulo": "Tópica e Jurisprudência",
+          "autores": "Theodor Viehweg"
+        }
+      ]
+    },
+    {
+      "vinheta": "Teoria da Justiça - Utilitarismo e Direitos Individuais (Jeremy Bentham e John Stuart Mill)",
+      "enunciado": "O governo do Município Gamma aprovou um plano de desapropriação em massa de uma comunidade tradicional histórica para construir um grande complexo de entretenimento e turismo de alto luxo. Os defensores da medida argumentaram, com base em cálculos utilitaristas tradicionais, que o projeto maximizaria a felicidade agregada da maioria da população municipal através da arrecadação tributária e geração de empregos indiretos, justificando o sacrifício dos direitos da minoria residente.\n\nLideranças comunitárias procuraram você, na qualidade de advogado(a), para contestar a validade ética e jurídica dessa justificativa utilitarista pura perante os tribunais superiores, invocando a proteção de direitos fundamentais.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada com base na crítica ao utilitarismo cru.",
+      "nivel": "dificil",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "John Stuart Mill defendia que o cálculo utilitarista deve desconsiderar completamente a qualidade dos prazeres, equiparando perfeitamente interesses materiais e direitos humanos fundamentais.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O princípio da utilidade impede categoricamente qualquer forma de intervenção estatal na propriedade privada, tornando nula toda e qualquer desapropriação voltada al ao fomento do turismo local.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A filosofia utilitarista de Jeremy Bentham consagra a primazia inegociável dos direitos individuais subjetivos sobre qualquer interesse coletivo ou utilidade econômica estatal de curto prazo.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O utilitarismo puro falha em proteger adequadamente os direitos fundamentais das minorias, pois subordina a dignidade humana e a justiça distributiva ao cálculo maximizador da felicidade coletiva geral.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Teoria da Norma, Hermenêutica Jurídica e Justiça"
+      ],
+      "comentario": "Gabarito: Letra D. Uma das principais críticas teóricas ao utilitarismo (formulada com vigor por autores como John Rawls e criticada por liberais deontológicos) reside no fato de que o cálculo da maximização da utilidade agregada da maioria pode sacrificar injustamente os direitos e interesses de minorias, tratando os indivíduos como meros meios. Bentham e Mill conceberam o utilitarismo com nuances (como a distinção qualitativa de prazeres em Mill), mas a estrutura utilitarista clássica enfrenta severas objeções quanto à proteção de direitos fundamentais invioláveis. As demais alternativas distorcem os postulados utilitaristas ou invertem o tratamento dado aos direitos individuais.",
+      "referencias": [
+        {
+          "titulo": "Uma Teoria da Justiça / Utilitarismo",
+          "autores": "John Rawls / John Stuart Mill"
+        }
+      ]
+    },
+    {
+      "vinheta": "Solução de Antinomias Jurídicas e Critérios Hermenêuticos (Norberto Bobbio)",
+      "enunciado": "Durante a análise de um caso complexo envolvendo a aplicação simultânea de duas normas vigentes editadas pela mesma autoridade federal, em idêntica data e dotadas da mesma hierarquia formal, constatou-se uma incompatibilidade direta: a Norma X, de caráter geral, proibia expressamente determinada conduta comercial, enquanto a Norma Y, de caráter especial, permitia expressamente a referida conduta para o exato setor econômico em que atua a sociedade empresária Horizonte Ltda.\n\nDiante da divergência aparente entre os dispositivos legais e da necessidade de orientar a diretoria da empresa sobre qual preceito observar, o corpo jurídico interno consultou você.\n\nCom base na Teoria das Antinomias de Norberto Bobbio, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A norma de caráter geral (Norma X) deve sempre prevalecer sobre a norma especial (Norma Y) em virtude do princípio da supremacia formal da generalidade abstrata do legislador federal.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O conflito configura uma antinomia de segundo grau insolúvel, determinando a suspensão temporária de eficácia de ambas as normas até ulterior regulamentação administrativa.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A antinomia entre normas da mesma data e autoridade é insolúvel pelos critérios tradicionais, exigindo a decretação automática de inconstitucionalidade por omissão de ambas as normas no ordenamento pátrio.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A antinomia deve ser solucionada mediante a aplicação do princípio da especialidade (lex specialis derogat legi generali), prevalecendo a Norma Y sobre a Norma X para o setor específico.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Teoria da Norma, Hermenêutica Jurídica e Justiça"
+      ],
+      "comentario": "Gabarito: Letra D. Segundo a teoria de Norberto Bobbio sobre a solução de antinomias jurídicas, quando há conflito entre uma norma geral e uma norma especial (ambas válidas e vigentes), aplica-se o critério da especialidade (lex specialis derogat legi generali), pelo qual a lei especial derroga a geral no âmbito de sua aplicação. O critério cronológico e o hierárquico não se aplicam diretamente na hipótese descrita, pois as normas possuem a mesma data e idêntica hierarquia. Portanto, a Norma Y prevalece para o setor econômico específico.",
+      "referencias": [
+        {
+          "titulo": "Teoria do Ordenamento Jurídico",
+          "autores": "Norberto Bobbio"
+        }
+      ]
+    },
+    {
+      "vinheta": "Integração e Hermenêutica - Lacunas e Equidade (Miguel Reale e Teoria Tridimensional)",
+      "enunciado": "Em uma demanda cível de grande repercussão econômica, o magistrado de piso deparou-se com uma autêntica lacuna normativa no ordenamento jurídico pátrio, havendo total silêncio da lei sobre a hipótese fática apresentada, sem que houvesse proibição legal expressa. Para solucionar a lide sem incorrer em denegação de justiça, o juiz recorreu à analogia, aos costumes e aos princípios gerais do direito, além de ponderar elementos axiológicos e fáticos conforme a Teoria Tridimensional do Direito.\n\nInconformada com o uso de critérios integrativos e equitativos fora da estrita literalidade legal, a parte vencida interpôs recurso sustentando a impossibilidade de criação judicial de normas.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Filosofia do Direito",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O recurso à equidade pelo magistrado configura usurpação de competência legislativa, sendo vedada a sua utilização em qualquer hipótese de integração de lacunas no direito positivo.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A Teoria Tridimensional do Direito de Miguel Reale restringe o conceito jurídico exclusivamente à dimensão normativa formal, vedando qualquer incursão axiológica ou fática na integração das lacunas.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A existência de lacuna normativa impede absolutamente a prolação de sentença de mérito, obrigando o magistrado a remeter obrigatoriamente os autos ao Poder Legislativo para edição de lei integrativa.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A integração de lacunas por meio da analogia, dos costumes e dos princípios gerais do Direito é expressamente autorizada pelo ordenamento jurídico e reflete a dinâmica tridimensional do fenômeno jurídico.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Teoria da Norma, Hermenêutica Jurídica e Justiça"
+      ],
+      "comentario": "Gabarito: Letra D. Conforme a Lei de Introdução às Normas do Direito Brasileiro (LINDB) e a Teoria Tridimensional do Direito de Miguel Reale, diante de lacunas na lei, o juiz não pode se eximir de decidir (vedação ao non liquet), devendo recorrer à analogia, aos costumes e aos princípios gerais do direito. A integração jurídica harmoniza fato, valor e norma, reconhecendo que o Direito é uma realidade viva e complexa. As demais alternativas incorrem em erro ao afirmar que o juiz deve remeter o caso ao legislador ou que a teoria tridimensional exclui fatos e valores.",
+      "referencias": [
+        {
+          "titulo": "Lições Preliminares de Direito",
+          "autores": "Miguel Reale"
+        }
+      ]
+    }
+  ]
+}

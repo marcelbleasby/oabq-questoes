@@ -1,0 +1,171 @@
+{% extends "base.html" %}
+
+{% block title %}{% if editando %}Editar Questão #{{ questao.id }}{% else %}Nova Questão OAB/FGV{% endif %} | OABQ{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <div>
+        <a href="{{ url_for('index') }}" class="back-link">← Voltar para questões</a>
+        <h1>{% if editando %}Editar Questão #{{ questao.id }}{% else %}Nova Questão OAB (Padrão FGV){% endif %}</h1>
+    </div>
+</div>
+
+<form method="POST" action="{{ request.path }}" class="questao-form">
+    <div class="form-grid">
+        <!-- Tema / Contexto -->
+        <div class="form-group form-full">
+            <label for="campo-vinheta" class="form-label">Tema / Resumo do Caso Prático <span class="optional">(opcional)</span></label>
+            <textarea id="campo-vinheta" name="vinheta" class="form-textarea" rows="2"
+                placeholder="Ex: Prerrogativas profissionais — Inviolabilidade do escritório de advocacia">{% if editando %}{{ questao.vinheta or '' }}{% endif %}</textarea>
+        </div>
+
+        <!-- Enunciado -->
+        <div class="form-group form-full">
+            <label for="campo-enunciado" class="form-label">Enunciado (Situação-Problema no padrão FGV) <span class="required" aria-hidden="true">*</span></label>
+            <textarea id="campo-enunciado" name="enunciado" class="form-textarea" rows="5"
+                placeholder="Descreva o caso prático hipotético e o comando da questão..." required>{% if editando %}{{ questao.enunciado }}{% endif %}</textarea>
+        </div>
+
+        <!-- Alternativas (4 opções A-D conforme item 3.4.1.4 do Edital) -->
+        <fieldset class="form-group form-full" style="border:none;padding:0;">
+            <legend class="form-label" style="margin-bottom:6px;">Alternativas (Padrão OAB/FGV: A, B, C e D) <span class="required" aria-hidden="true">*</span></legend>
+            <p id="alts-hint" class="form-hint" style="margin-top:0;margin-bottom:8px;">Marque a letra correspondente ao gabarito oficial (apenas uma alternativa correta).</p>
+            <div class="alts-form">
+                {% set letras = ['A', 'B', 'C', 'D'] %}
+                {% for letra in letras %}
+                <div class="alt-row">
+                    <label class="alt-radio-label" for="correta_{{ letra }}">
+                        <input type="radio" id="correta_{{ letra }}" name="correta" value="{{ letra }}"
+                            {% if editando %}
+                                {% for a in questao.alternativas %}{% if a.letra == letra and a.is_correta %}checked{% endif %}{% endfor %}
+                            {% elif letra == 'A' %}checked{% endif %}>
+                        <span class="radio-custom" aria-hidden="true">{{ letra }}</span>
+                        <span class="visually-hidden">Marcar alternativa {{ letra }} como correta</span>
+                    </label>
+                    <label for="alt_{{ letra }}" class="visually-hidden">Texto da alternativa {{ letra }}</label>
+                    <textarea id="alt_{{ letra }}" name="alt_{{ letra }}" class="alt-input form-textarea" rows="2" required
+                        aria-describedby="alts-hint"
+                        placeholder="Texto da alternativa {{ letra }}">{% if editando %}{% for a in questao.alternativas %}{% if a.letra == letra %}{{ a.texto }}{% endif %}{% endfor %}{% endif %}</textarea>
+                </div>
+                {% endfor %}
+            </div>
+        </fieldset>
+
+        <!-- Disciplina e Dificuldade -->
+        <div class="form-group">
+            <label for="campo-area" class="form-label">Disciplina (1ª Fase OAB) <span class="required" aria-hidden="true">*</span></label>
+            <select id="campo-area" name="area" class="form-select" required>
+                {% for area in areas %}
+                    <option value="{{ area.value }}"
+                        {% if editando and questao.area == area %}selected{% elif not editando and area.value == 'Ética e Estatuto da OAB' %}selected{% endif %}>
+                        {{ area.value }}
+                    </option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="campo-nivel" class="form-label">Nível de Dificuldade <span class="required" aria-hidden="true">*</span></label>
+            <select id="campo-nivel" name="nivel" class="form-select" required>
+                {% for n in niveis %}
+                    <option value="{{ n.value }}" {% if editando and questao.nivel == n %}selected{% endif %}>
+                        {% if n.value == 'facil' %}Fácil{% elif n.value == 'medio' %}Médio{% else %}Difícil{% endif %}
+                    </option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <!-- Tópicos do Edital -->
+        <fieldset class="form-group form-full" style="border:none;padding:0;">
+            <legend class="form-label" style="margin-bottom:8px;">Tópicos do Edital (48º Exame)</legend>
+            <div class="topicos-check">
+                {% for t in topicos %}
+                <label class="topico-check-label" for="topico_{{ t.id }}">
+                    <input type="checkbox" id="topico_{{ t.id }}" name="topicos" value="{{ t.id }}"
+                        {% if editando %}{% for qt in questao.topicos %}{% if qt.id == t.id %}checked{% endif %}{% endfor %}{% endif %}>
+                    <span>{% if t.area %}[{{ t.area }}] {% endif %}{{ t.nome }}</span>
+                </label>
+                {% endfor %}
+            </div>
+        </fieldset>
+
+        <!-- Fonte e Ano -->
+        <div class="form-group">
+            <label for="campo-fonte" class="form-label">Fonte / Banca</label>
+            <input type="text" id="campo-fonte" name="fonte" class="form-input"
+                placeholder="Ex: FGV — 48º Exame OAB, Inédita Padrão FGV..."
+                value="{% if editando %}{{ questao.fonte or '' }}{% else %}Inédita — Padrão FGV / 48º Exame OAB{% endif %}">
+        </div>
+
+        <div class="form-group">
+            <label for="campo-ano" class="form-label">Ano</label>
+            <input type="text" id="campo-ano" name="ano" inputmode="numeric" pattern="\d{4}" class="form-input"
+                placeholder="Ex: 2026"
+                value="{% if editando %}{{ questao.ano or '' }}{% else %}2026{% endif %}">
+        </div>
+
+        <!-- Comentário -->
+        <div class="form-group form-full">
+            <label for="campo-comentario" class="form-label">Gabarito Comentado / Fundamentação Jurídica <span class="optional">(exibido após responder)</span></label>
+            <textarea id="campo-comentario" name="comentario" class="form-textarea" rows="4"
+                placeholder="Fundamente a resposta correta com artigos de lei, Constituição, Estatuto da OAB ou jurisprudência sumulada...">{% if editando %}{{ questao.comentario or '' }}{% endif %}</textarea>
+        </div>
+
+        <!-- URL Origem -->
+        <div class="form-group form-full">
+            <label for="campo-url" class="form-label">URL de Origem <span class="optional">(opcional)</span></label>
+            <input type="url" id="campo-url" name="url_origem" class="form-input"
+                autocorrect="off" autocapitalize="none" spellcheck="false"
+                placeholder="https://oab.fgv.br/..."
+                value="{% if editando %}{{ questao.url_origem or '' }}{% endif %}">
+        </div>
+
+        <!-- Referência legal / jurisprudencial -->
+        <fieldset class="form-group form-full" style="border:none;padding:0;">
+            <legend class="form-label" style="margin-bottom:8px;">Fundamento Normativo / Jurisprudencial</legend>
+            <div class="ref-row">
+                <div>
+                    <label for="ref-titulo" class="visually-hidden">Diploma Legal, Código ou Súmula</label>
+                    <input type="text" id="ref-titulo" name="ref_titulo" class="form-input" style="width:100%;"
+                        placeholder="Diploma Legal / Súmula (ex: Lei nº 8.906/1994)"
+                        value="{% if editando and questao.referencias %}{{ questao.referencias[0].titulo or '' }}{% endif %}">
+                </div>
+                <div>
+                    <label for="ref-autores" class="visually-hidden">Artigos ou Tribunal Superior</label>
+                    <input type="text" id="ref-autores" name="ref_autores" class="form-input" style="width:100%;"
+                        placeholder="Artigos / Tribunal (ex: Art. 7º, II, § 6º / STF)"
+                        value="{% if editando and questao.referencias %}{{ questao.referencias[0].autores or '' }}{% endif %}">
+                </div>
+                <div>
+                    <label for="ref-pagina" class="visually-hidden">Item ou observação</label>
+                    <input type="text" id="ref-pagina" name="ref_pagina" class="form-input ref-pagina" style="width:100%;"
+                        placeholder="Item / Obs."
+                        value="{% if editando and questao.referencias %}{{ questao.referencias[0].pagina or '' }}{% endif %}">
+                </div>
+            </div>
+        </fieldset>
+    </div>
+
+    <div class="form-actions">
+        <a href="{{ url_for('index') }}" class="btn btn-ghost">Cancelar</a>
+        <button type="submit" class="btn btn-primary btn-lg">
+            {% if editando %}Salvar Alterações{% else %}Salvar Questão OAB{% endif %}
+        </button>
+    </div>
+</form>
+
+<script>
+document.addEventListener('input', function (event) {
+    if (event.target.tagName.toLowerCase() === 'textarea') {
+        event.target.style.height = 'auto';
+        event.target.style.height = (event.target.scrollHeight) + 'px';
+    }
+});
+document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('textarea').forEach(el => {
+        el.style.height = 'auto';
+        el.style.height = (el.scrollHeight) + 'px';
+    });
+});
+</script>
+{% endblock %}

@@ -1,0 +1,1241 @@
+{
+  "fase": 16,
+  "disciplina": "Direito Financeiro",
+  "peso_prova_1_fase": 2,
+  "status": "concluida",
+  "gerado_em": "2026-12-17T21:55:57.422160Z",
+  "atualizado_em": "2026-12-17T22:03:52.278801Z",
+  "meta_questoes": 30,
+  "total_questoes": 30,
+  "topicos_concluidos": 2,
+  "total_topicos": 2,
+  "progresso_topicos": {
+    "Orçamento Público: PPA, LDO, LOA e Princípios Orçamentários": {
+      "facil": 5,
+      "medio": 5,
+      "dificil": 5,
+      "total": 15,
+      "meta": 15
+    },
+    "Responsabilidade Fiscal, Receita, Despesa Pública e Precatórios": {
+      "facil": 5,
+      "medio": 5,
+      "dificil": 5,
+      "total": 15,
+      "meta": 15
+    }
+  },
+  "distribuicao_niveis": {
+    "facil": 10,
+    "medio": 10,
+    "dificil": 10
+  },
+  "distribuicao_gabaritos": {
+    "B": 10,
+    "A": 7,
+    "D": 7,
+    "C": 6
+  },
+  "questoes": [
+    {
+      "vinheta": "Plano Plurianual - PPA",
+      "enunciado": "O Estado Alfa iniciou o processo de elaboração do seu Plano Plurianual para os próximos quatro anos, visando estabelecer as diretrizes, objetivos e metas para as despesas de capital e outras delas decorrentes, bem como para as relativas aos programas de duração continuada. Durante a fase de planejamento técnico, o Poder Executivo debateu sobre a inclusão de despesas correntes de caráter diário e rotineiro que não integram programas estruturados de duração continuada. Diante disso, o Secretário de Planejamento consultou a assessoria jurídica sobre a correta compreensão do conteúdo do PPA à luz da ordem constitucional. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "facil",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Plano Plurianual destina-se exclusivamente à fixação das despesas correntes de custeio administrativo e manutenção ordinária dos órgãos públicos estaduais.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O Plano Plurianual estabelecerá, de forma regionalizada, as diretrizes, os objetivos e as metas para as despesas de capital e outras delas decorrentes, bem como para as relativas aos programas de duração continuada.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O Plano Plurianual tem vigência anual coincidente com o ano civil e autoriza expressamente a realização de operações de crédito por antecipação de receita.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O Plano Plurianual conterá a previsão de arrecadação de todos os tributos estaduais e a respectiva autorização anual para a cobrança no exercício seguinte.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Orçamento Público: PPA, LDO, LOA e Princípios Orçamentários"
+      ],
+      "comentario": "Gabarito: Letra B. A questão aborda o conteúdo constitucional do PPA. Conforme o Artigo 165, § 1º, da Constituição Federal, o PPA estabelece diretrizes, objetivos e metas para despesas de capital e programas de duração continuada. As demais alternativas estão incorretas pois atribuem ao PPA funções da LOA (fixação de custeio, previsão de receita) ou da LDO, além de errarem quanto à periodicidade e vigência do instrumento.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil de 1988",
+          "autores": "Art. 165, § 1º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Lei de Diretrizes Orçamentárias - LDO",
+      "enunciado": "O Município Beta elaborou o projeto da Lei de Diretrizes Orçamentárias para o exercício financeiro subsequente, buscando cumprir fielmente as exigências estabelecidas pelo texto constitucional federal. Durante a tramitação na Câmara Municipal, os vereadores questionaram se a referida lei municipal poderia conter autorização para a criação de novos cargos públicos com aumento de despesa de pessoal e se caberia a ela dispor sobre as alterações na legislação tributária. Preocupado com a legalidade do ato, o Presidente da Câmara solicitou parecer jurídico fundamentado sobre o escopo normativo da LDO. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "facil",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A Lei de Diretrizes Orçamentárias compreenderá as metas e prioridades da administração pública, orientará a elaboração da lei orçamentária anual e disporá sobre alterações na legislação tributária.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A Lei de Diretrizes Orçamentárias substitui o Plano Plurianual nos municípios com menos de cem mil habitantes, servindo como instrumento único de planejamento estratégico.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A Lei de Diretrizes Orçamentárias possui vigência quadrienal e autoriza diretamente a criação de cargos públicos e a concessão de vantagens remuneratórias.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A Lei de Diretrizes Orçamentárias tem como objetivo único e exclusivo a fixação definitiva das despesas correntes e de capital para o exercício financeiro subsequente.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Orçamento Público: PPA, LDO, LOA e Princípios Orçamentários"
+      ],
+      "comentario": "Gabarito: Letra A. A questão exige o conhecimento literal do Artigo 165, § 2º, da Constituição Federal. A LDO compreende metas e prioridades, orienta a LOA e dispõe sobre alterações na legislação tributária. As alternativas incorretas confundem a LDO com a LOA (fixação de despesas) ou com o PPA (vigência quadrienal), além de ignorarem o escopo constitucional definido para o planejamento orçamentário.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil de 1988",
+          "autores": "Art. 165, § 2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Princípios Orçamentários",
+      "enunciado": "O Estado Gama encaminhou o projeto de lei orçamentária anual à respectiva Assembleia Legislativa dentro do prazo legal fixado na ordem constitucional. Durante a análise técnica do texto, os deputados constataram que o projeto contemplava previsões de receitas e autorizações de despesas de todos os poderes, órgãos e fundos instituídos, mas continha também um dispositivo autônomo prevendo a criação de um imposto estadual extraordinário não autorizado por lei complementar. Diante da discussão sobre a inclusão de matérias estranhas no texto orçamentário, o líder da bancada consultou a assessoria jurídica. À luz da Constituição Federal e do princípio da exclusividade, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O princípio da exclusividade impede que a lei orçamentária anual contenha a fixação de despesas correntes, autorizando apenas a previsão de receitas originárias.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A lei orçamentária anual pode criar obrigações tributárias principais e secundárias, pois o orçamento possui força de lei em sentido material e formal plena.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A lei orçamentária anual poderá abranger quaisquer normas de direito civil, penal ou tributário, desde que aprovadas por maioria absoluta dos membros da Casa legislativa.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A lei orçamentária anual não conterá dispositivo estranho à previsão da receita e à fixação da despesa, não se incluindo na proibição a autorização para abertura de créditos suplementares e contratação de operações de crédito.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Orçamento Público: PPA, LDO, LOA e Princípios Orçamentários"
+      ],
+      "comentario": "Gabarito: Letra D. A questão aborda o princípio da exclusividade, previsto no Artigo 165, § 8º, da Constituição Federal. A LOA não deve conter matéria estranha à previsão de receita e fixação de despesa, exceto autorizações para créditos suplementares e operações de crédito. As alternativas incorretas violam o princípio ao sugerir que a LOA pode tratar de normas de direito material ou criar obrigações tributárias, o que é vedado pelo texto constitucional.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil de 1988",
+          "autores": "Art. 165, § 8º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Créditos Adicionais - Suplementares e Especiais",
+      "enunciado": "O Município Delta constatou, no decorrer do exercício financeiro em curso, a necessidade urgente de realizar uma despesa para a qual não havia dotação orçamentária específica na Lei Orçamentária Anual vigente. O Secretário de Finanças verificou que a referida despesa decorria de um programa novo que não possuía nenhum crédito correspondente, tampouco saldo remanescente em dotações existentes para ser suplementado. Para regularizar a situação financeira e obter a autorização legislativa adequada, o prefeito municipal convocou a equipe técnica para definir qual modalidade de crédito adicional deveria ser aberta. Diante desse cenário, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Os créditos adicionais de natureza especial independem de autorização legislativa prévia e de indicação de recursos compensatórios para sua efetivação.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Os créditos extraordinários podem ser abertos por decreto do Chefe do Executivo sem necessidade de prévia autorização legislativa, mesmo para despesas comuns.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Os créditos especiais destinam-se a despesas para as quais não haja dotação orçamentária específica, sendo autorizados por lei e abertos por decreto executivo.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Os créditos suplementares destinam-se exclusivamente a despesas urgentes e imprevistas, como guerra, calamidade pública ou grave perturbação da ordem interna.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Orçamento Público: PPA, LDO, LOA e Princípios Orçamentários"
+      ],
+      "comentario": "Gabarito: Letra C. A questão aborda os conceitos da Lei nº 4.320/1964. Conforme o art. 41, II, os créditos especiais destinam-se a despesas sem dotação específica. Os créditos suplementares reforçam dotações existentes, enquanto os extraordinários (art. 41, III) são para despesas urgentes e imprevistas. As alternativas incorretas confundem as finalidades e os requisitos de autorização legislativa para cada espécie de crédito adicional.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 4.320/1964",
+          "autores": "Arts. 40, 41 e 42"
+        }
+      ]
+    },
+    {
+      "vinheta": "Orçamento Impositivo e Emendas Parlamentares",
+      "enunciado": "No âmbito do Estado Ômega, o Poder Legislativo apresentou emendas individuais ao projeto de lei orçamentária anual destinada à execução de obras de infraestrutura em municípios da região norte do estado. O Governador do Estado questionou a obrigatoriedade de execução dessas emendas parlamentares, alegando que a execução de gastos decorrentes de emendas seria mera faculdade do Poder Executivo em virtude do princípio da conveniência administrativa. Inconformados com a resistência do Executivo, os parlamentares consultaram a assessoria jurídica da Assembleia Legislativa sobre o regime jurídico do orçamento impositivo. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "facil",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "As emendas individuais ao projeto de lei orçamentária serão aprovadas no limite de percentual da receita corrente líquida do exercício anterior, sendo de execução obrigatória nos termos da Constituição.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "As emendas parlamentares ao orçamento anual possuem caráter meramente indicativo e consultivo, não gerando qualquer obrigação de cumprimento por parte do Poder Executivo.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O Poder Legislativo é expressamente proibido de apresentar emendas ao projeto de lei orçamentária anual que remetam a dotações de despesas de capital.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A execução obrigatória das emendas parlamentares aplica-se exclusivamente aos municípios, sendo vedada em âmbito estadual e federal por violação à separação de poderes.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Orçamento Público: PPA, LDO, LOA e Princípios Orçamentários"
+      ],
+      "comentario": "Gabarito: Letra A. A questão trata do orçamento impositivo. Conforme o Artigo 166, § 9º, da Constituição Federal, as emendas individuais ao projeto de LOA são de execução obrigatória, respeitados os limites percentuais da receita corrente líquida. As alternativas incorretas negam a obrigatoriedade constitucional ou impõem restrições inexistentes ao poder de emenda parlamentar, contrariando o regime jurídico vigente.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil de 1988",
+          "autores": "Art. 166, §§ 9º e seguintes"
+        }
+      ]
+    },
+    {
+      "vinheta": "Créditos Adicionais: Extraordinários",
+      "enunciado": "O Município X foi atingido por uma inundação de grandes proporções, que destruiu pontes e estradas rurais essenciais para o escoamento da produção agrícola local, gerando uma situação de calamidade pública reconhecida por decreto do Poder Executivo municipal. Para viabilizar a imediata reconstrução das vias, o Prefeito pretende abrir crédito adicional extraordinário, sem autorização legislativa prévia e sem indicação de fonte de custeio, alegando a urgência e a imprevisibilidade da despesa. Considerando que não houve trânsito em julgado de qualquer decisão judicial sobre o tema e que a legislação municipal segue estritamente as normas gerais da União, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Prefeito poderá abrir o crédito extraordinário por decreto, independentemente de prévia autorização legislativa, desde que a despesa seja decorrente de calamidade pública imprevisível e urgente.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A abertura do crédito por decreto é possível, mas exige a submissão imediata à Câmara Municipal, que deverá ratificar o ato em até 48 horas, sob pena de nulidade do crédito.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A abertura de qualquer crédito adicional, inclusive o extraordinário, depende de autorização legislativa específica e de indicação da fonte de recursos disponíveis para a cobertura da despesa.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O crédito extraordinário é vedado em nível municipal, sendo permitido apenas no âmbito da União, conforme determina a Lei nº 4.320/1964 para situações de guerra ou comoção interna.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Orçamento Público: PPA, LDO, LOA e Princípios Orçamentários"
+      ],
+      "comentario": "Gabarito: Letra A. O texto constitucional autoriza a abertura de créditos extraordinários por decreto do Poder Executivo para atender a despesas imprevisíveis e urgentes, como as decorrentes de calamidade pública. Diferentemente dos créditos suplementares e especiais, os extraordinários prescindem de autorização legislativa prévia e de indicação de fonte de custeio. As demais opções incorrem em erro ao exigir autorização legislativa, restringir a competência ao âmbito federal ou criar prazos de ratificação inexistentes no ordenamento jurídico.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil de 1988",
+          "autores": "Art. 167, § 3º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Princípio da Exclusividade",
+      "enunciado": "O Poder Executivo do Estado Y encaminhou à Assembleia Legislativa o projeto de Lei Orçamentária Anual (LOA) para o próximo exercício. Além das previsões de receita e fixação de despesa, o texto inclui dispositivos que visam a concessão de anistia fiscal a contribuintes em atraso e a alteração de normas de organização administrativa do Estado. Os deputados estaduais consultam você sobre a validade do projeto. Considerando que o projeto não contém autorização para abertura de créditos suplementares ou operações de crédito, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A inclusão de anistia fiscal e normas de organização administrativa viola o princípio da exclusividade, que veda a LOA conter matéria estranha à previsão de receita e fixação da despesa.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O princípio da exclusividade não é absoluto, sendo permitida a inclusão de qualquer matéria que tenha impacto orçamentário direto, como é o caso da anistia fiscal proposta.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "É permitida a inserção de matérias estranhas à LOA, desde que haja autorização expressa do Tribunal de Contas local para garantir a eficiência na gestão pública.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A LOA pode conter dispositivos de organização administrativa, desde que não impliquem aumento de despesa, sendo vedada apenas a inclusão de matérias de natureza estritamente tributária.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Orçamento Público: PPA, LDO, LOA e Princípios Orçamentários"
+      ],
+      "comentario": "Gabarito: Letra A. O princípio da exclusividade, positivado no texto constitucional, determina que a lei orçamentária anual não conterá dispositivo estranho à previsão da receita e à fixação da despesa, ressalvadas as autorizações para abertura de créditos suplementares e contratação de operações de crédito. A inserção de matérias como anistia fiscal ou reorganização administrativa configura o chamado 'orçamento rabilongo', sendo inconstitucional. As demais alternativas sugerem exceções ou condições que não encontram amparo no texto constitucional.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil de 1988",
+          "autores": "Art. 165, § 8º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Vedações Constitucionais Orçamentárias",
+      "enunciado": "O Governador do Estado Z decide editar um ato normativo que estabelece o início de programas de investimento público sem que haja a devida indicação da fonte de custeio total ou a inclusão no Plano Plurianual e na Lei Orçamentária Anual. O Tribunal de Contas do Estado aponta a irregularidade. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Governador pode iniciar o programa, contanto que envie o projeto de lei de crédito adicional à Assembleia Legislativa no prazo de até trinta dias após o início do gasto.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "É vedado o início de programas ou projetos não incluídos na lei orçamentária anual ou sem lei que autorize sua inclusão, sob pena de crime de responsabilidade.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O Poder Executivo pode iniciar projetos, desde que comprove a existência de superávit financeiro em exercícios anteriores, dispensando-se a previsão na lei orçamentária anual.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A vedação constitucional aplica-se apenas a despesas correntes, sendo permitido o início de despesas de capital sem previsão orçamentária caso sejam consideradas urgentes.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Orçamento Público: PPA, LDO, LOA e Princípios Orçamentários"
+      ],
+      "comentario": "Gabarito: Letra B. A Constituição Federal veda expressamente o início de programas ou projetos não incluídos na lei orçamentária anual. Esta regra decorre do princípio da legalidade orçamentária, que impede a realização de despesas sem autorização prévia e específica. As alternativas que sugerem a possibilidade de início de projetos mediante superávit, ou que limitam a vedação apenas a despesas correntes, ou que permitem a regularização posterior, violam frontalmente o texto constitucional.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil de 1988",
+          "autores": "Art. 167, I"
+        }
+      ]
+    },
+    {
+      "vinheta": "Lei de Diretrizes Orçamentárias (LDO)",
+      "enunciado": "No Município Alfa, o Prefeito enviou o projeto de Lei de Diretrizes Orçamentárias (LDO) para a Câmara Municipal apenas no dia 15 de novembro. Os vereadores questionam se o projeto pode ser apreciado e quais as consequências desse atraso para o Poder Legislativo e o Poder Executivo. Considerando que não houve aprovação da LDO até a referida data, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O atraso no envio da LDO é meramente administrativo e não gera sanções, desde que a LOA seja enviada dentro do prazo legal, garantindo a continuidade do serviço público.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A LDO pode ser enviada a qualquer momento, pois a sua função é apenas orientar a elaboração da LOA, não possuindo força vinculante para o Poder Executivo municipal.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O descumprimento do prazo de envio da LDO configura infração política e crime de responsabilidade, sendo que o Poder Legislativo não pode entrar em recesso sem a sua aprovação.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O Poder Legislativo deve votar a LDO em até 48 horas após o recebimento, sob pena de ser considerada automaticamente aprovada na forma proposta pelo Poder Executivo.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Orçamento Público: PPA, LDO, LOA e Princípios Orçamentários"
+      ],
+      "comentario": "Gabarito: Letra C. A Constituição Federal estabelece que a sessão legislativa não será interrompida sem a aprovação do projeto de lei de diretrizes orçamentárias. O descumprimento dos prazos constitucionais para o envio das leis orçamentárias configura crime de responsabilidade do Chefe do Executivo. As demais alternativas estão incorretas por minimizarem a gravidade do atraso, negarem a força vinculante da LDO ou criarem prazos de aprovação automática inexistentes.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil de 1988",
+          "autores": "Art. 57, § 2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Créditos Adicionais: Especiais",
+      "enunciado": "O Secretário de Educação de determinado Estado percebeu, durante o meio do exercício financeiro, que não havia dotação orçamentária suficiente para a reforma urgente de uma escola estadual que sofreu danos estruturais. O Secretário solicita a abertura de um crédito adicional especial para cobrir essa despesa. Considerando que o Estado possui recursos disponíveis decorrentes de excesso de arrecadação, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Créditos especiais não exigem indicação de fonte de custeio, bastando a aprovação do Poder Legislativo para a sua regular constituição e execução financeira.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A abertura de crédito especial é proibida no meio do exercício, devendo o gestor aguardar a elaboração da lei orçamentária do próximo exercício para incluir a despesa.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O Secretário pode abrir o crédito especial por meio de portaria, desde que demonstre a urgência da obra e a indisponibilidade de recursos em outras rubricas orçamentárias.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O crédito especial depende de autorização legislativa e da indicação de recursos disponíveis, sendo vedada a sua abertura sem a prévia existência de cobertura orçamentária.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Orçamento Público: PPA, LDO, LOA e Princípios Orçamentários"
+      ],
+      "comentario": "Gabarito: Letra D. Os créditos especiais são destinados a despesas para as quais não haja dotação orçamentária específica. Nos termos da Lei nº 4.320/1964, a abertura de tais créditos exige autorização legislativa e a indicação de recursos disponíveis (como o excesso de arrecadação). As demais alternativas falham ao sugerir que a abertura pode ser feita por portaria, dispensar a fonte de custeio ou proibir a abertura durante o exercício financeiro.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 4.320/1964",
+          "autores": "Arts. 41 e 43"
+        }
+      ]
+    },
+    {
+      "vinheta": "Princípio da Unidade Orçamentária e a Lei 4.320/64",
+      "enunciado": "O Município Alfa, visando otimizar a gestão de seus recursos, encaminhou à Câmara Municipal um projeto de lei orçamentária que segregava, em textos legislativos distintos, o orçamento fiscal e o orçamento de investimento das empresas em que o ente detém a maioria do capital social com direito a voto. O Prefeito argumentou que essa fragmentação facilitaria a fiscalização parlamentar e a transparência pública, contudo, o Presidente da Câmara questionou a constitucionalidade da medida, temendo a violação de dogmas fundamentais do Direito Financeiro brasileiro. Diante dessa situação hipotética, em que a LOA deve conter a totalidade das receitas e despesas, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A iniciativa é legítima, pois o orçamento de investimento das empresas estatais não integra o orçamento anual, sendo matéria estranha à Lei Orçamentária Anual por força de autonomia administrativa das empresas.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O projeto é inconstitucional, pois viola o princípio da unidade, que exige que todas as receitas e despesas da administração direta e indireta sejam consolidadas em uma única lei orçamentária.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A medida é válida, uma vez que a Constituição Federal de 1988 permite a apresentação de leis orçamentárias autônomas para cada esfera de atuação da administração pública municipal, desde que aprovadas pelo Tribunal de Contas.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O procedimento adotado pelo Prefeito é compatível com a Lei 4.320/1964, que faculta a descentralização orçamentária para fins de maior eficiência administrativa, permitindo a fragmentação da LOA em leis setoriais.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Orçamento Público: PPA, LDO, LOA e Princípios Orçamentários"
+      ],
+      "comentario": "Gabarito: Letra B. O princípio da unidade orçamentária, consagrado no art. 2º da Lei 4.320/1964 e reforçado pelo art. 165 da CF/88, determina que o orçamento deve ser uno, abrangendo todas as receitas e despesas do ente federativo em um único documento legislativo (LOA). A fragmentação em leis distintas viola a compreensão global do planejamento financeiro estatal. As demais alternativas estão incorretas pois a CF/88 exige a integração orçamentária, e o orçamento de investimento é parte integrante da LOA, conforme o art. 165, § 5º, II, da CF/88.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal de 1988 e Lei 4.320/1964",
+          "autores": "Art. 165, § 5º da CF/88 e Art. 2º da Lei 4.320/1964"
+        }
+      ]
+    },
+    {
+      "vinheta": "Vedação de Estorno de Verbas e Princípio da Legalidade",
+      "enunciado": "O Governador do Estado Beta, diante de uma grave crise no setor de saúde, editou um decreto autorizando o remanejamento, por transposição, de recursos originalmente alocados na dotação orçamentária da Secretaria de Cultura para o custeio de insumos hospitalares urgentes. O Ministério Público de Contas ajuizou representação alegando que tal medida, embora meritória no aspecto social, carece de amparo constitucional e legal quanto à forma de execução orçamentária adotada. Sobre o caso narrado, considerando que não houve autorização legislativa prévia para tal movimentação, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O remanejamento é legítimo, pois o princípio da eficiência autoriza o Chefe do Executivo a transpor verbas sempre que houver interesse público premente, independentemente de autorização legislativa.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O decreto é inconstitucional, pois a transposição de recursos entre órgãos ou categorias de programação depende de autorização legislativa específica, sendo vedada a transposição por decreto.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A medida é válida, desde que o montante transposto não ultrapasse 10% da dotação original, limite este que pode ser alterado por decreto conforme a Lei de Diretrizes Orçamentárias vigente.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O ato do Governador é constitucional, visto que a Constituição permite o remanejamento de dotações orçamentárias de um órgão para outro, desde que justificado em situação de calamidade pública reconhecida pelo Executivo.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Orçamento Público: PPA, LDO, LOA e Princípios Orçamentários"
+      ],
+      "comentario": "Gabarito: Letra B. O art. 167, VI, da CF/88 veda a transposição, o remanejamento ou a transferência de recursos de uma categoria de programação para outra ou de um órgão para outro, sem prévia autorização legislativa. O decreto não é instrumento apto para tal finalidade, devendo haver lei específica para a alteração orçamentária, sob pena de violação ao princípio da legalidade orçamentária e ao princípio do orçamento impositivo.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal de 1988",
+          "autores": "Art. 167, VI"
+        }
+      ]
+    },
+    {
+      "vinheta": "Princípio da Anualidade e o Ciclo Orçamentário",
+      "enunciado": "O Município Gama aprovou sua Lei Orçamentária Anual para o exercício de 2027 prevendo a vigência de determinados créditos orçamentários por um período de 18 meses, estendendo-se até o meio do exercício de 2028, sob a justificativa de concluir obras de infraestrutura iniciadas no final do ano. O Tribunal de Contas local questionou a legalidade da medida, argumentando que a vigência da LOA deve observar estritamente o princípio da anualidade orçamentária. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "dificil",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A norma municipal é válida, pois o princípio da anualidade foi mitigado pela jurisprudência do STF, permitindo vigência plurianual para despesas de capital em obras de infraestrutura.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A lei é legítima, uma vez que a anualidade orçamentária é regra meramente formal, não impedindo a extensão da vigência de créditos por períodos superiores a doze meses por decreto do Executivo.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O procedimento é correto, pois a Lei 4.320/1964 permite a prorrogação automática de créditos orçamentários sempre que a execução da despesa for iniciada no exercício vigente, independentemente de restos a pagar.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A previsão é irregular, pois o princípio da anualidade impõe que o orçamento público tenha vigência coincidente com o exercício financeiro, que compreende o ano civil.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Orçamento Público: PPA, LDO, LOA e Princípios Orçamentários"
+      ],
+      "comentario": "Gabarito: Letra D. O princípio da anualidade ou periodicidade estabelece que o orçamento deve ser elaborado e autorizado para um período determinado, que no Brasil coincide com o ano civil (1º de janeiro a 31 de dezembro), conforme art. 34 da Lei 4.320/1964. Não há previsão constitucional que autorize a extensão da vigência da LOA para além do exercício financeiro, sendo que despesas não pagas devem ser inscritas em Restos a Pagar, e não ter o crédito orçamentário prorrogado na lei.",
+      "referencias": [
+        {
+          "titulo": "Lei 4.320/1964",
+          "autores": "Art. 34"
+        }
+      ]
+    },
+    {
+      "vinheta": "Princípio da Exclusividade e Emendas Legislativas",
+      "enunciado": "Durante a discussão do projeto de Lei Orçamentária Anual de um determinado Ente Federal, o Poder Legislativo inseriu um artigo que, além de prever a dotação orçamentária para a construção de um hospital, também alterava a alíquota do Imposto sobre Serviços (ISS) para financiar a obra. O Poder Executivo vetou o dispositivo alegando vício de inconstitucionalidade material e formal, argumentando que a matéria tributária é estranha ao objeto da lei orçamentária. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O veto é indevido, pois a LOA pode conter qualquer matéria que vise à implementação de políticas públicas, superando o princípio da exclusividade em nome da eficiência administrativa.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A inserção é válida, dado que o Poder Legislativo detém competência plena para alterar tributos via emendas parlamentares ao projeto de lei orçamentária durante o processo legislativo, sem restrições.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O dispositivo é legítimo, pois o princípio da exclusividade não veda a inclusão de normas tributárias na LOA, desde que estas sejam aprovadas por maioria absoluta para o equilíbrio das contas públicas.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O veto está correto, pois a lei orçamentária não pode conter dispositivo estranho à previsão da receita e à fixação da despesa, exceto autorização para abertura de créditos suplementares.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Orçamento Público: PPA, LDO, LOA e Princípios Orçamentários"
+      ],
+      "comentario": "Gabarito: Letra D. O princípio da exclusividade (art. 165, § 8º, da CF/88) determina que a LOA não conterá dispositivo estranho à previsão de receita e à fixação de despesa, ressalvadas a autorização para abertura de créditos suplementares e a contratação de operações de crédito, inclusive por antecipação de receita. A alteração de alíquotas de tributos é matéria estranha à LOA, caracterizando a chamada 'cauda orçamentária' ou 'emenda jabuti', sendo inconstitucional.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal de 1988",
+          "autores": "Art. 165, § 8º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Créditos Adicionais: Suplementares e a Autorização Legislativa",
+      "enunciado": "O Estado Delta constatou, no segundo semestre de 2026, uma insuficiência de dotação orçamentária para a manutenção de programas de assistência social. O Governador pretende abrir um crédito adicional suplementar para reforçar a verba. Contudo, a Lei Orçamentária Anual vigente não contém autorização genérica para a abertura de créditos suplementares, e o Governador deseja editar o ato de abertura sem submeter o projeto ao Legislativo, sob a alegação de urgência. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "dificil",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Governador pode abrir o crédito por decreto, desde que o valor total não exceda 5% da despesa total autorizada, conforme entendimento doutrinário sobre o princípio da flexibilidade orçamentária.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A abertura é possível por decreto, pois a necessidade de reforço de dotação para programas sociais é considerada despesa urgente, dispensando a necessidade de autorização legislativa em qualquer caso.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O crédito suplementar não requer autorização legislativa, sendo instrumento exclusivo do Poder Executivo para ajustar o orçamento às necessidades de execução financeira do exercício, independentemente de previsão na LOA.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A abertura de crédito suplementar exige autorização legislativa prévia e específica, não podendo ser realizada sem a devida lei, salvo se houvesse autorização genérica na LOA.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Orçamento Público: PPA, LDO, LOA e Princípios Orçamentários"
+      ],
+      "comentario": "Gabarito: Letra D. Conforme o art. 167, V, da CF/88, a abertura de crédito suplementar depende de prévia autorização legislativa e indicação dos recursos disponíveis. Embora a LOA costume conter autorização genérica para créditos suplementares (o que permite sua abertura por decreto), na ausência dessa previsão legal na LOA, a abertura de qualquer crédito suplementar exige lei específica, não podendo o Executivo fazê-lo por conta própria.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal de 1988",
+          "autores": "Art. 167, V"
+        }
+      ]
+    },
+    {
+      "vinheta": "Limites de Despesa com Pessoal",
+      "enunciado": "O Município Delta, visando a modernização de seus serviços públicos, ultrapassou o limite prudencial de gastos com pessoal estabelecido pela Lei de Responsabilidade Fiscal (LC 101/2000), atingindo 52% da Receita Corrente Líquida. Diante dessa situação, o Prefeito consultou a Procuradoria-Geral sobre quais vedações seriam impostas automaticamente ao Município enquanto perdurar o excesso, especialmente no que tange à criação de cargos e alteração de estrutura de carreiras. À luz da Lei de Responsabilidade Fiscal, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Município fica proibido de realizar qualquer contratação de pessoal, independentemente da natureza do vínculo, inclusive para a reposição decorrente de aposentadoria ou falecimento de servidores das áreas de saúde e educação.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A ultrapassagem do limite prudencial implica a imediata exoneração de todos os servidores ocupantes de cargos em comissão e funções de confiança, sem exceções, até o retorno ao limite legal.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O Município está impedido de realizar operações de crédito, mas permanece autorizado a conceder reajustes salariais, desde que estes sejam inferiores ao índice oficial de inflação do período.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O Município fica vedado de conceder vantagem, aumento, reajuste ou adequação de remuneração a qualquer título, ressalvados os derivados de sentença judicial ou de determinação legal ou contratual.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Fiscal, Receita, Despesa Pública e Precatórios"
+      ],
+      "comentario": "Gabarito: Letra D. O Art. 22, parágrafo único, da LC 101/2000 elenca as vedações ao atingir o limite prudencial, incluindo a proibição de conceder vantagem ou reajuste, ressalvadas as exceções legais. A proibição de contratação de pessoal não é absoluta (exclui reposições em áreas essenciais), a exoneração de comissionados não é automática nem irrestrita, e a vedação de operações de crédito ocorre em cenários de descumprimento de limites de dívida, não sendo a regra automática do limite prudencial de pessoal.",
+      "referencias": [
+        {
+          "titulo": "Lei de Responsabilidade Fiscal (LC 101/2000)",
+          "autores": "Art. 22, parágrafo único"
+        }
+      ]
+    },
+    {
+      "vinheta": "Estágios da Despesa Pública",
+      "enunciado": "O Estado Beta realizou a compra de materiais de escritório para a Secretaria de Educação, seguindo rigorosamente os trâmites legais. O processo administrativo de despesa passou pelas fases de empenho, liquidação e pagamento. O controle interno do Estado questionou a validade do procedimento, alegando que a etapa de verificação do direito adquirido pelo credor, com base nos títulos e documentos comprobatórios do respectivo crédito, teria sido omitida. Com base na Lei nº 4.320/1964, assinale a afirmativa correta sobre a fase mencionada.",
+      "nivel": "facil",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A etapa mencionada é o empenho, que representa o ato emanado de autoridade competente que cria para o Estado a obrigação de pagamento pendente ou não de implemento de condição.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A etapa descrita refere-se à liquidação da despesa, que consiste na verificação do direito adquirido pelo credor, tendo por base os títulos e documentos comprobatórios do respectivo crédito.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A fase referida é o pagamento, que consiste na entrega de numerário ao credor por meio de cheque nominativo ou ordem de pagamento, após a devida conferência final pelo tesoureiro.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O procedimento descrito refere-se à fixação da despesa, etapa prévia ao empenho que delimita o montante total a ser gasto pela unidade administrativa durante o exercício financeiro.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Fiscal, Receita, Despesa Pública e Precatórios"
+      ],
+      "comentario": "Gabarito: Letra B. A liquidação é o estágio que verifica o direito adquirido pelo credor (Art. 63, Lei 4.320/64). O empenho é a reserva orçamentária que cria a obrigação (Art. 58), e o pagamento é a entrega do numerário (Art. 64). A fixação da despesa é etapa orçamentária, não estágio da execução da despesa.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 4.320/1964",
+          "autores": "Arts. 58, 63 e 64"
+        }
+      ]
+    },
+    {
+      "vinheta": "Regime Constitucional de Precatórios",
+      "enunciado": "A sociedade empresária Construções S.A. obteve uma sentença judicial definitiva contra o Município Gamma, condenando-o ao pagamento de uma vultosa indenização por desapropriação indireta. O precatório foi expedido corretamente pelo juízo da execução. O representante da sociedade empresária questiona se, em razão da natureza alimentar do crédito ou da mora do ente público, seria possível a execução forçada direta dos bens do Município para satisfazer o valor devido. À luz da Constituição Federal de 1988, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Os bens públicos são passíveis de penhora em caso de precatórios não quitados no exercício financeiro seguinte ao da apresentação, dada a supremacia do direito do credor sobre o patrimônio estatal.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O descumprimento do pagamento do precatório no prazo constitucional autoriza o credor a requerer a intervenção do Estado no Município, a fim de garantir a execução da decisão judicial.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O pagamento de valores devidos pelas Fazendas Públicas, em virtude de sentença judiciária, far-se-á exclusivamente mediante apresentação de precatório, vedada a penhora de bens públicos.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A natureza alimentar do crédito permite que a sociedade empresária requeira o bloqueio imediato das contas bancárias do Município, caso o pagamento não ocorra no prazo de 30 dias após a requisição.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Fiscal, Receita, Despesa Pública e Precatórios"
+      ],
+      "comentario": "Gabarito: Letra C. O regime de precatórios é o sistema constitucional exclusivo para pagamento de dívidas judiciais da Fazenda Pública (Art. 100, CF). A penhora de bens públicos é vedada pelo princípio da impenhorabilidade. A intervenção é medida política extrema e não um direito subjetivo de execução forçada do credor, e a natureza alimentar não autoriza a quebra da regra de precatórios para penhora direta.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil de 1988",
+          "autores": "Art. 100"
+        }
+      ]
+    },
+    {
+      "vinheta": "Renúncia de Receita",
+      "enunciado": "O Governador do Estado Alfa pretende conceder um benefício fiscal de ICMS para atrair uma grande montadora de veículos para o território estadual. A medida consiste em uma isenção tributária específica. O Secretário da Fazenda alerta o Governador que, por se tratar de renúncia de receita, o ato deve observar os requisitos impostos pela Lei de Responsabilidade Fiscal para sua validade jurídica. Sobre a renúncia de receita, assinale a afirmativa correta, considerando o disposto na LC 101/2000.",
+      "nivel": "facil",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A renúncia de receita é um ato discricionário do Poder Executivo e independe de qualquer autorização legislativa ou previsão orçamentária, desde que respeitados os limites da LRF.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A renúncia deve estar acompanhada de estimativa do impacto orçamentário-financeiro no exercício em que deva iniciar sua vigência e nos dois seguintes, além de medidas de compensação.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Apenas as renúncias de receita que ultrapassem 10% da receita tributária total do Estado exigem estimativa de impacto orçamentário, sendo dispensada para isenções de menor monta.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A renúncia de receita é vedada em qualquer hipótese quando o ente federativo estiver acima do limite global de dívida pública, independentemente da demonstração de compensação financeira.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Fiscal, Receita, Despesa Pública e Precatórios"
+      ],
+      "comentario": "Gabarito: Letra B. O Art. 14 da LC 101/2000 exige estimativa de impacto e medidas de compensação (aumento de receita ou redução de despesa) para toda renúncia de receita. Não há vedação absoluta baseada apenas no limite de dívida, nem dispensa por valor ou discricionariedade sem base legal.",
+      "referencias": [
+        {
+          "titulo": "Lei de Responsabilidade Fiscal (LC 101/2000)",
+          "autores": "Art. 14"
+        }
+      ]
+    },
+    {
+      "vinheta": "Restos a Pagar",
+      "enunciado": "O Município Ômega encerrou o exercício financeiro de 2025 com diversas despesas empenhadas, mas não pagas até o dia 31 de dezembro. O contador municipal deseja inscrever essas despesas em 'Restos a Pagar'. Contudo, o Prefeito teme que essa inscrição fira as regras de final de mandato estabelecidas pela Lei de Responsabilidade Fiscal, especialmente se não houver disponibilidade de caixa suficiente. À luz da LRF, assinale a afirmativa correta sobre a inscrição em Restos a Pagar no último ano de mandato.",
+      "nivel": "facil",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A LRF permite a inscrição em Restos a Pagar desde que a despesa tenha sido empenhada, independentemente da existência de saldo financeiro na conta única do Tesouro Municipal.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "É vedado ao titular de Poder, nos últimos dois quadrimestres do seu mandato, contrair obrigação de despesa que não possa ser cumprida integralmente dentro dele, ou que tenha parcelas a serem pagas no exercício seguinte sem suficiente disponibilidade de caixa.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A inscrição em Restos a Pagar é proibida em qualquer hipótese no último ano de mandato, devendo todas as despesas serem obrigatoriamente liquidadas e pagas até o dia 31 de dezembro.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "As despesas inscritas em Restos a Pagar no último ano de mandato são consideradas automaticamente nulas, sujeitando o ordenador de despesas às penas de improbidade administrativa sem direito ao contraditório.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Fiscal, Receita, Despesa Pública e Precatórios"
+      ],
+      "comentario": "Gabarito: Letra B. O Art. 42 da LRF visa impedir o endividamento do sucessor, proibindo despesas nos dois últimos quadrimestres sem disponibilidade de caixa. A inscrição em Restos a Pagar não é proibida em si, mas a assunção de obrigação sem lastro financeiro é vedada. As demais alternativas criam vedações inexistentes ou ignoram o devido processo legal.",
+      "referencias": [
+        {
+          "titulo": "Lei de Responsabilidade Fiscal (LC 101/2000)",
+          "autores": "Art. 42"
+        }
+      ]
+    },
+    {
+      "vinheta": "Operações de Crédito e Vedações da LRF",
+      "enunciado": "O Município X, visando a conclusão de obras de infraestrutura urbana, pretende realizar uma operação de crédito por antecipação de receita orçamentária (ARO) no último ano de mandato do Prefeito. O Prefeito consulta a Procuradoria sobre a viabilidade jurídica do negócio, considerando que a finalidade seria cobrir insuficiência de caixa para o pagamento de despesas correntes. À luz da Lei de Responsabilidade Fiscal, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A operação é lícita, independentemente do período do mandato, desde que o montante não ultrapasse 20% da receita corrente líquida do ente federativo.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A operação de crédito é vedada, pois a Lei de Responsabilidade Fiscal proíbe expressamente a realização de operação de crédito por antecipação de receita no último ano de mandato do Chefe do Poder Executivo.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A operação é permitida, desde que autorizada por lei orçamentária e destinada exclusivamente ao financiamento de despesas de capital para expansão do sistema urbano.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A operação é permitida, desde que liquidada até o dia 31 de dezembro do exercício em que foi contratada, sendo vedada a contratação de ARO com prazo superior a 12 meses.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Fiscal, Receita, Despesa Pública e Precatórios"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme o Art. 38, IV, 'b' da LRF, é vedada a operação de crédito por antecipação de receita orçamentária no último ano de mandato do Chefe do Poder Executivo. As demais alternativas ignoram a vedação temporal expressa ou propõem critérios de limite percentual ou prazo que não afastam a proibição absoluta contida no dispositivo legal para o período final de gestão.",
+      "referencias": [
+        {
+          "titulo": "Lei de Responsabilidade Fiscal (LC 101/2000)",
+          "autores": "Art. 38, IV, alínea 'b'"
+        }
+      ]
+    },
+    {
+      "vinheta": "Dívida Pública e Garantias",
+      "enunciado": "O Estado Y pretende contrair um empréstimo junto a uma instituição financeira internacional para financiar a modernização de sua rede hospitalar. O contrato prevê a vinculação de receitas próprias de impostos do Estado como garantia principal. O Secretário de Fazenda indaga se essa prática é admitida pelo ordenamento jurídico financeiro. Considerando o disposto na Constituição Federal e na LRF, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A vedação de vinculação de receitas de impostos não se aplica a Estados e Municípios, sendo restrita apenas à União, conforme entendimento consolidado do Supremo Tribunal Federal.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A vinculação é permitida, desde que a operação de crédito seja aprovada pelo Senado Federal e conte com a garantia da União em montante superior ao principal.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A vinculação de receitas é plenamente lícita para operações de crédito de longo prazo, desde que autorizada por lei estadual específica e aprovada pelo Tribunal de Contas.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "É vedada a vinculação de receitas próprias de impostos a órgão, fundo ou despesa, salvo as exceções constitucionais, sendo proibida a garantia em operações de crédito.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Fiscal, Receita, Despesa Pública e Precatórios"
+      ],
+      "comentario": "Gabarito: Letra D. O Art. 167, IV, da CF, veda a vinculação de receita de impostos a órgão, fundo ou despesa, ressalvadas as exceções constitucionais. A LRF reforça essa vedação no Art. 40, proibindo que a operação de crédito seja garantida por vinculação de receitas de impostos. As demais alternativas sugerem exceções ou restrições inexistentes no ordenamento jurídico.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal e Lei de Responsabilidade Fiscal",
+          "autores": "Art. 167, IV da CF/88 e Art. 40 da LC 101/2000"
+        }
+      ]
+    },
+    {
+      "vinheta": "RPV e Regime de Precatórios",
+      "enunciado": "Um Município foi condenado ao pagamento de uma quantia de R$ 45.000,00 em processo judicial transitado em julgado. A legislação municipal estabeleceu como teto para o pagamento de obrigações de pequeno valor (RPV) o montante de R$ 35.000,00. O advogado do credor questiona se é possível fracionar o valor da condenação para que o montante excedente ao teto seja objeto de precatório, permitindo que a parcela de R$ 35.000,00 seja paga via RPV. Diante dessa situação, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Município é obrigado a pagar o valor da RPV imediatamente e o excedente deve ser expedido como precatório, independentemente da vontade do credor.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O fracionamento é permitido caso a condenação envolva verbas de natureza alimentar, independentemente do valor fixado na lei municipal vigente.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O fracionamento, repartição ou quebra do valor da execução para enquadramento em RPV é vedado pela Constituição Federal, devendo todo o valor ser pago via precatório.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O credor pode fracionar o valor da execução por ato próprio, desde que o montante da RPV não ultrapasse o teto legal, sendo desnecessária a renúncia ao excedente.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Fiscal, Receita, Despesa Pública e Precatórios"
+      ],
+      "comentario": "Gabarito: Letra C. O Art. 100, § 8º, da CF proíbe expressamente o fracionamento, repartição ou quebra do valor da execução para fins de enquadramento de parcela do total no que dispõe o § 3º (RPV). A renúncia ao valor excedente é a única forma de receber via RPV, mas o fracionamento forçado ou a tentativa de cindir a execução sem a renúncia formal é vedada.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal",
+          "autores": "Art. 100, § 8º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Estágios da Receita Pública",
+      "enunciado": "O Município Alfa está realizando o processo de arrecadação de tributos municipais. O setor de contabilidade pública debate sobre os momentos que compõem o estágio da receita orçamentária sob a ótica da Lei nº 4.320/1964. O Secretário de Finanças deseja conferir se o registro contábil de 'lançamento' é obrigatório para que a receita seja considerada como tal no orçamento público. Sobre o caso, à luz da Lei nº 4.320/1964, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O lançamento é o ato da repartição competente que verifica a procedência do crédito fiscal e a pessoa que lhe é devedora, constituindo o crédito público.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A receita pública orçamentária inicia-se exclusivamente com o estágio do recolhimento, sendo o lançamento apenas uma formalidade administrativa sem natureza contábil.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O lançamento é um estágio facultativo para as receitas tributárias, sendo obrigatório apenas para as receitas patrimoniais e industriais do ente público.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O estágio de arrecadação precede o lançamento, pois a entrada de numerário nos cofres públicos é o único momento em que a receita é reconhecida legalmente.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Fiscal, Receita, Despesa Pública e Precatórios"
+      ],
+      "comentario": "Gabarito: Letra A. Conforme o Art. 53 da Lei 4.320/64, o lançamento é o estágio da receita que consiste na verificação da procedência do crédito fiscal, a pessoa que lhe é devedora e a inscrição do débito. É o ato constitutivo do crédito público, essencial para a regularidade da arrecadação, não sendo facultativo nem posterior à arrecadação.",
+      "referencias": [
+        {
+          "titulo": "Lei 4.320/1964",
+          "autores": "Art. 53"
+        }
+      ]
+    },
+    {
+      "vinheta": "Geração de Despesa e LRF",
+      "enunciado": "O Governador do Estado Delta pretende criar uma despesa obrigatória de caráter continuado, consistente em um novo programa de subsídio a produtores rurais, com duração prevista de dez anos. Para viabilizar o projeto, o Governador consulta a assessoria jurídica sobre a necessidade de demonstrar a origem dos recursos e o impacto orçamentário-financeiro. Considerando a LRF, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O impacto orçamentário-financeiro deve ser demonstrado apenas no primeiro ano de vigência da despesa, sendo dispensada a projeção para os exercícios subsequentes.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A criação de despesa obrigatória de caráter continuado exige a estimativa do impacto orçamentário-financeiro e a demonstração da origem dos recursos para seu custeio.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A exigência de demonstração da origem de recursos aplica-se apenas a despesas com pessoal, não sendo necessária para outros tipos de despesas obrigatórias.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A criação de despesa obrigatória de caráter continuado é vedada pela LRF, sendo permitido apenas o aumento de despesas discricionárias de curto prazo.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Fiscal, Receita, Despesa Pública e Precatórios"
+      ],
+      "comentario": "Gabarito: Letra B. O Art. 17 da LRF estabelece que a criação de despesa obrigatória de caráter continuado deve ser acompanhada de estimativa do impacto orçamentário-financeiro no exercício em que deva entrar em vigor e nos dois subsequentes, além da demonstração da origem dos recursos para o seu custeio. As demais alternativas restringem indevidamente o alcance da norma ou ignoram a exigência de projeção plurianual.",
+      "referencias": [
+        {
+          "titulo": "Lei de Responsabilidade Fiscal (LC 101/2000)",
+          "autores": "Art. 17"
+        }
+      ]
+    },
+    {
+      "vinheta": "Limites de Endividamento e Operações de Crédito",
+      "enunciado": "O Município X, visando financiar um projeto de infraestrutura urbana de grande vulto, pretende realizar uma operação de crédito por antecipação de receita orçamentária (ARO). O prefeito argumenta que a operação é necessária para cobrir um déficit temporário de caixa causado pela sazonalidade na arrecadação do IPTU. O Tribunal de Contas, ao analisar a consulta do gestor, alerta que o Município já possui operações de crédito por antecipação de receita autorizadas e não liquidadas integralmente, além de estar com suas despesas de pessoal próximas ao limite prudencial estabelecido pela LRF. À luz das normas da Lei de Responsabilidade Fiscal, considerando que não há situação de calamidade pública reconhecida, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A operação de crédito por ARO é vedada se houver saldo de operação anterior da mesma natureza ainda não integralmente liquidado, independentemente da situação fiscal do município.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A vedação à contratação de ARO não se aplica quando o déficit de caixa for decorrente de sazonalidade na arrecadação, sendo permitida a sobreposição de contratos.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A operação de crédito por ARO é permitida mesmo com saldo remanescente, desde que o novo contrato preveja a liquidação do débito anterior em até trinta dias após a contratação.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O Município pode contratar a ARO, desde que o montante não ultrapasse 10% da receita corrente líquida, ainda que existam débitos de operações anteriores não liquidadas.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Fiscal, Receita, Despesa Pública e Precatórios"
+      ],
+      "comentario": "Gabarito: Letra A. Nos termos do Art. 38, inciso IV, alínea 'b', da Lei de Responsabilidade Fiscal (LC 101/2000), é vedada a realização de operação de crédito por antecipação de receita orçamentária enquanto existir operação anterior da mesma natureza não integralmente liquidada. A vedação é objetiva e absoluta para evitar o efeito cascata de endividamento de curto prazo, não comportando as exceções mencionadas nas outras opções.",
+      "referencias": [
+        {
+          "titulo": "Lei Complementar nº 101/2000",
+          "autores": "Art. 38, IV, 'b'"
+        }
+      ]
+    },
+    {
+      "vinheta": "Despesas de Exercícios Anteriores e Restos a Pagar",
+      "enunciado": "O Estado Alfa, ao realizar o levantamento de suas contas ao final do exercício financeiro, identificou diversas obrigações de despesas legalmente constituídas, cujo empenho foi realizado, mas que não foram pagas até o dia 31 de dezembro. O Secretário de Fazenda questiona se tais despesas podem ser inscritas em restos a pagar. O órgão de controle interno observou que algumas dessas despesas não possuem disponibilidade de caixa suficiente para o pagamento, embora o empenho tenha sido regularmente processado e liquidado no exercício de origem. Sobre o tratamento das despesas públicas segundo a LRF e a Lei 4.320/64, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "As despesas legalmente empenhadas e liquidadas podem ser inscritas em restos a pagar processados, independentemente da existência de recursos financeiros ou disponibilidade de caixa no momento da inscrição.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Despesas empenhadas e não liquidadas são automaticamente canceladas ao final do exercício, sendo vedada sua inscrição em restos a pagar sob qualquer hipótese legal.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A inscrição em restos a pagar de despesas não processadas está condicionada à existência de disponibilidade de caixa, sob pena de violação à Lei de Responsabilidade Fiscal.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A inscrição em restos a pagar é um ato discricionário do ordenador de despesas, que pode optar por transferir o pagamento para despesas de exercícios anteriores sem qualquer restrição orçamentária.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Fiscal, Receita, Despesa Pública e Precatórios"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme o Art. 42 da LRF, é vedado ao titular de Poder ou órgão referido no Art. 20, nos últimos dois quadrimestres do seu mandato, contrair obrigação de despesa que não possa ser cumprida integralmente dentro dele, ou que tenha parcelas a serem pagas no exercício seguinte sem que haja suficiente disponibilidade de caixa. A inscrição em restos a pagar de despesas não processadas exige, portanto, disponibilidade de caixa para garantir a prudência fiscal.",
+      "referencias": [
+        {
+          "titulo": "Lei Complementar nº 101/2000",
+          "autores": "Art. 42"
+        }
+      ]
+    },
+    {
+      "vinheta": "Regime Constitucional de Precatórios",
+      "enunciado": "O Município Y foi condenado em ação judicial transitada em julgado ao pagamento de indenização de alto valor. O credor, ao solicitar o pagamento, questiona se o débito deve ser submetido ao regime de precatórios ou se pode ser pago mediante Requisição de Pequeno Valor (RPV). O Município possui lei local que define como pequeno valor o montante de 30 salários mínimos. O valor da condenação, atualizado, é de 45 salários mínimos. O advogado do credor busca orientar o cliente sobre a forma adequada de recebimento, considerando que não houve renúncia ao excedente. Diante da situação hipotética e das regras constitucionais, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O credor pode exigir o pagamento via RPV mesmo que o valor supere o limite legal, bastando que a condenação tenha natureza indenizatória.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A lei municipal que fixa o teto da RPV é inconstitucional, devendo prevalecer o limite de 40 salários mínimos estabelecido pelo STF para todos os entes federativos sem exceção.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O débito deve ser pago via precatório, uma vez que o valor supera o limite fixado em lei municipal para a caracterização da Requisição de Pequeno Valor.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O pagamento deve ocorrer via RPV, pois a natureza indenizatória da condenação afasta automaticamente a incidência do regime de precatórios, independentemente do valor.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Fiscal, Receita, Despesa Pública e Precatórios"
+      ],
+      "comentario": "Gabarito: Letra C. Nos termos do Art. 100, § 3º e § 4º, da Constituição Federal, o pagamento de obrigações de pequeno valor é feito independentemente de precatório, respeitando o limite fixado em lei local. Caso o valor supere esse limite, o pagamento deve seguir o regime de precatórios, salvo se o credor optar pela renúncia expressa do excedente, o que não foi o caso narrado. O limite de 30 salários mínimos é constitucionalmente válido para municípios.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal de 1988",
+          "autores": "Art. 100, §§ 3º e 4º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Renúncia de Receita e LRF",
+      "enunciado": "O Estado Beta editou lei concedendo anistia e remissão de créditos tributários decorrentes de multas administrativas aplicadas pelo Procon estadual. A lei não apresentou estimativa do impacto orçamentário-financeiro, sob o argumento de que se trata de uma medida de justiça fiscal e estímulo à adimplência. O Ministério Público Estadual questiona a validade da lei, alegando violação direta à Lei de Responsabilidade Fiscal quanto aos requisitos para a renúncia de receita. À luz da Lei Complementar nº 101/2000, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A concessão de benefício que acarreta renúncia de receita deve estar acompanhada de estimativa do impacto orçamentário-financeiro e demonstrar que a renúncia foi considerada na LOA ou acompanhada de medidas de compensação.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A estimativa de impacto orçamentário é dispensável para renúncias que não superem 5% da receita corrente líquida do ente federativo.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A renúncia de receita decorrente de anistia ou remissão não se sujeita às exigências da LRF, pois trata-se de competência legislativa discricionária do ente federativo sem limites orçamentários.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A lei é válida, pois a renúncia de receita fiscal prevista na LRF aplica-se exclusivamente a tributos, não abrangendo multas administrativas de qualquer natureza.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Fiscal, Receita, Despesa Pública e Precatórios"
+      ],
+      "comentario": "Gabarito: Letra A. O Art. 14 da LRF estabelece que a concessão ou ampliação de incentivo ou benefício de natureza tributária da qual decorra renúncia de receita deverá estar acompanhada de estimativa do impacto orçamentário-financeiro no exercício em que deva iniciar sua vigência e nos dois seguintes, e atender ao disposto no inciso I (demonstração de que a renúncia foi considerada na estimativa de receita da LOA) ou no inciso II (estar acompanhada de medidas de compensação).",
+      "referencias": [
+        {
+          "titulo": "Lei Complementar nº 101/2000",
+          "autores": "Art. 14, I e II"
+        }
+      ]
+    },
+    {
+      "vinheta": "Estágios da Despesa Pública",
+      "enunciado": "Durante a execução orçamentária do exercício de 2026, o Secretário de Educação de um Município constatou que o empenho de uma despesa com a reforma de uma escola foi realizado, mas a obra ainda não foi executada pela empresa contratada. O Secretário deseja saber se esse estágio da despesa já autoriza o pagamento. O contador do município esclarece que a despesa pública segue um rito procedimental rígido e que, no caso em tela, o pagamento é vedado antes da verificação do direito adquirido pelo credor. Com base na Lei nº 4.320/64, assinale a afirmativa correta sobre os estágios da despesa.",
+      "nivel": "dificil",
+      "area": "Direito Financeiro",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O empenho da despesa cria para o Estado a obrigação de pagamento imediato, autorizando o desembolso financeiro independentemente da efetiva prestação do serviço.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A liquidação da despesa consiste na verificação do direito adquirido pelo credor, tendo por base os títulos e documentos comprobatórios do respectivo crédito.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A liquidação ocorre simultaneamente ao empenho, sendo este último o ato que confirma a entrega do bem ou a prestação do serviço pelo credor.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O estágio de pagamento é o momento em que se verifica a conformidade da despesa, sendo a liquidação um procedimento meramente acessório e dispensável.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Fiscal, Receita, Despesa Pública e Precatórios"
+      ],
+      "comentario": "Gabarito: Letra B. De acordo com o Art. 63 da Lei nº 4.320/64, a liquidação da despesa consiste na verificação do direito adquirido pelo credor, tendo por base os títulos e documentos comprobatórios do respectivo crédito. O pagamento somente pode ocorrer após a regular liquidação. O empenho (Art. 58) é apenas a criação da obrigação de pagamento, não se confundindo com a liquidação nem com o pagamento.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 4.320/1964",
+          "autores": "Arts. 58, 62 e 63"
+        }
+      ]
+    }
+  ]
+}

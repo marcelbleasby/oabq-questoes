@@ -1,0 +1,1848 @@
+{
+  "fase": 17,
+  "disciplina": "Direito Ambiental",
+  "peso_prova_1_fase": 2,
+  "status": "concluida",
+  "gerado_em": "2026-12-17T21:55:57.483313Z",
+  "atualizado_em": "2026-12-17T22:05:44.111535Z",
+  "meta_questoes": 45,
+  "total_questoes": 45,
+  "topicos_concluidos": 3,
+  "total_topicos": 3,
+  "progresso_topicos": {
+    "Competências Ambientais, Política Nacional, Licenciamento e EIA/RIMA": {
+      "facil": 5,
+      "medio": 5,
+      "dificil": 5,
+      "total": 15,
+      "meta": 15
+    },
+    "Unidades de Conservação (SNUC) e Código Florestal": {
+      "facil": 5,
+      "medio": 5,
+      "dificil": 5,
+      "total": 15,
+      "meta": 15
+    },
+    "Responsabilidade Ambiental Tríplice, Crimes Ambientais e Políticas Setoriais": {
+      "facil": 5,
+      "medio": 5,
+      "dificil": 5,
+      "total": 15,
+      "meta": 15
+    }
+  },
+  "distribuicao_niveis": {
+    "facil": 15,
+    "medio": 15,
+    "dificil": 15
+  },
+  "distribuicao_gabaritos": {
+    "D": 13,
+    "C": 11,
+    "B": 11,
+    "A": 10
+  },
+  "questoes": [
+    {
+      "vinheta": "Competência Administrativa Ambiental",
+      "enunciado": "O Município de Vale Verde pretende licenciar a instalação de um aterro sanitário de pequeno porte que ocupará área contida inteiramente em seu território. O órgão ambiental estadual, contudo, alega que detém competência exclusiva para o licenciamento, independentemente do impacto local. O Prefeito de Vale Verde, buscando segurança jurídica para o início das obras, solicita seu parecer sobre a repartição de competências ambientais para o licenciamento de atividades de impacto local. À luz da Lei Complementar nº 140/2011, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Município não possui competência para realizar licenciamento ambiental, sendo tal atribuição exclusiva dos órgãos ambientais estaduais, conforme o princípio da centralização administrativa.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O licenciamento ambiental de atividades de impacto local é de competência concorrente entre o Município e o Estado, sendo obrigatória a obtenção de dupla licença para a regularidade do projeto.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A competência para o licenciamento ambiental de qualquer aterro sanitário é privativa dos órgãos ambientais da União, independentemente da extensão do impacto ou da localização do empreendimento.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Cabe ao ente municipal o licenciamento ambiental de empreendimentos e atividades de impacto ambiental local, conforme tipologia definida pelos respectivos Conselhos Estaduais de Meio Ambiente.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Competências Ambientais, Política Nacional, Licenciamento e EIA/RIMA"
+      ],
+      "comentario": "Gabarito: Letra D. Conforme o Art. 9º, inciso XIV, alínea 'a', da Lei Complementar nº 140/2011, é competência administrativa do Município promover o licenciamento ambiental das atividades ou empreendimentos que causem ou possam causar impacto ambiental de âmbito local, conforme tipologia definida pelos Conselhos Estaduais de Meio Ambiente. A competência não é privativa da União, não exige dupla licença e o sistema brasileiro adota a descentralização, não a centralização.",
+      "referencias": [
+        {
+          "titulo": "Lei Complementar nº 140/2011",
+          "autores": "Art. 9º, XIV, 'a'"
+        }
+      ]
+    },
+    {
+      "vinheta": "Instrumentos da PNMA",
+      "enunciado": "A empresa Indústria Têxtil Rio Claro S.A. deseja implementar um novo sistema de gestão ambiental para cumprir as exigências da Política Nacional do Meio Ambiente. A diretoria da empresa questiona sobre a natureza jurídica e a obrigatoriedade dos instrumentos previstos na legislação federal. Considerando a Lei nº 6.938/1981, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Os incentivos à produção de produtos ecologicamente corretos e a educação ambiental não são considerados instrumentos da PNMA, mas diretrizes genéricas da Constituição Federal.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O zoneamento ambiental não integra o rol de instrumentos da PNMA, sendo uma ferramenta de gestão urbana de competência exclusiva dos planos diretores dos Municípios.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A Política Nacional do Meio Ambiente é composta exclusivamente por instrumentos econômicos, tais como a criação de tributos e multas específicas para a proteção de áreas de preservação.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O estabelecimento de padrões de qualidade ambiental, o licenciamento e a revisão de atividades efetiva ou potencialmente poluidoras são instrumentos da Política Nacional do Meio Ambiente.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Competências Ambientais, Política Nacional, Licenciamento e EIA/RIMA"
+      ],
+      "comentario": "Gabarito: Letra D. O Art. 9º da Lei nº 6.938/1981 lista expressamente os instrumentos da PNMA, incluindo o estabelecimento de padrões de qualidade ambiental, o zoneamento ambiental, a avaliação de impactos ambientais, o licenciamento e a revisão de atividades efetiva ou potencialmente poluidoras. As demais opções excluem instrumentos expressamente previstos ou restringem o conceito de forma indevida, ignorando o rol taxativo da lei.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 6.938/1981",
+          "autores": "Art. 9º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Licenciamento Ambiental - Etapas",
+      "enunciado": "A sociedade empresária Energia Limpa Ltda. pretende construir uma usina eólica no litoral. O consultor ambiental da empresa explica que o licenciamento ocorrerá em etapas sucessivas, começando pela fase de planejamento e localização. O departamento jurídico da empresa busca confirmar qual é a primeira licença a ser requerida, que atesta a viabilidade locacional e ambiental do empreendimento. Sobre as licenças ambientais previstas na legislação vigente, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A Licença de Instalação (LI) é a primeira etapa do processo, autorizando o início das obras de terraplanagem e a supressão de vegetação nativa na área.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O licenciamento ambiental é um ato único, sendo a licença ambiental emitida após a apresentação do projeto executivo final, sem necessidade de etapas prévias.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A Licença Prévia (LP) é concedida na fase preliminar do planejamento do empreendimento, aprovando sua localização e concepção, atestando a viabilidade ambiental.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A Licença de Operação (LO) é concedida após a conclusão das obras, sendo dispensável caso o empreendedor apresente um relatório de conformidade ambiental ao órgão licenciador.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Competências Ambientais, Política Nacional, Licenciamento e EIA/RIMA"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme a Resolução CONAMA nº 237/1997, art. 8º, a Licença Prévia (LP) é concedida na fase preliminar do planejamento do empreendimento ou atividade, aprovando sua localização e concepção, atestando a viabilidade ambiental e estabelecendo os requisitos básicos e condicionantes a serem atendidos nas próximas fases. A LI é a segunda etapa, a LO é a última, e o licenciamento é um processo trifásico, não um ato único.",
+      "referencias": [
+        {
+          "titulo": "Resolução CONAMA nº 237/1997",
+          "autores": "Art. 8º, I"
+        }
+      ]
+    },
+    {
+      "vinheta": "EIA/RIMA",
+      "enunciado": "O Estado Beta planeja a construção de uma rodovia de grande porte que atravessará uma área de preservação permanente. O Ministério Público Estadual questiona o Secretário de Meio Ambiente sobre a necessidade de elaboração de Estudo de Impacto Ambiental (EIA) e seu respectivo Relatório (RIMA). Você é consultado sobre a exigibilidade do EIA/RIMA para projetos de infraestrutura de grande porte. À luz da legislação ambiental, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A exigência de EIA/RIMA é facultativa para obras públicas, bastando a apresentação de um relatório simplificado de impacto ambiental aprovado pelo Poder Executivo local.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O EIA/RIMA é exigido para atividades modificadoras do meio ambiente que possam causar significativa degradação ambiental, sendo o RIMA um documento acessível ao público.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A elaboração de EIA/RIMA é dispensada para rodovias, uma vez que a lei considera que o impacto ambiental de estradas é presumidamente de baixa magnitude.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O RIMA substitui o EIA no processo de licenciamento, sendo este último um documento técnico interno de posse exclusiva do órgão ambiental competente.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Competências Ambientais, Política Nacional, Licenciamento e EIA/RIMA"
+      ],
+      "comentario": "Gabarito: Letra B. Nos termos do art. 225, § 1º, IV, da CF/88 e da Resolução CONAMA nº 001/1986, o EIA/RIMA é exigido para obras ou atividades potencialmente causadoras de significativa degradação do meio ambiente. O RIMA reflete as conclusões do EIA de forma compreensível, sendo um instrumento de transparência e participação pública, não um substituto ou documento sigiloso. Rodovias de grande porte exigem EIA/RIMA.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal de 1988",
+          "autores": "Art. 225, § 1º, IV"
+        }
+      ]
+    },
+    {
+      "vinheta": "Princípios do Direito Ambiental",
+      "enunciado": "A sociedade empresária Horizonte Ltda. pretende instalar uma unidade industrial em uma zona limítrofe a um parque nacional. O projeto prevê tecnologias que minimizam os riscos, mas a comunidade local teme danos irreversíveis à biodiversidade. O advogado da empresa alega que, como não há certeza científica absoluta de que o empreendimento causará danos, o licenciamento deve ser concedido de imediato. Sobre a aplicação dos princípios do Direito Ambiental, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O princípio da cooperação veda a participação de ONGs e da sociedade civil nos processos de licenciamento ambiental, reservando essa competência exclusivamente ao Poder Executivo.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O princípio do poluidor-pagador permite que o empreendedor realize qualquer atividade poluidora, desde que pague previamente uma taxa compensatória ao órgão ambiental estadual.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O princípio da precaução impõe que, diante de ameaça de dano grave ou irreversível, a ausência de certeza científica absoluta não deve ser utilizada como razão para postergar medidas eficazes.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O princípio da precaução é aplicável apenas quando já existe a comprovação científica de que a atividade causará dano ambiental irreversível ao ecossistema local.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Competências Ambientais, Política Nacional, Licenciamento e EIA/RIMA"
+      ],
+      "comentario": "Gabarito: Letra C. O princípio da precaução, consagrado na Declaração do Rio (ECO-92) e consolidado na doutrina e jurisprudência ambiental brasileira, determina que a incerteza científica não justifica a omissão de medidas preventivas contra danos graves ou irreversíveis. O princípio do poluidor-pagador não autoriza a poluição mediante pagamento, e o princípio da cooperação incentiva a participação da sociedade civil.",
+      "referencias": [
+        {
+          "titulo": "Declaração do Rio sobre Meio Ambiente e Desenvolvimento",
+          "autores": "Princípio 15"
+        }
+      ]
+    },
+    {
+      "vinheta": "Competência Legislativa Ambiental Suplementar",
+      "enunciado": "O Município X, visando combater a poluição sonora em áreas residenciais, editou lei local estabelecendo limites de decibéis mais rigorosos do que os fixados pelo Conselho Nacional do Meio Ambiente (CONAMA) para a mesma zona urbana. A associação de moradores local questiona a validade dessa norma, alegando que o Município teria invadido a competência da União ao legislar sobre normas gerais. O Prefeito, preocupado com a constitucionalidade da medida, consulta você como advogado(a). À luz da repartição de competências legislativas prevista na Constituição da República de 1988, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A lei municipal é constitucional, pois os municípios possuem competência para legislar sobre assuntos de interesse local e suplementar a legislação federal e estadual no que couber, visando atender às peculiaridades regionais.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A norma municipal é inconstitucional por invadir competência privativa do CONAMA, órgão que detém exclusividade para disciplinar limites de emissão sonora, sendo vedado aos municípios legislar sobre o tema.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A lei municipal padece de vício de inconstitucionalidade material, uma vez que a competência para legislar sobre normas gerais de proteção ambiental é privativa da União, impedindo qualquer norma municipal, ainda que mais protetiva.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O Município somente poderia editar lei sobre poluição sonora se houvesse prévia autorização legislativa do Estado-membro, sob pena de violação ao princípio do pacto federativo e da hierarquia das normas ambientais.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Competências Ambientais, Política Nacional, Licenciamento e EIA/RIMA"
+      ],
+      "comentario": "Gabarito: Letra A. O STF possui entendimento consolidado de que os municípios possuem competência para suplementar a legislação federal e estadual, desde que o façam para atender a interesse local e em caráter mais restritivo, visando maior proteção ambiental (princípio da proibição do retrocesso e competência suplementar). A competência legislativa ambiental é concorrente, cabendo à União normas gerais e aos demais entes suplementar, não havendo hierarquia entre as leis dos entes federativos, mas sim repartição de competências.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil",
+          "autores": "Art. 24, I, VI e § 1º; Art. 30, I e II"
+        }
+      ]
+    },
+    {
+      "vinheta": "Licenciamento Ambiental - Intervenção de Órgão Federal",
+      "enunciado": "A sociedade empresária Delta pretende instalar uma unidade de processamento de resíduos perigosos em área de várzea do Rio Grande, que corta três Estados da federação. O licenciamento foi solicitado ao órgão ambiental estadual competente. O IBAMA, autarquia federal, alega que o licenciamento deve ser conduzido por ele, visto que o impacto ambiental ultrapassa os limites territoriais de um único Estado, gerando conflito de competência administrativa. Considerando as disposições da Lei Complementar nº 140/2011, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A competência é do Município onde a planta industrial será instalada, visto que o licenciamento ambiental é, primordialmente, um ato administrativo de interesse local, prevalecendo sobre os impactos regionais.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O licenciamento deve ser realizado conjuntamente pelo IBAMA e pelos órgãos estaduais de todos os estados afetados, formando um consórcio administrativo obrigatório para a análise do EIA/RIMA.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O licenciamento ambiental é de competência do IBAMA, pois o impacto ambiental direto da atividade de processamento de resíduos perigosos ultrapassa os limites territoriais de um Estado, atraindo a competência federal.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A competência para o licenciamento é exclusiva do órgão ambiental estadual onde se localiza o empreendimento, sendo vedada a intervenção do IBAMA, ainda que o impacto ambiental ultrapasse os limites territoriais de um Estado.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Competências Ambientais, Política Nacional, Licenciamento e EIA/RIMA"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme o Art. 7º, XIV, 'a', da LC 140/2011, compete à União (via IBAMA) o licenciamento de atividades que causem impacto ambiental de âmbito nacional ou regional, que ultrapasse os limites territoriais de um ou mais Estados. Como a atividade envolve resíduos perigosos com impacto transestadual, a competência é federal, não havendo obrigatoriedade de consórcio para a análise, mas sim a competência do órgão federal.",
+      "referencias": [
+        {
+          "titulo": "Lei Complementar nº 140/2011",
+          "autores": "Art. 7º, XIV, alínea 'a'"
+        }
+      ]
+    },
+    {
+      "vinheta": "Instrumentos da PNMA - Zoneamento Ambiental",
+      "enunciado": "O Estado Beta decidiu implementar um programa de ordenamento territorial em seu litoral, definindo áreas de proteção integral, zonas de uso sustentável e áreas de expansão urbana, através de um instrumento de planejamento ambiental. Um grupo de investidores imobiliários questiona a validade do ato, alegando que o Estado não poderia restringir o direito de propriedade sem uma lei específica para cada gleba afetada. O Governador solicita um parecer jurídico sobre a natureza desse instrumento. À luz da Lei nº 6.938/1981, que dispõe sobre a Política Nacional do Meio Ambiente, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Zoneamento Ambiental é um instrumento da Política Nacional do Meio Ambiente que visa assegurar a utilização racional dos recursos ambientais, sendo um ato de planejamento que vincula as decisões administrativas futuras.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O Zoneamento Ambiental possui natureza jurídica de desapropriação indireta, obrigando o Estado a indenizar todos os proprietários cujas terras foram incluídas em zonas de restrição de uso de forma imediata e automática.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A implementação do Zoneamento Ambiental é competência exclusiva da União, sendo vedado aos Estados-membros a criação de zoneamentos próprios para o seu território litorâneo, sob pena de usurpação de competência legislativa.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O Zoneamento Ambiental não é considerado um instrumento da Política Nacional do Meio Ambiente, tratando-se apenas de uma diretriz urbanística prevista no Estatuto da Cidade, sem força vinculante para o licenciamento ambiental.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Competências Ambientais, Política Nacional, Licenciamento e EIA/RIMA"
+      ],
+      "comentario": "Gabarito: Letra A. O Zoneamento Ambiental é um dos instrumentos da PNMA (Art. 9º, II, Lei 6.938/81). Ele é um instrumento de planejamento que orienta o uso do solo e a ocupação territorial, não se confundindo com desapropriação, mas impondo limitações administrativas ao exercício do direito de propriedade em prol da função social e ambiental da propriedade. Não se trata de competência exclusiva da União, sendo matéria de competência comum dos entes federativos.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 6.938/1981",
+          "autores": "Art. 9º, inciso II"
+        }
+      ]
+    },
+    {
+      "vinheta": "Licenciamento Ambiental - Licença de Instalação (LI)",
+      "enunciado": "A empresa Metalúrgica S.A. obteve a Licença Prévia (LP) para a construção de sua fábrica. Após o estudo de viabilidade, o órgão ambiental emitiu a Licença de Instalação (LI), que contém condições específicas para o controle de efluentes durante a obra. Durante a fase de instalação, os fiscais constataram que a empresa iniciou a terraplanagem em área não prevista na licença, embora dentro do terreno da empresa. A empresa alega que a LI já autoriza o início de qualquer obra no local. Considerando a Resolução CONAMA nº 237/1997, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A Licença de Instalação é um documento meramente declaratório, sendo que a fiscalização ambiental só pode exigir adequações após a conclusão da obra e o início da operação da unidade industrial.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A Licença de Instalação dispensa o cumprimento das condicionantes estabelecidas na Licença Prévia, visto que a LI substitui integralmente o licenciamento anterior, extinguindo as obrigações da fase de planejamento.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A Licença de Instalação confere ao empreendedor autonomia plena para realizar quaisquer intervenções no terreno, independentemente dos projetos aprovados, desde que respeitados os limites da propriedade privada.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A Licença de Instalação autoriza a instalação do empreendimento de acordo com as especificações constantes dos projetos aprovados, sendo vedada qualquer alteração sem a prévia anuência do órgão ambiental competente.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Competências Ambientais, Política Nacional, Licenciamento e EIA/RIMA"
+      ],
+      "comentario": "Gabarito: Letra D. A Licença de Instalação autoriza a instalação do empreendimento de acordo com as especificações dos projetos aprovados (Art. 8º, II, Resolução CONAMA 237/97). Alterações no projeto ou no local de instalação exigem a revisão ou nova autorização do órgão ambiental, sob pena de infração administrativa. A licença não é declaratória, mas constitutiva de direitos e deveres, e as condicionantes da LP permanecem eficazes.",
+      "referencias": [
+        {
+          "titulo": "Resolução CONAMA nº 237/1997",
+          "autores": "Art. 8º, inciso II"
+        }
+      ]
+    },
+    {
+      "vinheta": "EIA/RIMA - Exigibilidade",
+      "enunciado": "O Município Y pretende construir uma rodovia municipal de 20 quilômetros que atravessa uma área de preservação permanente (APP) e uma reserva particular do patrimônio natural (RPPN). O Ministério Público Estadual ajuizou Ação Civil Pública alegando que o licenciamento não poderia prosseguir sem a apresentação de um Estudo de Impacto Ambiental e o respectivo Relatório de Impacto Ambiental (EIA/RIMA). O Município contesta, alegando que a obra é de pequeno porte. À luz da legislação ambiental vigente, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O EIA/RIMA é dispensável para obras de infraestrutura municipal, bastando a apresentação de um Relatório Ambiental Simplificado (RAS), independentemente da existência de áreas de preservação no traçado da rodovia.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A dispensa do EIA/RIMA é permitida quando o Município comprovar que a rodovia servirá para o escoamento de produção agrícola local, tratando-se de hipótese de inexigibilidade legal prevista na legislação ambiental.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "É obrigatória a apresentação de EIA/RIMA para a construção de estradas de rodagem com duas ou mais faixas de rolamento, sendo a exigência vinculada ao potencial poluidor e à sensibilidade da área afetada.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A exigência de EIA/RIMA é restrita a empreendimentos de grande porte realizados pelo setor privado, sendo as obras públicas de infraestrutura isentas desse estudo por força do princípio da supremacia do interesse público.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Competências Ambientais, Política Nacional, Licenciamento e EIA/RIMA"
+      ],
+      "comentario": "Gabarito: Letra C. A Resolução CONAMA 001/86, em seu Art. 2º, estabelece que a construção de estradas de rodagem com duas ou mais faixas de rolamento depende da elaboração de EIA/RIMA. A sensibilidade da área (APP e RPPN) reforça a necessidade do estudo, não havendo isenção para obras públicas ou de pequeno porte se houver impacto ambiental significativo. O EIA/RIMA é um instrumento preventivo que não admite dispensa por interesse público ou finalidade econômica da obra.",
+      "referencias": [
+        {
+          "titulo": "Resolução CONAMA nº 001/1986",
+          "autores": "Art. 2º, inciso I"
+        }
+      ]
+    },
+    {
+      "vinheta": "Competência legislativa suplementar e normas gerais",
+      "enunciado": "O Município Delta, visando proteger um ecossistema local de manguezal, editou lei municipal estabelecendo padrões de emissão de poluentes para efluentes industriais mais rigorosos do que aqueles previstos na norma federal editada pelo CONAMA, que regula o licenciamento ambiental nacional. A sociedade empresária BioTech Ltda., atuante na região, ajuizou ação questionando a constitucionalidade da lei municipal, sob o argumento de que o Município teria usurpado a competência privativa da União para legislar sobre normas gerais de proteção ambiental. Diante da situação hipotética e à luz do entendimento do STF sobre a repartição de competências legislativas, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A constitucionalidade da norma municipal depende de prévia autorização legislativa do Estado-membro, visto que os Municípios possuem competência apenas para fiscalizar, mas não para legislar sobre padrões de qualidade ambiental.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A lei municipal padece de vício de inconstitucionalidade formal, uma vez que a competência para legislar sobre normas gerais de proteção ambiental é privativa da União, sendo vedado aos Municípios inovar em padrões técnicos.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A norma federal do CONAMA possui eficácia exauriente, impedindo que Municípios estabeleçam padrões diferenciados, sob pena de violação ao princípio da livre iniciativa e da uniformidade do licenciamento ambiental em território nacional.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A lei municipal é constitucional, pois os entes federados possuem competência legislativa concorrente para suplementar a legislação federal no que couber ao seu interesse local e peculiaridades regionais, respeitado o patamar mínimo de proteção.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Competências Ambientais, Política Nacional, Licenciamento e EIA/RIMA"
+      ],
+      "comentario": "Gabarito: Letra D. O STF consolidou o entendimento (Tema 145) de que os entes federados possuem competência legislativa concorrente para editar normas de proteção ambiental. O Município pode suplementar a legislação federal e estadual no que couber ao seu interesse local, desde que o faça para ampliar o nível de proteção, e não para reduzi-lo. A competência municipal não se limita à fiscalização, abrangendo a faculdade de legislar sobre peculiaridades locais (art. 30, I e II, CF). As demais teses falham ao ignorar a competência suplementar municipal e a natureza da competência concorrente.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal",
+          "autores": "Art. 24, VI e § 1º; Art. 30, I e II; Tema 145 do STF"
+        }
+      ]
+    },
+    {
+      "vinheta": "Licenciamento Ambiental e competência da LC 140/2011",
+      "enunciado": "A empresa HidroEnergia S.A. pretende construir uma pequena central hidrelétrica (PCH) que afetará curso de água que atravessa o território de dois estados distintos. O empreendimento não está localizado em terra indígena nem em unidade de conservação federal. O órgão ambiental estadual do Estado X, onde se situa a maior parte da obra, indeferiu o licenciamento alegando que a competência seria da União por se tratar de rio interestadual. A empresa busca orientação sobre qual ente deve conduzir o processo de licenciamento. Considerando as disposições da Lei Complementar nº 140/2011, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O licenciamento será de competência do órgão ambiental estadual, pois a simples transposição de limites territoriais de estados não atrai, por si só, a competência federal para o licenciamento ambiental.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A competência para o licenciamento é do IBAMA, em razão do impacto ambiental transfronteiriço entre estados, independentemente de o curso de água ser ou não de domínio da União.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O licenciamento deve ser realizado conjuntamente pelo IBAMA e pelos órgãos estaduais, mediante a formação de um consórcio administrativo obrigatório para a gestão dos impactos ambientais regionais.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O licenciamento ambiental deve ser conduzido pelo órgão ambiental do Estado onde se localiza o maior impacto ambiental ou a maior parte do empreendimento, salvo se o rio for de domínio da União.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Competências Ambientais, Política Nacional, Licenciamento e EIA/RIMA"
+      ],
+      "comentario": "Gabarito: Letra A. A LC 140/2011 estabeleceu um rol exaustivo de competências da União para o licenciamento (art. 7º). Apenas o fato de o rio ser interestadual não atrai a competência do IBAMA. A competência federal ocorre se o empreendimento for localizado em mais de um estado ou se causar impacto ambiental em mais de um estado, mas o licenciamento de PCHs, salvo exceções legais (como terras indígenas ou UCs federais), segue a regra da competência estadual. As demais alternativas criam requisitos inexistentes na lei ou confundem a competência com a gestão de recursos hídricos.",
+      "referencias": [
+        {
+          "titulo": "Lei Complementar nº 140/2011",
+          "autores": "Art. 7º, XIV; Art. 8º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Instrumentos da PNMA: Zoneamento Ambiental",
+      "enunciado": "O Conselho Estadual de Meio Ambiente (CONEMA) aprovou o Zoneamento Ecológico-Econômico (ZEE) para o Estado Beta, estabelecendo diretrizes rigorosas de ocupação do solo em áreas de preservação permanente. O ZEE foi instituído por resolução do conselho estadual. O Ministério Público ajuizou ação civil pública arguindo que o ZEE teria caráter de norma geral de ocupação do solo e, portanto, deveria ter sido veiculado por meio de lei em sentido formal, aprovada pela Assembleia Legislativa. Diante da situação hipotética e da Política Nacional do Meio Ambiente (Lei nº 6.938/1981), assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A instituição de ZEE é privativa da União, sendo nula qualquer norma estadual que busque organizar o uso do solo, por invadir competência da União sobre o direito urbanístico e ambiental.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O ZEE só é válido se houver prévia ratificação por lei municipal, pois o zoneamento ambiental, para ter eficácia, precisa ser integrado ao Plano Diretor do município onde se situa a área zoneada.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O Zoneamento Ecológico-Econômico, na qualidade de instrumento da Política Nacional do Meio Ambiente, possui natureza de ato regulamentar e pode ser instituído por resolução administrativa dos órgãos competentes do SISNAMA.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O ZEE exige obrigatoriamente forma legislativa (lei formal), dado que restringe o direito de propriedade e impõe limitações administrativas que afetam diretamente o conteúdo do direito de construir dos particulares.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Competências Ambientais, Política Nacional, Licenciamento e EIA/RIMA"
+      ],
+      "comentario": "Gabarito: Letra C. O ZEE é um instrumento da PNMA (art. 9º, II, Lei 6.938/1981) e tem natureza de planejamento estratégico/regulamentar. Não exige lei formal para sua instituição, podendo ser fixado por decreto ou resolução dos órgãos do SISNAMA, sendo um instrumento de ordenamento territorial voltado à sustentabilidade. As demais alternativas erram ao exigir forma legislativa, centralizar a competência na União ou condicionar a validade à ratificação municipal, o que não encontra respaldo na legislação ambiental.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 6.938/1981",
+          "autores": "Art. 9º, II; Decreto nº 4.297/2002"
+        }
+      ]
+    },
+    {
+      "vinheta": "EIA/RIMA e a exigibilidade do Estudo de Impacto Ambiental",
+      "enunciado": "A sociedade empresária Horizonte Ltda. pretende instalar um grande complexo de parques eólicos em área de restinga. O órgão ambiental estadual, com base em parecer técnico, dispensou a apresentação do EIA/RIMA, exigindo apenas um Relatório Ambiental Simplificado (RAS), sob o argumento de que a energia eólica é uma fonte limpa e de baixo impacto. O Ministério Público questiona a dispensa, alegando que, independentemente da fonte de energia, a localização em ecossistema frágil exige o estudo prévio mais completo. À luz da Resolução CONAMA nº 001/86 e da jurisprudência do STJ, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A dispensa do EIA/RIMA é ilegal, pois o licenciamento de qualquer atividade potencialmente poluidora que afete áreas de restinga exige obrigatoriamente o estudo prévio de impacto, conforme o princípio da precaução.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A exigibilidade de EIA/RIMA não está vinculada apenas ao tipo de atividade, mas também à localização e ao potencial de impacto, sendo lícita a dispensa pelo órgão ambiental se o impacto for considerado mitigável.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A exigência de EIA/RIMA é um ato discricionário do órgão ambiental, que pode decidir pela dispensa em casos de projetos de interesse social, mesmo que a atividade esteja listada no rol da Resolução CONAMA 001/86.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O EIA/RIMA é obrigatório para todo e qualquer empreendimento energético, independentemente da fonte ou da localização, em razão da incidência do princípio do poluidor-pagador aplicado à fase preventiva do licenciamento.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Competências Ambientais, Política Nacional, Licenciamento e EIA/RIMA"
+      ],
+      "comentario": "Gabarito: Letra B. A Resolução CONAMA 001/86 estabelece o rol de atividades que exigem EIA/RIMA, mas o licenciamento ambiental é regido pela discricionariedade técnica. O STJ possui entendimento de que o órgão licenciador pode exigir estudos menos complexos (como o RAS) se a atividade não se enquadrar como causadora de significativa degradação, sendo a necessidade do EIA/RIMA uma análise de caso concreto baseada no potencial de impacto. As demais alternativas erram ao tornar o EIA/RIMA obrigatório de forma absoluta ou ao confundir discricionariedade com arbítrio.",
+      "referencias": [
+        {
+          "titulo": "Resolução CONAMA nº 001/86",
+          "autores": "Art. 2º; Jurisprudência consolidada do STJ sobre licenciamento"
+        }
+      ]
+    },
+    {
+      "vinheta": "Licenciamento Ambiental: Natureza das Licenças",
+      "enunciado": "O advogado Fabrício foi contratado por uma construtora que obteve a Licença de Instalação (LI) para um edifício residencial. Após o início das obras, o órgão ambiental constatou que a empresa não cumpriu duas condicionantes previstas na licença, mas que não comprometiam a segurança estrutural da obra. O órgão ambiental determinou a imediata suspensão da obra e a cassação da LI, sem conceder prazo para regularização ou defesa prévia. Fabrício precisa orientar a empresa sobre a legalidade do ato. Considerando a natureza da licença ambiental e a legislação vigente, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A cassação da LI sem prévio processo administrativo que assegure o contraditório e a ampla defesa é ilegal, configurando abuso de poder e violação ao devido processo legal administrativo.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A licença ambiental possui natureza precária, podendo ser revogada a qualquer tempo por interesse público ou cassada de plano pelo órgão licenciador em caso de descumprimento de qualquer condicionante.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A suspensão da obra é medida cautelar legítima, porém a cassação definitiva da licença deve ser precedida de multa pecuniária, não sendo admitida a cassação por descumprimento de condicionantes não essenciais.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O descumprimento de condicionantes da LI implica, automaticamente, a caducidade da licença, dispensando o órgão ambiental de qualquer procedimento formal ou notificação prévia ao empreendedor.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Competências Ambientais, Política Nacional, Licenciamento e EIA/RIMA"
+      ],
+      "comentario": "Gabarito: Letra A. Embora a licença ambiental possa ser suspensa ou cassada em caso de descumprimento de condicionantes (art. 19 da LC 140/2011), o ato administrativo deve respeitar o devido processo legal, garantindo o contraditório e a ampla defesa antes da sanção extrema de cassação. A natureza da licença não autoriza o arbítrio estatal, sendo o procedimento administrativo obrigatório para a imposição de penalidades. As demais alternativas falham ao sugerir a precariedade absoluta da licença ou a dispensa de rito processual.",
+      "referencias": [
+        {
+          "titulo": "Lei Complementar nº 140/2011",
+          "autores": "Art. 19; Lei nº 9.784/99 (Processo Administrativo Federal)"
+        }
+      ]
+    },
+    {
+      "vinheta": "Categorias de Unidades de Conservação",
+      "enunciado": "O Município X, visando preservar integralmente um ecossistema de grande relevância biológica e fragilidade, instituiu uma unidade de conservação na qual é permitido apenas o uso indireto dos recursos naturais, sendo vedada qualquer forma de exploração que implique consumo, dano ou destruição. Diante do interesse de proprietários rurais locais em compreender as limitações impostas pela categoria de manejo escolhida, você foi consultado para esclarecer o regime jurídico aplicável a essa modalidade de proteção. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "facil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A categoria exige que a área seja de domínio público, sendo vedada a existência de propriedades privadas em qualquer unidade de conservação do grupo de proteção integral, independentemente da categoria específica.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O regime jurídico imposto pela unidade de proteção integral permite a exploração econômica de madeira, desde que realizada de forma planejada e com monitoramento contínuo do poder público.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A unidade criada pertence ao grupo das Unidades de Uso Sustentável, que permite a exploração direta dos recursos naturais, desde que o manejo seja previamente autorizado pelo órgão ambiental.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A unidade criada pertence ao grupo das Unidades de Proteção Integral, cujo objetivo básico é preservar a natureza, sendo admitido apenas o uso indireto dos recursos naturais.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Unidades de Conservação (SNUC) e Código Florestal"
+      ],
+      "comentario": "Gabarito: Letra D. O SNUC classifica as unidades em dois grupos: Proteção Integral e Uso Sustentável. O objetivo básico das unidades de Proteção Integral é preservar a natureza, sendo admitido apenas o uso indireto dos recursos naturais, conforme o Art. 7º, § 1º, da Lei 9.985/2000. As demais alternativas confundem o conceito com o grupo de Uso Sustentável ou extrapolam as vedações legais, visto que algumas categorias de Proteção Integral admitem propriedade privada, desde que compatível com os objetivos da unidade.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.985/2000",
+          "autores": "Art. 7º, § 1º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Reserva Legal no Código Florestal",
+      "enunciado": "O proprietário rural João possui uma propriedade de 500 hectares situada em área de cerrado, fora da Amazônia Legal. Pretendendo organizar sua produção agrícola, ele busca orientação sobre a obrigação de manter uma parcela da propriedade com vegetação nativa. Diante desse cenário, você foi procurado para esclarecer a exigência legal de Reserva Legal aplicável ao caso concreto, considerando a localização e o bioma da propriedade. À luz do Código Florestal, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A exigência de Reserva Legal para o bioma cerrado, fora da Amazônia Legal, é de 35% da área total da propriedade rural, conforme regra específica de transição.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O proprietário está dispensado da manutenção de Reserva Legal, uma vez que a propriedade possui menos de 1.000 hectares e destina-se à agricultura familiar.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A Reserva Legal deve ser obrigatoriamente de 80% da área do imóvel, visto que o bioma cerrado é considerado área de proteção especial pelo Código Florestal.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O imóvel deve manter, a título de Reserva Legal, a cobertura de vegetação nativa correspondente a 20% da área total do imóvel rural.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Unidades de Conservação (SNUC) e Código Florestal"
+      ],
+      "comentario": "Gabarito: Letra D. Nos termos do Art. 12, inciso III, da Lei nº 12.651/2012, para imóveis situados fora da Amazônia Legal, a Reserva Legal é de 20% da área do imóvel. As outras opções aplicam percentuais incorretos ou criam exceções inexistentes para o caso narrado, como a dispensa por tamanho de propriedade ou a aplicação de percentuais da Amazônia Legal.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 12.651/2012",
+          "autores": "Art. 12, inciso III"
+        }
+      ]
+    },
+    {
+      "vinheta": "Área de Preservação Permanente (APP)",
+      "enunciado": "A sociedade empresária Horizonte Ltda. pretende realizar uma obra de infraestrutura urbana próxima a um curso d'água perene. O projeto arquitetônico prevê a construção de um galpão de armazenamento a uma distância de 15 metros da margem do rio. Preocupado com a legalidade ambiental do empreendimento, o gestor da empresa solicitou seu parecer jurídico sobre a possibilidade de ocupação da área com base nas normas do Código Florestal. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "facil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A construção é permitida, desde que a empresa solicite uma autorização especial ao órgão ambiental municipal, que pode reduzir a faixa de proteção para 10 metros.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A construção é vedada, pois as margens de cursos d'água perenes são consideradas Área de Preservação Permanente, exigindo faixa marginal de proteção mínima de 30 metros.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A distância de 15 metros é considerada suficiente, visto que o Código Florestal permite a redução da APP em áreas urbanas para qualquer tipo de construção industrial.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O curso d'água não é classificado como área de preservação permanente, permitindo-se a livre ocupação do solo até o leito regular do rio, desde que não haja supressão de vegetação nativa.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Unidades de Conservação (SNUC) e Código Florestal"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme o Art. 4º, inciso I, da Lei nº 12.651/2012, as faixas marginais de qualquer curso d'água natural perene e intermitente, desde a borda da calha do leito regular, possuem largura mínima de 30 metros para cursos d'água de menos de 10 metros de largura. Portanto, a construção a 15 metros é irregular, não sendo permitida a redução discricionária por autorização municipal para fins de construção de galpões.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 12.651/2012",
+          "autores": "Art. 4º, inciso I"
+        }
+      ]
+    },
+    {
+      "vinheta": "Compensação Ambiental",
+      "enunciado": "O Estado Alfa licenciou um empreendimento de significativo impacto ambiental, classificado como de grande porte, em uma região sensível. O órgão licenciador determinou que o empreendedor deveria arcar com a compensação ambiental, conforme previsto na legislação do SNUC. O empreendedor questiona a natureza e a destinação dos recursos destinados à compensação ambiental, buscando entender a finalidade do instituto. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A obrigatoriedade de compensação ambiental aplica-se apenas a empreendimentos situados em Áreas de Preservação Permanente (APP) ou Reserva Legal, independentemente do impacto gerado.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A compensação ambiental destina-se a apoiar a implantação e manutenção de unidades de conservação do grupo de Proteção Integral.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A compensação ambiental é um tributo de natureza fiscal, devendo ser recolhida diretamente ao Tesouro Nacional para custeio de políticas públicas gerais de meio ambiente.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O recurso da compensação ambiental pode ser livremente utilizado pelo empreendedor para a recuperação de áreas degradadas dentro de sua própria propriedade privada, visando o cumprimento de sua Reserva Legal.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Unidades de Conservação (SNUC) e Código Florestal"
+      ],
+      "comentario": "Gabarito: Letra B. O Art. 36 da Lei nº 9.985/2000 estabelece que, nos empreendimentos de significativo impacto ambiental, o empreendedor é obrigado a apoiar a implantação e manutenção de unidade de conservação do grupo de Proteção Integral. Não se trata de tributo, mas de obrigação de fazer ou pagar de natureza compensatória, não podendo ser confundida com medidas mitigadoras ou de recuperação de áreas degradadas do próprio empreendimento.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.985/2000",
+          "autores": "Art. 36"
+        }
+      ]
+    },
+    {
+      "vinheta": "Cadastro Ambiental Rural (CAR)",
+      "enunciado": "Mariana adquiriu uma pequena propriedade rural e foi informada sobre a necessidade de realizar o seu cadastro no sistema informatizado obrigatório de controle ambiental. Ela deseja saber se tal registro é facultativo e quais são as suas finalidades básicas. Como advogado(a), você deve esclarecer a natureza jurídica e a finalidade do referido cadastro para a regularidade ambiental do imóvel. Sobre o caso narrado, à luz do Código Florestal, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Apenas imóveis com área superior a 500 hectares estão obrigados a realizar o Cadastro Ambiental Rural, estando os pequenos produtores isentos dessa obrigação legal.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O registro no CAR substitui a necessidade de licenciamento ambiental para qualquer atividade produtiva a ser desenvolvida na propriedade rural, independentemente do impacto ambiental.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O CAR é um registro público eletrônico obrigatório para todos os imóveis rurais, com a finalidade de integrar as informações ambientais das propriedades e posses rurais.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O CAR é um procedimento facultativo, servindo apenas como ferramenta de auxílio para o proprietário que deseja obter o selo de propriedade sustentável junto ao mercado internacional.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Unidades de Conservação (SNUC) e Código Florestal"
+      ],
+      "comentario": "Gabarito: Letra C. O Cadastro Ambiental Rural (CAR) é um registro público eletrônico, de âmbito nacional, obrigatório para todos os imóveis rurais, com a finalidade de integrar as informações ambientais das propriedades e posses rurais, compondo base de dados para controle, monitoramento, planejamento ambiental e combate ao desmatamento, nos termos do Art. 29 da Lei nº 12.651/2012. Não há dispensa para pequenos produtores, nem substituição do licenciamento ambiental.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 12.651/2012",
+          "autores": "Art. 29"
+        }
+      ]
+    },
+    {
+      "vinheta": "Desafetação de Unidades de Conservação",
+      "enunciado": "O Município X, visando à expansão de sua malha urbana, editou lei municipal que suprimiu parte significativa de uma Reserva Biológica, categoria de proteção integral, para viabilizar a construção de um polo industrial. A medida gerou forte reação de associações ambientalistas locais que questionam a legitimidade do procedimento, alegando que tal alteração não poderia ter ocorrido por meio de lei ordinária e sem a realização de estudos técnicos prévios. Diante dessa situação, considerando que a desafetação não se enquadra nas exceções de Área de Proteção Ambiental ou Reserva Particular do Patrimônio Natural, à luz do disposto na Lei nº 9.985/2000 (SNUC), assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A supressão da Reserva Biológica é autorizada mediante ato administrativo discricionário do Prefeito, desde que haja compensação ambiental em área equivalente dentro do mesmo bioma, dispensando-se a consulta pública.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O Município possui competência privativa para legislar sobre o meio ambiente em seu território, podendo, por meio de decreto do Poder Executivo, alterar os limites de unidades de conservação municipais para atender ao interesse social.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A Reserva Biológica, por integrar o grupo de proteção integral, possui natureza absoluta e imutável, sendo vedada qualquer forma de desafetação ou redução de seus limites pelo Poder Público, independentemente de lei.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A alteração ou supressão de unidades de conservação, exceto a Área de Proteção Ambiental e a Reserva Particular do Patrimônio Natural, só pode ser feita mediante lei específica, após estudos técnicos e consulta pública.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Unidades de Conservação (SNUC) e Código Florestal"
+      ],
+      "comentario": "Gabarito: Letra D. Conforme o Art. 22, § 7º, da Lei nº 9.985/2000, a alteração ou supressão de unidades de conservação exige lei específica, sendo vedada a utilização de outros instrumentos normativos. A norma ressalva apenas as APAs e RPPNs. A consulta pública e os estudos técnicos são requisitos cumulativos indispensáveis para garantir a participação social e o embasamento científico da medida. As demais opções falham ao sugerir a imutabilidade absoluta (o que impediria a própria lei específica), ao atribuir competência por decreto ou ao dispensar o devido processo legislativo e participativo.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.985/2000 (SNUC)",
+          "autores": "Artigo 22, parágrafos 4º e 7º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Zona de Amortecimento",
+      "enunciado": "O Parque Nacional Y, unidade de conservação de proteção integral, possui sua zona de amortecimento definida em seu plano de manejo. Um empreendedor pretende instalar uma indústria de médio impacto na referida zona. A dúvida que surge é se a referida zona de amortecimento possui as mesmas restrições de uso impostas ao interior da unidade de conservação, ou se as normas de uso são específicas para esta área de entorno. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada à luz da Lei nº 9.985/2000.",
+      "nivel": "medio",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "As atividades desenvolvidas na zona de amortecimento devem seguir exatamente as mesmas restrições impostas ao interior da unidade de conservação, visto que a zona de amortecimento integra o território da unidade de conservação.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A zona de amortecimento é o entorno de uma unidade de conservação, onde as atividades humanas estão sujeitas a normas e restrições específicas, com o propósito de minimizar os impactos negativos sobre a unidade.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A criação de zona de amortecimento é obrigatória apenas para as unidades de conservação do grupo de uso sustentável, sendo vedada sua implementação em unidades de proteção integral como os Parques Nacionais.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A zona de amortecimento não possui natureza jurídica de restrição administrativa, constituindo apenas uma recomendação de planejamento territorial para os municípios, sem força cogente sobre empreendimentos privados.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Unidades de Conservação (SNUC) e Código Florestal"
+      ],
+      "comentario": "Gabarito: Letra B. A zona de amortecimento (Art. 2º, XVIII, da Lei 9.985/2000) compreende o entorno da unidade de conservação, onde as atividades humanas estão sujeitas a normas e restrições específicas com o objetivo de minimizar impactos negativos. Não se confunde com o interior da unidade, pois admite atividades econômicas reguladas, ao contrário da proteção integral estrita. As alternativas incorretas erram ao confundir a zona com o interior da unidade, negar sua natureza cogente ou restringir sua aplicação apenas ao grupo de uso sustentável.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.985/2000 (SNUC)",
+          "autores": "Artigo 2º, inciso XVIII, e Artigo 25"
+        }
+      ]
+    },
+    {
+      "vinheta": "Exploração de Florestas e Código Florestal",
+      "enunciado": "O proprietário rural Pedro deseja realizar a exploração florestal em sua propriedade, que possui uma área de Reserva Legal mantida em conformidade com a legislação vigente. O imóvel está localizado na Amazônia Legal. Pedro consulta seu advogado para saber se é possível a exploração econômica dessa área de Reserva Legal, visando ao manejo florestal sustentável, e quais seriam as condições para essa atividade. Considerando a Lei nº 12.651/2012, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "É vedada qualquer forma de exploração econômica na Reserva Legal, devendo a área ser mantida estritamente preservada para fins de manutenção da biodiversidade, sendo proibido o manejo florestal sustentável.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O manejo florestal sustentável da Reserva Legal é permitido apenas em propriedades localizadas fora da Amazônia Legal, sendo a exploração totalmente proibida nos biomas amazônicos para fins de conservação.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A exploração da Reserva Legal é livre para o proprietário rural, independentemente de aprovação de plano de manejo, desde que a área seja de pequeno porte e não ultrapasse quatro módulos fiscais.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A exploração florestal da Reserva Legal para manejo sustentável é permitida, desde que submetida a aprovação do órgão ambiental competente, sendo vedada a supressão de vegetação primária ou em estágio avançado de regeneração.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Unidades de Conservação (SNUC) e Código Florestal"
+      ],
+      "comentario": "Gabarito: Letra D. O Código Florestal (Lei 12.651/2012), em seu Art. 17, permite a exploração da Reserva Legal mediante manejo florestal sustentável, desde que aprovado pelo órgão competente. O manejo não se confunde com a supressão rasa, devendo preservar a estrutura da floresta e sua capacidade de regeneração. As alternativas incorretas falham ao proibir o manejo, dispensar o licenciamento/plano de manejo ou restringir a atividade geograficamente de forma equivocada.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 12.651/2012 (Código Florestal)",
+          "autores": "Artigo 17"
+        }
+      ]
+    },
+    {
+      "vinheta": "Servidão Ambiental",
+      "enunciado": "A sociedade empresária Verde Vale S.A. possui uma grande gleba de terras onde pretende instituir uma servidão ambiental para preservar um remanescente de vegetação nativa superior à exigência legal de Reserva Legal. A empresa deseja saber se essa servidão ambiental pode ser averbada na matrícula do imóvel e se tal ato gera algum benefício ou se é meramente declaratório para fins de preservação. Com base na Lei nº 12.651/2012, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A servidão ambiental é instituto exclusivo do Direito Civil, não possuindo previsão na legislação ambiental, sendo impossível sua averbação na matrícula do imóvel para fins de proteção de vegetação nativa.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O proprietário que institui servidão ambiental perde a propriedade do imóvel, que passa a integrar o domínio público, restando ao titular apenas o usufruto da área para atividades de baixo impacto.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A servidão ambiental pode ser instituída voluntariamente pelo proprietário, devendo ser averbada na matrícula do imóvel no Registro de Imóveis, sendo vedada a alteração da destinação durante o prazo de vigência.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A servidão ambiental possui caráter obrigatório para todas as propriedades rurais que possuam remanescentes florestais, sendo o descumprimento da averbação punível com multa diária independentemente de notificação prévia.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Unidades de Conservação (SNUC) e Código Florestal"
+      ],
+      "comentario": "Gabarito: Letra C. Nos termos do Art. 9º-A da Lei 12.651/2012, o proprietário pode instituir servidão ambiental, voluntariamente, para preservar ou recuperar vegetação nativa, mediante averbação na matrícula. O instituto preserva a propriedade privada, impondo uma restrição voluntária de uso em benefício do meio ambiente. As alternativas incorretas erram ao atribuir caráter obrigatório, negar a previsão legal ambiental ou sugerir a perda da propriedade.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 12.651/2012 (Código Florestal)",
+          "autores": "Artigo 9º-A"
+        }
+      ]
+    },
+    {
+      "vinheta": "Intervenção em APP por Utilidade Pública",
+      "enunciado": "O Município Z pretende construir uma estrada de rodagem que atravessa uma área de preservação permanente (APP) de curso d'água. O traçado da obra é tecnicamente indispensável para a ligação entre dois distritos rurais isolados. A Secretaria Municipal de Meio Ambiente consulta a procuradoria jurídica sobre a possibilidade legal dessa intervenção, considerando a proibição geral de supressão de vegetação em APPs. Diante do caso narrado, à luz da Lei nº 12.651/2012, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Apenas atividades de baixo impacto ambiental podem ser autorizadas em APPs, sendo proibida a intervenção para fins de utilidade pública ou interesse social, salvo se autorizada por lei estadual específica.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A construção de estradas é vedada em APPs de curso d'água, sendo a proteção da área de preservação permanente absoluta e sobrepondo-se a qualquer interesse público, inclusive o de infraestrutura viária.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O Município pode autorizar a intervenção em APP independentemente de análise técnica ou licenciamento, desde que a obra seja de interesse social e não exista outra alternativa locacional para a execução do projeto.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A intervenção ou supressão de vegetação em área de preservação permanente é admitida nas hipóteses de utilidade pública, interesse social ou baixo impacto ambiental, mediante autorização do órgão ambiental competente.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Unidades de Conservação (SNUC) e Código Florestal"
+      ],
+      "comentario": "Gabarito: Letra D. O Código Florestal, em seu Art. 4º, estabelece a proteção das APPs, contudo, o Art. 8º permite a intervenção ou supressão de vegetação em APP nas hipóteses de utilidade pública, interesse social ou baixo impacto ambiental, desde que autorizadas pelo órgão ambiental e respeitadas as condicionantes técnicas. As alternativas incorretas falham ao negar a possibilidade de intervenção por utilidade pública, restringir indevidamente as hipóteses ou dispensar a análise técnica.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 12.651/2012 (Código Florestal)",
+          "autores": "Artigo 8º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Criação de Unidades de Conservação e Desapropriação",
+      "enunciado": "O Estado Delta, visando proteger um ecossistema ameaçado, editou um decreto criando um Parque Nacional em área de domínio privado. O ato administrativo de criação foi devidamente fundamentado em estudos técnicos e consulta pública, conforme preconiza o SNUC. O proprietário do imóvel, inconformado com a restrição ao uso da terra, questiona se a simples edição do decreto de criação da unidade de conservação de proteção integral transfere automaticamente a propriedade do bem para o Poder Público. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "dificil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O decreto de criação de unidade de conservação de proteção integral possui eficácia expropriatória imediata, transferindo o domínio do bem ao Estado no momento da publicação do ato.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A restrição ao uso da propriedade privada em unidade de conservação de proteção integral configura limitação administrativa genérica, que dispensa o Poder Público de qualquer indenização ao proprietário.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A criação de unidade de conservação de proteção integral não implica a transferência automática da propriedade, sendo necessária a desapropriação, mediante prévia e justa indenização em dinheiro.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A criação de unidade de conservação de proteção integral impõe ao proprietário o dever de alienar o imóvel ao Estado por valor venal, sob pena de perda da posse por abandono administrativo.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Unidades de Conservação (SNUC) e Código Florestal"
+      ],
+      "comentario": "Gabarito: Letra C. O decreto de criação de uma unidade de conservação de proteção integral não possui o condão de transferir a propriedade do imóvel ao Poder Público. Nos termos do art. 11, § 1º, da Lei nº 9.985/2000, as áreas particulares incluídas nos limites de tais unidades devem ser desapropriadas, respeitando-se o devido processo legal e a justa indenização. As demais alternativas estão incorretas pois confundem o ato de criação com a eficácia expropriatória, sugerem formas de confisco não previstas no ordenamento ou ignoram o dever constitucional de indenizar em casos de restrição que esvazia o conteúdo econômico da propriedade.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.985/2000",
+          "autores": "Art. 11, § 1º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Cota de Reserva Ambiental (CRA)",
+      "enunciado": "A sociedade empresária Verde Terra Ltda. possui um imóvel rural com déficit de Reserva Legal. Para regularizar sua situação perante o órgão ambiental, a empresa pretende adquirir Títulos de Cota de Reserva Ambiental (CRA) de um proprietário que possui excedente de vegetação nativa em outro imóvel. O advogado da empresa consulta a legislação sobre a possibilidade de utilizar a CRA para compensar o déficit de reserva legal fora do mesmo bioma do imóvel da empresa. À luz do Código Florestal, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A compensação de Reserva Legal por meio de CRA deve respeitar a mesma microbacia hidrográfica ou, caso impossível, o mesmo bioma, vedada a compensação entre biomas distintos.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A compensação de Reserva Legal por meio de CRA é livre, podendo ser realizada em qualquer unidade da federação, independentemente de bioma ou bacia hidrográfica.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A aquisição de CRA é restrita a imóveis localizados no mesmo município, sendo proibida a compensação entre estados da federação, ainda que no mesmo bioma.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A compensação de Reserva Legal mediante CRA é vedada pelo Código Florestal, devendo o déficit ser suprido exclusivamente por meio de reflorestamento na própria propriedade.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Unidades de Conservação (SNUC) e Código Florestal"
+      ],
+      "comentario": "Gabarito: Letra A. O Código Florestal estabelece critérios rígidos para a compensação de Reserva Legal. Conforme o art. 66, § 5º, da Lei nº 12.651/2012, a compensação deve ocorrer preferencialmente na mesma microbacia e, obrigatoriamente, no mesmo bioma. As alternativas que sugerem liberdade total de compensação, restrição apenas municipal ou proibição absoluta da CRA contrariam a literalidade e a finalidade ecológica da norma, que visa manter a integridade dos biomas.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 12.651/2012",
+          "autores": "Art. 66, § 5º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Manejo Sustentável em UC",
+      "enunciado": "O Município Beta pretende autorizar o manejo florestal sustentável em uma unidade de conservação de uso sustentável. O plano de manejo da referida unidade é omisso quanto às atividades de extração madeireira em larga escala. O Conselho Consultivo da unidade de conservação questiona o Secretário Municipal do Meio Ambiente sobre a viabilidade legal de autorizar a exploração antes da revisão do plano de manejo e sem a devida anuência do órgão federal competente. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "É permitida qualquer forma de exploração madeireira em unidades de conservação de uso sustentável, independentemente de previsão no plano de manejo, por ser atividade econômica lícita.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O manejo florestal em unidades de uso sustentável é permitido apenas se a área for classificada como Reserva Particular do Patrimônio Natural (RPPN), sendo vedado em outras categorias.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A exploração madeireira em unidades de uso sustentável dispensa plano de manejo, bastando a obtenção de licença ambiental simplificada emitida pelo órgão municipal competente.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O manejo florestal em unidades de conservação de uso sustentável depende de autorização do órgão responsável pela administração da unidade e deve estar previsto no Plano de Manejo.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Unidades de Conservação (SNUC) e Código Florestal"
+      ],
+      "comentario": "Gabarito: Letra D. O SNUC (Lei nº 9.985/2000) determina que toda unidade de conservação deve dispor de um Plano de Manejo, que é o documento técnico mediante o qual se estabelece o zoneamento e as normas que devem presidir o uso da área e o manejo dos recursos naturais. A exploração sem previsão no plano viola o princípio da legalidade e a finalidade da unidade. As demais alternativas estão incorretas ao sugerir dispensa de plano, liberdade de exploração ou restrição indevida apenas às RPPNs.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.985/2000",
+          "autores": "Art. 27"
+        }
+      ]
+    },
+    {
+      "vinheta": "Supressão de Vegetação em APP",
+      "enunciado": "A Construtora Horizonte Ltda. foi contratada para realizar uma obra de infraestrutura de interesse social em uma área urbana. Parte da intervenção ocorrerá em Área de Preservação Permanente (APP) consolidada, onde a supressão de vegetação é necessária. O Ministério Público questiona a legalidade da intervenção, alegando que qualquer supressão em APP é proibida pelo Código Florestal. A empresa busca orientação jurídica sobre as possibilidades de intervenção em APP consolidada. Sobre o caso narrado, à luz do Código Florestal, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A supressão de vegetação em APP é proibida em qualquer hipótese, sendo a única exceção a ocorrência de calamidade pública reconhecida por decreto estadual.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A intervenção ou supressão de vegetação em APP pode ocorrer em casos de utilidade pública, interesse social ou baixo impacto ambiental, mediante autorização do órgão ambiental competente.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Obras de interesse social não podem ser realizadas em APP consolidada, devendo a construtora realocar o projeto para áreas fora da proteção ambiental obrigatoriamente.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A supressão de vegetação em APP consolidada depende exclusivamente de autorização do Poder Legislativo municipal, sendo vedada a intervenção por ato do Executivo.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Unidades de Conservação (SNUC) e Código Florestal"
+      ],
+      "comentario": "Gabarito: Letra B. O Código Florestal (Lei nº 12.651/2012) não estabelece uma proibição absoluta de intervenção em APP. O art. 4º e o art. 8º preveem expressamente que a supressão de vegetação em APP pode ocorrer em situações excepcionais de utilidade pública, interesse social ou baixo impacto ambiental, desde que devidamente autorizada pelo órgão ambiental competente. As demais alternativas estão incorretas por criarem vedações inexistentes ou exigirem autorizações de órgãos não previstos na legislação ambiental.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 12.651/2012",
+          "autores": "Art. 4º e Art. 8º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Cadastro Ambiental Rural (CAR)",
+      "enunciado": "O proprietário rural João, após adquirir uma nova gleba, descobre que o imóvel não possui inscrição no Cadastro Ambiental Rural (CAR). Ele é notificado pelo órgão ambiental estadual para realizar o cadastro no prazo de 30 dias sob pena de multa. João procura seu advogado para saber se o CAR é um título de propriedade e quais são as consequências jurídicas da ausência desse registro no Cadastro Ambiental Rural para a regularidade do seu imóvel. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O CAR tem natureza jurídica de título de propriedade, servindo como prova plena de domínio em ações de usucapião ou reivindicação de terras rurais.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O CAR é um registro público eletrônico de âmbito nacional, obrigatório para todos os imóveis rurais, e não possui natureza de título de domínio de terra.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A inscrição no CAR é facultativa, sendo exigida apenas para proprietários que desejam acessar linhas de crédito bancário ou benefícios fiscais específicos.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A ausência de CAR implica a perda imediata da propriedade do imóvel rural, revertendo-o ao patrimônio público até que o cadastro seja regularizado.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Unidades de Conservação (SNUC) e Código Florestal"
+      ],
+      "comentario": "Gabarito: Letra B. O CAR é um registro público eletrônico obrigatório para todos os imóveis rurais, conforme o art. 29 da Lei nº 12.651/2012. Contudo, o § 2º do mesmo artigo é taxativo ao dispor que a inscrição no CAR não possui natureza de título de domínio ou prova de posse. As demais alternativas estão incorretas ao atribuir ao CAR natureza de título de propriedade, sugerir sanções de perda de propriedade não previstas em lei ou classificar o cadastro como facultativo.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 12.651/2012",
+          "autores": "Art. 29, § 2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Responsabilidade Civil Ambiental Objetiva",
+      "enunciado": "A empresa 'Indústrias Metalúrgicas do Vale' causou um vazamento de produtos químicos que atingiu o solo e um curso d'água vizinho, causando danos significativos à flora e à fauna local. Em sua defesa, a empresa argumentou que possuía todas as licenças ambientais em dia e que não agiu com culpa ou dolo na manutenção dos tanques de armazenamento. O Ministério Público ajuizou ação civil pública visando à reparação integral do dano. A empresa buscou sua consultoria jurídica para entender se a ausência de culpa poderia afastar o dever de indenizar. Considerando que não houve fato de terceiro ou força maior, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A posse de licença ambiental válida exime a empresa de responsabilidade civil, configurando excludente de ilicitude que afasta o dever de reparação integral do dano.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A responsabilidade civil ambiental possui natureza subjetiva, exigindo a comprovação de dolo ou culpa do agente para que surja o dever de reparar o dano causado ao meio ambiente.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A responsabilidade civil por danos ambientais é objetiva, baseada na teoria do risco integral, sendo irrelevante a existência de culpa ou a regularidade do licenciamento ambiental da atividade.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A responsabilidade civil ambiental é objetiva, porém admite a excludente de responsabilidade baseada na ausência de nexo causal caso a empresa comprove que não houve negligência na manutenção.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Ambiental Tríplice, Crimes Ambientais e Políticas Setoriais"
+      ],
+      "comentario": "Gabarito: Letra C. O STJ consolidou o entendimento de que a responsabilidade civil por dano ambiental é objetiva, fundamentada na teoria do risco integral. Isso significa que não se admite a exclusão da responsabilidade por ausência de culpa ou pela existência de licenciamento ambiental (Súmula 613 do STJ). A teoria do risco integral não admite excludentes de nexo causal como a ausência de negligência, pois o dever de reparar decorre da atividade de risco.",
+      "referencias": [
+        {
+          "titulo": "Súmula 613 do STJ",
+          "autores": "Superior Tribunal de Justiça"
+        }
+      ]
+    },
+    {
+      "vinheta": "Responsabilidade Penal da Pessoa Jurídica",
+      "enunciado": "A sociedade empresária 'Construtora Rocha Viva' realizou obras de terraplenagem em área de preservação permanente sem a devida autorização dos órgãos ambientais competentes. O Ministério Público denunciou a pessoa jurídica pelo crime ambiental previsto na Lei nº 9.605/1998. Os sócios da empresa alegam que a pessoa jurídica não pode ser responsabilizada criminalmente, uma vez que a conduta foi praticada por um funcionário sem o conhecimento direto da diretoria executiva da empresa. Diante desse cenário, considerando que a obra foi realizada em benefício da empresa, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A pessoa jurídica é isenta de responsabilidade criminal caso comprove que a conduta foi praticada por funcionário sem a anuência expressa da diretoria executiva da sociedade.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A pessoa jurídica pode ser responsabilizada criminalmente por danos ambientais independentemente da condenação concomitante da pessoa física que agiu em seu nome ou em seu benefício.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A responsabilidade penal da pessoa jurídica depende obrigatoriamente da condenação prévia ou simultânea dos sócios ou administradores que autorizaram a prática do ato ilícito ambiental.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O ordenamento jurídico brasileiro veda a responsabilização penal da pessoa jurídica em crimes ambientais, restando apenas as esferas administrativa e civil para a punição da empresa.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Ambiental Tríplice, Crimes Ambientais e Políticas Setoriais"
+      ],
+      "comentario": "Gabarito: Letra B. O STF pacificou o entendimento de que a pessoa jurídica pode ser responsabilizada penalmente por crimes ambientais de forma autônoma, não sendo necessária a dupla imputação. A Lei nº 9.605/1998 prevê a responsabilidade das pessoas jurídicas nos casos em que a infração é cometida por decisão de seu representante legal ou contratual, ou de seu órgão colegiado, no interesse ou benefício da entidade, independentemente da punição da pessoa física.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.605/1998",
+          "autores": "Artigo 3º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Política Nacional de Resíduos Sólidos",
+      "enunciado": "O Município Gama, visando adequar-se à Política Nacional de Resíduos Sólidos (Lei nº 12.305/2010), pretende encerrar as atividades de um lixão a céu aberto que opera em seu território. Para tanto, o prefeito consulta a procuradoria municipal sobre as obrigações impostas pela legislação federal. O gestor está em dúvida se o município pode manter a disposição final de rejeitos em lixões após a entrada em vigor das normas federais. Considerando o prazo de encerramento já exaurido pela legislação, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A disposição final ambientalmente adequada de rejeitos em aterros sanitários é obrigatória, sendo proibida a manutenção ou a abertura de novos lixões a céu aberto.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A Lei nº 12.305/2010 estabelece que a destinação de resíduos em aterros sanitários é facultativa, cabendo aos municípios a escolha do método de disposição final conforme sua conveniência.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A responsabilidade pelo encerramento dos lixões e destinação final de resíduos recai exclusivamente sobre as empresas geradoras de resíduos industriais, isentando o poder público municipal.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Os municípios podem manter lixões a céu aberto desde que obtenham autorização excepcional do órgão estadual de meio ambiente e comprovem a falta de recursos orçamentários.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Ambiental Tríplice, Crimes Ambientais e Políticas Setoriais"
+      ],
+      "comentario": "Gabarito: Letra A. A Política Nacional de Resíduos Sólidos estabelece como diretriz a extinção dos lixões, impondo a disposição final ambientalmente adequada de rejeitos apenas em aterros sanitários que atendam às normas operacionais. A manutenção de lixões é vedada pelo ordenamento jurídico, sendo uma obrigação dos municípios a implementação da gestão integrada de resíduos sólidos.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 12.305/2010",
+          "autores": "Artigos 25 e 47"
+        }
+      ]
+    },
+    {
+      "vinheta": "Recursos Hídricos",
+      "enunciado": "O Estado Beta, enfrentando uma crise hídrica severa em uma de suas bacias hidrográficas, decide instituir uma cobrança pelo uso da água para fins de irrigação agrícola e abastecimento industrial. Alguns produtores rurais se opõem à medida, alegando que a água é um bem público e não deve ser objeto de cobrança financeira. O secretário de meio ambiente solicita um parecer jurídico sobre a legalidade da cobrança pelo uso dos recursos hídricos à luz da Lei nº 9.433/1997. Sobre o caso narrado, considerando que a bacia está sob domínio estadual, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A cobrança pelo uso de recursos hídricos é um dos instrumentos da Política Nacional de Recursos Hídricos, tendo como um de seus objetivos reconhecer a água como bem econômico.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A cobrança pelo uso da água é inconstitucional, pois o recurso hídrico é um bem de domínio público inalienável, sendo vedada qualquer forma de contraprestação financeira pelo seu uso.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A cobrança pelo uso da água é restrita apenas ao consumo industrial, sendo proibida a cobrança para fins de irrigação agrícola, independentemente do volume utilizado pelo produtor.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O poder público estadual não possui competência para instituir cobrança pelo uso de recursos hídricos, sendo tal prerrogativa de competência exclusiva da União em todo o território nacional.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Ambiental Tríplice, Crimes Ambientais e Políticas Setoriais"
+      ],
+      "comentario": "Gabarito: Letra A. A Lei nº 9.433/1997 estabelece que a água é um bem de domínio público e um recurso natural limitado, dotado de valor econômico. A cobrança pelo uso dos recursos hídricos é um dos instrumentos da política nacional, visando ao reconhecimento de seu valor econômico e ao incentivo à racionalização do uso, sendo legal sua aplicação pelos entes federativos em suas respectivas esferas de domínio.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.433/1997",
+          "autores": "Artigos 1º e 19"
+        }
+      ]
+    },
+    {
+      "vinheta": "Obrigação Propter Rem Ambiental",
+      "enunciado": "Mariana adquiriu um imóvel rural que continha uma vasta área de vegetação nativa degradada pelo antigo proprietário, que realizou o desmatamento ilegal anos atrás. Após a compra, o órgão ambiental notificou Mariana para que promovesse a recomposição da área degradada. Mariana, indignada, alega que não foi ela quem desmatou o imóvel e que o passivo ambiental deveria ser cobrado do antigo proprietário. Diante dessa situação hipotética, considerando que o dano não foi causado por Mariana, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A responsabilidade pela reparação do dano ambiental é pessoal e subjetiva, não podendo ser exigida do novo proprietário que não participou da conduta ilícita de desmatamento.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O novo proprietário só responde pela reparação do dano ambiental se provado que ele tinha conhecimento da degradação no momento da celebração do contrato de compra e venda.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A obrigação de recomposição florestal é de natureza administrativa, sendo exigível apenas do proprietário que estava na posse do imóvel no momento da infração ambiental.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A obrigação de reparar o dano ambiental possui natureza propter rem, sendo transmitida ao novo proprietário do imóvel, independentemente de ter sido ele o causador do dano.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Ambiental Tríplice, Crimes Ambientais e Políticas Setoriais"
+      ],
+      "comentario": "Gabarito: Letra D. A jurisprudência do STJ (Súmula 623) consolidou o entendimento de que a obrigação de reparar o dano ambiental é de natureza propter rem, ou seja, acompanha o imóvel. Assim, o novo proprietário assume o dever de restaurar a área, mesmo que não tenha sido o autor do desmatamento, visando assegurar a proteção ambiental. O adquirente tem o direito de regresso contra o alienante, mas isso não afasta seu dever perante o órgão ambiental.",
+      "referencias": [
+        {
+          "titulo": "Súmula 623 do STJ",
+          "autores": "Superior Tribunal de Justiça"
+        }
+      ]
+    },
+    {
+      "vinheta": "Infrações Administrativas e Poder de Polícia",
+      "enunciado": "A empresa Metalúrgica Ferro e Aço Ltda. foi autuada pelo órgão ambiental estadual por operar atividade industrial sem a devida licença de operação, sendo lavrado auto de infração com aplicação de multa simples e suspensão parcial das atividades. Em sua defesa administrativa, a empresa alegou que a sanção de suspensão das atividades seria desproporcional, uma vez que a empresa possui projeto de controle de poluição em fase de análise e que a sanção de multa já seria suficiente para o caráter pedagógico da medida. Diante dessa situação hipotética, considerando as disposições da Lei nº 9.605/1998 e o Decreto nº 6.514/2008, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O simples fato de a empresa ter iniciado o protocolo de licenciamento ambiental junto ao órgão competente gera direito adquirido à continuidade da operação, impedindo a imposição de qualquer sanção administrativa.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A sanção de suspensão parcial ou total de atividades é cabível quando a atividade estiver em desacordo com as normas ambientais ou for exercida sem a devida licença, independentemente da verificação de dano efetivo.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A aplicação da multa simples exclui a possibilidade de cumulação com a sanção de suspensão das atividades, sob pena de configurar bis in idem, visto que a legislação veda a aplicação de sanções pecuniárias e restritivas de direitos simultaneamente.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A autoridade ambiental não possui competência para impor a suspensão das atividades sem prévia autorização do Poder Judiciário, sob pena de violação ao princípio da livre iniciativa e do devido processo legal.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Ambiental Tríplice, Crimes Ambientais e Políticas Setoriais"
+      ],
+      "comentario": "Gabarito: Letra B. A suspensão de atividades é medida administrativa legítima quando a atividade é exercida sem licença ou em desacordo com ela, sendo prescindível a prova de dano efetivo para a aplicação da sanção, bastando a irregularidade formal. A multa não exclui outras sanções administrativas, não havendo bis in idem, e o poder de polícia ambiental permite tais medidas sem necessidade de autorização judicial prévia. O protocolo de licenciamento não autoriza o funcionamento da atividade antes da efetiva concessão da licença.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.605/1998 e Decreto nº 6.514/2008",
+          "autores": "Art. 72, § 8º, da Lei 9.605/98 e Art. 16 do Decreto 6.514/08"
+        }
+      ]
+    },
+    {
+      "vinheta": "Crimes Ambientais contra a Flora",
+      "enunciado": "O proprietário rural, Sr. Joaquim, realizou o corte de vegetação nativa em área de preservação permanente para a instalação de um galpão de armazenamento de grãos, sem autorização do órgão ambiental competente. O Ministério Público ofereceu denúncia contra o proprietário pela prática de crime contra a flora, capitulado na Lei nº 9.605/1998. Em sua resposta à acusação, a defesa alegou que o crime só se consumaria se houvesse a supressão total da mata, o que não ocorreu. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A punição penal é condicionada ao prévio trânsito em julgado da decisão administrativa que aplicou a multa, sendo obrigatória a conclusão do processo administrativo sancionador antes do oferecimento da denúncia.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O crime de destruir ou danificar floresta de preservação permanente é de natureza formal, consumando-se com a simples conduta de supressão, ainda que parcial, da vegetação.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A conduta do Sr. Joaquim é atípica, pois a instalação de galpão para armazenamento de grãos é considerada atividade de baixo impacto ambiental, sendo dispensada de qualquer autorização ou licenciamento pelo órgão ambiental.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O crime exige a demonstração de dolo específico de causar dano ao ecossistema, sendo necessária a comprovação de que o agente agiu com o intuito deliberado de degradar a fauna e a flora local.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Ambiental Tríplice, Crimes Ambientais e Políticas Setoriais"
+      ],
+      "comentario": "Gabarito: Letra B. O artigo 38 da Lei 9.605/98 tipifica a conduta de destruir ou danificar floresta considerada de preservação permanente. Trata-se de crime de perigo abstrato ou de dano, cujo núcleo do tipo é a destruição ou danificação, sendo suficiente a supressão de qualquer porção da vegetação protegida para a consumação. Não há exigência de dolo específico, nem de exaurimento da esfera administrativa para a persecução penal, visto que as instâncias são independentes.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.605/1998",
+          "autores": "Artigo 38"
+        }
+      ]
+    },
+    {
+      "vinheta": "Política Nacional de Saneamento Básico",
+      "enunciado": "O Município Delta, visando universalizar o acesso ao saneamento básico, pretende delegar a prestação de serviços públicos de manejo de resíduos sólidos urbanos por meio de concessão comum a uma empresa privada. O Ministério Público questiona a legalidade da medida, sustentando que, de acordo com o marco legal do saneamento básico, a prestação desses serviços exige, obrigatoriamente, a prévia licitação, sendo vedada a contratação direta sob qualquer pretexto. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A exigência de licitação para saneamento básico é discricionária do Poder Executivo municipal, podendo ser dispensada em casos de emergência ambiental devidamente comprovada por decreto do prefeito.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A prestação de serviços públicos de saneamento básico, inclusive o manejo de resíduos sólidos, deve ser precedida de licitação, sendo vedada a contratação direta.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O Município pode optar pela contratação direta de empresa estatal, independentemente da existência de licitação, desde que haja justificativa baseada no interesse social local e na urgência da medida.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A Lei nº 11.445/2007 permite a delegação sem licitação se o contrato for firmado com consórcio público intermunicipal, independentemente da natureza do serviço ou do prazo de vigência.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Ambiental Tríplice, Crimes Ambientais e Políticas Setoriais"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme a Lei nº 11.445/2007 (Marco Legal do Saneamento Básico), com as alterações da Lei nº 14.026/2020, a prestação de serviços de saneamento básico, que engloba o manejo de resíduos sólidos urbanos, deve ser precedida de licitação, sendo vedada a contratação direta (inexigibilidade ou dispensa) para a delegação desses serviços a particulares, visando garantir a competitividade e a eficiência. A regra é a obrigatoriedade do certame licitatório.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 11.445/2007",
+          "autores": "Artigo 10"
+        }
+      ]
+    },
+    {
+      "vinheta": "Crimes Ambientais - Responsabilidade Penal da Pessoa Jurídica",
+      "enunciado": "A sociedade empresária 'Indústrias Químicas Alfa S.A.' foi denunciada pela prática de crime ambiental contra a qualidade da água, decorrente de vazamento de produtos químicos em um rio local, causado por falha no sistema de segurança da fábrica. Os diretores da empresa alegam que a pessoa jurídica não pode ser responsabilizada criminalmente se os seus representantes legais não agiram com dolo ou culpa, defendendo a tese de que a responsabilidade penal da empresa depende da identificação dos responsáveis físicos. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A responsabilidade penal da pessoa jurídica é subsidiária, só podendo ser invocada após o trânsito em julgado da condenação de seus administradores ou representantes legais que autorizaram a conduta.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Apenas as empresas de capital privado estão sujeitas às sanções penais da Lei nº 9.605/1998, sendo as sociedades de economia mista e empresas públicas imunes à persecução penal por força de prerrogativa constitucional.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A pessoa jurídica pode ser responsabilizada criminalmente pelos delitos ambientais, independentemente da responsabilização concomitante das pessoas físicas que agiram em seu nome.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A responsabilidade penal da pessoa jurídica exige a comprovação de que o crime foi cometido por decisão unânime do conselho de administração da empresa, sob pena de nulidade da denúncia.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Ambiental Tríplice, Crimes Ambientais e Políticas Setoriais"
+      ],
+      "comentario": "Gabarito: Letra C. O STF consolidou o entendimento de que a pessoa jurídica pode ser responsabilizada criminalmente por crimes ambientais, de forma autônoma, sem a necessidade de identificar ou punir simultaneamente a pessoa física que agiu em seu nome ou por sua conta. A Constituição Federal (art. 225, §3º) e a Lei 9.605/98 (art. 3º) fundamentam a responsabilidade penal da PJ, não havendo exigência de subsidiariedade ou de decisão unânime de órgãos diretivos.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal e Lei nº 9.605/1998",
+          "autores": "Art. 225, §3º, CF e Art. 3º da Lei 9.605/98"
+        }
+      ]
+    },
+    {
+      "vinheta": "Recursos Hídricos - Outorga",
+      "enunciado": "O agricultor Roberto, proprietário de terras banhadas por um rio de domínio da União, iniciou a captação de água para irrigação de sua lavoura sem a prévia obtenção de outorga pelo órgão gestor competente. Após fiscalização, o órgão ambiental determinou a imediata cessação da captação e a aplicação de multa. Roberto busca orientação jurídica, afirmando que, como proprietário ribeirinho, possui direito natural ao uso da água para subsistência de sua atividade econômica. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A outorga é ato discricionário que pode ser dispensado se o agricultor comprovar que a captação não causa prejuízos a terceiros a jusante do curso d'água, mediante simples autodeclaração.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A captação de água para irrigação é considerada uso insignificante, estando, por lei, automaticamente dispensada de qualquer procedimento administrativo de outorga ou cadastro perante o órgão gestor.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O uso de recursos hídricos para irrigação que altere o regime, a quantidade ou a qualidade da água depende de prévia outorga do poder público competente.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O direito de propriedade ribeirinha confere ao titular o uso irrestrito e gratuito da água, sendo a outorga exigível apenas para indústrias e grandes concessionárias de energia elétrica.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Ambiental Tríplice, Crimes Ambientais e Políticas Setoriais"
+      ],
+      "comentario": "Gabarito: Letra C. De acordo com a Lei nº 9.433/1997 (Política Nacional de Recursos Hídricos), a outorga é o instrumento que assegura ao usuário o direito de uso de recursos hídricos. Estão sujeitas a outorga as derivações ou captações de parcela da água existente em um corpo de água para consumo final, inclusive irrigação, que alterem o regime, a quantidade ou a qualidade da água. O uso de propriedade ribeirinha não confere direito de exploração ilimitada sem a devida regulação estatal.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.433/1997",
+          "autores": "Artigo 12"
+        }
+      ]
+    },
+    {
+      "vinheta": "Responsabilidade Penal da Pessoa Jurídica e Princípio da Autonomia",
+      "enunciado": "A sociedade empresária 'Indústria Química Delta Ltda.' foi denunciada pelo Ministério Público pela prática de crime contra a fauna e poluição, decorrentes de despejo irregular de efluentes em curso d'água. Durante o curso da ação penal, a empresa foi extinta por meio de incorporação pela sociedade 'Conglomerado Gamma S.A.', que assumiu todos os seus ativos e passivos. Diante da sucessão empresarial, a defesa da 'Conglomerado Gamma S.A.' sustenta a extinção da punibilidade. Considerando a jurisprudência consolidada do Superior Tribunal de Justiça sobre a responsabilidade penal da pessoa jurídica, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "É possível a continuidade da ação penal contra a sucessora, pois a responsabilidade penal da pessoa jurídica não se extingue com a sucessão empresarial, sob pena de esvaziamento da eficácia punitiva estatal.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A extinção da pessoa jurídica originária implica a extinção da punibilidade, visto que o princípio da pessoalidade da pena impede a sucessão penal em qualquer hipótese, sendo a responsabilidade penal sempre intransmissível.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A sucessão empresarial permite apenas a responsabilização civil e administrativa da sucessora, sendo vedada a persecução penal, uma vez que a sanção penal possui natureza personalíssima e intransmissível, sem exceções.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A responsabilidade penal da pessoa jurídica exige a manutenção da identidade jurídica da empresa infratora, sendo a extinção da punibilidade automática e obrigatória no momento em que ocorre a incorporação por outra sociedade.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Ambiental Tríplice, Crimes Ambientais e Políticas Setoriais"
+      ],
+      "comentario": "Gabarito: Letra A. O STJ firmou o entendimento de que a responsabilidade penal da pessoa jurídica não se extingue com a sucessão empresarial (fusão, incorporação ou cisão). A interpretação visa evitar que manobras societárias sejam utilizadas para frustrar a aplicação de sanções penais ambientais, garantindo a efetividade do Art. 225, § 3º, da CF/88 e da Lei 9.605/98. As demais teses falham ao ignorar a jurisprudência específica que admite a sucessão penal ambiental para evitar o esvaziamento da norma.",
+      "referencias": [
+        {
+          "titulo": "Jurisprudência do STJ",
+          "autores": "REsp 1.666.079/SP e entendimento consolidado sobre sucessão empresarial penal"
+        }
+      ]
+    },
+    {
+      "vinheta": "Infração Administrativa e o Princípio da Especialidade",
+      "enunciado": "O Município Beta lavrou auto de infração ambiental contra a empresa 'Construções Rápidas Ltda.' por supressão de vegetação em área de preservação permanente sem a devida licença. Paralelamente, o órgão estadual de meio ambiente também lavrou auto de infração pelo mesmo fato. O advogado da empresa alega a ocorrência de 'bis in idem'. À luz da Lei Complementar nº 140/2011 e da jurisprudência sobre o poder de polícia ambiental, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O ente federativo que não detém a competência para o licenciamento ambiental da atividade é considerado incompetente para lavrar auto de infração ambiental, salvo em caso de atuação supletiva devidamente justificada.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A regra do 'bis in idem' não se aplica ao direito administrativo ambiental, sendo facultado ao infrator escolher qual multa prefere pagar, desde que o valor seja compatível com a gravidade da infração cometida.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A competência para exercer o poder de polícia ambiental é comum a todos os entes federativos, sendo sempre legítima a lavratura de múltiplos autos de infração pelo mesmo fato por diferentes órgãos ambientais simultaneamente.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A existência de licenciamento prévio impede que outros entes federativos exerçam fiscalização, sendo a competência para aplicação de sanções administrativas exclusiva do órgão licenciador, sem qualquer exceção legal.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Ambiental Tríplice, Crimes Ambientais e Políticas Setoriais"
+      ],
+      "comentario": "Gabarito: Letra A. A Lei Complementar 140/2011 estabeleceu regras claras de competência. O art. 17 prevê que o ente responsável pelo licenciamento ou autorização é quem detém a competência para exercer o poder de polícia, afastando a atuação dos demais entes, exceto na hipótese de atuação supletiva (quando o ente competente se omite). As demais alternativas ignoram a regra de prevalência do auto de infração do ente licenciador.",
+      "referencias": [
+        {
+          "titulo": "Lei Complementar nº 140/2011",
+          "autores": "Artigos 17 e 18"
+        }
+      ]
+    },
+    {
+      "vinheta": "Responsabilidade Civil por Resíduos Sólidos",
+      "enunciado": "A empresa 'Reciclagem Total S.A.' abandonou resíduos perigosos em terreno de sua propriedade, vindo a encerrar suas atividades posteriormente. O proprietário atual do terreno, que adquiriu o imóvel após o encerramento das atividades e sem conhecimento da contaminação, foi notificado pelo Ministério Público para promover a descontaminação. Considerando a natureza da responsabilidade civil ambiental e a Política Nacional de Resíduos Sólidos, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A responsabilidade civil ambiental do proprietário atual é subjetiva, dependendo da comprovação de que ele tinha ciência da contaminação no momento da aquisição do imóvel e que se omitiu na sua reparação.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O proprietário atual é considerado terceiro de boa-fé, sendo isento de qualquer responsabilidade pela recuperação ambiental, cabendo ao Estado arcar com os custos de remediação através do Fundo de Defesa de Direitos Difusos.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A responsabilidade pelo dano ambiental decorrente de resíduos sólidos é exclusiva do gerador, sendo vedada a responsabilização do proprietário do imóvel, mesmo que este tenha se beneficiado da valorização da área.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A obrigação de recuperar a área degradada possui natureza propter rem, sendo exigível do proprietário atual, ainda que não tenha concorrido diretamente para o dano ambiental, sem prejuízo de direito de regresso.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Ambiental Tríplice, Crimes Ambientais e Políticas Setoriais"
+      ],
+      "comentario": "Gabarito: Letra D. A jurisprudência do STJ (Súmula 623) é pacífica no sentido de que a obrigação de reparar o dano ambiental é propter rem, acompanhando o imóvel. O proprietário atual responde pela recuperação, independentemente de ter sido o causador direto, sendo-lhe assegurado o direito de regresso contra o causador real. As demais alternativas erram ao sugerir a necessidade de dolo ou a exclusão de responsabilidade do proprietário.",
+      "referencias": [
+        {
+          "titulo": "Súmula 623 do STJ",
+          "autores": "Jurisprudência consolidada do STJ"
+        }
+      ]
+    },
+    {
+      "vinheta": "Crimes Ambientais e a Teoria da Dupla Imputação",
+      "enunciado": "A 'Construtora Alfa Ltda.' foi denunciada por crime contra a flora, por supressão de vegetação em área de proteção sem autorização. O Ministério Público denunciou apenas a pessoa jurídica, sem incluir no polo passivo os sócios ou administradores que autorizaram a obra. A defesa da empresa pleiteia a rejeição da denúncia. Diante da jurisprudência atual do Supremo Tribunal Federal, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A denúncia contra a pessoa jurídica é inepta caso não venha acompanhada da identificação e acusação dos agentes que, no exercício da gestão, decidiram pela prática do crime ambiental.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A pessoa jurídica só pode ser denunciada por crimes ambientais se restar comprovado que a pessoa física, anteriormente condenada, agiu em nome e no interesse exclusivo da sociedade empresária.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A responsabilidade penal da pessoa jurídica exige a comprovação do dolo específico de seus representantes, o que torna obrigatória a denúncia conjunta para a apuração da culpabilidade do ente moral.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "É possível a responsabilização penal da pessoa jurídica de forma autônoma, dispensando-se a denúncia conjunta ou a condenação de pessoa física, superando-se a exigência de dupla imputação.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Ambiental Tríplice, Crimes Ambientais e Políticas Setoriais"
+      ],
+      "comentario": "Gabarito: Letra D. O STF, no julgamento do ARE 648.539, fixou a tese de que é possível a responsabilização penal da pessoa jurídica por crimes ambientais independentemente da responsabilização conjunta de pessoa física, afastando a 'teoria da dupla imputação'. As demais alternativas sustentam a tese superada da obrigatoriedade da denúncia conjunta.",
+      "referencias": [
+        {
+          "titulo": "ARE 648.539/RJ",
+          "autores": "STF - Repercussão Geral"
+        }
+      ]
+    },
+    {
+      "vinheta": "Recursos Hídricos e Outorga",
+      "enunciado": "O produtor rural 'João' iniciou a captação de águas em um rio de domínio da União para irrigação de sua plantação de soja, sem obter a respectiva outorga do direito de uso. O órgão gestor de recursos hídricos autuou o produtor e determinou a suspensão imediata da captação. Sobre o regime de recursos hídricos instituído pela Lei nº 9.433/1997, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Ambiental",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A outorga é um ato administrativo discricionário e precário que não confere propriedade da água, sendo obrigatória para a captação de recursos hídricos destinados a atividades de irrigação, ressalvados os usos insignificantes.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A legislação ambiental vigente garante a concessão automática de outorga para atividades agrícolas de produção de alimentos, visando assegurar a segurança alimentar e o desenvolvimento econômico do país.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O uso de água para irrigação em rios de domínio da União dispensa outorga, sendo exigido apenas o cadastro simples junto ao órgão ambiental estadual, independentemente do volume captado.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A outorga de direito de uso de recursos hídricos possui natureza jurídica de direito real sobre a água, conferindo ao beneficiário a prerrogativa de impedir o uso por terceiros durante o prazo de vigência.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Ambiental Tríplice, Crimes Ambientais e Políticas Setoriais"
+      ],
+      "comentario": "Gabarito: Letra A. Conforme a Lei 9.433/97 (Lei das Águas), a outorga é necessária para qualquer intervenção que altere o regime, a quantidade ou a qualidade da água. A lei prevê apenas a dispensa de outorga para usos insignificantes, mas não para a irrigação comercial. A outorga não confere propriedade da água, que é bem de domínio público. As demais alternativas erram ao sugerir concessão automática ou natureza de direito real.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.433/1997",
+          "autores": "Artigos 11, 12 e 18"
+        }
+      ]
+    }
+  ]
+}
