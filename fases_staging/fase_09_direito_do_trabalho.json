@@ -4,58 +4,84 @@
   "peso_prova_1_fase": 5,
   "status": "concluida",
   "gerado_em": "2026-12-17T19:42:21.552286Z",
-  "atualizado_em": "2026-12-17T19:48:10.767610Z",
-  "meta_questoes": 75,
-  "total_questoes": 75,
+  "atualizado_em": "2026-12-21T03:49:03.319444Z",
+  "meta_questoes": 100,
+  "meta_disciplina": 100,
+  "total_questoes": 100,
   "topicos_concluidos": 5,
   "total_topicos": 5,
   "progresso_topicos": {
     "Princípios, Relação de Emprego, Sujeitos, Doméstico, Grupo Econômico e Terceirização": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 6,
+      "medio": 7,
+      "dificil": 7,
+      "total": 20,
+      "meta": 20,
+      "meta_por_nivel": {
+        "facil": 6,
+        "medio": 7,
+        "dificil": 7
+      }
     },
     "Contrato de Trabalho: Modalidades, Teletrabalho, Alteração, Suspensão e Interrupção": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 6,
+      "medio": 7,
+      "dificil": 7,
+      "total": 20,
+      "meta": 20,
+      "meta_por_nivel": {
+        "facil": 6,
+        "medio": 7,
+        "dificil": 7
+      }
     },
     "Jornada de Trabalho, Horas Extras, Banco de Horas, Intervalos e Férias": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 6,
+      "medio": 7,
+      "dificil": 7,
+      "total": 20,
+      "meta": 20,
+      "meta_por_nivel": {
+        "facil": 6,
+        "medio": 7,
+        "dificil": 7
+      }
     },
     "Salário, Remuneração, Equiparação Salarial, Adicionais e FGTS": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 6,
+      "medio": 7,
+      "dificil": 7,
+      "total": 20,
+      "meta": 20,
+      "meta_por_nivel": {
+        "facil": 6,
+        "medio": 7,
+        "dificil": 7
+      }
     },
     "Estabilidades, Extinção Contratual, Prescrição e Direito Coletivo do Trabalho": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 6,
+      "medio": 7,
+      "dificil": 7,
+      "total": 20,
+      "meta": 20,
+      "meta_por_nivel": {
+        "facil": 6,
+        "medio": 7,
+        "dificil": 7
+      }
     }
   },
   "distribuicao_niveis": {
-    "facil": 25,
-    "medio": 25,
-    "dificil": 25
+    "facil": 30,
+    "medio": 35,
+    "dificil": 35
   },
   "distribuicao_gabaritos": {
-    "A": 20,
-    "D": 14,
-    "B": 23,
-    "C": 18
+    "A": 27,
+    "D": 20,
+    "B": 27,
+    "C": 26
   },
   "questoes": [
     {
@@ -255,6 +281,46 @@
         {
           "titulo": "Consolidação das Leis do Trabalho (CLT)",
           "autores": "Artigo 10-A"
+        }
+      ]
+    },
+    {
+      "vinheta": "Contrato de estágio e jornada aplicável",
+      "enunciado": "Juliano, estudante regularmente matriculado no ensino médio regular, foi contratado sob a modalidade de estágio não obrigatório por uma sociedade empresária de comércio varejista, mediante termo de compromisso devidamente assinado pelas partes e pela instituição de ensino, em contrato por prazo determinado.\n\nNo ajuste, com expressa previsão de jornada diária de seis horas de trabalho, totalizando trinta horas semanais, com o respectivo pagamento de bolsa-auxílio e concessão de recesso remunerado proporcional.\n\nDiante da situação hipotética e dos ditames da legislação regente da matéria, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Juliano cumpre jornada plenamente válida, pois a legislação autoriza até seis horas diárias e trinta horas semanais para estudantes do ensino médio regular.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O estágio de Juliano é inválido, uma vez que a legislação proíbe expressamente a contratação de estagiários não obrigatórios por sociedades empresárias do setor varejista.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A jornada de Juliano é nula de pleno direito, sendo o limite máximo permitido para estudantes do ensino médio regular de quatro horas diárias e vinte horas semanais.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Juliano somente poderia cumprir jornada de seis horas diárias se estivesse matriculado exclusivamente em curso de educação superior ou de educação profissional de nível médio.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Princípios, Relação de Emprego, Sujeitos, Doméstico, Grupo Econômico e Terceirização"
+      ],
+      "comentario": "Gabarito: Letra A. A tese jurídica correta está fundamentada no artigo 10, inciso II, da Lei nº 11.788/2008, que fixa a jornada de estágio em até seis horas diárias e trinta horas semanais para os estudantes do ensino médio regular. A tese que aponta o limite de quatro horas diárias e vinte semanais é falsa por confundir com a regra aplicável à educação especial e aos anos iniciais do ensino fundamental. A tese que aponta a proibição para o setor varejista é falsa por falta de previsão legal restritiva. Por fim, a tese que restringe a jornada de seis horas ao ensino superior ou profissionalizante é falsa porque o texto legal expressamente contempla o ensino médio regular.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 11.788/2008",
+          "autores": "Art. 10, II"
         }
       ]
     },
@@ -459,6 +525,90 @@
       ]
     },
     {
+      "vinheta": "Autônomo com exclusividade e relação de emprego",
+      "enunciado": "A empresa Logística Veloz Ltda. contratou o motorista Roberto para a prestação de serviços de transporte de carga. O contrato foi celebrado por escrito, com cláusula expressa prevendo a ausência de subordinação jurídica, e estipulava que Roberto deveria utilizar veículo próprio, arcar com as despesas de manutenção e combustível, e cumprir horários rigorosamente estabelecidos pela empresa, com exclusividade. Após dois anos de prestação de serviços contínuos, Roberto foi dispensado sem o pagamento de verbas rescisórias, sob o argumento da empresa de que se tratava de relação autônoma. Roberto procurou você, na qualidade de advogado, para verificar se a cláusula de exclusividade e a natureza do contrato de transporte descaracterizam o vínculo empregatício, considerando que havia controle rígido de horários e diretrizes técnicas impostas pela empresa. Assinale a opção que apresenta a orientação jurídica correta sobre o caso narrado.",
+      "nivel": "medio",
+      "area": "Direito do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O uso de veículo próprio pelo trabalhador afasta, por si só, o elemento subordinação, tornando impossível o reconhecimento do vínculo empregatício, independentemente da forma como o serviço é executado.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A celebração de contrato de natureza civil entre motorista e transportadora, com previsão de exclusividade, possui presunção absoluta de validade e impede o reconhecimento de relação de emprego, independentemente da presença de subordinação fática.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A exclusividade é um requisito essencial e indispensável para a configuração do vínculo de emprego, de modo que sua ausência seria o único fator capaz de descaracterizar a relação de trabalho subordinado na hipótese apresentada.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A existência de cláusula de exclusividade, aliada ao controle rigoroso de horários e à subordinação técnica, é indício suficiente para o reconhecimento do vínculo de emprego, prevalecendo o princípio da primazia da realidade sobre o contrato formal.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Princípios, Relação de Emprego, Sujeitos, Doméstico, Grupo Econômico e Terceirização"
+      ],
+      "comentario": "Gabarito: Letra D. O Direito do Trabalho rege-se pelo Princípio da Primazia da Realidade, o que significa que o contrato formal não se sobrepõe à realidade fática. A subordinação jurídica, caracterizada pelo controle de horários e diretrizes técnicas, é o elemento definidor do vínculo, nos termos do Art. 3º da CLT. A exclusividade não é requisito indispensável para o vínculo, mas sua presença, somada ao controle, reforça a natureza empregatícia. A tese de presunção absoluta de validade do contrato civil é falsa pois a fraude trabalhista atrai a nulidade relativa. O uso de veículo próprio não afasta o vínculo se presentes os requisitos da relação de emprego. Por fim, a exclusividade não é requisito essencial para a configuração do vínculo de emprego.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho",
+          "autores": "Artigos 2º e 3º"
+        },
+        {
+          "titulo": "Princípio da Primazia da Realidade",
+          "autores": "Doutrina juslaboralista"
+        }
+      ]
+    },
+    {
+      "vinheta": "Trabalhador autônomo exclusivo e Lei 13.467/2017",
+      "enunciado": "A sociedade empresária Tech Soluções contratou o engenheiro civil Marcos para prestar consultoria técnica de forma contínua, mediante contrato escrito que preenchia todas as formalidades legais e estipulava a absoluta ausência de subordinação jurídica. No contrato assinado pelas partes, constou expressamente que Marcos atuaria como profissional autônomo, com liberdade para aceitar ou recusar demandas, embora fosse o único cliente do profissional durante a vigência da avença. Após um ano, Marcos buscou o Poder Judiciário pleiteando o reconhecimento de vínculo empregatício, alegando que a exclusividade seria incompatível com a autonomia pretendida pela lei. Diante dessa situação hipotética, considerando que foram cumpridas todas as formalidades legais e ausente a subordinação fática, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A existência de contrato escrito de prestação de serviços autônomos possui eficácia limitada e absoluta presunção de fraude, devendo ser desconsiderada pelo juiz sempre que houver dependência econômica entre as partes.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A contratação do autônomo, cumpridas por este todas as formalidades legais, com ou sem exclusividade, de forma contínua ou não, afasta a qualidade de empregado prevista no artigo 3º da CLT.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O trabalhador autônomo que presta serviços de forma contínua para um único tomador perde imediatamente sua condição de autonomia, sendo obrigatória a assinatura de sua Carteira de Trabalho e Previdência Social.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A exclusividade na prestação de serviços é terminantemente vedada ao trabalhador autônomo, de modo que a previsão de tal condição gera a nulidade do contrato civil e o reconhecimento automático do vínculo de emprego.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Princípios, Relação de Emprego, Sujeitos, Doméstico, Grupo Econômico e Terceirização"
+      ],
+      "comentario": "Gabarito: Letra B. Nos termos do Art. 442-B da CLT, incluído pela Reforma Trabalhista (Lei nº 13.467/2017), a contratação do autônomo, cumpridas todas as formalidades legais, com ou sem exclusividade, de forma contínua ou não, afasta a qualidade de empregado. Assim, a exclusividade e a continuidade não são elementos que, isoladamente, criam o vínculo empregatício, desde que ausente a subordinação jurídica, elemento central definido no Art. 3º da CLT. A legislação não veda a exclusividade para autônomos, não extingue a autonomia pela mera prestação contínua a um único tomador, nem estabelece presunção absoluta de fraude para contratos escritos regulares.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho",
+          "autores": "Artigo 442-B"
+        }
+      ]
+    },
+    {
       "vinheta": "Distinção entre Trabalhador Autônomo Exclusivo e Relação de Emprego",
       "enunciado": "Roberto celebrou contrato de prestação de serviços autônomos com a sociedade empresária Soluções Tecnológicas Ltda., figurando como consultor de sistemas de forma exclusiva. O contrato estipulava expressamente a ausência de subordinação jurídica, a possibilidade de Roberto recusar demandas e a autonomia para fixação de seus horários de atendimento.\n\nNo entanto, na prática cotidiana, Roberto era obrigado a cumprir jornada rígida das 08h às 18h na sede da empresa, sofria controle direto de produtividade por chefes de departamento através de relatórios diários de checagem e recebia remuneração mensal fixa sem variação por entrega.\n\nSentindo-se lesado após a alteração unilateral do valor de sua remuneração mensal pela empresa contratante, Roberto procurou você, na qualidade de advogado(a), para esclarecer se a rotina efetivamente cumprida descaracteriza o contrato civil celebrado e gera o vínculo de emprego.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
       "nivel": "dificil",
@@ -655,6 +805,86 @@
         {
           "titulo": "Consolidação das Leis do Trabalho (CLT)",
           "autores": "Artigo 10-A"
+        }
+      ]
+    },
+    {
+      "vinheta": "Responsabilidade do Sócio Retirante e Incidente de Desconsideração da Personalidade Jurídica",
+      "enunciado": "A sociedade empresária Metalúrgica Aço Forte Ltda. foi condenada em reclamação trabalhista ajuizada em 2024. No curso da execução, frustradas as tentativas de constrição de bens da empresa, o exequente requereu o redirecionamento da execução contra Pedro, que figurou como sócio da empresa de 2018 até março de 2023, data em que averbou sua retirada no contrato social na Junta Comercial.\n\nO exequente alega que Pedro deve responder pela dívida integralmente, independentemente da data do ajuizamento da ação ou da ocorrência do fato gerador, fundamentando-se no princípio da proteção do crédito trabalhista. Pedro, por sua vez, sustenta que sua responsabilidade é limitada e condicionada a critérios temporais específicos previstos na CLT.\n\nConsiderando que a reclamação trabalhista foi ajuizada em 2024, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A responsabilidade de Pedro é afastada automaticamente pelo fato de ter ocorrido a averbação da retirada na Junta Comercial, sendo vedada a inclusão do ex-sócio no polo passivo da execução trabalhista em qualquer hipótese.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Pedro responde subsidiariamente pelas obrigações trabalhistas da sociedade relativas ao período em que figurou como sócio, desde que a ação tenha sido ajuizada até dois anos após a averbação da modificação contratual.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O sócio retirante responde solidariamente pela totalidade da dívida trabalhista da empresa, independentemente do período em que exerceu a sociedade, dada a natureza alimentar do crédito e a autonomia da execução trabalhista.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Pedro responde pela dívida apenas se for comprovado que a sua retirada da sociedade ocorreu em fraude à execução, sendo necessária a demonstração de insolvência da empresa no momento da saída do sócio.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Princípios, Relação de Emprego, Sujeitos, Doméstico, Grupo Econômico e Terceirização"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme o Art. 10-A da CLT, o sócio retirante responde subsidiariamente pelas obrigações trabalhistas da sociedade relativas ao período em que figurou como sócio, contanto que a ação seja ajuizada até dois anos após averbada a modificação do contrato. A ordem de preferência de execução também é estabelecida pelo referido artigo. As demais alternativas falham ao ignorar a natureza subsidiária da responsabilidade, a limitação temporal da averbação, ou ao exigir requisitos não previstos em lei, como a solidariedade ou a prova de fraude específica.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho",
+          "autores": "Artigo 10-A"
+        }
+      ]
+    },
+    {
+      "vinheta": "Trabalhador Autônomo e Contrato de Prestação de Serviços",
+      "enunciado": "A empresa de tecnologia SoftWare S.A. contratou Ricardo, desenvolvedor de sistemas, para a prestação de serviços de consultoria especializada. O contrato foi celebrado por escrito com todas as exigências formais da lei e estabelece a autonomia de Ricardo na execução das tarefas, sem controle de jornada, sem exclusividade e sem subordinação hierárquica, observando os requisitos do Art. 442-B da CLT.\n\nContudo, após seis meses, Ricardo ajuizou reclamação trabalhista pleiteando o reconhecimento de vínculo empregatício, alegando que, embora não houvesse controle formal, ele recebia ordens diretas do gerente de projetos via mensagens instantâneas e deveria comparecer às reuniões semanais obrigatórias, o que configuraria subordinação jurídica.\n\nÀ luz do disposto na CLT e da jurisprudência consolidada sobre a matéria, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O contrato de autônomo, assinado com as formalidades legais, gera presunção de inexistência de vínculo, cabendo ao trabalhador o ônus de provar a presença dos elementos fático-jurídicos da relação de emprego.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A subordinação jurídica no contrato de autônomo é presumida quando a empresa contratante atua no ramo de tecnologia, exigindo-se que a empresa prove a ausência de subordinação para validar o contrato de prestação de serviços.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A existência de contrato de prestação de serviços autônomos, ainda que cumpridos os requisitos formais, não impede o reconhecimento do vínculo empregatício, pois o contrato é nulo de pleno direito por violar a proteção ao trabalho.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O comparecimento a reuniões semanais configura, por si só, a subordinação estrutural, sendo suficiente para descaracterizar a natureza autônoma do contrato e ensejar a declaração de vínculo de emprego independentemente de outros fatores.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Princípios, Relação de Emprego, Sujeitos, Doméstico, Grupo Econômico e Terceirização"
+      ],
+      "comentario": "Gabarito: Letra A. O Art. 442-B da CLT estabelece que a contratação do autônomo, cumpridas as formalidades legais, com ou sem exclusividade, de forma contínua ou não, afasta a qualidade de empregado. O princípio da primazia da realidade permite a desconstituição se provada a subordinação, mas o ônus da prova cabe ao trabalhador, uma vez que o contrato formal gera a presunção de validade da relação civil. As outras alternativas estão incorretas pois desconsideram a eficácia do contrato civil de autônomo ou invertem o ônus probatório, além de atribuir valor absoluto a elementos que, isoladamente, não configuram subordinação jurídica típica.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho",
+          "autores": "Artigo 442-B"
         }
       ]
     },
@@ -859,6 +1089,46 @@
       ]
     },
     {
+      "vinheta": "Contrato de trabalho em regime de tempo parcial e limite de horas extras",
+      "enunciado": "Roberta foi contratada por uma sociedade empresária no regime de tempo parcial, com a prestação de serviços fixada em 25 horas semanais, sem previsão contratual para a realização de horas suplementares. Durante o curso do contrato, por uma necessidade imperiosa da empresa, Roberta passou a prestar serviços habitualmente por 30 horas semanais, ultrapassando o limite contratado, mas mantendo-se dentro do teto legal admitido para essa modalidade. Incomodada com a alteração da rotina de labor, Roberta procurou você, na qualidade de advogado(a), para prestar-lhe a devida orientação jurídica acerca da regularidade da prestação de horas extras nesse regime. Considerando que não houve acordo individual escrito para a prorrogação de jornada, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "As horas suplementares laboradas no regime de tempo parcial são permitidas pela CLT, desde que respeitado o limite máximo de seis horas semanais, sendo o pagamento devido com o acréscimo de 50% sobre o salário-hora normal.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "As horas suplementares prestadas no regime de tempo parcial devem ser obrigatoriamente compensadas por meio de banco de horas, sendo vedado o pagamento em pecúnia, independentemente de previsão em norma coletiva.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O empregado contratado em regime de tempo parcial está impedido de prestar horas suplementares, sendo a prestação de qualquer hora extra considerada infração administrativa que descaracteriza o regime de tempo parcial.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A realização de horas extras em contrato de tempo parcial é vedada, gerando a nulidade do contrato e a conversão automática para o regime de jornada integral de 44 horas semanais.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Contrato de Trabalho: Modalidades, Teletrabalho, Alteração, Suspensão e Interrupção"
+      ],
+      "comentario": "Gabarito: Letra A. O contrato de trabalho em regime de tempo parcial é regido pelo Artigo 58-A da CLT. O parágrafo 3º do referido artigo autoriza expressamente a prestação de horas suplementares, desde que respeitado o limite máximo de seis horas semanais, com o adicional de 50% sobre o salário-hora normal. A legislação não prevê a conversão automática do regime para jornada integral em caso de horas extras, nem proíbe o pagamento em pecúnia, tampouco exige autorização sindical para a prática de horas extras dentro do limite legal. A compensação por banco de horas não é a única forma de quitação, sendo o pagamento em dinheiro a regra geral para horas suplementares não compensadas.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho (CLT)",
+          "autores": "Artigo 58-A, § 3º"
+        }
+      ]
+    },
+    {
       "vinheta": "Contrato de Trabalho Intermitente e Direitos Rescisórios",
       "enunciado": "A sociedade empresária Metalúrgica Siderus Ltda. contratou Carlos pelo regime de trabalho intermitente para a prestação de serviços não contínuos, com alternância de períodos de prestação de serviços e de inatividade. Após seis meses de vigência do pacto laboral, o empregador decidiu rescindir o contrato sem justa causa, sem que tenha havido convocação para prestação de serviços nos últimos sessenta dias antecedentes à ruptura.\n\nDiante da iminência da formalização da rescisão contratual, Carlos procurou você, na qualidade de advogado(a), para esclarecer quais verbas rescisórias e indenizatórias possui direito de receber por ocasião da extinção do contrato de trabalho intermitente, considerando expressamente o teor do Art. 452-A, § 12, da CLT.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
       "nivel": "medio",
@@ -1055,6 +1325,90 @@
         {
           "titulo": "Consolidação das Leis do Trabalho - CLT",
           "autores": "Artigo 476 e Súmula nº 46 do TST"
+        }
+      ]
+    },
+    {
+      "vinheta": "Alteração contratual e o exercício do jus variandi em cargos de confiança",
+      "enunciado": "Ricardo exerce o cargo de gerente administrativo na empresa Logística Veloz S.A., ocupando posto de confiança com gratificação de função correspondente a 40% do seu salário base desde a sua admissão, há cinco anos. Por razões de reestruturação interna, a empresa decidiu transferir Ricardo para um cargo de assistente administrativo, sem manter a gratificação de função, embora não tenha havido redução do valor nominal do salário base. O contrato de trabalho de Ricardo não possui cláusula específica sobre a reversão ao cargo efetivo. Ricardo, inconformado com a supressão do valor da gratificação, procurou você, na qualidade de advogado, para saber se a alteração promovida pela empresa é lícita à luz da Consolidação das Leis do Trabalho, considerando que ele sempre recebeu a verba desde o início do contrato. À luz da legislação trabalhista e da jurisprudência consolidada, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A alteração do cargo exige obrigatoriamente o consentimento formal e escrito do empregado, sob pena de nulidade, ainda que o empregador garanta a manutenção do salário base nominal e a reversão ao cargo efetivo.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O empregador pode reverter o empregado ao cargo efetivo, mas a supressão da gratificação de função viola o princípio da estabilidade financeira, sendo obrigatória a manutenção do valor da gratificação se o exercício da função exceder dois anos.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A supressão da gratificação é ilícita, pois a percepção da gratificação de função por mais de cinco anos gera o direito à sua incorporação definitiva ao salário, independentemente de previsão contratual em contrário.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A alteração é lícita, pois a reversão do empregado ao cargo efetivo, com a supressão da gratificação, não configura alteração contratual lesiva, independentemente do tempo de exercício da função de confiança.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Contrato de Trabalho: Modalidades, Teletrabalho, Alteração, Suspensão e Interrupção"
+      ],
+      "comentario": "Gabarito: Letra D. A reversão do empregado ao cargo efetivo, anteriormente ocupado, é lícita e não configura alteração contratual lesiva, mesmo que a gratificação de função seja suprimida, conforme o Art. 468, § 1º e § 2º, da CLT. A Reforma Trabalhista (Lei 13.467/2017) positivou que a supressão da gratificação é lícita independentemente do tempo de exercício, superando o entendimento anterior da Súmula 372 do TST. As demais teses falham ao sustentar a necessidade de consentimento, a incorporação por tempo de serviço ou a proteção por estabilidade financeira, institutos que não encontram amparo na redação atual da CLT.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho (CLT)",
+          "autores": "Artigo 468, § 1º e § 2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Suspensão do contrato de trabalho e o afastamento previdenciário",
+      "enunciado": "Beatriz, operadora de máquinas em uma indústria têxtil, sofreu um acidente de trabalho que resultou em afastamento médico pelo INSS por um período de seis meses, com a percepção de auxílio-doença acidentário. Durante este interregno, a empresa suspendeu o pagamento de salários e o recolhimento do FGTS. Após o seu retorno ao trabalho, Beatriz consultou você para saber se o período de afastamento deveria ter sido computado para fins de contagem de tempo de serviço e se o empregador agiu corretamente ao interromper o recolhimento do FGTS durante o período em que ela esteve em benefício previdenciário. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A suspensão do contrato de trabalho por acidente de trabalho permite que o empregador rescinda o contrato de trabalho por justa causa caso o empregado não retorne imediatamente após a alta previdenciária.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O contrato de trabalho sofre interrupção durante o afastamento acidentário, obrigando o empregador a manter o pagamento dos salários integrais e o recolhimento do FGTS mensalmente.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O contrato de trabalho encontra-se suspenso durante o recebimento do auxílio-doença acidentário, sendo obrigatório o recolhimento do FGTS pelo empregador durante todo o período de afastamento.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O período de afastamento por acidente de trabalho é considerado como tempo de serviço efetivo, porém o empregador está dispensado de recolher o FGTS, visto que não há prestação de serviços.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Contrato de Trabalho: Modalidades, Teletrabalho, Alteração, Suspensão e Interrupção"
+      ],
+      "comentario": "Gabarito: Letra C. O afastamento por auxílio-doença acidentário gera a suspensão do contrato de trabalho, nos termos do Art. 476 da CLT. Contudo, o Art. 15, § 5º, da Lei 8.036/90 estabelece expressamente que o depósito do FGTS é obrigatório nos casos de afastamento para prestação de serviço militar obrigatório e licença por acidente de trabalho. Portanto, a suspensão do contrato não exime o empregador do recolhimento do FGTS na hipótese de acidente de trabalho. As demais alternativas incorrem em erro ao confundir a natureza da suspensão com interrupção, negar a obrigatoriedade do recolhimento do FGTS ou sugerir a possibilidade de justa causa em situação não prevista em lei.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho (CLT)",
+          "autores": "Artigo 476"
+        },
+        {
+          "titulo": "Lei 8.036/1990",
+          "autores": "Artigo 15, § 5º"
         }
       ]
     },
@@ -1259,6 +1613,90 @@
       ]
     },
     {
+      "vinheta": "Contrato por Prazo Determinado e Lei 9.601/98",
+      "enunciado": "A sociedade empresária Metalurgia Alfa Ltda., atuando em setor setorial específico e implementando política de ampliação de postos de trabalho por meio de programa aprovado em negociação coletiva, celebrou com Roberto contrato de trabalho por prazo determinado, estipulado pelo período exato de dezoito meses, com estrita observância de todas as exigências formais previstas na Lei nº 9.601/98.\n\nDurante o transcurso do pacto laboral, sobreveio rescisão antecipada da avença por iniciativa exclusiva da empregadora, sem que houvesse justa causa por parte do empregado ou cláusula expressa liberatória de direito recíproco de rescisão antecipada. Inconformado com os critérios indenizatórios aplicados no ato rescisório, Roberto procurou você, na qualidade de advogado(a), para buscar a reparação patrimonial cabível.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Por se tratar de contrato por prazo determinado especial, a rescisão antecipada desobriga o empregador de qualquer indenização suplementar, sendo devidos apenas o saldo de salário e o 13º salário proporcional.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A rescisão sem justa causa operada antes do prazo sujeita o empregador ao pagamento cumulativo da indenização do artigo 479 da CLT e da multa rescisória de 40% sobre os depósitos do FGTS.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Roberto terá direito, em caso de rescisão antecipada sem justa causa, à indenização equivalente a metade da remuneração a que teria direito até o termo contratual.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A extinção antecipada do contrato regido pela Lei nº 9.601/98 assegura ao trabalhador o pagamento integral dos salários devidos até o término originalmente previsto, sem aplicação de regras subsidiárias da CLT.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Contrato de Trabalho: Modalidades, Teletrabalho, Alteração, Suspensão e Interrupção"
+      ],
+      "comentario": "Gabarito: Letra C. A questão aborda as regras aplicáveis ao contrato de trabalho por prazo determinado instituído com base na Lei nº 9.601/98. Nos termos do art. 479 da CLT, aplicável subsidiariamente a esta modalidade por falta de regência específica em sentido contrário na lei especial, havendo rescisão antecipada do contrato por prazo determinado, sem justa causa, por iniciativa do empregador, faz jus o empregado a uma indenização equivalente a metade da remuneração a que teria direito até o termo do contrato. A alternativa correspondente a essa regra está correta por reproduzir fielmente o comando legal. A tese que defende o pagamento integral dos salários é falsa porque tal consequência jurídica decorre apenas de hipóteses específicas previstas no ordenamento, como na estabilidade ou cláusulas assecuratórias de direito recíproco, não incidentes na espécie. A tese que afasta a indenização ignora a proteção legal contra a resilição antecipada arbitrária pelo empregador. Por fim, a tese da cumulação com a multa de 40% do FGTS é incorreta na forma padrão do art. 479 da CLT, pois a indenização ali prevista possui natureza punitiva/indenizatória própria dos contratos por prazo determinado, não se confundindo com a despedida injustificada do contrato por prazo indeterminado.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho (CLT)",
+          "autores": "Artigo 479"
+        },
+        {
+          "titulo": "Lei nº 9.601/98",
+          "autores": "Normas sobre Contrato por Prazo Determinado"
+        }
+      ]
+    },
+    {
+      "vinheta": "Teletrabalho e Estipulação de Regime em Contrato",
+      "enunciado": "Juliana foi contratada pela sociedade empresária Inovação Digital S.A. para exercer suas funções preponderantemente fora das dependências da empresa, mediante a utilização de tecnologias de informação e comunicação, restando expressamente consignado em seu contrato individual de trabalho a adesão ao regime de teletrabalho, com a indicação detalhada dos equipamentos tecnológicos fornecidos e arcados pela empregadora.\n\nApós oito meses de vigência contratual sob o referido regime, a diretoria da empresa decide, de forma unilateral e mediante prévio registro em termo aditivo contratual, determinar que a empregada retorne ao trabalho presencial nas dependências da matriz, concedendo-lhe expressamente o prazo de transição de quinze dias, sem contudo alterar a natureza da atividade desempenhada.\n\nDiante da situação hipotética apresentada, assinale a opção que apresenta, corretamente, a orientação jurídica prestada à empregada.",
+      "nivel": "dificil",
+      "area": "Direito do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O empregador somente pode determinar o retorno ao trabalho presencial caso pague adicional de transferência e garanta estabilidade provisória de doze meses à trabalhadora.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A alteração determinada pela empresa é lícita, pois a legislação autoriza a transição do regime de teletrabalho para o presencial por determinação unilateral do empregador, desde que respeitado o prazo mínimo de transição de quinze dias e registrado em aditivo.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A reversão para o regime presencial constitui alteração contratual ilícita, exigindo obrigatoriamente o mútuo consentimento expresso de ambas as partes, sendo vedada qualquer imposição patronal.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A modificação unilateral para o regime presencial configura ato nulo de pleno direito por ofensa direta ao princípio da inalterabilidade contratual lesiva do artigo 468 da CLT, visto que o teletrabalho incorporou-se de forma definitiva.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Contrato de Trabalho: Modalidades, Teletrabalho, Alteração, Suspensão e Interrupção"
+      ],
+      "comentario": "Gabarito: Letra B. A questão exige o conhecimento das regras específicas do teletrabalho inseridas na CLT pela Reforma Trabalhista e atualizadas por legislações posteriores. Conforme o art. 75-C, § 2º, da CLT, o empregador pode realizar a alteração do regime de teletrabalho para o presencial, independentemente da anuência do empregado, desde que garantido o prazo de transição mínimo de quinze dias, com o respectivo registro em aditivo contratual. A alternativa correspondente é a correta por reproduzir exatamente a previsão legal do jus variandi específico do empregador nessa modalidade. As demais alternativas são falsas: a exigência de mútuo consentimento ignora a autorização legal expressa para a alteração unilateral patronal; a exigência de adicional de transferência e estabilidade carece de qualquer amparo legal para essa hipótese; e a invocação da inalterabilidade lesiva genérica não se sustenta, pois a própria lei previu expressamente a possibilidade jurídica dessa transição para o trabalho presencial.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho (CLT)",
+          "autores": "Artigo 75-C, § 2º"
+        }
+      ]
+    },
+    {
       "vinheta": "Intervalo Intrajornada",
       "enunciado": "Juliana trabalha de segunda a sexta-feira na sociedade empresária Alfa Comércio Ltda., cumprindo uma jornada diária ininterrupta de 8 horas, com concessão de apenas 30 minutos de intervalo para repouso e alimentação, sem autorização em acordo ou convenção coletiva, conforme constatado na instrução processual.\n\nIncomodada com a supressão parcial do período destinado à sua alimentação e descanso, Juliana procurou você, na qualidade de advogado(a), para prestar-lhe a devida orientação jurídica acerca das consequências legais para o empregador.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
       "nivel": "facil",
@@ -1455,6 +1893,46 @@
         {
           "titulo": "Consolidação das Leis do Trabalho e Súmula TST",
           "autores": "Artigo 66 da CLT e Súmula nº 110 do TST"
+        }
+      ]
+    },
+    {
+      "vinheta": "Férias Individuais - Período de Concessão e Proibição de Início em Antecipação ao Descanso Semanal Remunerado",
+      "enunciado": "Juliana é empregada da sociedade empresária Alfa Comércio Ltda., submetida ao regime da CLT, e completou recentemente o seu período aquisitivo de férias, passando o empregador a planejar a concessão do respectivo descanso anual individual. Não há qualquer estipulação em convenção coletiva ou acordo coletivo de trabalho dispondo sobre o fracionamento ou sobre o dia de início das férias da empregada.\n\nA diretoria da empresa pretende iniciar as férias de Juliana exatamente numa quinta-feira, considerando que o descanso semanal remunerado da empregada recai sempre aos domingos, e deseja saber se essa programação de data atende aos ditames da legislação trabalhista brasileira.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "As férias individuais de Juliana somente poderão iniciar em uma segunda-feira, sendo vedada pela CLT a fixação de qualquer outro dia útil da semana pelo empregador.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O início das férias individuais de Juliana poderá ocorrer em qualquer dia da semana, inclusive às quintas-feiras, desde que haja concordância expressa e escrita da empregada, independentemente de norma coletiva.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O gozo das férias individuais de Juliana não poderá iniciar no período de dois dias que antecede feriado ou dia de repouso semanal remunerado.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O empregador poderá iniciar as férias de Juliana na quinta-feira pretendida, bastando para tanto que efetue o pagamento integral da remuneração das férias até o quinto dia útil do mês subsequente.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Jornada de Trabalho, Horas Extras, Banco de Horas, Intervalos e Férias"
+      ],
+      "comentario": "Gabarito: Letra C. A legislação trabalhista brasileira, especificamente o parágrafo 3º do Artigo 134 da CLT (incluído pela Lei nº 13.467/2017), veda expressamente o início das férias no período de dois dias que antecede feriado ou dia de repouso semanal remunerado. Como o repouso semanal de Juliana recai aos domingos, as férias não podem iniciar na quinta-feira nem na sexta-feira. Portanto, está correta a assertiva que aponta a proibição do início das férias nesses dias que antecedem o DSR. As demais alternativas incorrem em erro ao afirmar que o início seria livre mediante acordo individual, que a lei determinaria obrigatoriamente a segunda-feira como único dia de início, ou que a forma de pagamento do prazo elidiria a ilegalidade da data de início, ignorando o comando legal imperativo e cogente da CLT.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho (CLT)",
+          "autores": "Artigo 134, § 3º"
         }
       ]
     },
@@ -1659,6 +2137,90 @@
       ]
     },
     {
+      "vinheta": "Horas extras e regime de compensação semanal",
+      "enunciado": "A sociedade empresária Metalúrgica Aço Forte Ltda. adota regime de compensação de jornada semanal, estipulado por acordo individual escrito, para supressão do labor aos sábados. O empregado Roberto, que cumpre jornada de segunda a sexta-feira, realiza habitualmente horas extras além da jornada compensada, sem que haja a instituição de banco de horas na empresa.\n\nDiante da habitualidade das horas extras, o sindicato da categoria alega que o regime de compensação semanal tornou-se nulo, pleiteando o pagamento integral das horas destinadas à compensação como extras. Roberto procura orientação jurídica para saber o impacto das horas extras habituais sobre o acordo firmado.\n\nConsiderando as disposições da Consolidação das Leis do Trabalho, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A prestação habitual de horas extras não descaracteriza o acordo de compensação de jornada semanal, permanecendo válido o pacto individual firmado por escrito.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O acordo de compensação de jornada semanal exige obrigatoriamente a intervenção do sindicato por convenção ou acordo coletivo, sendo nulo quando firmado por acordo individual escrito.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A prestação habitual de horas extras converte automaticamente o acordo de compensação semanal em banco de horas, sujeitando-se à compensação no prazo máximo de seis meses.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A prestação de horas extras habituais invalida o acordo de compensação semanal, ensejando o pagamento do adicional de horas extras sobre todas as horas destinadas à compensação.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Jornada de Trabalho, Horas Extras, Banco de Horas, Intervalos e Férias"
+      ],
+      "comentario": "Gabarito: Letra A. Nos termos do Art. 59-B, parágrafo único, da CLT (incluído pela Reforma Trabalhista), a prestação de horas extras habituais não descaracteriza o acordo de compensação de jornada nem o banco de horas. Além disso, o Art. 59, § 6º, da CLT autoriza expressamente o acordo individual escrito para compensação de jornada no mesmo mês. Portanto, a alegação do sindicato é improcedente, sendo válido o acordo firmado diretamente entre empregado e empregador e não havendo descaracterização por habitualidade de horas extraordinárias.",
+      "referencias": [
+        {
+          "titulo": "CLT",
+          "autores": "Art. 59, § 6º"
+        },
+        {
+          "titulo": "CLT",
+          "autores": "Art. 59-B, parágrafo único"
+        }
+      ]
+    },
+    {
+      "vinheta": "Férias e o abono pecuniário",
+      "enunciado": "Juliana é empregada contratada sob o regime da CLT na empresa Varejo S.A. Faltando 20 dias para o término do seu período aquisitivo de férias, Juliana requereu formalmente ao setor de recursos humanos a conversão de 1/3 do seu período de férias em abono pecuniário. O empregador, contudo, indeferiu o requerimento sob o argumento de que a concessão do abono depende de sua exclusiva concordância e conveniência administrativa.\n\nInconformada, Juliana consulta um advogado para saber se possui direito à conversão pretendida.\n\nDiante do regramento estabelecido na Consolidação das Leis do Trabalho, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O abono pecuniário depende da concordância expressa do empregador, que possui a prerrogativa de indeferir o pedido alegando conveniência do serviço.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A empregada perde o direito ao abono pecuniário se não formular o requerimento com antecedência mínima de 30 dias do início do efetivo gozo das férias.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A conversão de férias em abono pecuniário é condicionada à autorização prévia em convenção ou acordo coletivo de trabalho, sendo ineficaz o pedido individual.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "É direito potestativo da empregada converter 1/3 das férias em abono pecuniário, não podendo o empregador recusar o pedido quando requerido até 15 dias antes do término do período aquisitivo.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Jornada de Trabalho, Horas Extras, Banco de Horas, Intervalos e Férias"
+      ],
+      "comentario": "Gabarito: Letra D. Conforme o Art. 143, caput e § 1º, da CLT, é direito facultado ao empregado (direito potestativo) converter 1/3 do período de férias em abono pecuniário, desde que o requeira até 15 dias antes do término do período aquisitivo. Como Juliana requereu 20 dias antes do término do período aquisitivo, cumpriu tempestivamente o requisito legal, tornando a concessão obrigatória por parte do empregador, sem necessidade de concordância patronal ou previsão em norma coletiva.",
+      "referencias": [
+        {
+          "titulo": "CLT",
+          "autores": "Art. 143, § 1º"
+        }
+      ]
+    },
+    {
       "vinheta": "DSR e reflexos",
       "enunciado": "A sociedade empresária Metalúrgica Sideral Ltda. possui um quadro expressivo de empregados submetidos a jornadas com prestação habitual de horas extras. Durante a auditoria interna de folha de pagamento, constatou-se que a empresa sempre quitou as horas extras habituais com o acréscimo constitucional de 50%, refletindo-as diretamente no cálculo do Descanso Semanal Remunerado (DSR).\n\nInconformado com os critérios de apuração, um grupo de operadores de máquinas questionou o departamento de recursos humanos alegando que o valor do DSR, já majorado pelas horas extras habituais, deveria integrar a base de cálculo de outras parcelas salariais de forma cumulativa, gerando um efeito cascata.\n\nDiante desse impasse trabalhista, considerando que a folha de pagamento é auditada sob a égide da jurisprudência consolidada do Tribunal Superior do Trabalho, assinale a afirmativa correta.",
       "nivel": "dificil",
@@ -1855,6 +2417,90 @@
         {
           "titulo": "Consolidação das Leis do Trabalho (CLT)",
           "autores": "Artigos 66 e 71, § 4º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Férias Individuais - Período de Gozo em Dias Úteis e Início em Véspera de Feriado ou Descanso",
+      "enunciado": "A sociedade empresária Metalúrgica Aço Forte Ltda. concedeu expressamente, mediante acordo individual escrito, a seus empregados férias individuais de vinte dias, com início fixado para uma quinta-feira, dia imediatamente anterior a um feriado nacional de sexta-feira, sendo o retorno ao trabalho determinado para a segunda-feira subsequente.\n\nInconformado com a dinâmica adotada pela empregadora na contagem dos dias e com a data de início da fruição do descanso, um grupo de trabalhadores procurou o sindicato da categoria para verificar a regularidade do ato patronal.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O ato patronal é plenamente regular e gera efeitos jurídicos imediatos, uma vez que o empregador possui o poder diretivo ordinário para estabelecer livremente e sem restrições temporais o início das férias dos empregados.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A vedação legal de início de férias aplica-se exclusivamente às férias coletivas, sendo lícita a fixação de férias individuais em véspera de feriado mediante simples ato potestativo do empregador.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O início das férias individuais não pode coincidir com os dois dias que antecedem feriado ou repouso semanal remunerado, sendo nula a fixação nessa data.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A contagem do período de férias é integralmente válida, desde que haja concordância expressa da maioria dos empregados afetados pela medida empresarial.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Jornada de Trabalho, Horas Extras, Banco de Horas, Intervalos e Férias"
+      ],
+      "comentario": "Gabarito: Letra C. De acordo com o Artigo 134, § 3º, da CLT, é vedado o início das férias no período de dois dias que antecede feriado ou dia de repouso semanal remunerado. A regra protetiva visa garantir que o descanso anual não seja esvaziado pela sobreposição com folgas já asseguradas pelo ordenamento jurídico, aplicando-se tanto às férias individuais quanto às coletivas. Portanto, fixar o início para uma quinta-feira que antecede um feriado na sexta-feira viola expressamente o preceito consolidado, tornando irregular a concessão do descanso. As alternativas que sustentam a validade mediante acordo ou poder diretivo são falsas por contrariarem norma de ordem pública protetiva do trabalhador.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho (CLT)",
+          "autores": "Artigo 134, § 3º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Prontidão e Sobreaviso - Regime de Plantão à Distância",
+      "enunciado": "Roberto, analista de suporte técnico da empresa Inova Tecnologia S.A., permanecia obrigatoriamente em sua residência durante o fim de semana, aguardando eventuais chamados urgentes da empresa por meio de sistema telemático e telefone corporativo, devendo responder e iniciar o atendimento remoto em até quinze minutos, sob pena de severa sanção disciplinar, conforme exigência expressa do regulamento interno da empresa.\n\nApós o encerramento do mês, ao conferir o seu contracheque, Roberto constatou que o período de prontidão domiciliar não foi remunerado pela empregadora, que alegava total liberdade de locomoção do trabalhador em sua residência.\n\nDiante disso, Roberto procurou você, na qualidade de advogado(a), para prestar-lhe a devida orientação jurídica acerca da remuneração desse período de espera.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "dificil",
+      "area": "Direito do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O período deve ser integralmente remunerado como horas extras trabalhadas acrescidas do adicional constitucional, visto que a exigência de resposta em quinze minutos configura tempo à disposição integral da empresa.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Roberto não tem direito a qualquer adicional salarial ou indenizatório, pois o regime de prontidão domiciliar clássico exige exclusivamente a permanência física nas dependências da empresa, o que não ocorreu no caso.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Roberto faz jus ao pagamento de horas de sobreaviso, à razão de um terço da hora normal, pois o uso de instrumentos telemáticos limitou severamente sua liberdade de locomoção.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O empregado faz jus ao pagamento de sobreaviso calculado integralmente sobre o valor da hora noturna, independentemente do horário efetivo em que tenha permanecido aguardando o chamado empresarial.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Jornada de Trabalho, Horas Extras, Banco de Horas, Intervalos e Férias"
+      ],
+      "comentario": "Gabarito: Letra C. Nos termos do Artigo 244, § 2º, da CLT e da Súmula nº 428 do TST, o uso de instrumentos telemáticos ou informatizados fornecidos pela empresa ao empregado, que permaneça em regime de plantão ou aguardando ordens fora do horário de expediente, equipara-se ao regime de sobreaviso, desde que haja restrição efetiva da sua liberdade de locomoção. A Súmula nº 428, II, do TST consolida que o uso de aparelhos de bip ou similares, por si só, não caracteriza o regime de sobreaviso, mas a exigência rigorosa de resposta imediata com restrição de locomoção atrai a aplicação do artigo 244, § 2º, da CLT, gerando o direito ao pagamento das horas de sobreaviso à razão de 1/3 da hora normal. As demais alternativas erram ao confundir o sobreaviso com horas extras integrais (tempo à disposição) ou ao afastar o direito com base na ausência física na empresa, bem como ao errar a base de cálculo horária.",
+      "referencias": [
+        {
+          "titulo": "Súmula nº 428 do Tribunal Superior do Trabalho",
+          "autores": "TST"
+        },
+        {
+          "titulo": "Consolidação das Leis do Trabalho (CLT)",
+          "autores": "Artigo 244, § 2º"
         }
       ]
     },
@@ -2059,6 +2705,50 @@
       ]
     },
     {
+      "vinheta": "Integração do 13º salário na base de cálculo do FGTS",
+      "enunciado": "A sociedade empresária Metalúrgica Aço Forte Ltda. realizou, no mês de dezembro de determinado ano, o pagamento da gratificação natalina (13º salário) devida aos seus empregados. Na ocasião do adimplemento, o departamento de recursos humanos da empresa deixou de efetuar os recolhimentos mensais correspondentes ao Fundo de Garantia do Tempo de Serviço (FGTS) sobre a referida parcela natalina. Durante uma auditoria interna, a direção da empresa constatou a omissão e buscou esclarecimentos com o setor jurídico para saber se a gratificação natalina integra a base de cálculo para o recolhimento do FGTS, considerando que não há qualquer norma coletiva dispondo sobre a exclusão desta verba. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A incidência do FGTS sobre a gratificação natalina ocorre apenas no momento da rescisão contratual, não havendo exigibilidade do recolhimento mensal enquanto o contrato de trabalho estiver vigente.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O FGTS incide sobre a remuneração paga ou devida, o que inclui expressamente a gratificação natalina, obrigando a empresa ao recolhimento correspondente.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O recolhimento do FGTS sobre o 13º salário é facultativo, dependendo exclusivamente de previsão expressa em acordo coletivo de trabalho firmado pelo sindicato da categoria para sua exigibilidade.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A gratificação natalina possui natureza indenizatória, sendo excluída da base de cálculo do FGTS por força de lei, salvo se houver previsão em contrário em convenção coletiva.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Salário, Remuneração, Equiparação Salarial, Adicionais e FGTS"
+      ],
+      "comentario": "Gabarito: Letra B. O Fundo de Garantia do Tempo de Serviço (FGTS) incide sobre o total da remuneração paga ou devida ao trabalhador, o que engloba de forma expressa a gratificação natalina (13º salário), conforme disposição contida no art. 15 da Lei nº 8.036/90 c/c o art. 7º do Decreto nº 99.684/90. A verba possui natureza salarial, sendo o recolhimento obrigatório e mensal, não dependendo de negociação coletiva para sua exigibilidade, tampouco restringindo-se ao momento da rescisão contratual.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.036/1990",
+          "autores": "Artigo 15"
+        },
+        {
+          "titulo": "Decreto nº 99.684/1990",
+          "autores": "Artigo 7º, inciso I"
+        }
+      ]
+    },
+    {
       "vinheta": "Salário in natura e fornecimento de utilidades",
       "enunciado": "A sociedade empresária Metalúrgica Aço Forte Ltda. fornece habitação e energia elétrica para o empregado Carlos, que reside nas dependências da empresa por exigência intransigente do próprio serviço de vigilância patrimonial noturna.\n\nDurante a vigência do contrato de trabalho, iniciada e encerrada sob a égide da CLT, a empresa passou a integrar tais utilidades ao salário nominal de Carlos para fins de reflexos em verbas rescisórias, gerando dúvidas no setor de departamento pessoal sobre a correção do procedimento adotado, tendo sido a demanda submetida à apreciação do Poder Judiciário com trânsito em julgado.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
       "nivel": "medio",
@@ -2255,6 +2945,86 @@
         {
           "titulo": "Lei nº 8.036/1990",
           "autores": "Artigo 18, § 1º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Salário in natura e vedação de fornecimento de bebidas alcoólicas",
+      "enunciado": "A sociedade empresária Logística Rápida S.A. fornece, como parte do contrato de trabalho, alojamento e alimentação para seus motoristas de longa distância. Em um dos contratos de trabalho, consta expressamente que, além do salário fixo, a empresa fornece diariamente, como complemento à refeição, uma dose de bebida destilada para 'aquecimento e relaxamento' do motorista, valorada em R$ 200,00 mensais no contracheque.\n\nO motorista, preocupado com a licitude dessa prática e seus reflexos trabalhistas, consulta você sobre a natureza jurídica dessa utilidade e se a empresa pode validamente integrar tal fornecimento ao contrato de trabalho sob a rubrica de salário utilidade.\n\nConsiderando a redação expressa da Consolidação das Leis do Trabalho acerca do tema, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O fornecimento de bebidas alcoólicas ou de drogas nocivas é vedado por lei como salário in natura, não se integrando ao salário para qualquer efeito e sendo a prática ilícita.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A empresa pode legalmente fornecer bebidas alcoólicas desde que o valor correspondente seja descontado proporcionalmente do salário básico do empregado.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A utilidade possui natureza exclusivamente indenizatória, visto que o fornecimento visa viabilizar a prestação de serviços de transporte em rodovias de clima frio.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A bebida alcoólica, por ser fornecida habitualmente como contraprestação ao trabalho, possui natureza salarial, integrando a remuneração para todos os fins legais.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Salário, Remuneração, Equiparação Salarial, Adicionais e FGTS"
+      ],
+      "comentario": "Gabarito: Letra A. Conforme o Art. 458, § 3º, da CLT, considera-se salário in natura a alimentação, habitação e vestuário, contudo, é expressamente vedado o fornecimento de bebidas alcoólicas ou drogas nocivas como salário utilidade. Logo, o fornecimento não integra o salário e a prática é vedada por lei, tornando incorretas as assertivas que sugerem natureza salarial, indenizatória ou possibilidade de desconto para legitimar a conduta.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho",
+          "autores": "Art. 458, § 3º"
+        }
+      ]
+    },
+    {
+      "vinheta": "FGTS e prescrição quinquenal",
+      "enunciado": "Júlio trabalhou para a empresa Construções Civis Ltda. de janeiro de 2010 a dezembro de 2022, com contrato devidamente formalizado. Ao ser dispensado sem justa causa, Júlio percebeu que a empresa não realizou os depósitos do FGTS durante todo o pacto laboral. Em março de 2023, após o fim do contrato e dentro do biênio legal, Júlio ajuizou reclamação trabalhista pleiteando o pagamento de todos os depósitos do FGTS não realizados desde o início da relação de emprego.\n\nA empresa, em sua defesa, alegou a prescrição bienal e, subsidiariamente, a prescrição quinquenal de todas as parcelas anteriores a março de 2018, sustentando que apenas os últimos cinco anos seriam exigíveis.\n\nConsiderando o entendimento vinculante do Supremo Tribunal Federal sobre a modulação de efeitos da prescrição do FGTS, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O FGTS é imprescritível, podendo o trabalhador pleitear os depósitos de todo o período contratual sem qualquer limitação temporal.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A prescrição aplicável é a trintenária, respeitado o limite de dois anos após a extinção do contrato de trabalho, conforme a jurisprudência histórica.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A prescrição é bienal quanto ao direito de reclamar o FGTS em juízo, extinguindo-se o próprio direito de ação após dois anos da extinção contratual para qualquer parcela.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A prescrição aplicável é a quinquenal, contada do ajuizamento da ação, não havendo que se falar em prescrição trintenária para os depósitos do FGTS pleiteados.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Salário, Remuneração, Equiparação Salarial, Adicionais e FGTS"
+      ],
+      "comentario": "Gabarito: Letra D. O STF, no julgamento do ARE 709.212, declarou a inconstitucionalidade da prescrição trintenária do FGTS, fixando o prazo prescricional quinquenal, observado o limite bienal após a extinção do contrato. Assim, a prescrição aplicável é a quinquenal, contada a partir do ajuizamento da reclamação, não sendo possível o resgate de depósitos anteriores aos últimos cinco anos contados da data da propositura da ação, afastando-se a tese da imprescritibilidade ou da manutenção da regra trintenária.",
+      "referencias": [
+        {
+          "titulo": "Supremo Tribunal Federal",
+          "autores": "ARE 709.212/DF (Tema 249)"
         }
       ]
     },
@@ -2471,6 +3241,86 @@
       ]
     },
     {
+      "vinheta": "Descontos salariais lícitos e dano causado pelo empregado",
+      "enunciado": "A sociedade empresária Metalúrgica Aço Forte Ltda. sofreu um prejuízo material significativo decorrente de negligência comprovada de seu empregado Roberto durante a operação de um equipamento de alta precisão. Constatou-se expressamente no termo de rescisão e no procedimento interno que o dano resultou de culpa do trabalhador, havendo previsão prévia e expressa no contrato de trabalho autorizando a retenção de valores em caso de prejuízos.\n\nPor ocasião da rescisão contratual, a empresa realizou o desconto integral do valor equivalente ao dano suportado, abatendo a quantia diretamente do montante das verbas rescisórias devidas a Roberto. Inconformado com o decréscimo patrimonial em suas verbas de saída, o trabalhador procurou você, na qualidade de advogado(a), para receber orientação jurídica sobre a licitude desse procedimento patronal, considerando o teor do contrato de trabalho e a modalidade da conduta.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O empregador está autorizado a realizar descontos por danos independentemente de previsão contratual, bastando a comprovação objetiva do prejuízo financeiro sofrido pela empresa.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O desconto por dano causado por empregado é lícito desde que haja previsão contratual expressa e a conduta do trabalhador tenha sido motivada por dolo.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O desconto do prejuízo causado pelo empregado é lícito, mesmo em caso de culpa, desde que haja previsão contratual prévia e comprovação do dano.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A retenção de valores decorrentes de prejuízos materiais causados pelo empregado é vedada nas verbas rescisórias, sendo lícita apenas mediante prévia autorização judicial.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Salário, Remuneração, Equiparação Salarial, Adicionais e FGTS"
+      ],
+      "comentario": "Gabarito: Letra C. Nos termos do Art. 462, § 1º, da CLT, em caso de dano causado pelo empregado, o desconto salarial é lícito desde que haja previsão contratual prévia e que o dano tenha decorrido de dolo ou culpa, sendo esta última expressamente confirmada no caso narrado. A tese de que o desconto exige dolo é falsa pois a norma celetista contempla expressamente a modalidade culposa. A necessidade de autorização judicial ou a dispensa de previsão contratual contrariam diretamente o texto expresso da legislação consolidada.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho - CLT",
+          "autores": "Art. 462, § 1º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Parcelas salariais, diárias de viagem e limite de integração",
+      "enunciado": "Juliana atua como analista de expansão em uma instituição financeira e realiza viagens constantes para filiais em outros estados da federação para prestar suporte técnico temporário. Para cobrir as despesas de hospedagem e alimentação nessas jornadas, a empresa lhe paga mensalmente uma verba a título de diárias de viagem, que representam habitualmente 60% do seu salário-base mensal efetivo.\n\nApós o término de um ciclo de projetos de deslocamento prolongado, Juliana percebeu que a referida verba não compunha a base de cálculo para o recolhimento do FGTS e de outras parcelas contratuais, questionando a legalidade da medida. Diante disso, considerando que o pagamento supera o patamar legal e possui habitualidade, procurou você para esclarecer se o montante pago a título de diárias integra a sua remuneração para todos os efeitos legais.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "dificil",
+      "area": "Direito do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Não se consideram salário as diárias de viagem que não excedam a 50% do salário percebido pelo empregado, integrando o salário apenas pelo excedente quando ultrapassado esse patamar.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "As diárias de viagem não integram o salário e não sofrem incidência de encargos trabalhistas, ainda que ultrapassem 50% do salário-base mensal.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "As diárias de viagem que excederem o limite de 50% do salário integravam o salário apenas pelo excedente, mas a reforma trabalhista fixou que o pagamento em qualquer valor não tem natureza salarial.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "As diárias de viagem integram o salário em sua totalidade, independentemente do percentual percebido, por possuírem natureza contraprestativa habitual.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Salário, Remuneração, Equiparação Salarial, Adicionais e FGTS"
+      ],
+      "comentario": "Gabarito: Letra A. Conforme o Art. 457, § 2º, da CLT, as importâncias pagas a título de diárias de viagem não integram a remuneração do empregado, não gerando encargos trabalhistas ou previdenciários, desde que não excedam a 50% do salário percebido pelo empregado. Caso o limite seja ultrapassado, a parcela integrará a remuneração apenas quanto ao valor que exceder o percentual estipulado pela lei. As demais alternativas contrariam diretamente o mandamento consolidado ao absolutizar a integração ou ao ignorar o teto legal.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho - CLT",
+          "autores": "Art. 457, § 2º"
+        }
+      ]
+    },
+    {
       "vinheta": "Estabilidade provisória da gestante e ciência do empregador",
       "enunciado": "Mariana laborava como assistente administrativa na sociedade empresária Vanguarda Ltda. quando foi dispensada sem justa causa, mediante aviso prévio indenizado. Ocorre que, três semanas após o término da projeção do aviso prévio indenizado, Mariana descobriu por meio de exame laboratorial que estava grávida no momento exato em que recebeu a comunicação da sua dispensa.\n\nDiante da descoberta, Mariana buscou imediatamente o setor de recursos humanos da empresa e comprovou a gestação, requerendo a sua reintegração ao emprego. A direção da empresa, contudo, negou o pleito sob o argumento de que desconhecia o estado gravídico da empregada na data da extinção contratual.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
       "nivel": "facil",
@@ -2667,6 +3517,46 @@
         {
           "titulo": "Artigo 611-A, III, da CLT",
           "autores": "Decreto-Lei nº 5.452/1943 (CLT)"
+        }
+      ]
+    },
+    {
+      "vinheta": "Extinção contratual e prazo de quitação das verbas rescisórias",
+      "enunciado": "A sociedade empresária Metalúrgica Aço Forte Ltda. rescindiu o contrato de trabalho de Roberto, empregado que laborou por três anos na empresa, sob a modalidade de dispensa sem justa causa.\n\nNa data do término do aviso prévio indenizado, a empresa efetuou o pagamento das verbas rescisórias devidas a Roberto mediante depósito bancário, o qual, contudo, somente foi creditado na conta do trabalhador no décimo primeiro dia útil após a referida notificação da demissão, sendo que o contrato não continha nenhuma cláusula prevendo forma diversa de quitação. \n\nDiante dessa situação hipotética e à luz do texto expresso da Consolidação das Leis do Trabalho (CLT), assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Roberto faz jus ao pagamento da multa prevista no Art. 477, § 8º, da CLT, pois o crédito das verbas rescisórias ocorreu após o prazo legal de dez dias contados da notificação do término do aviso prévio indenizado.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Roberto apenas fará jus à multa rescisória caso comprove judicialmente perdas e danos decorrentes do atraso de um dia no recebimento efetivo dos valores devidos em virtude da extinção contratual.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O prazo legal para quitação das verbas rescisórias em caso de aviso prévio indenizado é de quinze dias corridos, o que afasta o direito de Roberto a qualquer multa rescisória suplementar no caso em tela.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A empresa está isenta de qualquer penalidade, uma vez que o pagamento foi realizado por meio de depósito bancário, modalidade plenamente aceita que por si só elide a incidência da multa por atraso independentemente da data do efetivo crédito.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Estabilidades, Extinção Contratual, Prescrição e Direito Coletivo do Trabalho"
+      ],
+      "comentario": "Gabarito: Letra A. A questão aborda o prazo de quitação das verbas rescisórias previsto no Art. 477 da CLT. De acordo com o § 6º, alínea 'b', do referido artigo, a entrega dos documentos que comprovem a comunicação da extinção contratual aos órgãos competentes bem como o pagamento das verbas rescisórias constantes do instrumento de rescisão ou recibo deverão ser efetuados até dez dias contados a partir do término do aviso prévio. Como o crédito ocorreu apenas no décimo primeiro dia, configurou-se o atraso, incidindo a multa prevista no § 8º do mesmo dispositivo legal, que corresponde ao valor equivalente ao salário do empregado. As demais alternativas estão incorretas porque contrariam o prazo legal expresso de dez dias para o aviso prévio indenizado, ignoram que o pagamento por depósito bancário deve disponibilizar o numerário ao trabalhador tempestivamente e desconsideram que a penalidade não depende de comprovação de prejuízo material.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho (CLT)",
+          "autores": "Artigo 477, § 6º, alínea 'b', e § 8º"
         }
       ]
     },
@@ -2871,6 +3761,86 @@
       ]
     },
     {
+      "vinheta": "Justa causa e abandono de emprego",
+      "enunciado": "Rogério trabalhava como analista de suporte técnico em uma grande empresa de tecnologia há cinco anos. Após sofrer uma punição disciplinar que considerou injusta, Rogério deixou de comparecer ao trabalho e não deu nenhuma satisfação ao empregador, permanecendo ausente por trinta e cinco dias consecutivos, sem apresentar qualquer justificativa. A empresa, diante da prolongada e inusitada ausência, tentou contatá-lo por diversos meios, mas não obteve sucesso. Decidiu, então, aguardar o transcurso de prazo superior a trinta dias para configurar a hipótese legal de abandono de emprego e aplicar a penalidade máxima de dispensa por justa causa. Inconformado com a modalidade rescisória aplicada, Rogério procurou você, na qualidade de advogado(a), para analisar a viabilidade de reverter a justa causa em juízo. Considere que não houve qualquer causa suspensiva ou interruptiva do contrato de trabalho no período. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A configuração do abandono de emprego exige, obrigatoriamente, a notificação pessoal do empregado por oficial de justiça, sob pena de nulidade da dispensa por justa causa.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O empregador decaiu do direito de aplicar a justa causa, pois a CLT estabelece um prazo decadencial de trinta dias contados da primeira falta para a aplicação da penalidade de abandono de emprego.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A ausência superior a trinta dias gera a suspensão automática do contrato de trabalho, impedindo o empregador de aplicar a justa causa enquanto não houver o retorno do empregado ao posto.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A ausência injustificada por mais de trinta dias constitui falta grave apta a configurar o abandono de emprego, justificando a rescisão motivada por ato do empregador.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Estabilidades, Extinção Contratual, Prescrição e Direito Coletivo do Trabalho"
+      ],
+      "comentario": "Gabarito: Letra D. Nos termos do Artigo 482, alínea 'i', da CLT, constitui justa causa para a rescisão do contrato de trabalho pelo empregador o abandono de emprego. A jurisprudência consolidou o entendimento de que a ausência injustificada do empregado ao serviço por período superior a trinta dias faz presumir a intenção de abandonar o emprego (animus abandonandi), preenchendo o requisito objetivo exigido para a penalidade máxima. Não existe prazo decadencial de trinta dias para a aplicação da justa causa, nem exigência legal de notificação judicial prévia para a configuração do abandono, tampouco a suspensão contratual impede a dispensa motivada quando configurado o elemento subjetivo e objetivo do abandono.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho - CLT",
+          "autores": "Artigo 482, alínea 'i'"
+        }
+      ]
+    },
+    {
+      "vinheta": "Limites materiais da negociação coletiva",
+      "enunciado": "O sindicato profissional representativo dos empregados da indústria metalúrgica de determinada região celebrou convenção coletiva de trabalho com o sindicato patronal estipulando a redução do intervalo intrajornada para apenas vinte minutos diários para todas as empresas da categoria, mediante pagamento de compensação financeira fixa em folha de pagamento. Juliana, empregada da indústria Metalúrgica Atlas S.A., laborava em jornada de oito horas diárias e usufruía apenas dos vinte minutos de intervalo previstos na norma coletiva recém-firmada. A empregada ajuizou reclamação trabalhista postulando o pagamento integral do período como horas extraordinárias, com acréscimo de cinquenta por cento, sustentando a nulidade da cláusula normativa. A empresa contestou a ação com base na prevalência do negociado sobre o legislado. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A negociação coletiva é válida integralmente, pois a Reforma Trabalhista autoriza a redução do intervalo intrajornada para qualquer limite, desde que haja compensação financeira.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A negociação coletiva é lícita, visto que a prevalência do negociado sobre o legislado abrange a totalidade das normas trabalhistas, inclusive as de saúde e segurança.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A cláusula coletiva é inválida, pois a legislação estabelece que constitui objeto ilícito de convenção ou acordo coletivo a redução do intervalo intrajornada mínimo de uma hora para jornadas superiores a seis horas.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A cláusula normativa é válida, pois o princípio da autonomia privada coletiva permite a flexibilização de qualquer norma de medicina e segurança do trabalho, desde que aprovada em assembleia.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Estabilidades, Extinção Contratual, Prescrição e Direito Coletivo do Trabalho"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme o artigo 611-B, inciso XVII, da CLT, constitui objeto ilícito de convenção ou acordo coletivo a supressão ou redução do intervalo intrajornada mínimo de uma hora para jornadas superiores a seis horas, por se tratar de norma de saúde, higiene e segurança do trabalho. Portanto, a cláusula que reduz o intervalo para vinte minutos é nula de pleno direito, não sendo amparada pela prevalência do negociado sobre o legislado, que possui limites materiais expressos na lei. As demais alternativas incorrem em erro ao sugerir a validade da supressão ou redução de norma de segurança do trabalho.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho - CLT",
+          "autores": "Artigo 611-B, inciso XVII"
+        }
+      ]
+    },
+    {
       "vinheta": "Estabilidade provisória do empregado acidentado e dispensa sem justa causa",
       "enunciado": "Roberto trabalhava como operador de máquinas na sociedade empresária Metalúrgica Aço Forte S/A, exercendo suas funções em ambiente insalubre. Durante a vigência do contrato de trabalho, o empregado sofreu acidente de trabalho típico, resultando em fratura no punho e concessão de auxílio-doença acidentário pelo INSS por quatro meses.\n\nApós o retorno ao trabalho e a respectiva alta médica previdenciária, Roberto foi dispensado sem justa causa pela empresa, que quitou todas as verbas rescisórias regulares, sem o pagamento de indenização substitutiva, transcorridos exatamente oito meses e dez dias do término do benefício previdenciário.\n\nInconformado com a perda do posto de trabalho e alegando possuir estabilidade provisória, Roberto procura você, na qualidade de advogado(a), para receber a devida orientação jurídica acerca da validade da dispensa. \n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
       "nivel": "dificil",
@@ -3067,6 +4037,90 @@
         {
           "titulo": "Lei nº 7.783/1989 (Lei de Greve), Arts. 10, III, e 13",
           "autores": "Congresso Nacional"
+        }
+      ]
+    },
+    {
+      "vinheta": "Culpa recíproca na extinção contratual e verbas rescisórias",
+      "enunciado": "A sociedade empresária Metalúrgica Aço Nobre Ltda. demitiu o empregado Carlos após um incidente em que ambos, empresa e trabalhador, cometeram faltas graves simultâneas e recíprocas no ambiente de trabalho, devidamente apuradas em inquérito interno e confirmadas judicialmente.\n\nDiante da dissolução do vínculo por culpa recíproca reconhecida por sentença transitada em julgado, Carlos ajuizou reclamação trabalhista postulando o pagamento integral de todas as verbas rescisórias típicas da dispensa imotivada, gerando dúvida no setor jurídico da empresa acerca da exata proporção devida a título de aviso prévio, 13º salário e férias proporcionais.\n\nSobre a hipótese narrada, à luz da CLT e da jurisprudência consolidada do Tribunal Superior do Trabalho, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Em caso de culpa recíproca, o empregado faz jus ao recebimento integral do aviso prévio e do décimo terceiro salário, perdendo apenas o direito às férias proporcionais.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A culpa recíproca extingue o contrato de trabalho por ato bilateral e afasta o direito a qualquer verba rescisória, restando ao empregado apenas o saque dos depósitos do FGTS.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Na hipótese de culpa recíproca, Carlos terá direito ao pagamento de metade do valor do aviso prévio, das férias proporcionais e do décimo terceiro salário.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O reconhecimento judicial da culpa recíproca autoriza a redução pela metade apenas da indenização de quarenta por cento do FGTS, sendo devidas as demais verbas rescisórias de forma integral.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Estabilidades, Extinção Contratual, Prescrição e Direito Coletivo do Trabalho"
+      ],
+      "comentario": "Gabarito: Letra C. Nos termos do artigo 484 da CLT, havendo culpa recíproca no ato que determinou a rescisão do contrato de trabalho, o tribunal do trabalho julgará reduzida a indenização a que teria direito o empregado, por metade de valor que seria devido em caso de dispensa sem justa causa. Conforme a jurisprudência pacificada do TST (Súmula nº 14), essa redução pela metade aplica-se ao aviso prévio, às férias proporcionais e ao décimo terceiro salário. Estão incorretas as demais alternativas pois contrariam o texto expresso do artigo 484 da CLT e a diretriz da Súmula nº 14 do TST, que limitam o abatimento ou preveem a supressão indevida de direitos básicos garantidos na proporção de cinquenta por cento.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho (CLT)",
+          "autores": "Artigo 484"
+        },
+        {
+          "titulo": "Tribunal Superior do Trabalho",
+          "autores": "Súmula nº 14"
+        }
+      ]
+    },
+    {
+      "vinheta": "Limites materiais da negociação coletiva e direitos indisponíveis",
+      "enunciado": "O sindicato representativo dos empregados do setor de comércio de determinado município celebrou convenção coletiva de trabalho com o sindicato patronal estipulando a supressão do intervalo intrajornada legal de uma hora para trinta minutos, sem qualquer contraprestação financeira compensatória adicional para a categoria, respeitando-se formalmente as regras de vigência e depósito do instrumento.\n\nMariana, empregada do setor e integrante da categoria profissional abrangida, ajuizou reclamação trabalhista postulando o pagamento integral do período suprimido como hora extra, ao argumento de que a norma coletiva violou preceito de ordem pública afeto à saúde e segurança no trabalho.\n\nDiante dessa situação hipotética, à luz da legislação consolidada e da jurisprudência vinculante, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O acordo ou convenção coletiva pode reduzir o intervalo intrajornada para qualquer patamar temporal, desde que haja prévia aprovação em assembleia geral extraordinária com quórum qualificado.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A negociação coletiva é nula no aspecto por violar o limite mínimo de intervalo intrajornada, que constitui direito absolutamente indisponível e insuscetível de redução por norma coletiva.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A norma coletiva que reduz o intervalo intrajornada é ineficaz perante os contratos em curso, exigindo aditivo contratual individual assinado por cada empregado para surtir efeitos jurídicos válidos.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A convenção coletiva é plenamente válida, pois a legislação autoriza expressamente a negociação sobre o intervalo intrajornada, desde que respeitado o limite mínimo de trinta minutos.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Estabilidades, Extinção Contratual, Prescrição e Direito Coletivo do Trabalho"
+      ],
+      "comentario": "Gabarito: Letra D. De acordo com o artigo 611-A, inciso III, da CLT, inserido pela Lei nº 13.467/2017, a convenção coletiva e o acordo coletivo de trabalho têm prevalência sobre a lei quando dispuserem sobre intervalo intrajornada, respeitado o limite mínimo de trinta minutos para jornadas superiores a seis horas. Portanto, a norma coletiva que reduziu o intervalo para trinta minutos é válida. Estão incorretas as demais alternativas porque afirmam a nulidade da norma coletiva quando a lei expressamente autoriza tal pactuação, ou exigem requisitos formais não previstos na legislação, como aprovação assemblear específica em molde diverso ou aditivos contratuais individuais.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho (CLT)",
+          "autores": "Artigo 611-A, inciso III"
         }
       ]
     }

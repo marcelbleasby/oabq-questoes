@@ -4,44 +4,60 @@
   "peso_prova_1_fase": 2,
   "status": "concluida",
   "gerado_em": "2026-12-17T21:55:57.749033Z",
-  "atualizado_em": "2026-12-17T22:12:51.699878Z",
-  "meta_questoes": 45,
-  "total_questoes": 45,
+  "atualizado_em": "2026-12-21T04:00:23.029000Z",
+  "meta_questoes": 100,
+  "meta_disciplina": 100,
+  "total_questoes": 100,
   "topicos_concluidos": 3,
   "total_topicos": 3,
   "progresso_topicos": {
     "Seguridade Social, Segurados, Qualidade de Segurado e Dependentes": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 11,
+      "medio": 12,
+      "dificil": 11,
+      "total": 34,
+      "meta": 34,
+      "meta_por_nivel": {
+        "facil": 11,
+        "medio": 12,
+        "dificil": 11
+      }
     },
     "Custeio da Seguridade Social e Salário de Contribuição": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 11,
+      "medio": 11,
+      "dificil": 11,
+      "total": 33,
+      "meta": 33,
+      "meta_por_nivel": {
+        "facil": 11,
+        "medio": 11,
+        "dificil": 11
+      }
     },
     "Benefícios do RGPS, Carência, Acidente do Trabalho e BPC/LOAS": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 11,
+      "medio": 11,
+      "dificil": 11,
+      "total": 33,
+      "meta": 33,
+      "meta_por_nivel": {
+        "facil": 11,
+        "medio": 11,
+        "dificil": 11
+      }
     }
   },
   "distribuicao_niveis": {
-    "facil": 15,
-    "medio": 15,
-    "dificil": 15
+    "facil": 33,
+    "medio": 34,
+    "dificil": 33
   },
   "distribuicao_gabaritos": {
-    "A": 10,
-    "D": 9,
-    "B": 17,
-    "C": 9
+    "A": 21,
+    "D": 24,
+    "B": 31,
+    "C": 24
   },
   "questoes": [
     {
@@ -241,6 +257,250 @@
         {
           "titulo": "Lei nº 8.213/1991",
           "autores": "Art. 11, inciso VII e § 7º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Princípio da Solidariedade e Financiamento da Seguridade Social",
+      "enunciado": "O Congresso Nacional aprovou uma nova lei federal instituindo uma contribuição social inédita destinada exclusivamente ao custeio de programas de assistência social, respeitando rigorosamente o princípio da anterioridade nonagesimal e da legalidade estrita.\n\nUm grupo de contribuintes questionou a constitucionalidade da exação, alegando que a Seguridade Social deveria ser financiada unicamente por impostos gerais arrecadados pela União, sem a criação de contribuições sociais específicas.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A exigência de contribuição social para a seguridade social dispensa lei complementar, mas exige prévia aprovação por maioria absoluta dos membros do Congresso Nacional.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A Seguridade Social será financiada por toda a sociedade, de forma direta e indireta, mediante recursos provenientes dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios, além de contribuições sociais.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O financiamento da seguridade social restringe-se exclusivamente às contribuições sociais descontadas da folha de salários dos trabalhadores, sendo vedada a instituição de novas fontes de custeio.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "As receitas dos Estados e Municípios destinadas à seguridade social não compõem o orçamento da seguridade social, pois a competência legislativa e financeira é exclusiva da União.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Seguridade Social, Segurados, Qualidade de Segurado e Dependentes"
+      ],
+      "comentario": "Gabarito: Letra B. A Constituição Federal estabelece expressamente, no art. 195, que a seguridade social será financiada por toda a sociedade, de forma direta e indireta, nos termos da lei, mediante recursos provenientes dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios, e das contribuições sociais previstas constitucionalmente. As demais assertivas estão incorretas pois limitam indevidamente as fontes de custeio, ignoram a participação federativa ou contrariam o texto expresso da Carta Magna quanto ao financiamento misto.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil de 1988",
+          "autores": "Artigo 195, caput"
+        }
+      ]
+    },
+    {
+      "vinheta": "Segurado Obrigatório - Empregado Doméstico",
+      "enunciado": "Juliana foi contratada por Roberto para exercer, de forma contínua, subordinada e onerosa, a função de cuidadora de idosos na residência da família, localizada no Município Alfa, prestando serviços três dias por semana.\n\nDurante a execução do contrato de trabalho doméstico, Roberto teve dúvidas sobre o enquadramento previdenciário de Juliana e procurou orientação jurídica para saber se ela deve ser obrigatoriamente vinculada ao Regime Geral de Previdência Social como segurada empregada doméstica.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "facil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Juliana é enquadrada obrigatoriamente como segurada empregada doméstica, pois presta serviços de natureza contínua a família ou pessoa, no âmbito residencial destas, sem fins lucrativos.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Por prestar serviços a pessoas físicas no âmbito residencial, Juliana é classificada obrigatoriamente como segurada facultativa, cabendo ao empregador apenas o recolhimento de impostos municipais.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O enquadramento como empregado doméstico exige exclusividade de vínculo com um único empregador, devendo Juliana ser cadastrada como contribuinte individual caso preste serviços eventuais.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Juliana deve ser considerada trabalhadora autônoma, visto que a prestação de serviços por apenas três dias na semana afasta o vínculo de emprego doméstico perante a Previdência Social.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Seguridade Social, Segurados, Qualidade de Segurado e Dependentes"
+      ],
+      "comentario": "Gabarito: Letra A. Conforme o art. 11, inciso II, alínea 'a', da Lei nº 8.213/91, é segurado obrigatório na condição de empregado doméstico aquele que presta serviço de natureza contínua a família ou a pessoa, no âmbito residencial destas, sem atividade lucrativa. A prestação por dias alternados na semana não descaracteriza a continuidade exigida para o vínculo doméstico. As demais alternativas erram ao desvirtuar o conceito legal de empregado doméstico, exigindo exclusividade inexistente ou reclassificando a trabalhadora indevidamente.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.213/91",
+          "autores": "Artigo 11, inciso II, alínea 'a'"
+        }
+      ]
+    },
+    {
+      "vinheta": "Classes de Dependentes Previdenciários",
+      "enunciado": "Carlos é segurado do Regime Geral de Previdência Social e vive em união estável com Joana, com quem tem um filho menor de idade. Carlos também presta auxílio financeiro mensal a seu irmão de 30 anos, plenamente capaz, que estuda na mesma cidade.\n\nInfelizmente, Carlos faleceu em um acidente. Joana buscou atendimento no Instituto Nacional do Seguro Social (INSS) para requerer a pensão por morte para si, para o filho e também para o cunhado de Carlos.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Apenas Joana e o filho menor integram a primeira classe de dependentes, cuja existência exclui o direito aos demais, de modo que o irmão maior de idade não tem direito à pensão por morte.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O irmão maior de idade integra a primeira classe de dependentes juntamente com o filho, enquanto Joana, por viver em união estável, compõe a segunda classe de beneficiários.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Todos os três mencionados possuem direito automático ao benefício, pois a dependência econômica do irmão maior de idade é presumida pela lei quando comprovada assistência financeira habitual.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A pensão por morte será rateada igualmente entre Joana, o filho menor e o irmão, visto que a legislação previdenciária não estabelece ordem de preferência entre as classes.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Seguridade Social, Segurados, Qualidade de Segurado e Dependentes"
+      ],
+      "comentario": "Gabarito: Letra A. Nos termos do art. 16 da Lei nº 8.213/91, são beneficiários do RGPS, na condição de dependentes do segurado: o cônjuge, a companheira, o companheiro e o filho não emancipado, de qualquer condição, menor de 21 anos ou inválido ou que tenha deficiência intelectual ou mental ou deficiência grave (1ª classe). A existência de dependente de qualquer classe exclui do direito às prestações os das classes seguintes. Como Joana e o filho pertencem à primeira classe, o irmão maior de idade (que integraria a terceira classe, mediante comprovação de dependência) fica excluído do direito.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.213/91",
+          "autores": "Artigo 16, incisos I, II e III, e parágrafo 1º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Manutenção da Qualidade de Segurado - Período de Graça",
+      "enunciado": "Marcos trabalhava com vínculo formal de emprego em uma indústria têxtil, sendo segurado obrigatório do RGPS. Em 10 de janeiro de 2024, foi demitido sem justa causa, tendo recebido todas as verbas rescisórias e deixado de verter contribuições previdenciárias a partir de então.\n\nEm 15 de março de 2026, sem ter retornado a nenhuma atividade remunerada e sem estar recebendo benefício por incapacidade, Marcos sofreu um grave acidente e buscou orientação sobre a manutenção da sua qualidade de segurado.\n\nÀ luz da Lei nº 8.213/91, assinale a opção que apresenta, corretamente, a situação jurídica de Marcos.",
+      "nivel": "facil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Marcos mantém indefinidamente a qualidade de segurado até conseguir um novo emprego, visto que a perda dessa condição exige expressa notificação administrativa do INSS.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Marcos perdeu a qualidade de segurado, pois o período de graça aplicável ao seu caso esgotou-se antes da ocorrência do acidente, ultrapassando o prazo máximo legal.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O período de graça de Marcos foi prorrogado por mais 24 meses de forma automática, independentemente de comprovação de desemprego involuntário perante órgão oficial.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Marcos conserva a qualidade de segurado por até 36 meses após a cessação das contribuições, em virtude de ter mais de dez anos de tempo de contribuição acumulado.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Seguridade Social, Segurados, Qualidade de Segurado e Dependentes"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme o art. 15, inciso II, da Lei nº 8.213/91, conserva a qualidade de segurado, independentemente de contribuições, até 12 meses após a cessação das contribuições o segurado que deixar de exercer atividade remunerada ou estiver suspenso ou licenciado. O prazo pode ser acrescido de mais 12 meses caso o segurado possua mais de 120 meses de contribuição sem interrupção que acarrete a perda da qualidade de segurado (o que não foi informado como superior a isso) e de mais 12 meses em caso de desemprego involuntário registrado no órgão competente. Contando de janeiro de 2024 até março de 2026, transcorreram mais de 26 meses, ultrapassando o limite máximo aplicável à espécie, resultando na perda da qualidade de segurado.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.213/91",
+          "autores": "Artigo 15, inciso II e parágrafos 1º e 2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Segurado Facultativo e Requisitos",
+      "enunciado": "Camila tem 22 anos de idade, cursa faculdade em período integral e dedica-se exclusivamente aos estudos, não exercendo nenhuma atividade laborativa remunerada nem possuindo renda própria.\n\nSendo de uma família de classe média, ela deseja começar a contribuir por conta própria para o Regime Geral de Previdência Social para garantir futuros benefícios previdenciários, tendo procurado aconselhamento jurídico sobre o seu enquadramento.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Camila pode filiar-se ao RGPS na qualidade de segurada facultativa, desde que tenha mais de 16 anos de idade e não esteja exercendo atividade remunerada que a enquadre como segurada obrigatória.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Como estudante universitária sem renda, Camila é classificada automaticamente como dependente previdenciária de seus pais perante o INSS, sendo vedada sua inscrição própria.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Camila está proibida de contribuir para o RGPS como facultativa, pois a legislação exige idade mínima de 25 anos para ingresso voluntário no sistema previdenciário sem vínculo empregatício.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O enquadramento como segurada facultativa exige que Camila comprove renda própria mensal superior ao salário mínimo por meio de declaração de imposto de renda.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Seguridade Social, Segurados, Qualidade de Segurado e Dependentes"
+      ],
+      "comentario": "Gabarito: Letra A. Nos termos do art. 14 da Lei nº 8.213/91, é segurado facultativo toda pessoa maior de 16 anos de idade que se filia ao Regime Geral de Previdência Social, mediante o recolhimento de contribuições, desde que não esteja exercendo atividade remunerada que a enquadre como segurada obrigatória. Como Camila tem 22 anos e não possui renda decorrente de trabalho, preenche perfeitamente os requisitos legais para atuar como segurada facultativa. As demais assertivas trazem exigências infundadas ou restrições legais inexistentes.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.213/91",
+          "autores": "Artigo 14"
+        }
+      ]
+    },
+    {
+      "vinheta": "Segurado Obrigatório - Contribuinte Individual",
+      "enunciado": "Roberto atua como profissional autônomo, prestando serviços de consultoria em tecnologia da informação, de forma habitual e mediante remuneração, sem vínculo de emprego, para diversas empresas, sem cláusula de exclusividade ou subordinação jurídica.\n\nInseguro sobre a sua situação perante a Previdência Social e desejando garantir o acesso aos benefícios previdenciários básicos, Roberto busca orientação jurídica para saber qual é o seu correto enquadramento e a forma de filiação ao Regime Geral de Previdência Social (RGPS).\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Roberto é classificado como segurado empregado, pois presta serviços de natureza contínua a diversas empresas, gerando obrigação de retenção e recolhimento exclusiva para os tomadores.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Roberto enquadra-se obrigatoriamente como segurado contribuinte individual do RGPS, cabendo a ele próprio a responsabilidade pelo recolhimento das respectivas contribuições mensais.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Roberto possui a natureza jurídica de segurado facultativo, visto que exerce atividade por conta própria e sem vínculo empregatício, podendo escolher recolher quando desejar.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Roberto está dispensado de qualquer filiação previdenciária obrigatória, uma vez que o exercício de atividade autônoma de consultoria constitui rendimento isento de contribuição para o RGPS.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Seguridade Social, Segurados, Qualidade de Segurado e Dependentes"
+      ],
+      "comentario": "Gabarito: Letra B. O profissional autônomo que presta serviços por conta própria, sem vínculo empregatício, enquadra-se obrigatoriamente na categoria de segurado contribuinte individual, conforme o art. 11, inciso V, alínea 'g', da Lei nº 8.213/91 c/c o art. 9º, inciso V, do Regulamento da Previdência Social (Decreto nº 3.048/99). Compete a ele próprio realizar o recolhimento das contribuições previdenciárias. A tese do segurado facultativo é incorreta porque este se destina apenas aos que não exercem atividade remunerada que os enquadre no RGPS. A tese do segurado empregado é falsa por ausência dos requisitos da relação de emprego (subordinação e alteridade). Por fim, a tese de dispensa de filiação viola o princípio da contributividade da seguridade social.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.213/1991",
+          "autores": "Art. 11, inciso V, alínea 'g'"
+        },
+        {
+          "titulo": "Decreto nº 3.048/1999 (Regulamento da Previdência Social)",
+          "autores": "Art. 9º, inciso V"
         }
       ]
     },
@@ -445,6 +705,286 @@
       ]
     },
     {
+      "vinheta": "Segurado obrigatório e o exercício de atividade remunerada",
+      "enunciado": "Roberto, brasileiro, 25 anos, é estudante universitário e, para custear seus estudos, passou a exercer, de forma eventual e sem vínculo empregatício, a atividade de palestrante em eventos corporativos, auferindo renda mensal variável. Ocorre que, por desconhecer as regras do Regime Geral de Previdência Social, Roberto nunca realizou qualquer recolhimento previdenciário.\n\nPreocupado com uma eventual incapacidade laboral, Roberto consulta você para saber se o exercício dessa atividade o torna segurado obrigatório do RGPS e quais seriam as consequências da ausência de inscrição e recolhimento das contribuições previdenciárias para a sua proteção social.\n\nAssinale a opção que apresenta a correta orientação jurídica a ser dada a Roberto.",
+      "nivel": "medio",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Por ser estudante, Roberto deveria ter se inscrito obrigatoriamente como segurado facultativo, sendo a sua omissão impeditiva para a obtenção de qualquer benefício previdenciário futuro.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Roberto não pode ser enquadrado como segurado obrigatório, uma vez que a atividade de palestrante eventual não gera renda fixa nem vínculo empregatício com os tomadores do serviço.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A ausência de recolhimento previdenciário por Roberto impede o reconhecimento de sua qualidade de segurado, sendo indispensável a prévia aprovação em perícia de filiação para o exercício da atividade.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Roberto é segurado obrigatório na categoria de contribuinte individual, sendo a inscrição e o recolhimento das contribuições deveres seus, independentemente da ausência de registro formal.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Seguridade Social, Segurados, Qualidade de Segurado e Dependentes"
+      ],
+      "comentario": "Gabarito: Letra D. O exercício de atividade remunerada, ainda que eventual, enquadra o prestador como contribuinte individual (art. 11, V, 'g', da Lei 8.213/91). A filiação ao RGPS ocorre automaticamente pelo exercício da atividade, sendo o recolhimento das contribuições obrigação do segurado, e a ausência de inscrição não descaracteriza a qualidade de segurado, embora afete o cômputo do tempo de contribuição.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.213/1991",
+          "autores": "Art. 11, inciso V, alínea 'g' e Art. 13, inciso III"
+        }
+      ]
+    },
+    {
+      "vinheta": "Perda da qualidade de segurado e o reingresso no RGPS",
+      "enunciado": "Carla foi segurada obrigatória do RGPS por 15 anos ininterruptos, trabalhando como analista financeira em uma multinacional. Em janeiro de 2022, foi demitida sem justa causa e deixou de exercer qualquer atividade remunerada, cessando os recolhimentos previdenciários. Em julho de 2025, Carla sofreu um acidente grave que a deixou incapacitada para o trabalho.\n\nCarla questiona se, após mais de três anos sem contribuir, ela ainda ostenta a qualidade de segurado e se teria direito a requerer o benefício de auxílio por incapacidade temporária (antigo auxílio-doença) perante o INSS.\n\nSobre o caso narrado, à luz do disposto na Lei nº 8.213/91, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A qualidade de segurado é mantida, visto que o período de graça é prorrogado automaticamente pelo INSS em casos de acidente que ocorra após o desligamento da empresa.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Carla não perdeu a qualidade de segurado, pois o período de graça para quem trabalhou por mais de 10 anos é de 48 meses, independentemente da condição de desempregado.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Carla mantém a qualidade de segurado, pois o tempo superior a 10 anos de contribuição garante, por si só, a manutenção da qualidade de segurado por tempo indeterminado.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Carla perdeu a qualidade de segurado, pois o período de graça, mesmo com a prorrogação por desemprego, não abrange o lapso temporal superior a três anos desde a última contribuição.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Seguridade Social, Segurados, Qualidade de Segurado e Dependentes"
+      ],
+      "comentario": "Gabarito: Letra D. O período de graça para o segurado que deixa de contribuir é de 12 meses, prorrogável por mais 12 se houver mais de 120 contribuições (art. 15, II e § 1º, Lei 8.213/91). Com a comprovação de desemprego, adicionam-se mais 12 meses (art. 15, § 2º). Totalizando 36 meses, Carla perdeu a qualidade em janeiro de 2025.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.213/1991",
+          "autores": "Art. 15, incisos e parágrafos"
+        }
+      ]
+    },
+    {
+      "vinheta": "Dependência econômica de enteado e menor tutelado",
+      "enunciado": "Júlio, segurado do RGPS, faleceu em 2026. Deixou esposa e um enteado de 14 anos, que vivia sob sua dependência econômica exclusiva. O enteado, filho apenas da esposa de Júlio, nunca foi formalmente adotado, mas sempre residiu com o casal e era sustentado integralmente pelo segurado falecido.\n\nA esposa de Júlio busca orientação para saber se o enteado possui direito à pensão por morte, considerando a inexistência de adoção formal, mas a comprovação robusta da dependência econômica e a convivência familiar.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "medio",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O enteado não possui direito à pensão por morte, pois a lei exige a adoção formal ou a guarda judicial para que o dependente seja equiparado a filho.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O enteado é equiparado a filho e possui direito à pensão por morte, desde que comprovada a dependência econômica em relação ao segurado falecido.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Apenas o enteado menor de 12 anos possui direito à equiparação a filho para fins previdenciários, não sendo o caso do dependente com 14 anos de idade.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O enteado só teria direito à pensão por morte se fosse órfão de pai e mãe, não sendo possível a concessão do benefício se a genitora for viva.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Seguridade Social, Segurados, Qualidade de Segurado e Dependentes"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme o art. 16, § 2º, da Lei 8.213/91, o enteado e o menor tutelado equiparam-se a filho mediante declaração do segurado e desde que comprovada a dependência econômica, não se exigindo a adoção formal.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.213/1991",
+          "autores": "Art. 16, § 2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Inscrição de segurado facultativo",
+      "enunciado": "Beatriz, 17 anos, não exerce atividade remunerada e deseja contribuir para o RGPS na qualidade de segurada facultativa para garantir futura contagem de tempo de serviço. Seus pais, embora concordem com a iniciativa, questionam se a idade dela é um impedimento legal para a inscrição e o recolhimento das contribuições.\n\nDiante da consulta dos pais, você deve esclarecer sobre a possibilidade de inscrição de Beatriz no sistema previdenciário como segurada facultativa.\n\nSobre o caso narrado, à luz do disposto na Lei nº 8.213/91, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Beatriz pode se inscrever como segurada facultativa, pois a idade mínima para a filiação na categoria de facultativo é de 16 anos completos.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Beatriz não pode se inscrever como facultativa, pois a lei prevê a idade mínima de 18 anos completos para a filiação facultativa ao RGPS.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A inscrição de Beatriz como facultativa só seria permitida se ela estivesse emancipada civilmente, independentemente da idade que possuir no momento da inscrição.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Beatriz não pode contribuir como facultativa, sendo necessário que ela inicie atividade remunerada como segurada obrigatória para ingressar no RGPS.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Seguridade Social, Segurados, Qualidade de Segurado e Dependentes"
+      ],
+      "comentario": "Gabarito: Letra A. O segurado facultativo pode se inscrever no RGPS a partir dos 16 anos de idade, conforme estabelece o art. 11, § 2º, da Lei 8.213/91, sendo esta a idade mínima legal para a filiação nesta categoria específica.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.213/1991",
+          "autores": "Art. 11, § 2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Princípio da universalidade da cobertura e atendimento",
+      "enunciado": "O Município Ômega, em parceria com uma ONG, instituiu um programa de auxílio financeiro voltado especificamente para cidadãos estrangeiros em situação de vulnerabilidade, residentes no país, mas sem autorização legal para o trabalho. O programa visa garantir o mínimo de sobrevivência a essa população.\n\nUm grupo de contribuintes questiona se tal programa, por ser custeado com verbas públicas, viola o princípio constitucional da universalidade da cobertura e do atendimento, por excluir segurados obrigatórios do RGPS que possuem rendas superiores.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O programa é inconstitucional, pois a Seguridade Social deve ser universal, proibindo qualquer distinção entre os cidadãos com base na renda ou na situação migratória.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A universalidade da cobertura exige que todos os residentes no território nacional recebam benefícios idênticos, sob pena de violação ao princípio da igualdade material.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Não há violação ao princípio, pois a universalidade da cobertura e do atendimento não impede o estabelecimento de critérios de seletividade e distributividade na prestação dos benefícios.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O programa viola a Constituição Federal, pois a assistência social deve ser restrita apenas aos segurados do RGPS que contribuíram para o sistema previdenciário.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Seguridade Social, Segurados, Qualidade de Segurado e Dependentes"
+      ],
+      "comentario": "Gabarito: Letra C. O princípio da universalidade da cobertura e do atendimento (art. 194, parágrafo único, I, CF) convive com o princípio da seletividade e distributividade, permitindo que a lei defina prioridades e critérios de atendimento, não havendo obrigatoriedade de benefício idêntico para todos.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal de 1988",
+          "autores": "Art. 194, parágrafo único, incisos I e III"
+        }
+      ]
+    },
+    {
+      "vinheta": "Segurado Especial e o Desempenho de Atividade Urbana",
+      "enunciado": "Joaquim labora em regime de economia familiar, cultivando milho e feijão em um pequeno glebeiro de terra que possui na zona rural do Município de Limeira, preenchendo, em tese, todos os requisitos para ser enquadrado como segurado especial do Regime Geral de Previdência Social (RGPS).\n\nOcorre que, visando complementar a renda familiar durante o período de entressafra, Joaquim exerceu atividade remunerada urbana como empregado de forma intermitente por seis meses no ano anterior, com registro formal em sua Carteira de Trabalho e Previdência Social (CTPS).\n\nDiante dessa situação fática, Joaquim procurou você, na qualidade de advogado(a) especialista em direito previdenciário, para esclarecer se a referida contratação urbana descaracterizou de forma definitiva a sua condição de segurado especial.\n\nSobre o caso narrado, à luz da Lei nº 8.213/91, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Joaquim perde a condição de segurado especial permanentemente, devendo obrigatoriamente migrar para a categoria de contribuinte individual pelo exercício da atividade urbana.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Joaquim mantém inalterada a condição de segurado especial durante todo o ano, pois o trabalho urbano intermitente é plenamente compatível com a subsistência do regime de economia familiar sem qualquer suspensão.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O exercício de atividade urbana como empregado por período determinado descaracteriza a condição de segurado especial apenas durante o respectivo período de labor urbano.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A cumulação de atividade rural e urbana afasta o enquadramento como segurado especial em qualquer hipótese, independentemente da duração do vínculo empregatício formalizado na cidade.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Seguridade Social, Segurados, Qualidade de Segurado e Dependentes"
+      ],
+      "comentario": "Gabarito: Letra C. A questão aborda o enquadramento do segurado especial e os efeitos do exercício de atividade remunerada urbana. Nos termos do art. 11, § 9º, inciso III, da Lei nº 8.213/91, o segurado especial que exercer atividade remunerada urbana perde essa condição apenas durante o respectivo período de exercício da referida atividade, retomando o enquadramento rural após a cessação do vínculo urbano, desde que continue preenchendo os requisitos do regime de economia familiar. Portanto, a tese correta é a que aponta a perda temporária restrita ao período do labor urbano. As demais alternativas estão incorretas porque afirmam a perda definitiva da qualidade, a impossibilidade absoluta de cumulação ou a manutenção integral da condição inclusive durante o trabalho na cidade.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.213/91",
+          "autores": "Art. 11, § 9º, inciso III"
+        }
+      ]
+    },
+    {
+      "vinheta": "Manutenção da Qualidade de Segurado após Cessação de Benefício por Incapacidade",
+      "enunciado": "Roberto trabalhou por vários anos como analista de sistemas vinculado ao RGPS, mas teve seu contrato de trabalho rescindido sem justa causa. Oito meses após a demissão, enquanto ainda mantinha a qualidade de segurado, Roberto sofreu um grave acidente de trânsito e obteve a concessão judicial de auxílio por incapacidade temporária.\n\nApós receber o benefício por incapacidade previdenciária durante exatamente dois anos ininterruptos, a autarquia previdenciária concluiu pela recuperação da capacidade laborativa de Roberto e procedeu à cessação administrativa do benefício, restando comprovado nos autos que ele possui mais de 120 contribuições mensais sem perda da qualidade de segurado.\n\nPassados dezoito meses da alta médica e sem que tenha exercido qualquer nova atividade remunerada ou efetuado recolhimentos facultativos, Roberto volta a apresentar problemas de saúde e busca orientação jurídica para saber se ainda conserva a qualidade de segurado.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Roberto conserva a qualidade de segurado de forma vitalícia e incondicionada, visto que todo segurado que goza de benefício por incapacidade mantém tal prerrogativa permanentemente após a alta médica.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Roberto mantém a qualidade de segurado, pois o período de graça decorrente da condição de desempregado cumulado com o histórico contributivo é computado após a cessação do auxílio por incapacidade, somando o prazo remanescente que não havia escoado.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Roberto perdeu a qualidade de segurado, pois a cessação de benefício por incapacidade não permite o cômputo de nenhum prazo posterior de período de graça, contando-se o prazo extintivo exclusivamente a partir da demissão original.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Roberto perdeu a qualidade de segurado, uma vez que o período de graça decorrente da cessação do benefício por incapacidade é limitado estritamente a doze meses, independentemente do histórico de contribuições anteriores.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Seguridade Social, Segurados, Qualidade de Segurado e Dependentes"
+      ],
+      "comentario": "Gabarito: Letra B. A questão exige o conhecimento sobre a manutenção da qualidade de segurado após a cessação de benefício previdenciário. Conforme o art. 15, § 4º, da Lei nº 8.213/91, o prazo do período de graça começa a contar a partir do término do benefício por incapacidade. No caso narrado, Roberto já possuía 8 meses de período de graça decorrentes da demissão antes de entrar em gozo do auxílio por incapacidade. Após a cessação da benesse, o prazo remanescente do período de graça (que para segurados com mais de 120 contribuições pode chegar a 36 meses) passa a fluir. Como se passaram apenas 18 meses da alta médica e o saldo do período de graça aplicável ao desempregado com histórico dilatado de contribuições ainda se encontrava vigente, o segurado manteve sua qualidade. As demais alternativas estão incorretas por afirmarem prazos fixos irreais, perda imediata ou manutenção vitalícia sem respaldo legal.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.213/91",
+          "autores": "Art. 15, incisos I e II, e § 4º"
+        }
+      ]
+    },
+    {
       "vinheta": "Enquadramento Previdenciário de Servidor Público sob Regime Geral",
       "enunciado": "Júlio, servidor público ocupante exclusivamente de cargo em comissão declarado em lei de livre nomeação e exoneração no Município Alfa, teve seu vínculo regido pela Consolidação das Leis do Trabalho (CLT) por força de lei municipal local. Após dois anos de exercício, Júlio questiona o departamento de recursos humanos sobre a natureza de seu vínculo previdenciário. Considerando que não há regime próprio de previdência instituído para cargos comissionados no referido Município, assinale a afirmativa correta.",
       "nivel": "dificil",
@@ -641,6 +1181,246 @@
         {
           "titulo": "Lei nº 8.213/91",
           "autores": "Art. 11, § 2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Segurado Especial e o Regime de Economia Familiar",
+      "enunciado": "Joaquim explora atividade rural em regime de economia familiar, em gleba de dois módulos fiscais, utilizando o auxílio eventual de um trabalhador contratado por prazo determinado para o período de colheita. Joaquim consulta um especialista para saber se a contratação desse trabalhador temporário descaracteriza a sua condição de segurado especial. Considerando que a contratação respeitou os limites legais de dias por ano, assinale a opção que apresenta a orientação jurídica correta.",
+      "nivel": "dificil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A contratação de trabalhador por prazo determinado, a qualquer título, descaracteriza de imediato o regime de economia familiar, transformando o produtor em contribuinte individual.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A contratação de trabalhador eventual é permitida apenas para o cultivo de lavouras permanentes, descaracterizando a condição de segurado especial no caso de culturas temporárias.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O segurado especial perde tal condição se utilizar empregado sob qualquer regime de contratação, ainda que por curto período e para auxílio na colheita.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A contratação de trabalhador por prazo determinado não descaracteriza a condição de segurado especial, desde que respeitado o limite máximo de dias de trabalho por ano estabelecido em lei.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Seguridade Social, Segurados, Qualidade de Segurado e Dependentes"
+      ],
+      "comentario": "Gabarito: Letra D. O segurado especial mantém sua condição mesmo quando emprega trabalhadores por prazo determinado, desde que respeitado o limite de até 120 dias por ano, de forma contínua ou descontínua, conforme o Art. 11, VII, 'a', da Lei 8.213/91. As demais alternativas estão incorretas por imporem restrições absolutas ou exigências inexistentes na legislação previdenciária.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.213/91",
+          "autores": "Art. 11, inciso VII, alínea 'a'"
+        }
+      ]
+    },
+    {
+      "vinheta": "Período de Graça e Extensão por Desemprego Involuntário",
+      "enunciado": "Roberto trabalhou por doze anos consecutivos com vínculo formal de emprego, vindo a ser demitido sem justa causa. Passados 38 meses da rescisão contratual, sem nunca ter voltado a contribuir, Roberto sofre um infarto agudo do miocárdio e pleiteia benefício por incapacidade. O INSS indefere o requerimento sob a premissa de que a qualidade de segurado havia se perdido. Considerando que Roberto comprovou o registro de desemprego involuntário no órgão competente, assinale a afirmativa correta sobre a manutenção da qualidade de segurado.",
+      "nivel": "dificil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O pagamento de contribuição sindical supre a ausência de recolhimentos previdenciários e prorroga automaticamente o período de graça por prazo igual ao tempo de serviço prestado.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A qualidade de segurado foi prorrogada por 48 meses, dado que o tempo de serviço superior a 10 anos dobra o período de graça legalmente previsto.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Roberto perdeu a qualidade de segurado, visto que o período máximo de manutenção, somando o prazo básico, o acréscimo por tempo de contribuição e o acréscimo por desemprego, totaliza 36 meses, prazo já superado.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Roberto manteve a qualidade de segurado, pois o período de graça é prorrogado indefinidamente enquanto perdurar a situação de desemprego involuntário.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Seguridade Social, Segurados, Qualidade de Segurado e Dependentes"
+      ],
+      "comentario": "Gabarito: Letra C. O segurado empregado possui um período de graça de 12 meses, prorrogável por mais 12 meses se tiver mais de 120 contribuições e por mais 12 meses se houver desemprego involuntário, totalizando 36 meses (Art. 15, II e §§ 1º e 2º, da Lei 8.213/91). Como transcorreram 38 meses, a qualidade de segurado já havia sido perdida no momento do evento incapacitante.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.213/91",
+          "autores": "Art. 15, inc. II, §§ 1º e 2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Dependentes Previdenciários e Concorrência de Classes",
+      "enunciado": "Cláudio, segurado do RGPS, faleceu deixando companheira com união estável comprovada e um filho maior de vinte e cinco anos, plenamente capaz, sem deficiência. Os potenciais dependentes procuram orientação sobre a habilitação à pensão por morte. Diante do caso concreto, assinale a opção que apresenta a orientação jurídica correta.",
+      "nivel": "dificil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Nenhum dos dois poderá receber a pensão por morte, pois a união estável não gera direito previdenciário se não houver filhos em comum nascidos da relação.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O benefício da pensão por morte deverá ser rateado em partes iguais entre a companheira e o filho maior, independentemente de sua capacidade civil, ante o princípio da solidariedade familiar.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O filho maior de idade, por ser herdeiro necessário, concorre obrigatoriamente com a companheira na metade do valor da pensão até completar trinta anos de idade.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Apenas a companheira faz jus ao benefício, pois a existência de dependente de primeira classe exclui o direito dos dependentes das classes subsequentes, e o filho maior e capaz não se enquadra nos requisitos legais.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Seguridade Social, Segurados, Qualidade de Segurado e Dependentes"
+      ],
+      "comentario": "Gabarito: Letra D. A companheira integra a primeira classe de dependentes, que exclui as demais classes. O filho maior de 21 anos e capaz não é dependente previdenciário, salvo se inválido ou com deficiência, conforme o Art. 16, I e § 4º, da Lei 8.213/91. A legislação previdenciária não se confunde com as regras de sucessão civil.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.213/91",
+          "autores": "Art. 16, inciso I e § 4º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Inscrição Post Mortem de Dependentes",
+      "enunciado": "Mário, trabalhador avulso, faleceu sem nunca ter formalizado a inscrição perante o RGPS. Após o falecimento, a genitora da filha menor de idade do falecido comparece ao INSS postulando a pensão por morte e requerendo a efetivação da inscrição póstuma do segurado para fins de reconhecimento do direito. Sobre a hipótese, assinale a opção correta.",
+      "nivel": "dificil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A falta de inscrição prévia do segurado em vida constitui óbice intransponível para a concessão de pensão por morte, extinguindo o direito ao benefício.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A inscrição póstuma somente é permitida para os segurados facultativos, sendo vedada para os segurados obrigatórios, como o trabalhador avulso.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A inscrição do segurado falecido depende de prévia autorização judicial proferida em ação de jurisdição voluntária proposta pelo Ministério Público.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "É admitida a inscrição post mortem do segurado por seus dependentes, desde que comprovada a atividade laborativa exercida em vida que o enquadrava como segurado obrigatório.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Seguridade Social, Segurados, Qualidade de Segurado e Dependentes"
+      ],
+      "comentario": "Gabarito: Letra D. A filiação ao RGPS decorre automaticamente do exercício de atividade remunerada para segurados obrigatórios. A ausência de inscrição formal em vida não impede a concessão de benefícios, sendo possível a inscrição post mortem mediante comprovação da atividade, conforme o Art. 18, § 2º, do Decreto 3.048/99.",
+      "referencias": [
+        {
+          "titulo": "Decreto nº 3.048/99",
+          "autores": "Art. 18, § 2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Segurado Facultativo e Requisitos de Filiação",
+      "enunciado": "Juliana é estudante universitária bolsista e não exerce atividade remunerada que a vincule obrigatoriamente ao RGPS. Pretendendo garantir proteção previdenciária, ela decide se inscrever como segurada facultativa. Considerando que Juliana possui 18 anos, assinale a afirmativa correta sobre os requisitos de filiação.",
+      "nivel": "dificil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A condição de bolsista descaracteriza a possibilidade de filiação facultativa, exigindo-se que o estudante exerça estágio não remunerado formalizado pela instituição de ensino.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Juliana pode se filiar como segurada facultativa, desde que tenha idade mínima de dezesseis anos e não esteja exercendo atividade remunerada que a enquadre como segurada obrigatória.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O ingresso na categoria de segurado facultativo é livre para qualquer idade, inclusive para menores de dez anos, independentemente de autorização dos responsáveis.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A estudantes universitários é vedada a inscrição como segurados facultativos, devendo aguardar a formalização de vínculo empregatício para ingressar no sistema.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Seguridade Social, Segurados, Qualidade de Segurado e Dependentes"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme o Art. 14 da Lei 8.213/91, pode filiar-se facultativamente a pessoa maior de 16 anos que não se enquadre em categoria de segurado obrigatório. A condição de bolsista não impede a filiação, desde que não haja exercício de atividade que gere filiação obrigatória.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.213/91",
+          "autores": "Art. 14"
+        }
+      ]
+    },
+    {
+      "vinheta": "Manutenção da qualidade de segurado após o término de benefício por incapacidade temporária",
+      "enunciado": "Rogério, trabalhador urbano vinculado ao Regime Geral de Previdência Social (RGPS) na qualidade de empregado, esteve em gozo de benefício por incapacidade temporária (antigo auxílio-doença) por dois anos ininterruptos, tendo o referido benefício cessado por alta médica da perícia do INSS em 10 de janeiro de 2024.\n\nApós a cessação, Rogério não retornou ao trabalho por ter sido demitido logo em seguida e, sem exercer nova atividade remunerada nem recolher contribuições facultativas, veio a falecer em 15 de março de 2026, deixando sua companheira e um filho menor de idade. Consta dos assentos previdenciários que Rogério possuía mais de 120 contribuições mensais sem interrupção que acarretasse a perda da qualidade de segurado.\n\nDiante desse cenário e do falecimento de Rogério, a família procurou você, como advogado(a) especialista em direito previdenciário, para saber se o segurado mantinha a qualidade de segurado na data do óbito para fins de concessão de pensão por morte.\n\nSobre a hipótese narrada, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Rogério mantinha a qualidade de segurado por tempo indeterminado, visto que a fruição prévia de benefício por incapacidade temporária suspende indefinidamente a contagem de qualquer prazo de período de graça até a realização de novo exame pericial.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Rogério perdeu a qualidade de segurado, uma vez que o período de graça decorrente da cessação de benefício por incapacidade restringe-se rigorosamente a 12 meses, independentemente do histórico contributivo anterior ou da situação de desemprego.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Rogério mantinha a qualidade de segurado na data do óbito, pois o período de graça é prorrogado por mais 12 meses para o segurado que já acumulou mais de 120 contribuições mensais sem interrupção que acarrete a perda da qualidade.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Rogério havia perdido a qualidade de segurado, pois o prazo do período de graça pós-auxílio-doença se esgota impreterivelmente em 24 meses contados da alta médica, sem possibilidade de qualquer acréscimo legal por histórico contributivo.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Seguridade Social, Segurados, Qualidade de Segurado e Dependentes"
+      ],
+      "comentario": "Gabarito: Letra C. A questão aborda a regra de manutenção da qualidade de segurado (período de graça) após a cessação de benefício por incapacidade, combinada com a prorrogação prevista no art. 15, § 1º, da Lei nº 8.213/91. Nos termos do art. 15, inciso II, da Lei nº 8.213/91, conserva a qualidade de segurado, até 12 meses após a cessação das contribuições, o segurado que deixar de exercer atividade remunerada. No entanto, o § 1º do mesmo artigo estabelece que o prazo do inciso II será acrescido de mais 12 meses para o segurado que já conta com mais de 120 contribuições mensais sem interrupção que acarrete a perda da qualidade de segurado. A alternativa correta explicita a incidência do acréscimo legal por histórico contributivo superior a 120 contribuições. As demais alternativas estão incorretas porque ignoram a soma das extensões legais do período de graça, afirmam restrições temporais inexistentes ou defendem a suspensão indefinida do prazo sem amparo legal.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.213/91",
+          "autores": "Artigo 15, incisos I e II, e § 1º"
         }
       ]
     },
@@ -845,6 +1625,246 @@
       ]
     },
     {
+      "vinheta": "Salário de contribuição e diárias de viagem",
+      "enunciado": "A sociedade empresária Metalúrgica Aço Forte S/A paga mensalmente a seus empregados que viajam a serviço uma verba a título de diárias de viagem para cobertura de despesas de hospedagem e alimentação. No mês passado, tais diárias corresponderam a 35% do salário total pago aos empregados beneficiados, não havendo previsão de pagamento de diárias que excedam o limite legal na referida competência.\n\nDiante da fiscalização realizada pelo Instituto Nacional do Seguro Social (INSS), o auditor fiscal questionou a incidência de contribuição previdenciária sobre o valor integral das diárias pagas.\n\nSobre a hipótese narrada, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "As diárias de viagem integram o salário de contribuição em sua totalidade, independentemente do percentual que representem em relação à remuneração mensal do trabalhador.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "As diárias de viagem integram o salário de contribuição desde o primeiro centavo caso ultrapassem trinta por cento do salário mensal pago ao empregado.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "As diárias de viagem integram o salário de contribuição apenas na proporção em que excederem a cinquenta por cento do salário mensal recebido pelo empregado.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "As diárias de viagem possuem natureza exclusivamente indenizatória e nunca integram o salário de contribuição, qualquer que seja o valor montante pago pela empresa.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Custeio da Seguridade Social e Salário de Contribuição"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme o artigo 28, parágrafo 9º, alínea 'a', da Lei nº 8.212/91, não integram o salário de contribuição as diárias para viagens, desde que o seu valor não exceda a 50% do salário mensal recebido pelo empregado. Como no caso narrado as diárias corresponderam a 35%, ou seja, abaixo do limite legal, elas não sofrem incidência de contribuição previdenciária. As demais alternativas contrariam o texto expresso da lei ao afirmarem a incidência total, a exclusão irrestrita ou um limite percentual divergente.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.212/91",
+          "autores": "Artigo 28, parágrafo 9º, alínea 'a'"
+        }
+      ]
+    },
+    {
+      "vinheta": "Financiamento da Seguridade Social e Contribuição do Empregador",
+      "enunciado": "A sociedade empresária Comercial Alfa Ltda., dedicada ao comércio varejista de vestuário, apurou suas contas relativas ao exercício financeiro e constatou o pagamento pontual das contribuições sociais incidentes sobre a folha de salários e demais rendimentos pagos aos seus empregados.\n\nO contador da empresa consultou a legislação para verificar quais outras fontes de financiamento, previstas diretamente na Constituição Federal, compõem o custeio da seguridade social a cargo da empresa, além da folha de salários, considerando estritamente o texto constitucional.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "As empresas estão obrigadas a custear a seguridade social exclusivamente por meio de imposto progressivo sobre grandes fortunas criado por lei complementar.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Apenas a folha de salários e os rendimentos do trabalho pago pelas empresas constituem fonte de financiamento da seguridade social a cargo empresarial.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O faturamento empresarial e o lucro líquido das entidades beneficentes de assistência social compõem obrigatoriamente as bases de cálculo das contribuições previdenciárias.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A seguridade social também é financiada pelas contribuições sociais incidentes sobre a receita ou o faturamento e sobre o lucro das empresas.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Custeio da Seguridade Social e Salário de Contribuição"
+      ],
+      "comentario": "Gabarito: Letra D. Nos termos do artigo 195, inciso I, alíneas 'a', 'b' e 'c', da Constituição Federal de 1988, a seguridade social será financiada por toda a sociedade, de forma direta e indireta, recursos provenientes dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios, e das contribuições sociais da folha de salários, da receita ou do faturamento e do lucro. As demais alternativas trazem restrições indevidas ou obrigações inexistentes no texto constitucional.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal de 1988",
+          "autores": "Artigo 195, inciso I"
+        }
+      ]
+    },
+    {
+      "vinheta": "Salário de Contribuição e Participação nos Lucros ou Resultados",
+      "enunciado": "Roberto é empregado de uma grande instituição financeira e recebeu, no final do exercício anual, uma expressiva quantia paga a título de participação nos lucros ou resultados (PLR), pactuada estritamente nos termos da legislação própria que rege a matéria e desprovida de habitualidade fora dos parâmetros legais.\n\nAo verificar o contracheque de Roberto, o setor de recursos humanos aplicou a retenção da contribuição previdenciária sobre o montante integral recebido a título de PLR.\n\nSobre a hipótese narrada, à luz da legislação de regência, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A participação nos lucros ou resultados integra o salário de contribuição apenas quando seu valor exceder a metade da remuneração mensal do trabalhador.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A participação nos lucros ou resultados sofre incidência de contribuição previdenciária atenuada, calculada mediante alíquota reduzida de metade da ordinária vigente.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A participação nos lucros ou resultados integra integralmente o salário de contribuição, pois possui natureza remuneratória idêntica aos demais prêmios e gratificações habituais.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A participação nos lucros ou resultados da empresa, paga de acordo com a lei específica, expressamente não integra o salário de contribuição.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Custeio da Seguridade Social e Salário de Contribuição"
+      ],
+      "comentario": "Gabarito: Letra D. Conforme o artigo 28, parágrafo 9º, alínea 'j', da Lei nº 8.212/91, a participação nos lucros ou resultados da empresa, quando paga ou creditada de acordo com lei específica, não integra o salário de contribuição. Portanto, a retenção efetuada pelo setor de recursos humanos foi indevida. As demais alternativas estão incorretas por afirmarem erroneamente a integração dessa verba na base de cálculo da contribuição previdenciária.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.212/91",
+          "autores": "Artigo 28, parágrafo 9º, alínea 'j'"
+        }
+      ]
+    },
+    {
+      "vinheta": "Decadência das Contribuições Previdenciárias",
+      "enunciado": "A sociedade empresária Delta Comércio de Alimentos Ltda. deixou de recolher determinadas contribuições sociais destinadas à seguridade social referentes aos fatos geradores ocorridos no mês de janeiro de 2020, sem que tenha ocorrido qualquer pagamento antecipado ou dolo, fraude ou simulação comprovados.\n\nO Fisco previdenciário constituiu o crédito tributário respectivo mediante lançamento por homologação apenas em maio de 2025, cobrando os valores principais e acréscimos legais.\n\nDiante dessa situação hipotética, considerando a jurisprudência pacificada do Supremo Tribunal Federal, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O prazo decadencial aplicável às contribuições previdenciárias é de dez anos, contados da data da ocorrência do fato gerador, conforme regra própria da seguridade social.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O direito da Fazenda Pública de constituir o crédito tributário prescreve em trinta anos, prazo este imprescritível para as contribuições sociais previdenciárias.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O prazo decadencial das contribuições previdenciárias é de cinco anos contados da data exata do fato gerador, sem aplicação da regra do primeiro dia do exercício seguinte.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O direito da previdência social de constituir o crédito tributário decai em cinco anos, contados do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Custeio da Seguridade Social e Salário de Contribuição"
+      ],
+      "comentario": "Gabarito: Letra D. O Supremo Tribunal Federal firmou entendimento, inclusive com repercussão geral e Súmula Vinculante nº 8, no sentido de que são inconstitucionais os artigos 45 e 46 da Lei nº 8.212/91, que tratavam de prazos decadenciais e prescricionais decenais para as contribuições previdenciárias. Aplica-se, portanto, a regra geral do Código Tributário Nacional (art. 173, inciso I), segundo a qual o prazo decadencial é de cinco anos, contados do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado. As demais opções trazem prazos inconstitucionais ou regras divergentes da jurisprudência vinculante.",
+      "referencias": [
+        {
+          "titulo": "Súmula Vinculante nº 8 do STF e CTN",
+          "autores": "Artigo 173, inciso I, do CTN"
+        }
+      ]
+    },
+    {
+      "vinheta": "Contribuição do Segurado Empregado e Teto do Salário de Contribuição",
+      "enunciado": "Juliana trabalha como analista de sistemas em regime CLT em uma grande empresa de tecnologia e percebe uma remuneração mensal fixa no valor de R$ 15.000,00, superior ao limite máximo do salário de contribuição vigente.\n\nAo conferir o desconto da contribuição previdenciária em seu contracheque mensal, Juliana constata que o percentual da alíquota progressiva incidiu apenas até o limite máximo estabelecido periodicamente pela previdência social.\n\nSobre a hipótese narrada, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O salário de contribuição do empregado não possui qualquer limite máximo, incidindo a contribuição previdenciária sobre a totalidade da remuneração, ainda que superior ao teto.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O limite máximo do salário de contribuição aplica-se exclusivamente aos segurados facultativos, sendo vedado aos empregados o uso de teto de contribuição.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A parcela da remuneração que supera o teto previdenciário continua sofrendo incidência de alíquota reduzida de solidariedade a cargo exclusivo do trabalhador.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O salário de contribuição do segurado empregado possui um limite máximo, sendo o excedente à referido teto desconsiderado para fins de incidência da contribuição previdenciária.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Custeio da Seguridade Social e Salário de Contribuição"
+      ],
+      "comentario": "Gabarito: Letra D. Conforme o artigo 28, parágrafo 5º, da Lei nº 8.212/91, o salário de contribuição possui um limite máximo fixado periodicamente por portaria interministerial. Valores percebidos acima desse limite (o teto do INSS) não integram a base de cálculo para o recolhimento das contribuições previdenciárias do segurado empregado. As demais alternativas erram ao afirmar que não há teto ou que a regra se aplica de forma diversa.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.212/91",
+          "autores": "Artigo 28, parágrafo 5º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Salário de Contribuição e Benefício Previdenciário",
+      "enunciado": "Juliano, segurado empregado de uma sociedade empresária comercial, afastou-se de suas atividades laborativas em virtude de incapacidade temporária para o trabalho, percebendo o respectivo auxílio por incapacidade temporária concedido pelo Regime Geral de Previdência Social (RGPS) durante todo o mês de outubro. No retorno às suas atividades, Juliano teve dúvidas sobre a incidência de contribuição previdenciária patronal e sobre a sua própria contribuição acerca dos valores recebidos a título de benefício previdenciário pago diretamente pela Previdência Social, considerando que não houve pagamento de qualquer verba salarial pela empresa no referido período. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O auxílio por incapacidade temporária possui natureza remuneratória, sendo obrigatória a incidência da contribuição previdenciária do segurado empregado sobre o valor do benefício.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Não integram o salário de contribuição os valores recebidos a título de auxílio por incapacidade temporária, afastando-se a incidência de contribuição previdenciária sobre tal verba.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A empresa deve recolher a contribuição previdenciária patronal sobre o valor do benefício, visto que o contrato de trabalho permanece vigente durante o período de afastamento.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Os valores recebidos a título de auxílio por incapacidade temporária integram o salário de contribuição para fins de cálculo da cota patronal, ainda que não integrem a base de cálculo para o segurado.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Custeio da Seguridade Social e Salário de Contribuição"
+      ],
+      "comentario": "Gabarito: Letra B. De acordo com a legislação de regência do Regime Geral de Previdência Social (Lei nº 8.212/91, art. 28, § 9º, alínea 'a'), os benefícios previdenciários concedidos pelo RGPS, a exemplo do auxílio por incapacidade temporária, expressamente não integram o salário de contribuição. Consequentemente, não há incidência de contribuição previdenciária, seja por parte do segurado empregado ou por parte da empresa, sobre os valores percebidos a esse título, uma vez que tais verbas possuem natureza substitutiva de renda e não de remuneração salarial por labor prestado. As demais teses estão incorretas pois pressupõem, erroneamente, a natureza remuneratória do benefício ou a existência de base de cálculo para incidência de contribuição previdenciária sobre verbas de natureza previdenciária.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.212/91",
+          "autores": "Artigo 28, § 9º, alínea 'a'"
+        }
+      ]
+    },
+    {
       "vinheta": "Contribuição sobre aviso prévio indenizado",
       "enunciado": "A empresa 'Tecnologia Avançada S.A.' rescindiu, sem justa causa, o contrato de trabalho de seu colaborador, Pedro, pagando-lhe as verbas rescisórias, incluindo o aviso prévio indenizado. Durante uma auditoria fiscal realizada pela Receita Federal do Brasil, o auditor autuou a empresa alegando que a referida verba rescisória teria natureza remuneratória e, portanto, deveria integrar a base de cálculo da contribuição previdenciária patronal. Diante dessa situação hipotética, considerando o entendimento consolidado do STJ em sede de recursos repetitivos, assinale a afirmativa correta.",
       "nivel": "medio",
@@ -1041,6 +2061,246 @@
         {
           "titulo": "Constituição Federal de 1988",
           "autores": "Art. 149, § 2º, I"
+        }
+      ]
+    },
+    {
+      "vinheta": "Contribuição sobre o salário-maternidade",
+      "enunciado": "A sociedade empresária Metalúrgica Aço Forte Ltda. efetuou o pagamento do salário-maternidade à sua empregada Joana durante o período de afastamento legal por motivo de parto. No entanto, ao apurar as contribuições sociais devidas à Seguridade Social, a empresa deixou de recolher a cota patronal incidente sobre essa verba, amparando-se em orientação contábil de que o benefício teria natureza estritamente previdenciária.\n\nA auditoria fiscal da Receita Federal do Brasil autuou a empresa, exigindo o recolhimento da contribuição previdenciária patronal sobre o valor pago a título de salário-maternidade. Inconformada com a autuação, a diretoria da empresa buscou assessoria jurídica para saber se a exigência fiscal é legal.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A exigência fiscal é legítima, pois o Supremo Tribunal Federal fixou tese no sentido de que é constitucional a incidência de contribuição previdenciária patronal sobre o salário-maternidade.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A autuação é nula de pleno direito, pois o empregador atua como mero repassador do benefício, sendo vedada a incidência de contribuição sobre verbas pagas pelo INSS.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A cobrança é inconstitucional por violar o princípio da proteção à maternidade, já que a incidência da contribuição patronal desincentiva a contratação de mulheres.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A exigência fiscal é ilegal, uma vez que o salário-maternidade possui natureza indenizatória, o que impede a incidência de qualquer encargo social ou previdenciário.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Custeio da Seguridade Social e Salário de Contribuição"
+      ],
+      "comentario": "Gabarito: Letra A. A exigência fiscal é legítima. O Supremo Tribunal Federal, ao julgar o RE 576.967, submetido à repercussão geral, firmou o entendimento de que é constitucional a incidência de contribuição previdenciária patronal sobre o salário-maternidade. A tese fixada estabelece que o pagamento do salário-maternidade constitui remuneração sobre a qual incide a contribuição, não havendo inconstitucionalidade na norma que prevê tal recolhimento, afastando-se, portanto, a alegação de natureza indenizatória ou de mero repasse que impeça o tributo.",
+      "referencias": [
+        {
+          "titulo": "STF - RE 576.967 (Tema 72 da Repercussão Geral)",
+          "autores": "Supremo Tribunal Federal"
+        }
+      ]
+    },
+    {
+      "vinheta": "Salário de contribuição e auxílio-alimentação",
+      "enunciado": "A sociedade empresária Comércio de Roupas Elegância Ltda. passou a fornecer auxílio-alimentação aos seus empregados mediante o pagamento em pecúnia depositado diretamente na folha de pagamento, sem que estivesse inscrita no Programa de Alimentação do Trabalhador (PAT) e sem previsão em acordo ou convenção coletiva de trabalho.\n\nDurante auditoria trabalhista e previdenciária realizada no ano de 2026, o auditor fiscal considerou que a verba possuía natureza salarial e exigiu a inclusão do auxílio-alimentação em dinheiro na base de cálculo das contribuições previdenciárias devidas pela empresa. A diretoria questionou a validade da exigência.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada sobre o caso narrado.",
+      "nivel": "medio",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A autuação fiscal é nula, visto que qualquer verba de natureza alimentar está expressamente imunizada de contribuições previdenciárias por força do texto constitucional.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A inclusão só seria lícita se o pagamento em dinheiro ultrapassasse o limite de cinquenta por cento da remuneração total percebida pelo trabalhador.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A cobrança é indevida, pois o auxílio-alimentação, independentemente da forma de pagamento ou inscrição no PAT, possui natureza indenizatória e nunca integra o salário de contribuição.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A exigência fiscal é correta, pois o auxílio-alimentação pago em dinheiro, fora do PAT ou de norma coletiva, integra o salário de contribuição para fins previdenciários.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Custeio da Seguridade Social e Salário de Contribuição"
+      ],
+      "comentario": "Gabarito: Letra D. A exigência fiscal é correta. Nos termos da legislação de regência e da jurisprudência consolidada, o auxílio-alimentação pago in cash (em dinheiro), quando não amparado pelas diretrizes do Programa de Alimentação do Trabalhador (PAT) ou por previsão em negociação coletiva válida que lhe retire a habitualidade e o caráter salarial, perde sua natureza indenizatória, integrando o salário de contribuição e incidindo as contribuições previdenciárias pertinentes.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.212/91, Art. 28, § 9º, alínea 'c'",
+          "autores": "Congresso Nacional"
+        }
+      ]
+    },
+    {
+      "vinheta": "Decadência das contribuições sociais",
+      "enunciado": "A sociedade empresária Construtora Alfa S.A. sofreu um procedimento de fiscalização previdenciária no ano de 2026, no qual a autoridade fiscal constituiu créditos tributários referentes a contribuições sociais não recolhidas no exercício de 2020, havendo ausência total de pagamentos antecipados. A empresa alega que o direito da Fazenda Pública de constituir tais créditos já estaria extinto.\n\nDiante da controvérsia instaurada a respeito do cômputo do prazo decadencial para o lançamento de contribuições previdenciárias na hipótese de ausência total de recolhimento, a empresa buscou orientação jurídica especializada.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica aplicável à hipótese.",
+      "nivel": "medio",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A decadência opera-se em cinco anos contados da data da ocorrência do fato gerador, sendo irrelevante a existência de pagamentos anteriores ou posteriores.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O prazo decadencial é de cinco anos, contado a partir do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado, aplicando-se a regra geral do Código Tributário Nacional.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O prazo decadencial aplicável às contribuições previdenciárias é de dez anos, regra essa integralmente validada pelo Supremo Tribunal Federal sem quaisquer restrições.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O prazo decadencial para as contribuições da seguridade social é de trinta anos, conforme previsão expressa e remanescente na Lei Orgânica da Seguridade Social.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Custeio da Seguridade Social e Salário de Contribuição"
+      ],
+      "comentario": "Gabarito: Letra B. O prazo decadencial das contribuições previdenciárias é de cinco anos, aplicando-se a regra do artigo 173, inciso I, do Código Tributário Nacional (regra do primeiro dia do exercício seguinte). Cumpre destacar que o Supremo Tribunal Federal declarou a inconstitucionalidade dos artigos 45 da Lei nº 8.212/91 e do parágrafo único do art. 5º da Lei nº 11.941/09, que pretendiam instituir o prazo decadencial de dez anos para as contribuições sociais, firmando a tese de que a matéria submete-se à reserva de lei complementar (CTN) e ao prazo quinquenal.",
+      "referencias": [
+        {
+          "titulo": "STF - Súmula Vinculante nº 8",
+          "autores": "Supremo Tribunal Federal"
+        }
+      ]
+    },
+    {
+      "vinheta": "Contribuição do segurado empregado e teto",
+      "enunciado": "Roberto exerce o cargo de diretor empregado na sociedade empresária Inovação Tecnológica S.A., percebendo remuneração mensal de R$ 15.000,00, valor superior ao limite máximo do salário de contribuição vigente. O departamento de recursos humanos da empresa efetuou o desconto da contribuição previdenciária incidente sobre a totalidade da remuneração de Roberto na folha de pagamento do mês de referência.\n\nIncomodado com o valor descontado, Roberto procurou você, na qualidade de advogado(a), para saber se o desconto deveria ter incidido sobre todo o montante recebido ou se existe algum limite máximo a ser respeitado.\n\nSobre o caso narrado, à luz da legislação previdenciária, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O teto previdenciário aplica-se apenas às contribuições devidas pela empresa, não servindo como limitador para o recolhimento da cota parte devida pelo trabalhador empregado.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A contribuição do empregado não possui limite máximo, incidindo progressivamente sobre toda a remuneração, independentemente do teto fixado para os benefícios.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O desconto da contribuição previdenciária do empregado deve respeitar o limite máximo do salário de contribuição (teto do RGPS), sendo indevida a incidência sobre o valor que o ultrapassar.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Por ocupar cargo de direção, o teto do salário de contribuição não se aplica a Roberto, devendo a alíquota incidir sobre a totalidade de seus ganhos habituais.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Custeio da Seguridade Social e Salário de Contribuição"
+      ],
+      "comentario": "Gabarito: Letra C. O salário de contribuição do segurado empregado possui um limite máximo (teto do Regime Geral de Previdência Social - RGPS), atualizado periodicamente por portaria interministerial. Portanto, o desconto da contribuição previdenciária deve ser limitado a esse teto, sendo indevida a incidência sobre a parcela da remuneração que o exceder, regra aplicável a todos os segurados empregados, inclusive diretores que sejam empregados registrados.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.212/91, Art. 28, § 5º",
+          "autores": "Congresso Nacional"
+        }
+      ]
+    },
+    {
+      "vinheta": "Salário de contribuição e abono de permanência",
+      "enunciado": "Cláudia, servidora pública federal vinculada ao Regime Próprio de Previdência Social (RPPS), preencheu todos os requisitos para a aposentadoria voluntária, mas optou expressamente por permanecer em atividade. Em razão disso, passou a receber o abono de permanência previsto na Constituição Federal.\n\nAo verificar o contracheque de Cláudia, o órgão de gestão de pessoal procedeu ao desconto da contribuição previdenciária própria sobre o valor correspondente ao abono de permanência recebido mensalmente. Diante disso, Cláudia consulta você acerca da legalidade da incidência.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "medio",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O desconto é ilegal, uma vez que o Supremo Tribunal Federal pacificou o entendimento de que não incide contribuição previdenciária sobre o abono de permanência.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A incidência é legítima, pois o abono de permanência possui natureza remuneratória e integra a base de cálculo para todos os fins de custeio previdenciário.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O abono de permanência isenta a servidora apenas do pagamento do imposto de renda, mantendo-se hígida a obrigação de recolher a contribuição previdenciária.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A cobrança é válida apenas se houver expressa autorização legislativa do ente federativo e anuência prévia e formal da servidora pública interessada.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Custeio da Seguridade Social e Salário de Contribuição"
+      ],
+      "comentario": "Gabarito: Letra A. O desconto é ilegal. O Supremo Tribunal Federal, ao julgar o RE 611.503 (Tema 405 da Repercussão Geral), firmou tese no sentido de que é inconstitucional a incidência de contribuição previdenciária sobre o abono de permanência, visto que a verba não constitui vantagem incorporável aos proventos de aposentadoria e não se amolda ao conceito de salário de contribuição apto a gerar benefícios futuros.",
+      "referencias": [
+        {
+          "titulo": "STF - RE 611.503 (Tema 405 da Repercussão Geral)",
+          "autores": "Supremo Tribunal Federal"
+        }
+      ]
+    },
+    {
+      "vinheta": "Contribuição Previdenciária sobre o Salário-Paternidade",
+      "enunciado": "A sociedade empresária Metalúrgica Aço Nobre Ltda. efetuou o pagamento do salário-paternidade a seus empregados por ocasião do nascimento de seus filhos, nos termos da legislação trabalhista e constitucional em vigor, sem que houvesse previsão de verbas indenizatórias adicionais em acordo coletivo.\n\nAo apurar as contribuições previdenciárias devidas à Seguridade Social relativas à folha de salários do mês correspondente, o setor contábil da empresa teve dúvidas sobre a incidência ou não da contribuição patronal e das retenções sobre a referida verba.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Incide contribuição previdenciária patronal sobre o salário-paternidade, uma vez que a legislação ordinária federal autoriza expressamente a tributação da referida verba de forma ampla.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Incide contribuição previdenciária patronal sobre os valores pagos a título de salário-paternidade, por possuírem natureza remuneratória direta decorrente do vínculo empregatício.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "É inconstitucional a incidência de contribuição previdenciária patronal sobre o salário-paternidade, por se tratar de benefício de natureza previdenciária que não constitui ganho habitual do trabalho.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Incide contribuição previdenciária patronal exclusivamente sobre o terço constitucional de férias e o salário-paternidade, mantendo-se a isenção apenas para o salário-maternidade.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Custeio da Seguridade Social e Salário de Contribuição"
+      ],
+      "comentario": "Gabarito: Letra C. O Supremo Tribunal Federal firmou o entendimento de que é inconstitucional a incidência de contribuição previdenciária patronal sobre o salário-maternidade, tese essa aplicada por simetria ao salário-paternidade, visto que se tratam de benefícios previdenciários pagos pelo empregador e posteriormente compensados, desprovidos de caráter de contraprestação por labor efetivo ou ganho habitual. Desse modo, são falsas as assertivas que sustentam a legalidade ou constitucionalidade da cobrança da exação sob o argumento de natureza remuneratória, autorização legal ampla ou incidência seletiva sobre o benefício.",
+      "referencias": [
+        {
+          "titulo": "Supremo Tribunal Federal - STF",
+          "autores": "Tema 72 da Repercussão Geral e jurisprudência pacificada sobre verbas previdenciárias"
         }
       ]
     },
@@ -1245,6 +2505,250 @@
       ]
     },
     {
+      "vinheta": "Contribuição Previdenciária sobre PLR e Acordo Coletivo",
+      "enunciado": "A sociedade empresária Metalúrgica Aço Forte S/A celebrou com o sindicato da categoria profissional respectiva um acordo coletivo de trabalho para o pagamento de Participação nos Lucros ou Resultados (PLR) aos seus empregados, estipulando o pagamento em parcela única no mês de dezembro do ano corrente. Ocorre que, por um erro sistêmico do departamento de recursos humanos, o pagamento da PLR foi fracionado em três vezes dentro do mesmo ano civil, além de o instrumento coletivo respectivo ter sido protocolado junto ao sindicato com atraso de dois dias em relação à data fixada em lei para a sua eficácia perante os órgãos de controle. Considerando que o acordo coletivo foi efetivamente assinado e que a periodicidade do pagamento foi pactuada em negociação coletiva, assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "dificil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A incidência das contribuições sociais ocorre apenas sobre a parcela excedente a duas vezes o limite anual estabelecido em regulamentação própria para a verba em questão.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Incide contribuição previdenciária sobre a totalidade da PLR paga, pois o fracionamento em mais de duas vezes no mesmo ano civil descaracteriza a isenção legal aplicável.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Incide contribuição previdenciária integralmente, uma vez que o descumprimento do prazo de protocolo do instrumento coletivo perante o sindicato contamina a natureza da verba.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A incidência de contribuição previdenciária é afastada, pois o fracionamento do pagamento da PLR é lícito desde que previsto em acordo ou convenção coletiva de trabalho.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Custeio da Seguridade Social e Salário de Contribuição"
+      ],
+      "comentario": "Gabarito: Letra D. De acordo com a Lei nº 10.101/2000, é permitido o pagamento da PLR em periodicidade inferior a um trimestre civil, desde que pactuado em negociação coletiva. A jurisprudência consolida que a verba desfruta de natureza indenizatória e não integra o salário de contribuição, desde que observadas as regras da referida lei, não havendo vedação ao parcelamento em mais de duas vezes no ano se houver previsão em instrumento coletivo válido. Irregularidades formais secundárias, como o atraso no protocolo, não possuem o condão de alterar a natureza jurídica da verba para fins de incidência tributária.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 10.101/2000 e art. 28, § 9º, alínea 'j', da Lei nº 8.212/91",
+          "autores": "Congresso Nacional e STJ"
+        }
+      ]
+    },
+    {
+      "vinheta": "Contribuição Patronal Substitutiva sobre a Receita Bruta - CPRB",
+      "enunciado": "A empresa Construtora Edifica Bem Ltda., optante pelo regime de recolhimento da Contribuição Previdenciária sobre a Receita Bruta (CPRB) com base na Lei nº 12.546/2011, sofreu uma autuação fiscal exigindo o recolhimento da contribuição patronal sobre a folha de salários. O Fisco alegou que a empresa realizou uma operação de exportação de serviços que representou mais de 75% da sua receita bruta total no ano-calendário anterior, o que, no entendimento da fiscalização, exigiria o retorno ao regime tradicional. Sobre o caso narrado, considerando que a legislação exclui receitas de exportação do cálculo da receita bruta para fins de enquadramento, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A empresa faz jus à aplicação da CPRB proporcionalmente, deduzindo-se apenas a fração correspondente aos serviços prestados e faturados no território nacional.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A autuação é improcedente, visto que a legislação da CPRB exclui expressamente da base de cálculo e dos critérios de aferição as receitas decorrentes de exportações.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A empresa perde o direito à CPRB caso a receita de exportação supere o limite legal de 50% da receita bruta total apurada no ano-calendário anterior.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A exigência fiscal é indevida, pois as receitas de exportações para o exterior são tributadas pelo regime de folha de salários, independentemente do enquadramento da empresa.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Custeio da Seguridade Social e Salário de Contribuição"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme o art. 9º, § 13, da Lei nº 12.546/2011, as receitas decorrentes de exportação de mercadorias e de serviços para o exterior não integram a receita bruta para fins de aferição do enquadramento e da base de cálculo da CPRB. Portanto, o Fisco não pode utilizar o volume de exportações para desqualificar a opção da empresa pelo regime substitutivo, tornando a autuação fiscal nula. As demais opções trazem premissas falsas sobre limites percentuais inexistentes ou sobre a forma de apuração da contribuição substitutiva.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 12.546/2011, art. 9º, § 13",
+          "autores": "Congresso Nacional"
+        }
+      ]
+    },
+    {
+      "vinheta": "Incidência de Contribuição Previdenciária sobre Auxílio-Moradia",
+      "enunciado": "A sociedade empresária Tecnologia de Ponta S/A contratou um executivo, transferindo-lhe o domicílio profissional e arcando integralmente com as despesas mensais de seu aluguel residencial mediante o pagamento direto de auxílio-moradia em dinheiro. Durante auditoria, constatou-se que a verba era paga de forma fixa, sem exigência de prestação de contas ou comprovação de despesas efetivas. A empresa busca saber se a exigência fiscal de contribuição previdenciária sobre tais valores é legítima. Assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A verba de auxílio-moradia é imune às contribuições sociais previdenciárias por força de expressa disposição constitucional aplicável aos trabalhadores do setor privado.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A exigência fiscal é nula, pois a jurisprudência pacificada do STJ afasta a incidência de contribuição previdenciária sobre qualquer modalidade de ajuda de custo habitacional.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A incidência de contribuição previdenciária é legítima, visto que o pagamento em dinheiro e sem a devida comprovação documental de despesas descaracteriza o seu caráter indenizatório.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O auxílio-moradia possui natureza remuneratória inquestionável, integrando o salário de contribuição para todos os efeitos, independentemente da forma de pagamento.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Custeio da Seguridade Social e Salário de Contribuição"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme o entendimento consolidado no STJ e aplicável ao salário de contribuição (art. 28, § 9º, da Lei nº 8.212/91), as verbas pagas a título de moradia possuem natureza remuneratória quando pagas de forma habitual e em dinheiro, sem a estrita comprovação de despesas ou quando revestidas de feição salarial disfarçada. Apenas as ajudas de custo e diárias pagas nos estritos limites legais e devidamente comprovadas possuem natureza indenizatória. Como o caso relata pagamento fixo sem comprovação de despesas, a exigência fiscal é correta.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.212/91, art. 28, § 9º e Jurisprudência do STJ",
+          "autores": "Superior Tribunal de Justiça"
+        }
+      ]
+    },
+    {
+      "vinheta": "Decadência das Contribuições Previdenciárias e Omissão de Fatos",
+      "enunciado": "A empresa Comercial Varejista Alfa Ltda. foi submetida a fiscalização em 2026, tendo o Auditor constatado a ausência de recolhimento de contribuições previdenciárias sobre remunerações pagas em 2016. A empresa alegou decadência quinquenal. A autoridade fiscal refutou a alegação sustentando a existência de comprovado dolo, fraude e simulação contábil na escrituração fiscal. Considerando a existência de dolo, fraude ou simulação, assinale a afirmativa correta sobre o prazo decadencial.",
+      "nivel": "dificil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A decadência quinquenal não se operou caso fique comprovada a existência de dolo, fraude ou simulação, aplicando-se a regra do art. 173, inciso I, do Código Tributário Nacional.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O prazo decadencial aplicável às contribuições previdenciárias rege-se pelo art. 173, inciso I, do CTN se houver dolo, fraude ou simulação, afastando-se a regra do art. 150, § 4º, do mesmo diploma.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O prazo decadencial para constituição das contribuições previdenciárias é sempre de cinco anos, contados do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O lançamento é nulo por decurso de prazo, uma vez que o Supremo Tribunal Federal declarou a inconstitucionalidade de qualquer norma que estenda a decadência previdenciária para além de cinco anos.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Custeio da Seguridade Social e Salário de Contribuição"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme a jurisprudência pacificada do STF (Tema 121 de Repercussão Geral) e a Súmula Vinculante nº 8, o prazo decadencial das contribuições previdenciárias submete-se à regra geral do art. 150, § 4º, do CTN nos casos de pagamento antecipado sem dolo, fraude ou simulação. Contudo, havendo dolo, fraude ou simulação, o lançamento sem pagamento prévio atrai a incidência do art. 173, inciso I, do CTN (contagem do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado), o que viabiliza o lançamento em prazo superior a cinco anos da ocorrência do fato gerador.",
+      "referencias": [
+        {
+          "titulo": "STF, Tema 121 de Repercussão Geral e Súmula Vinculante nº 8",
+          "autores": "Supremo Tribunal Federal"
+        }
+      ]
+    },
+    {
+      "vinheta": "Salário de Contribuição e Gorjetas Repartidas",
+      "enunciado": "O Restaurante Sabor & Arte Ltda. adota o sistema de cobrança de taxa de serviço de 10% nas contas dos clientes, procedendo à retenção de uma porcentagem para despesas administrativas e repassando o restante aos seus empregados. O contador da empresa deixou de computar tais valores na base de cálculo das contribuições previdenciárias, sob o argumento de que seriam repasses de terceiros. Diante da consulta sobre a correção deste procedimento, assinale a opção que apresenta a orientação jurídica correta.",
+      "nivel": "dificil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O cômputo das gorjetas no salário de contribuição é obrigatório apenas quando cobradas de forma espontânea, excluindo-se as taxas de serviço compulsórias.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "As gorjetas integram o salário de contribuição dos empregados e compõem a base de cálculo para o recolhimento das contribuições previdenciárias patronal e do segurado.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A incidência de contribuição previdenciária sobre gorjetas é vedada, pois a verba possui natureza estritamente indenizatória e constitui mera liberalidade dos clientes.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "As gorjetas integram o salário de contribuição apenas para o cálculo dos benefícios previdenciários dos empregados, ficando a empresa isenta da contribuição patronal.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Custeio da Seguridade Social e Salário de Contribuição"
+      ],
+      "comentario": "Gabarito: Letra B. Nos termos do art. 28, inciso I, da Lei nº 8.212/91, o salário de contribuição para o empregado compreende a remuneração auferida, entendendo-se por esta os ganhos habituais, a qualquer título, sob a forma de moeda ou de utilidades, incluídas expressamente as gorjetas. Assim, as gorjetas (seja a taxa de serviço cobrada pela nota ou a gorjeta espontânea) integram o salário de contribuição, incidindo sobre elas tanto a contribuição do segurado quanto a contribuição patronal devida pela empresa.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.212/91, art. 28, inciso I e Súmula 354 do TST",
+          "autores": "Congresso Nacional e Tribunal Superior do Trabalho"
+        }
+      ]
+    },
+    {
+      "vinheta": "Salário de contribuição e reflexos de verbas trabalhistas de natureza remuneratória",
+      "enunciado": "A sociedade empresária Metalúrgica Aço Nobre Ltda. foi condenada em reclamação trabalhista, com trânsito em julgado, a pagar a seus empregados diferenças remuneratórias decorrentes do reconhecimento de horas in itinere (período anterior à vigência da Lei nº 13.467/2017) e de adicional de insalubridade em grau máximo, verbas que foram adimplidas de forma integral durante a fase de execução do julgado.\n\nApós o pagamento, o departamento contábil da empresa buscou orientação para apurar se sobre essas parcelas reconhecidas judicialmente incidem as contribuições previdenciárias destinadas ao custeio da Seguridade Social, questionando também se a ausência de recolhimento oportuno gerará a incidência de juros de mora e multa, nos termos da legislação e da jurisprudência pátria.\n\nDiante da situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Incide contribuição previdenciária sobre as parcelas reconhecidas judicialmente, pois as horas in itinere e o adicional de insalubridade possuem natureza salarial, sendo devidos juros e multa moratória se o pagamento retroativo não foi recolhido na época própria.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "As verbas de natureza remuneratória reconhecidas em decisão judicial transitada em julgado são isentas de contribuição previdenciária, incidindo apenas o imposto de renda retido na fonte sobre o montante total recebido pelos segurados.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A empresa está obrigada a recolher a quota-parte patronal sobre os valores reconhecidos, mas fica isenta de juros de mora e multa, visto que o pagamento decorre de condenação judicial e não de mora imputável à sua vontade.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Incide contribuição previdenciária exclusivamente sobre o adicional de insalubridade, permanecendo as horas in itinere excluídas do salário de contribuição sob qualquer pretexto por se tratarem de mera indenização de tempo de percurso.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Custeio da Seguridade Social e Salário de Contribuição"
+      ],
+      "comentario": "Gabarito: Letra A. As parcelas pagas a título de horas in itinere (quando devidas por períodos anteriores à reforma da CLT) e o adicional de insalubridade possuem clara natureza remuneratória e integram o salário de contribuição para fins previdenciários, conforme o Art. 28 da Lei nº 8.212/91. Nos termos da legislação previdenciária e da jurisprudência consolidada, as decisões trabalhistas condenatórias que reconhecem verbas de natureza salarial exigem o recolhimento das contribuições previdenciárias incidentes, calculadas mês a mês, incidindo juros de mora e multa a partir do momento em que as obrigações deveriam ter sido adimplidas na época própria, descaracterizando a tese de isenção ou afastamento de encargos moratórios por se tratar de condenação judicial. As demais alternativas incorrem em erro ao afastar a natureza remuneratória de verbas expressamente integrativas, ao limitar indevidamente a incidência ou ao afastar os acréscimos legais decorrentes da mora.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.212/1991",
+          "autores": "Art. 28, I e § 9º"
+        },
+        {
+          "titulo": "STJ - Recurso Repetitivo Tema 164",
+          "autores": "Superior Tribunal de Justiça"
+        }
+      ]
+    },
+    {
       "vinheta": "Carência no Salário-Maternidade",
       "enunciado": "Júlia, segurada empregada de uma indústria têxtil, engravidou e planeja requerer o benefício de salário-maternidade. Ela possui vínculo empregatício formal há apenas 04 meses e nunca contribuiu para o RGPS antes desse emprego. Preocupada com a possibilidade de ter o pedido indeferido pelo INSS devido ao pouco tempo de contribuição, Júlia busca sua orientação jurídica para saber se preenche o requisito de carência exigido pela legislação previdenciária. À luz do disposto na Lei nº 8.213/91, assinale a afirmativa correta.",
       "nivel": "facil",
@@ -1441,6 +2945,246 @@
         {
           "titulo": "Emenda Constitucional nº 103/2019",
           "autores": "Art. 26, § 2º, III"
+        }
+      ]
+    },
+    {
+      "vinheta": "Aposentadoria Programada e Idade Mínima",
+      "enunciado": "Juliana trabalhou por muitos anos como analista administrativa em uma empresa privada, contribuindo regularmente para o Regime Geral de Previdência Social (RGPS). Atualmente, ela completou 62 anos de idade e já possui mais de 180 contribuições mensais comprovadas, preenchendo todos os requisitos exigidos pelas normas previdenciárias vigentes pós-Reforma da Previdência (EC nº 103/2019).\n\nCom o intuito de planejar o seu desligamento definitivo da empresa e a sua transição para o descanso remunerado, Juliana procura você, na qualidade de advogada ou advogado especialista, para confirmar se já preencheu os requisitos etários e de tempo de contribuição para requerer a sua aposentadoria programada.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Juliana preencheu o requisito de idade, mas o benefício ser-lhe-á negado pelo INSS, visto que o período de carência mínimo obrigatório para mulheres após a EC nº 103/2019 passou a ser de 240 contribuições mensais.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Juliana não tem direito à aposentadoria programada porque a modalidade exige obrigatoriamente a comprovação concomitante de 30 anos de tempo de contribuição efetiva, requisito que não foi integralmente preenchido.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Juliana ainda não pode requerer a aposentadoria programada, pois a idade mínima exigida para a mulher foi fixada em 65 anos, independentemente do tempo de contribuição acumulado ao longo da vida laboral.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Juliana preencheu os requisitos necessários para a concessão da aposentadoria programada, pois atingiu a idade mínima de 62 anos e o período mínimo de carência exigido de 180 contribuições mensais para a segurada mulher.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Benefícios do RGPS, Carência, Acidente do Trabalho e BPC/LOAS"
+      ],
+      "comentario": "Gabarito: Letra D. A aposentadoria programada da mulher, após a Emenda Constitucional nº 103/2019, exige a idade mínima de 62 anos e o cumprimento da carência de 180 contribuições mensais, além do tempo de contribuição de 15 anos. As demais alternativas apresentam requisitos equivocados, como exigir idade de 65 anos para mulheres, carência de 240 contribuições ou tempo de contribuição superior ao fixado em lei.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal de 1988 e EC nº 103/2019",
+          "autores": "Art. 201, § 7º, inciso II, da CF/88"
+        }
+      ]
+    },
+    {
+      "vinheta": "Auxílio por Incapacidade Temporária e Isenção de Carência",
+      "enunciado": "Roberto trabalhava como balconista em um comércio varejista e, após dois meses de exercício de suas funções, sofreu um grave atropelamento no trajeto de casa para o trabalho, que lhe causou fraturas múltiplas e incapacidade total para o labor por tempo estimado superior a 15 dias.\n\nDiante da impossibilidade imediata de continuar exercendo suas atividades profissionais e da ausência de contribuições anteriores ao vínculo atual, os familiares de Roberto procuram você, na qualidade de advogado(a), para saber se ele faz jus ao auxílio por incapacidade temporária, mesmo tendo apenas dois meses de filiação ao Regime Geral de Previdência Social.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "facil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Roberto somente poderá requerer o benefício após completar 12 meses de contribuição consecutivas, período no qual ficará integralmente sem qualquer cobertura financeira do Regime Geral de Previdência Social.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Roberto não faz jus ao benefício pretendido, visto que o auxílio por incapacidade temporária exige impreterivelmente o cumprimento da carência mínima de 12 contribuições mensais, sem qualquer exceção legal para acidentes.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Roberto faz jus ao auxílio por incapacidade temporária, pois a hipótese decorre de acidente de qualquer natureza, o que o isenta do cumprimento do período mínimo de carência exigido para doenças comuns.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Roberto terá direito apenas a uma indenização civil paga pelo empregador, sendo vedada a concessão de benefício previdenciário por incapacidade para segurados com menos de seis meses de filiação.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Benefícios do RGPS, Carência, Acidente do Trabalho e BPC/LOAS"
+      ],
+      "comentario": "Gabarito: Letra C. Nos termos da Lei nº 8.213/91, o auxílio por incapacidade temporária exige via de regra carência de 12 contribuições mensais. Contudo, há expressa isenção de carência para os casos de acidente de qualquer natureza ou de qualquer causa, bem como para doenças profissionais e do trabalho. Portanto, por decorrer de acidente, Roberto está isento da carência.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.213/91",
+          "autores": "Art. 26, inciso II"
+        }
+      ]
+    },
+    {
+      "vinheta": "Pensão por Morte e Duração para o Cônjuge",
+      "enunciado": "Marcos, segurado do Regime Geral de Previdência Social com mais de 18 contribuições mensais e casamento formalizado há apenas quatro meses, faleceu repentinamente em decorrência de um mal súbito. Sua esposa, Carla, com 32 anos de idade, requereu imediatamente o benefício de pensão por morte perante o Instituto Nacional do Seguro Social (INSS).\n\nO INSS reconheceu a qualidade de segurado de Marcos, mas emitiu decisão informando que a duração da pensão devida a Carla seria limitada a apenas quatro meses, por falta de tempo mínimo de casamento.\n\nInconformada com a restrição temporal imposta pela autarquia previdenciária, Carla procura você, na qualidade de advogado(a), para obter orientação jurídica sobre a legalidade da medida.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A decisão do INSS está incorreta; como o segurado possuía mais de 18 contribuições mensais e o casamento foi anterior ao óbito, a pensão não será limitada a quatro meses, aplicando-se a tabela de duração conforme a idade do cônjuge.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A decisão do INSS está correta, pois, como o casamento ocorreu em menos de dois anos antes do óbito e o segurado possuía menos de 18 contribuições mensais, a duração da pensão para o cônjuge limita-se a quatro meses.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A decisão do INSS está incorreta, pois qualquer união formalizada antes do óbito assegura ao cônjuge sobrevivente o direito à percepção vitalícia da pensão por morte, independentemente da idade ou do número de contribuições.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A decisão do INSS está correta, visto que a legislação previdenciária exige obrigatoriamente o prazo mínimo de cinco anos de casamento ou união estável para que o cônjuge faça jus à pensão por morte temporária.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Benefícios do RGPS, Carência, Acidente do Trabalho e BPC/LOAS"
+      ],
+      "comentario": "Gabarito: Letra A. Conforme o art. 77, § 2º, V, 'b', da Lei nº 8.213/91, o direito à pensão por morte do cônjuge cessa em quatro meses se o casamento ou a união estável tiver sido iniciada em menos de dois anos antes do óbito do segurado E este possuir menos de 18 contribuições mensais. No caso narrado, Marcos possuía mais de 18 contribuições mensais, o que afasta a limitação de quatro meses, aplicando-se a duração proporcional à idade do beneficiário.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.213/91",
+          "autores": "Art. 77, § 2º, inciso V, alínea 'b'"
+        }
+      ]
+    },
+    {
+      "vinheta": "Salário-Maternidade para Segurada Empregada",
+      "enunciado": "Juliana, empregada de uma grande empresa comercial, deu à luz seu primeiro filho no dia 10 de maio. Sendo segurada obrigatória na condição de empregada, ela preencheu todos os requisitos previstos para a fruição do salário-maternidade, benefício destinado a ampará-la durante o afastamento de suas atividades laborais.\n\nPreocupada com a forma de custeio e de pagamento do benefício, Juliana busca orientação profissional para saber quem é o responsável direto pelo pagamento do salário-maternidade a que faz jus em razão do nascimento do filho.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O encargo financeiro pelo pagamento do salário-maternidade da empregada recai integralmente sobre o sindicato da categoria profissional, mediante convênio específico firmado com a Previdência Social.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O salário-maternidade da segurada empregada deve ser pago única e exclusivamente pelo Instituto Nacional do Seguro Social por meio de agências bancárias conveniadas, sendo vedada qualquer retenção ou pagamento direto pela empresa.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O benefício será pago de forma compartilhada, cabendo metade do valor à empresa empregadora e a outra metade ao Tesouro Nacional, sem possibilidade de compensação com tributos federais futuros.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O pagamento do salário-maternidade da segurada empregada será efetuado diretamente pela empresa empregadora, que posteriormente compensará o valor respectivo quando do recolhimento das contribuições previdenciárias devidas.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Benefícios do RGPS, Carência, Acidente do Trabalho e BPC/LOAS"
+      ],
+      "comentario": "Gabarito: Letra D. Nos termos do art. 72 da Lei nº 8.213/91, cabe à empresa pagar o salário-maternidade devido à segurada empregada, efetivando-se a compensação desse valor quando do recolhimento das contribuições incidentes sobre a folha de salários. As demais alternativas estão incorretas por atribuírem o pagamento diretamente ao INSS, ao sindicato ou ao Tesouro de forma contrária ao texto expresso da lei.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.213/91",
+          "autores": "Art. 72"
+        }
+      ]
+    },
+    {
+      "vinheta": "BPC/LOAS e Critério de Renda Familiar",
+      "enunciado": "Antônio, idoso de 68 anos de idade, vive em situação de extrema vulnerabilidade social com sua filha e seu neto em uma única residência urbana. A única fonte de renda formal da família é o salário mínimo recebido pela filha, que trabalha como diarista. Antônio preenche todos os requisitos de idade e de ausência de meios para prover a própria subsistência, mas teve seu pedido de Benefício de Prestação Continuada (BPC/LOAS) negado administrativamente pelo INSS.\n\nA autarquia justificou o indeferimento sob a premissa de que a renda per capita do grupo familiar ultrapassaria o limite legal estipulado para a concessão do benefício assistencial.\n\nInconformado, Antônio procura você, na qualidade de advogado(a), para reverter a decisão administrativa. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A decisão do INSS está correta, visto que o critério de renda familiar mensal per capita inferior a um quarto do salário mínimo é absoluto e não admite flexibilização por decisão administrativa ou judicial.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A decisão do INSS está correta porque a renda familiar, para fins de cálculo do BPC, deve considerar inclusive os benefícios recebidos por outros parentes que não residam sob o mesmo teto que o requerente.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A decisão do INSS pode ser reformada se ficar demonstrada a vulnerabilidade social e a miserabilidade do grupo familiar por outros meios de prova, já que o critério de um quarto do salário mínimo é presunção relativa de miserabilidade.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A decisão do INSS pode ser contestada judicialmente, pois o Supremo Tribunal Federal pacificou o entendimento de que o critério de renda per capita de um quarto do salário mínimo é estático e inconstitucional, devendo ser extinto.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Benefícios do RGPS, Carência, Acidente do Trabalho e BPC/LOAS"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme a jurisprudência pacificada do Supremo Tribunal Federal (RE 567985 e Tema 27 da Repercussão Geral), o critério de renda familiar mensal per capita inferior a 1/4 do salário mínimo previsto na LOAS é um limite objetivo para a presunção de miséria, mas admite que a miserabilidade seja aferida por outros meios de prova, configurando presunção relativa.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.742/93 (LOAS) e STF (Tema 27)",
+          "autores": "Art. 20, § 3º, da LOAS e Repercussão Geral no RE 567985"
+        }
+      ]
+    },
+    {
+      "vinheta": "Salário-Maternidade e Segurada Especial",
+      "enunciado": "Rosana, segurada especial enquadrada como trabalhadora rural na modalidade de economia familiar, dedicou-se exclusivamente à atividade agrícola em gleba de terra que explora em regime de parceria por vários anos, sem interrupções e sem o auxílio de empregados permanentes.\n\nRecentemente, Rosana deu à luz sua filha e buscou orientação profissional para saber se faz jus ao recebimento do salário-maternidade pelo Regime Geral de Previdência Social, bem como se precisa comprovar período de contribuição anterior para ter acesso ao benefício.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Rosana não faz jus ao salário-maternidade diretamente pelo INSS, devendo pleitear o benefício assistencial de prestação continuada perante o poder público municipal.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Rosana faz jus ao salário-maternidade, exigindo-se, para tanto, a comprovação de exercício de atividade rural no período imediatamente anterior ao parto, ainda que de forma descontínua, dispensado o recolhimento de contribuições facultativas para fins de carência.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Rosana não faz jus ao salário-maternidade, pois as trabalhadoras rurais seguradas especiais estão expressamente excluídas da cobertura deste benefício previdenciário pelo Regime Geral, cabendo apenas auxílio-doença.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Rosana faz jus ao salário-maternidade, mas para isso deve obrigatoriamente comprovar recolhimentos pecuniários mensais equivalentes a dez meses de contribuição prévia na qualidade de segurada especial.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Benefícios do RGPS, Carência, Acidente do Trabalho e BPC/LOAS"
+      ],
+      "comentario": "Gabarito: Letra B. A segurada especial faz jus ao salário-maternidade, conforme o artigo 71 da Lei nº 8.213/91. Nos termos do artigo 39, parágrafo único, da mesma lei, a segurada especial tem direito ao salário-maternidade no valor de um salário mínimo, desde que comprove o exercício da atividade rural ainda que de forma descontínua, nos doze meses imediatamente anteriores ao requerimento do benefício ou ao parto, sendo dispensado o recolhimento de contribuições pecuniárias diretas para essa finalidade. A tese que exige recolhimentos mensais de dez meses confunde o regime da segurada especial com o de outras categorias que exigem carência contributiva. Afirmar a exclusão da segurada especial ou direcionar o caso para o benefício assistencial municipal viola diretamente o texto expresso da legislação previdenciária.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.213/1991",
+          "autores": "Artigos 39, parágrafo único, e 71"
         }
       ]
     },
@@ -1645,6 +3389,246 @@
       ]
     },
     {
+      "vinheta": "Aposentadoria de pessoa com deficiência",
+      "enunciado": "Roberto, pessoa com deficiência física moderada, trabalha como auxiliar administrativo em uma empresa privada há 15 anos. Ele busca o INSS para verificar a possibilidade de aposentadoria por tempo de contribuição, considerando o grau de sua deficiência.\n\nO servidor do INSS informa que, para a concessão, é necessário comprovar o tempo de contribuição específico para o grau de deficiência, além da perícia médica e social para atestar a condição.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica sobre a exigência de tempo de contribuição para o caso de Roberto.",
+      "nivel": "medio",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A aposentadoria para pessoa com deficiência exige tempo de contribuição idêntico ao da aposentadoria programada comum, sendo o grau de deficiência irrelevante para o cálculo.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O tempo de contribuição exigido para deficiência moderada é de 25 anos para homens, independentemente da análise da perícia médica ou social realizada pelo INSS.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Roberto necessita de 29 anos de tempo de contribuição, se homem, para a concessão da aposentadoria por tempo de contribuição na condição de pessoa com deficiência moderada.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A lei veda a aposentadoria por tempo de contribuição para pessoas com deficiência moderada, permitindo o benefício apenas na hipótese de deficiência grave ou severa.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Benefícios do RGPS, Carência, Acidente do Trabalho e BPC/LOAS"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme a Lei Complementar nº 142/2013, a aposentadoria por tempo de contribuição da pessoa com deficiência exige, para deficiência moderada, 29 anos de tempo de contribuição para homens e 24 anos para mulheres. As demais alternativas contrariam a tabela de redução prevista no referido diploma legal.",
+      "referencias": [
+        {
+          "titulo": "Lei Complementar nº 142/2013",
+          "autores": "Artigo 3º, inciso II"
+        }
+      ]
+    },
+    {
+      "vinheta": "Cálculo do salário de benefício",
+      "enunciado": "Júlia, segurada do RGPS, pretende solicitar sua aposentadoria por incapacidade permanente, decorrente de moléstia comum sem relação com o trabalho. Ela possui 25 anos de contribuição e deseja saber como será calculado o valor do seu benefício após as alterações da EC nº 103/2019.\n\nO posto de atendimento do INSS explica que o cálculo considerará a média aritmética de todos os salários de contribuição, aplicando-se um coeficiente sobre esse valor.\n\nSobre o cálculo do salário de benefício na aposentadoria por incapacidade permanente, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O cálculo será feito utilizando apenas os 80% maiores salários de contribuição de todo o período contributivo, descartando-se os 20% menores valores da média.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O benefício será calculado com base em 100% da média dos salários de contribuição, sem qualquer coeficiente redutor, independentemente do tempo de contribuição da segurada.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O valor do benefício será de 70% da média aritmética, mais 1% para cada grupo de 12 contribuições mensais, limitado ao teto do regime geral de previdência.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O benefício corresponderá a 60% da média aritmética dos salários de contribuição, acrescido de 2% para cada ano que exceder a 20 anos de tempo de contribuição.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Benefícios do RGPS, Carência, Acidente do Trabalho e BPC/LOAS"
+      ],
+      "comentario": "Gabarito: Letra D. Após a EC 103/2019, o cálculo da aposentadoria por incapacidade permanente (exceto quando decorrente de acidente de trabalho, doença profissional ou do trabalho) baseia-se em 60% da média aritmética de todos os salários de contribuição, com acréscimo de 2 pontos percentuais para cada ano que exceder 20 anos de tempo de contribuição.",
+      "referencias": [
+        {
+          "titulo": "Emenda Constitucional nº 103/2019",
+          "autores": "Artigo 26, § 2º, inciso III"
+        }
+      ]
+    },
+    {
+      "vinheta": "Pensão por morte e acumulação",
+      "enunciado": "Carlos, viúvo de uma segurada do RGPS, recebe aposentadoria própria e, após o falecimento da esposa, solicita a pensão por morte. O INSS indefere o pedido de acumulação integral, informando que há limitações constitucionais para o recebimento conjunto dos benefícios.\n\nCarlos busca um advogado para esclarecer se é possível acumular a pensão por morte com sua aposentadoria e como deve ser realizado o cálculo em caso de acumulação permitida.\n\nSobre a hipótese narrada, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O segurado pode acumular integralmente ambos os benefícios, desde que comprove dependência econômica exclusiva em relação à segurada falecida.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A acumulação é permitida sem qualquer restrição, desde que a soma dos benefícios não ultrapasse o teto do Regime Geral de Previdência Social.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "É permitida a acumulação, mas o benefício de menor valor sofrerá redução escalonada, sendo mantido o benefício de maior valor integralmente.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A acumulação de pensão por morte com aposentadoria do RGPS é vedada pela Constituição Federal, devendo o segurado optar pelo benefício de maior valor.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Benefícios do RGPS, Carência, Acidente do Trabalho e BPC/LOAS"
+      ],
+      "comentario": "Gabarito: Letra C. A Constituição Federal, alterada pela EC 103/2019, permite a acumulação de pensão por morte com aposentadoria, mas impõe limitações no valor do benefício de menor valor, que deve ser pago com redução escalonada, conforme faixas de salário mínimo.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal de 1988",
+          "autores": "Artigo 201, § 2º-A"
+        }
+      ]
+    },
+    {
+      "vinheta": "Auxílio por incapacidade temporária",
+      "enunciado": "Beatriz, segurada empregada, sofreu uma fratura no braço fora do ambiente de trabalho e precisou se afastar de suas atividades laborais por 90 dias. Ela submeteu-se à perícia médica do INSS, que constatou a incapacidade total e temporária para o trabalho.\n\nO empregador de Beatriz questionou o pagamento dos primeiros dias de afastamento, e Beatriz busca orientação sobre o pagamento do benefício previdenciário e a responsabilidade pelo custeio inicial.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "medio",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A empresa é responsável pelo pagamento da remuneração da segurada empregada durante os primeiros 15 dias consecutivos de afastamento por incapacidade temporária.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O pagamento dos primeiros 15 dias é de responsabilidade exclusiva do sindicato da categoria, não havendo ônus para a empresa ou para o INSS.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A segurada não tem direito a benefício previdenciário, pois a incapacidade decorreu de evento comum e não de acidente de trabalho ou doença ocupacional.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O INSS deve pagar o auxílio por incapacidade temporária desde o primeiro dia de afastamento, sendo vedada a responsabilidade do empregador no período.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Benefícios do RGPS, Carência, Acidente do Trabalho e BPC/LOAS"
+      ],
+      "comentario": "Gabarito: Letra A. Nos termos da Lei nº 8.213/91, cabe à empresa pagar ao segurado empregado o seu salário durante os primeiros 15 dias consecutivos de afastamento da atividade por motivo de incapacidade temporária, cabendo ao INSS o pagamento a partir do 16º dia.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.213/1991",
+          "autores": "Artigo 60, § 3º"
+        }
+      ]
+    },
+    {
+      "vinheta": "BPC/LOAS e renda familiar",
+      "enunciado": "Dona Maria, idosa com 68 anos, vive em condições de miserabilidade com seu filho, que é pessoa com deficiência e também recebe o BPC/LOAS. Ela solicitou o benefício assistencial ao INSS, mas o pedido foi indeferido sob o argumento de que a renda do filho, proveniente de outro BPC, deve ser computada no cálculo da renda familiar per capita.\n\nDiante da negativa, Maria procura um advogado para saber se o benefício recebido pelo filho pode ser excluído do cálculo da renda familiar.\n\nSobre a hipótese, assinale a afirmativa correta à luz da legislação vigente.",
+      "nivel": "medio",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O benefício assistencial só pode ser excluído do cálculo da renda familiar se o segurado comprovar que o filho é seu dependente econômico declarado no Imposto de Renda.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O benefício de prestação continuada concedido a outro idoso ou pessoa com deficiência da mesma unidade familiar não deve ser computado no cálculo da renda per capita.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O benefício de prestação continuada é vedado para núcleos familiares onde já exista um beneficiário, independentemente da renda per capita apurada no caso concreto.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A renda do filho deve ser obrigatoriamente incluída no cálculo da renda familiar, pois a lei veda a exclusão de qualquer benefício assistencial para fins de verificação.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Benefícios do RGPS, Carência, Acidente do Trabalho e BPC/LOAS"
+      ],
+      "comentario": "Gabarito: Letra B. A Lei nº 8.742/93 (LOAS), em seu artigo 20, § 14, estabelece expressamente que o benefício de prestação continuada concedido a pessoa com deficiência ou a idoso do mesmo grupo familiar não será computado para fins de concessão do BPC a outro membro da família.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.742/1993",
+          "autores": "Artigo 20, § 14"
+        }
+      ]
+    },
+    {
+      "vinheta": "Manutenção da qualidade de segurado e carência",
+      "enunciado": "Rogério trabalhou por dez anos consecutivos como analista de sistemas em uma empresa privada, com as contribuições devidamente recolhidas ao Regime Geral de Previdência Social (RGPS). Após ser demitido sem justa causa, Rogério manteve a sua qualidade de segurado por vinte e quatro meses, graças ao período de graça prorrogado por estar em situação de desemprego involuntário registrado perante o órgão competente do Ministério do Trabalho e Emprego. Passados vinte e seis meses da cessação de suas últimas contribuições e já tendo perdido a qualidade de segurado, Rogério foi acometido por uma moléstia grave e incapacitante para o trabalho, sem ter retornado a exercer atividade remunerada nesse intervalo. Considerando que não houve o retorno ao exercício de atividade remunerada e que o segurado não realizou novas contribuições após a perda da qualidade de segurado, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Rogério faz jus ao benefício, uma vez que o tempo de contribuição anterior, por ser superior a dez anos, garante a manutenção da qualidade de segurado de forma vitalícia para fins de benefícios por incapacidade.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Rogério faz jus ao benefício, pois o período de graça decorrente do desemprego involuntário prorroga a qualidade de segurado indefinidamente para fins de carência, independentemente de novas contribuições.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Rogério tem direito ao auxílio por incapacidade temporária de forma imediata, visto que a isenção de carência prevista para doenças graves aplica-se a qualquer pessoa que já tenha contribuído para o RGPS, mesmo após a perda da qualidade de segurado.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Rogério não faz jus ao auxílio por incapacidade temporária, pois, após a perda da qualidade de segurado, exige-se o recolhimento de metade da carência a partir da nova filiação para recuperar o direito ao benefício.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Benefícios do RGPS, Carência, Acidente do Trabalho e BPC/LOAS"
+      ],
+      "comentario": "Gabarito: Letra D. A questão aborda as consequências da perda da qualidade de segurado e a regra de recontagem da carência prevista no Regime Geral de Previdência Social. Conforme o Art. 27-A da Lei nº 8.213/1991, na hipótese de perda da qualidade de segurado, para fins de concessão dos benefícios de auxílio por incapacidade temporária, aposentadoria por incapacidade permanente e salário-maternidade, o segurado deverá contar com metade do número de contribuições exigidas para o cumprimento da carência definida para o benefício a partir da nova filiação. Como Rogério perdeu a qualidade de segurado após o término do período de graça, ele precisará cumprir novamente a metade da carência exigida para o benefício, não bastando o tempo anterior isoladamente. A tese de que o período de graça preserva a carência indefinidamente está incorreta, pois o período de graça possui prazo legal determinado. A isenção de carência para doenças graves dispensa a carência apenas para os segurados que mantêm a qualidade de segurado na data do fato gerador. Por fim, não existe previsão legal que garanta a manutenção da qualidade de segurado de forma vitalícia com base no tempo de contribuição anterior.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.213/1991",
+          "autores": "Art. 27-A e Art. 59"
+        }
+      ]
+    },
+    {
       "vinheta": "Aposentadoria da Pessoa com Deficiência (LC 142/2013)",
       "enunciado": "Roberto, cego monocular desde o nascimento, trabalhou como analista de sistemas em regime CLT por 15 anos, período durante o qual sempre foi classificado como pessoa com deficiência em exames periódicos. Após esse período, sofreu um acidente automobilístico que resultou em paraplegia, agravando seu quadro clínico e exigindo adaptações severas em sua rotina laboral. Roberto pretende requerer a aposentadoria da pessoa com deficiência por tempo de contribuição, somando o tempo anterior à paraplegia com o tempo atual, buscando a aplicação dos redutores previstos na LC 142/2013. O INSS questiona a possibilidade de conversão de graus de deficiência para o cômputo do tempo de contribuição necessário. Considerando que Roberto manteve a condição de pessoa com deficiência durante todo o período contributivo, assinale a afirmativa correta.",
       "nivel": "dificil",
@@ -1841,6 +3825,246 @@
         {
           "titulo": "Lei nº 8.742/1993",
           "autores": "Art. 20, § 14"
+        }
+      ]
+    },
+    {
+      "vinheta": "Aposentadoria especial e conversão de tempo especial em comum",
+      "enunciado": "Roberto trabalhou sob condições especiais prejudiciais à saúde, exposto a agentes químicos nocivos, em uma empresa metalúrgica, no período compreendido entre 02/03/2010 e 12/11/2019, data imediatamente anterior à entrada em vigor da Emenda Constitucional nº 103/2019. Após essa data, Roberto continuou exercendo a mesma atividade na mesma empresa, sem interrupção, até completar os requisitos para requerer sua aposentadoria perante o Instituto Nacional do Seguro Social.\n\nAo analisar o requerimento administrativo protocolado em 15/01/2024, o INSS reconheceu o período anterior a 12/11/2019 como especial, mas aplicou a vedação absoluta à conversão desse tempo especial em comum para fins de concessão de aposentadoria programada comum, glosando o acréscimo temporal pretendido por Roberto.\n\nDiante disso, Roberto procurou você, na qualidade de advogado(a), para obter orientação jurídica precisa acerca da possibilidade de conversão do tempo especial exercido antes da reforma da previdência.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "dificil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O direito à conversão do tempo especial em comum está condicionado à prévia quitação de contribuições adicionais e facultativas por parte do empregador relativas ao risco ambiental da empresa, apuradas retroativamente.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A conversão do tempo especial em comum foi integralmente extinta pela Emenda Constitucional nº 103/2019, alcançando inclusive os períodos trabalhados anteriormente à sua vigência, vedando qualquer aproveitamento posterior.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Roberto possui direito adquirido à conversão do tempo especial em comum, relativo ao período trabalhado até 12 de novembro de 2019, independentemente da data do requerimento administrativo.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A conversão pretendida por Roberto é admitida apenas se ele comprovar que a exposição aos agentes químicos nocivos ocorreu de forma permanente e indissociável de sua jornada diária, mediante laudo técnico emitido exclusivamente por auditor fiscal do trabalho.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Benefícios do RGPS, Carência, Acidente do Trabalho e BPC/LOAS"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme a jurisprudência pacificada do Superior Tribunal de Justiça, firmada sob o rito dos recursos repetitivos (Tema 546) e ratificada pelo Supremo Tribunal Federal, o segurado que exerceu atividade sob condições especiais que prejudiquem a saúde ou a integridade física até a data da publicação da Emenda Constitucional nº 103/2019 tem direito adquirido à conversão desse período em tempo de contribuição comum, mediante a aplicação do multiplicador correspondente, para fins de concessão de qualquer benefício previdenciário, sendo ilegal a recusa do INSS fundamentada exclusivamente na data do requerimento. As demais opções são incorretas pois contrariam o entendimento vinculante sobre o direito adquirido a regime jurídico de contagem de tempo anterior a alterações constitucionais restritivas ou inserem requisitos legais inexistentes na regência do custeio e da prova.",
+      "referencias": [
+        {
+          "titulo": "Superior Tribunal de Justiça - Tema 546 dos Recursos Repetitivos",
+          "autores": "STJ"
+        }
+      ]
+    },
+    {
+      "vinheta": "Salário-maternidade e segurada especial sem comprovação de labor rural",
+      "enunciado": "Dona Francisca, trabalhadora rural na condição de segurada especial, exercendo suas atividades em regime de economia familiar em gleba de terra própria localizada no interior do Estado, requereu o salário-maternidade junto ao INSS após o nascimento de seu filho, ocorrido em 10 de maio de 2024. O pedido foi indeferido administrativamente sob o argumento de que ela não logrou comprovar o efetivo exercício de atividade rural nos doze meses imediatamente anteriores ao nascimento, exigindo a autarquia prova documental contemporânea inequívoca.\n\nInconformada com a negativa e alegando que a atividade rural exercida em regime de economia familiar dispensa o recolhimento de contribuições mensais facultativas para fins de carência do benefício em questão, Francisca busca auxílio profissional para reverter a decisão.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O salário-maternidade devido à segurada especial exige a comprovação do exercício de atividade rural, ainda que de forma descontínua, no período correspondente ao número de meses de carência imediatamente anteriores ao fato gerador.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O benefício pretendido por Dona Francisca é incabível para seguradas especiais, visto que tal prestação social restringe-se exclusivamente às empregadas regidas pela CLT e contribuintes individuais.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A segurada especial é isenta de qualquer comprovação de atividade ou carência para o recebimento do salário-maternidade, bastando a apresentação da certidão de nascimento do dependente.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A carência exigida para a concessão do salário-maternidade à segurada especial computa-se em dobro caso haja comprovação de auxílio eventual de terceiros na lavoura em regime de mútua colaboração.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Benefícios do RGPS, Carência, Acidente do Trabalho e BPC/LOAS"
+      ],
+      "comentario": "Gabarito: Letra A. Nos termos da Lei nº 8.213/91, a concessão do salário-maternidade para a segurada especial depende da comprovação do exercício de atividade rural, ainda que de forma descontínua, nos 12 (doze) meses imediatamente anteriores ao requerimento ou ao parto, correspondendo ao período de carência exigido para essa categoria. As demais alternativas erram ao afirmar isenção absoluta de comprovação, ao excluir indevidamente a segurada especial do rol de beneficiárias ou ao criar requisitos de duplicação de prazos inexistentes na legislação previdenciária.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.213/91",
+          "autores": "Art. 39, Parágrafo Único"
+        }
+      ]
+    },
+    {
+      "vinheta": "Pensão por morte e perda da qualidade de segurado do instituidor",
+      "enunciado": "Juliano trabalhava com registro formal de emprego havia vários anos, mas foi demitido sem justa causa. Após a rescisão ocorrida em 10 de abril de 2023, ele deixou de exercer atividade remunerada abrangida pelo Regime Geral de Previdência Social, passando a usufruir do período de graça legalmente garantido. Ocorre que o prazo de manutenção da qualidade de segurado expirou em 10 de maio de 2024. Juliano veio a falecer em 15 de junho de 2024, em decorrência de enfarte agudo do miocárdio, deixando viúva e um filho menor de idade.\n\nOs dependentes requereram o benefício de pensão por morte junto ao INSS em 10 de julho de 2024, mas o pleito foi sumariamente indeferido ao fundamento de que o instituidor havia perdido a qualidade de segurado na data do óbito.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A perda da qualidade de segurado afeta apenas os benefícios por incapacidade e a aposentadoria programada, nunca alcançando a pensão por morte devida aos dependentes menores de idade.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A pensão por morte é devida aos dependentes, independentemente da perda da qualidade de segurado do instituidor, desde que comprovada a dependência econômica presumida.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O indeferimento do INSS está correto, pois a concessão da pensão por morte pressupõe que o instituidor possua a qualidade de segurado na data do óbito, o que não ocorreu no caso.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O período de graça prorroga-se automaticamente por mais doze meses em caso de morte decorrente de doença cardiovascular grave, garantindo o direito ao benefício.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Benefícios do RGPS, Carência, Acidente do Trabalho e BPC/LOAS"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme o art. 16 e o art. 74 da Lei nº 8.213/91, a pensão por morte é prestação previdenciária devida aos dependentes do segurado que falecer. É requisito essencial e indispensável para a concessão do benefício que o instituidor estivesse ostentando a qualidade de segurado na exata data do óbito. Como o prazo de manutenção da qualidade de segurado havia expirado antes do falecimento, o indeferimento administrativo foi juridicamente escorreito. As demais alternativas divergem frontalmente das normas de regência do RGPS ao ignorarem a exigência da qualidade de segurado ou criarem hipóteses irrelevantes de prorrogação.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.213/91",
+          "autores": "Arts. 15 e 74"
+        }
+      ]
+    },
+    {
+      "vinheta": "Auxílio-acidente e consolidação das lesões decorrentes de acidente de qualquer natureza",
+      "enunciado": "Mário sofreu um grave acidente automobilístico fora do horário de trabalho em 12 de janeiro de 2024, resultando em fraturas complexas no punho esquerdo. Ele foi afastado de suas funções habituais mediante a percepção de auxílio por incapacidade temporária de natureza comum. Após o término do tratamento médico e a alta previdenciária concedida em 10 de maio de 2024, Mário permaneceu com sequelas definitivas que implicaram a redução parcial e definitiva da sua capacidade para o trabalho que habitualmente exercia.\n\nConsiderando que a lesão consolidou-se e que o segurado necessita de orientação sobre a concessão de benefício decorrente da sequela, ele consulta você para saber se faz jus ao auxílio-acidente.\n\nDiante da situação hipotética e à luz da legislação de regência, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Mário faz jus ao auxílio-acidente, pois o benefício é devido, como indenização, ao segurado que, após a consolidação das lesões decorrentes de acidente de qualquer natureza, resultar com sequelas definitivas.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O recebimento de auxílio-acidente exige o cumprimento de carência mínima de doze meses, contados retroativamente a partir da data da alta do auxílio por incapacidade temporária.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O auxílio-acidente é indevido no caso narrado, uma vez que o acidente não ocorreu no percurso ou no exercício da atividade profissional vinculada ao labor.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Para ter direito ao auxílio-acidente, Mário deveria obrigatoriamente comprovar a perda total e permanente da capacidade laborativa, restando inaplicável a redução parcial de funções.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Benefícios do RGPS, Carência, Acidente do Trabalho e BPC/LOAS"
+      ],
+      "comentario": "Gabarito: Letra A. De acordo com o art. 86 da Lei nº 8.213/91, o auxílio-acidente será concedido, como indenização, ao segurado quando, após a consolidação das lesões decorrentes de acidente de qualquer natureza, resultarem sequelas que impliquem redução da capacidade para o trabalho que habitualmente exercia. Diferente do acidente do trabalho estrito, o auxílio-acidente decorrente de acidente de qualquer natureza independe de carência (art. 26, inciso I, da Lei nº 8.213/91). As demais alternativas erram ao restringir o benefício apenas a acidentes laborais, exigir incapacidade total ou exigir carência.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.213/91",
+          "autores": "Arts. 26, I, e 86"
+        }
+      ]
+    },
+    {
+      "vinheta": "BPC/LOAS e inclusão de renda de outro membro no grupo familiar",
+      "enunciado": "Clarice pleiteia a concessão do Benefício de Prestação Continuada (BPC/LOAS) por possuir deficiência de longo prazo que lhe obstrui a participação plena e efetiva na sociedade em igualdade de condições. Na composição do seu grupo familiar, que reside sob o mesmo teto, constam apenas ela, seu cônjuge — que aufere aposentadoria por idade no valor de um salário mínimo — e seu filho maior de idade, que trabalha formalmente como assistente administrativo e recebe remuneração bruta mensal equivalente a um salário mínimo e meio.\n\nO INSS indeferiu o benefício mediante decisão administrativa exarada em 20 de maio de 2024, sob a justificativa de que a renda mensal per capita do grupo familiar ultrapassa o patamar legal estipulado para a caracterização de estado de miserabilidade socioeconômica.\n\nDiante da situação fática apresentada e da legislação de regência acerca do cálculo da renda familiar no BPC, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O benefício de prestação continuada ou previdenciário concedido a outro idoso do grupo familiar deve ser obrigatoriamente computado de forma integral no cálculo da renda familiar per capita para aferição da miserabilidade.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O valor recebido a título de benefício de valor mínimo por idoso integrante da família não é computado no cálculo da renda familiar per capita para fins de BPC.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A renda advinda de trabalho formal de filho maior é integralmente desconsiderada pela legislação na composição do grupo familiar de requerente de BPC/LOAS.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O critério objetivo de renda per capita inferior a um quarto do salário mínimo é absoluto e imutável, não admitindo prova em contrário da situação de vulnerabilidade por outros meios de prova.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Benefícios do RGPS, Carência, Acidente do Trabalho e BPC/LOAS"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme o art. 20, § 14, da Lei nº 8.742/93 (LOAS), o benefício de prestação continuada ou o benefício previdenciário de valor mínimo recebido por idoso integrante da família não será computado para fins do cálculo da renda familiar per capita a que se refere o § 3º do mesmo artigo. Portanto, a alternativa que enuncia essa exclusão legal é a verdadeira. As demais alternativas são falsas por afirmarem o cômputo obrigatório do benefício do idoso, desconsiderarem a renda de membro válido da família sem amparo legal ou tratarem o critério de renda como intransponível, contrariando a jurisprudência pacífica do Supremo Tribunal Federal.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.742/93 (LOAS)",
+          "autores": "Art. 20, §§ 3º e 14"
+        }
+      ]
+    },
+    {
+      "vinheta": "Manutenção da qualidade de segurado e período de graça estendido por desemprego involuntário",
+      "enunciado": "Rogério laborou por mais de dez anos consecutivos com registro formal em carteira de trabalho para determinada sociedade empresária, vindo a ser demitido sem justa causa. Passados vinte e quatro meses da cessação de suas contribuições mensais ao Regime Geral de Previdência Social — RGPS, sem que tenha exercido atividade remunerada nesse interregno e sem ter obtido novo emprego formal, Rogério comprovou devidamente perante o Ministério do Trabalho e Emprego que esteve em situação de desemprego involuntário durante todo o referido período, estando devidamente inscrito no Sistema Nacional de Emprego (SINE). Consta expressamente dos autos do procedimento administrativo que Rogério possui mais de 120 contribuições mensais ininterruptas anteriores à perda do emprego.\n\nPreocupado com a cobertura previdenciária em caso de eventual infortúnio e pretendendo compreender se ainda ostenta a condição de segurado do sistema, Rogério procura você, na qualidade de advogado especialista, para obter a devida orientação jurídica acerca da subsistência de seus vínculos protetivos com o RGPS.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Previdenciário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Rogério mantém a qualidade de segurado por prazo indeterminado em virtude de possuir mais de dez anos de contribuição ininterrupta, independentemente do registro posterior de desemprego involuntário junto ao Ministério do Trabalho e Emprego.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Rogério perdeu a qualidade de segurado após o transcurso de doze meses da rescisão contratual, uma vez que o acréscimo legal por desemprego involuntário é limitado impreterivelmente a seis meses, independentemente do histórico de contribuições.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Rogério preserva a qualidade de segurado, pois o período de graça básico de doze meses foi acrescido de mais doze meses em virtude da comprovação oportuna do desemprego involuntário e do seu histórico contributivo superior a 120 meses.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Rogério perdeu a qualidade de segurado no exato momento em que completou doze meses sem verbas contributivas, porquanto o recebimento efetivo de parcelas de seguro-desemprego seria requisito imprescindível e exclusivo para qualquer prorrogação.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Benefícios do RGPS, Carência, Acidente do Trabalho e BPC/LOAS"
+      ],
+      "comentario": "Gabarito: Letra C. A questão aborda as regras de manutenção da qualidade de segurado e o período de graça estabelecidos pelo artigo 15 da Lei nº 8.213/1991. Nos termos do inciso II e do § 2º do referido dispositivo legal, o segurado que perde o emprego mantém a qualidade de segurado, independentemente de contribuições, por até 12 meses. Esse prazo básico é acrescido de mais 12 meses caso o segurado conte com mais de 120 contribuições mensais sem interrupção que acarrete a perda da qualidade de segurado e, cumulativamente, haja a comprovação de situação de desemprego involuntário perante o órgão competente do Ministério do Trabalho e Emprego. Como Rogério preencheu todos os requisitos cumulativos exigidos pela norma de regência, o seu período de graça estendeu-se adequadamente pelo patamar máximo de vinte e quatro meses. A tese de prorrogação limitada a seis meses é flagrantemente equivocada por ignorar a dobra legal aplicável aos segurados de longa trajetória contributiva em situação de desemprego. A tese de manutenção por prazo indeterminado contraria o princípio da temporariedade do vínculo com o RGPS. Por fim, a tese que condiciona a prorrogação ao recebimento exclusivo de seguro-desemprego viola a literalidade da legislação previdenciária, que exige expressamente a comprovação da situação de desemprego involuntário por meio de inscrição no SINE ou órgãos congêneres, não exigindo como pressuposto absoluto o percebimento pecuniário da benesse trabalhista.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.213/1991",
+          "autores": "Artigo 15, inciso II e § 2º"
         }
       ]
     }

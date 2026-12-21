@@ -4,58 +4,84 @@
   "peso_prova_1_fase": 5,
   "status": "concluida",
   "gerado_em": "2026-12-17T19:39:20.496185Z",
-  "atualizado_em": "2026-12-17T19:41:59.824859Z",
-  "meta_questoes": 75,
-  "total_questoes": 75,
+  "atualizado_em": "2026-12-21T03:46:40.927147Z",
+  "meta_questoes": 100,
+  "meta_disciplina": 100,
+  "total_questoes": 100,
   "topicos_concluidos": 5,
   "total_topicos": 5,
   "progresso_topicos": {
     "Sistema Tributário Nacional, Espécies Tributárias e Competência": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 6,
+      "medio": 7,
+      "dificil": 7,
+      "total": 20,
+      "meta": 20,
+      "meta_por_nivel": {
+        "facil": 6,
+        "medio": 7,
+        "dificil": 7
+      }
     },
     "Limitações ao Poder de Tributar: Princípios Tributários e Imunidades": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 6,
+      "medio": 7,
+      "dificil": 7,
+      "total": 20,
+      "meta": 20,
+      "meta_por_nivel": {
+        "facil": 6,
+        "medio": 7,
+        "dificil": 7
+      }
     },
     "Obrigação Tributária, Sujeição Passiva, Responsabilidade e Denúncia Espontânea": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 6,
+      "medio": 7,
+      "dificil": 7,
+      "total": 20,
+      "meta": 20,
+      "meta_por_nivel": {
+        "facil": 6,
+        "medio": 7,
+        "dificil": 7
+      }
     },
     "Crédito Tributário: Lançamento, Suspensão, Extinção e Exclusão": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 6,
+      "medio": 7,
+      "dificil": 7,
+      "total": 20,
+      "meta": 20,
+      "meta_por_nivel": {
+        "facil": 6,
+        "medio": 7,
+        "dificil": 7
+      }
     },
     "Impostos em Espécie, Reforma Tributária, Dívida Ativa e Execução Fiscal": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 6,
+      "medio": 7,
+      "dificil": 7,
+      "total": 20,
+      "meta": 20,
+      "meta_por_nivel": {
+        "facil": 6,
+        "medio": 7,
+        "dificil": 7
+      }
     }
   },
   "distribuicao_niveis": {
-    "facil": 25,
-    "medio": 25,
-    "dificil": 25
+    "facil": 30,
+    "medio": 35,
+    "dificil": 35
   },
   "distribuicao_gabaritos": {
-    "D": 24,
-    "A": 21,
-    "C": 14,
-    "B": 16
+    "D": 29,
+    "A": 28,
+    "C": 21,
+    "B": 22
   },
   "questoes": [
     {
@@ -255,6 +281,46 @@
         {
           "titulo": "Constituição da República Federativa do Brasil de 1988",
           "autores": "Art. 158, III"
+        }
+      ]
+    },
+    {
+      "vinheta": "Competência Tributária e Contribuições Especiais",
+      "enunciado": "O Estado Gama decidiu instituir, por meio de lei ordinária estadual publicada no exercício financeiro anterior à cobrança, uma contribuição social cobrada de seus próprios servidores públicos estatutários ativos, inativos e pensionistas, com o objetivo exclusivo e expresso de custear o sistema de previdência social próprio dos servidores estaduais, havendo previsão expressa na Constituição Federal e lei de regência sobre a matéria.\n\nInconformado com a exação, o sindicato representativo da categoria procurou você, na qualidade de advogado(a), para obter um parecer jurídico acerca da constitucionalidade da instituição dessa contribuição social por lei estadual.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Tributário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A contribuição previdenciária de servidores públicos estaduais, embora prevista na Constituição Federal, exige necessariamente prévia autorização em lei complementar estadual para ser cobrada.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A instituição de contribuição social por estados membros é vedada de forma absoluta pela Constituição Federal, cabendo tal competência tributária exclusiva à União.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O Estado Gama possui plena competência tributária para instituir a contribuição previdenciária de seus servidores por meio de lei ordinária, destinando-a ao custeio do respectivo regime próprio.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O Estado Gama somente poderia criar a referida contribuição social se o fizesse por meio de lei complementar federal aprovada pelo Congresso Nacional, dada a rigidez do pacto federativo.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Sistema Tributário Nacional, Espécies Tributárias e Competência"
+      ],
+      "comentario": "Gabarito: Letra C. A Constituição Federal, em seu Art. 149, § 1º, estabelece expressamente que os Estados, o Distrito Federal e os Municípios podem instituir contribuição cobrada de seus servidores, para o custeio de regime próprio de previdência social, possuindo competência tributária para essa espécie no âmbito de sua atuação. A exigência para a instituição é de lei em sentido estrito (ordinária), sendo plenamente válida a atuação do Estado Gama. As demais proposições estão incorretas porque os estados membros possuem competência própria e direta prevista na própria Carta Magna para instituir contribuições para o custeio de seus regimes próprios, não havendo reserva absoluta para a União, nem exigência de lei complementar federal ou lei complementar estadual para essa finalidade específica.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal de 1988",
+          "autores": "Art. 149, § 1º"
         }
       ]
     },
@@ -459,6 +525,86 @@
       ]
     },
     {
+      "vinheta": "Competência Tributária e Contribuições de Intervenção no Domínio Econômico",
+      "enunciado": "A União Federal editou lei complementar instituindo uma nova contribuição de intervenção no domínio econômico (CIDE) incidente sobre a importação e a comercialização de combustíveis, com o objetivo específico de financiar programas de infraestrutura viária e subsidiar o transporte público em regiões metropolitanas.\n\nDeterminado Estado da Federação, pretendendo aumentar sua arrecadação na mesma base econômica, editou lei ordinária estadual criando um adicional sobre a referida exação federal, sob o argumento de que a conservação das rodovias estaduais é de interesse local.\n\nA sociedade empresária Combustíveis do Sul Ltda., com sede na capital daquele Estado, inconformada com a exigência cumulativa do adicional estadual, procurou você, na qualidade de advogado(a), para prestar-lhe a devida orientação jurídica, considerando o exato teor da Constituição Federal de 1988.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Tributário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Estado poderia instituir a exação por meio de lei complementar, mas a utilização de lei ordinária estadual violou o princípio da reserva legal qualificada.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A lei estadual é válida, desde que o produto da arrecadação do adicional seja integralmente vinculado à manutenção das rodovias de jurisdição estadual.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A exigência do adicional estadual configura bitributação legítima, uma vez que os entes federados possuem competência comum para intervir no domínio econômico.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O Estado é incompetente para criar o adicional, pois a instituição de contribuições de intervenção no domínio econômico é competência privativa da União.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Sistema Tributário Nacional, Espécies Tributárias e Competência"
+      ],
+      "comentario": "Gabarito: Letra D. A competência para instituir Contribuições de Intervenção no Domínio Econômico (CIDE) é privativa da União, nos termos do art. 149 da Constituição Federal de 1988. Os Estados, o Distrito Federal e os Municípios não possuem competência constitucional para criar tributos dessa espécie ou adicionais sobre exações federais de intervenção econômica, pois a repartição constitucional de competências tributárias veda a invasão desse domínio legislativo. A tentativa estadual é inconstitucional por usurpação de competência privativa da União. As demais opções são incorretas porque a vinculação de receita não sana o vício de incompetência material do ente federado, a situação não configura bitributação legítima já que a competência tributária para CIDE é exclusiva da União, e a exigência de lei complementar aplica-se apenas a hipóteses específicas da União, além de não sanar a incompetência absoluta do Estado.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil de 1988",
+          "autores": "Art. 149"
+        }
+      ]
+    },
+    {
+      "vinheta": "Conceito de Tributo e Natureza Jurídica Específica",
+      "enunciado": "O Município Gama promulgou lei ordinária criando uma tarifa obrigatória de limpeza urbana e manejo de resíduos sólidos domiciliares, cobrada anualmente de todos os proprietários de imóveis situados na zona urbana, independentemente de solicitação de serviço público específico e divisível.\n\nA norma municipal estabeleceu que o não pagamento da referida tarifa implicaria protesto extrajudicial e inscrição em dívida ativa, com incidência de multa moratória e juros de mora típicos de obrigações tributárias, além de prever a execução fiscal para a cobrança judicial dos valores inadimplidos.\n\nA associação de moradores local questiona a legalidade da cobrança compulsória e coercitiva sob a denominação de tarifa, buscando saber a real natureza jurídica da exação.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Tributário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Trata-se de empréstimo compulsório disfarçado, cuja criação exige lei complementar federal, tornando a lei municipal formalmente inconstitucional por vício de iniciativa.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A exação possui natureza jurídica de taxa, sendo irrelevante o nomen juris atribuído pelo legislador municipal, aplicando-se integralmente o regime jurídico tributário.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A cobrança é válida como preço público, pois a legislação municipal expressamente qualificou a prestação como tarifa, afastando as limitações constitucionais ao poder de tributar.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A cobrança configura contribuição de melhoria, exigindo a comprovação de valorização imobiliária decorrente de obra pública municipal anterior para sua validade jurídica.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Sistema Tributário Nacional, Espécies Tributárias e Competência"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme o art. 4º do Código Tributário Nacional, a natureza jurídica específica do tributo é determinada pelo fato gerador da respectiva obrigação, sendo irrelevantes para qualificá-la a denominação e as demais características formais adotadas pela lei. Como a cobrança instituída pelo Município é compulsória, decorre de serviço público divisível prestado ou posto à disposição e utiliza-se de prerrogativas públicas de cobrança (inscrição em dívida ativa e execução fiscal), trata-se materialmente de taxa, e não de tarifa ou preço público. As demais alternativas são falsas porque a natureza tributária não se submete à vontade do legislador local, não se trata de empréstimo compulsório já que não há hipótese constitucional para tal, e tampouco de contribuição de melhoria, que exige obra pública causadora de valorização imobiliária específica.",
+      "referencias": [
+        {
+          "titulo": "Código Tributário Nacional",
+          "autores": "Art. 3º e Art. 4º"
+        }
+      ]
+    },
+    {
       "vinheta": "Competência Tributária e Empréstimo Compulsório",
       "enunciado": "A União Federal editou lei complementar instituindo empréstimo compulsório com a finalidade exclusiva de atender às despesas extraordinárias decorrentes de calamidade pública de grande proporção ocorrida na região Norte do país.\n\nA norma federal estabeleceu que o produto da arrecadação seria vinculado integralmente ao custeio de ações emergenciais de reconstrução, determinando ainda que a cobrança ocorreria no mesmo exercício financeiro da publicação da referida lei complementar.\n\nIncomodada com a exigência, a Associação Nacional dos Contribuintes procurou você, na qualidade de advogado(a), para prestar a devida orientação jurídica acerca da validade constitucional da instituição desse empréstimo compulsório.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
       "nivel": "dificil",
@@ -490,7 +636,7 @@
       "topicos": [
         "Sistema Tributário Nacional, Espécies Tributárias e Competência"
       ],
-      "comentario": "Gabarito: Letra A. Conforme o art. 148, inciso I, da Constituição Federal, a União pode instituir empréstimo compulsório, mediante lei complementar, para atender a despesas extraordinárias, decorrentes de calamidade pública ou de guerra externa. O parágrafo único do mesmo artigo estabelece expressamente que a lei dele exsurge excepciona a regra geral de anterioridade, determinando que a exceção ao princípio da anterioridade anual e nonagesimal prevista no art. 150, III, 'b' e 'c' não se aplica ao empréstimo compulsório por calamidade pública, sendo cobrado no mesmo exercício financeiro. A alternativa A erra ao afirmar que houve violação à anterioridade; a alternativa C erra ao exigir lei ordinária, quando a Constituição exige lei complementar; a alternativa D erra ao afirmar que a vinculação é vedada, sendo que o art. 167, inciso IV, da CF/88 ressalva expressamente a destinação de recursos para calamidade pública.",
+      "comentario": "Gabarito: Letra A. A exigência é plenamente constitucional, pois, conforme o art. 148, inciso I, da Constituição Federal, a União pode instituir empréstimo compulsório, mediante lei complementar, para atender a despesas extraordinárias decorrentes de calamidade pública de grande proporção, estando a referida exação expressamente dispensada de observar o princípio da anterioridade de exercício, de acordo com o parágrafo único do mesmo artigo que excepciona a regra do art. 150, inciso III, alíneas 'b' e 'c'. A tese de que o tributo é inválido por exigir lei ordinária em vez de lei complementar é falsa, pois a Constituição exige justamente lei complementar para a matéria. O argumento de que o empréstimo seria inconstitucional por violar a anterioridade anual é falso, visto que o texto constitucional afasta expressamente essa exigência em caso de calamidade pública. Por fim, a tese de que a vinculação da receita arrecadada seria vedada é incorreta, pois o art. 167, inciso IV, da CF/88 ressalva expressamente a destinação de recursos para calamidade pública.",
       "referencias": [
         {
           "titulo": "Constituição da República Federativa do Brasil de 1988",
@@ -530,7 +676,7 @@
       "topicos": [
         "Sistema Tributário Nacional, Espécies Tributárias e Competência"
       ],
-      "comentario": "Gabarito: Letra D. Segundo o art. 78 e o art. 79, inciso II, do Código Tributário Nacional, bem como a jurisprudência pacífica do Supremo Tribunal Federal, as taxas cobradas por estados, Distrito Federal ou municípios dependem necessariamente da efetiva prestação de serviços públicos específicos e divisíveis postos à disposição do contribuinte ou do exercício regular do poder de polícia. A cobrança desvinculada de atividade estatal específica viola o art. 145, II, da CF/88, consubstanciando taxa inconstitucional (muitas vezes com natureza de imposto disfarçado). A alternativa A está incorreta porque o poder de polícia exige atuação efetiva e concreta. A alternativa C está incorreta pois CIDE é de competência exclusiva da União. A alternativa D está incorreta porque taxas podem ser criadas por lei ordinária.",
+      "comentario": "Gabarito: Letra D. Nos termos do art. 145, inciso II, da CF/88 e dos arts. 77, 78 e 79, inciso II, do Código Tributário Nacional, a taxa é tributo vinculado: só pode ser cobrada em razão do exercício regular do poder de polícia ou da utilização, efetiva ou potencial, de serviço público específico e divisível. A exação cobrada anualmente das empresas de factoring, independentemente de qualquer atividade estatal específica, não possui o fato gerador próprio de taxa e configura imposto disfarçado, sendo inconstitucional. A tese de que a cobrança seria nula exclusivamente por ter sido instituída por lei ordinária é falsa, pois taxas podem ser criadas por lei ordinária. A tese de que o tributo seria legítimo como contribuição de intervenção no domínio econômico é falsa, pois a CIDE é de competência exclusiva da União (art. 149 da CF/88). A tese de que a exação seria válida como taxa ainda que ausente o exercício do poder de polícia é falsa, pois a taxa de polícia pressupõe o exercício regular desse poder pelo ente tributante (art. 78 do CTN); a mera competência genérica para fiscalizar atividades econômicas não autoriza a cobrança.",
       "referencias": [
         {
           "titulo": "Código Tributário Nacional e Constituição Federal",
@@ -570,7 +716,7 @@
       "topicos": [
         "Sistema Tributário Nacional, Espécies Tributárias e Competência"
       ],
-      "comentario": "Gabarito: Letra C. Conforme o art. 155, inciso III, da Constituição Federal, a competência para instituir o Imposto sobre a Propriedade de Veículos Automotores (IPVA) pertence aos Estados e ao Distrito Federal. Nos termos do art. 158, inciso III, da CF/88, pertence aos Municípios o produto da arrecadação do imposto do Estado sobre a propriedade de veículos automotores licenciados em seus territórios, na proporção de 50%. Portanto, a retenção de metade do valor pelo Estado e o repasse de 50% ao município estão rigorosamente corretos, sendo descabida a tese de que a competência do IPVA é municipal ou que o repasse deva ser integral. A alternativa D é falsa pois a entrega constitucional de receitas tributárias é vinculada de forma automática, não se condicionando a critérios discricionários estaduais.",
+      "comentario": "Gabarito: Letra C. O pleito municipal é improcedente, visto que a competência para instituir o IPVA é dos estados, sendo obrigatória a entrega aos municípios de apenas 50% do produto da arrecadação. A tese de que o estado poderia reter o percentual caso o município não aplique os recursos em infraestrutura é falsa, pois a entrega constitucional de receitas tributárias é vinculada e automática, não se condicionando a critérios discricionários. A alegação de que a competência para instituir e arrecadar o IPVA seria dos municípios é incorreta, pois, nos termos do art. 155, inciso III, e do art. 158, inciso III, da Constituição Federal, o imposto pertence originariamente aos Estados e ao Distrito Federal, cabendo aos municípios apenas 50% do produto da arrecadação dos veículos licenciados em seus territórios.",
       "referencias": [
         {
           "titulo": "Constituição da República Federativa do Brasil de 1988",
@@ -610,7 +756,7 @@
       "topicos": [
         "Sistema Tributário Nacional, Espécies Tributárias e Competência"
       ],
-      "comentario": "Gabarito: Letra D. A bitributação ocorre quando dois ou mais entes políticos distintos (ex: União e Estado) tributam o mesmo fato gerador, situação excepcional vedada pela Constituição, salvo as hipóteses de competência residual. Por outro lado, o bis in idem ocorre quando o mesmo ente federado (no caso, a União) tributa duas vezes o mesmo fato gerador ou a mesma base econômica por meio de tributos distintos. O bis in idem não é proibido no ordenamento jurídico brasileiro, desde que haja previsão constitucional válida para a instituição de ambas as exações. As alternativas A, C e D erram ao conceituar incorretamente a bitributação ou ao estender vício inexistente à atuação legítima da União.",
+      "comentario": "Gabarito: Letra D. A hipótese configura bis in idem lícito, pois a União pode instituir múltiplos tributos sobre o mesmo fato gerador ou base econômica, desde que haja expressa autorização constitucional para a criação das exações. A alegação de bitributação internacional não procede, pois esta ocorre entre soberanias distintas e não no mercado interno. A tese de que haveria bitributação vedada pela Constituição ou bitributação horizontal entre entes da mesma esfera é falsa, pois a bitributação em sentido estrito ocorre quando entes políticos distintos tributam o mesmo fato gerador, situação diversa do bis in idem praticado pelo mesmo ente.",
       "referencias": [
         {
           "titulo": "Jurisprudência do Supremo Tribunal Federal e Teoria Geral do Direito Tributário",
@@ -650,11 +796,91 @@
       "topicos": [
         "Sistema Tributário Nacional, Espécies Tributárias e Competência"
       ],
-      "comentario": "Gabarito: Letra A. Conforme o art. 154, inciso I, da Constituição Federal, compete à União instituir impostos não previstos nos artigos anteriores (impostos residuais), desde que sejam não-cumulativos e não tenham fato gerador ou base de cálculo próprios dos impostos discriminados na própria Constituição. Além disso, a exigência constitucional expressa é de que sejam criados por meio de lei complementar. Logo, a União detém a competência residual para impostos, afastando a tese do Estado Delta. A alternativa A está incorreta porque os estados não possuem impostos residuais (possuem apenas capacidade para taxas e IPVA/ICMS previstos); a alternativa C é falsa pois a exigência é de lei complementar; e a alternativa D erra pois a própria Constituição autoriza expressamente a criação residual de impostos.",
+      "comentario": "Gabarito: Letra A. A ação é improcedente, visto que a Constituição Federal atribui privativamente à União a competência residual para instituir novos impostos, exigindo-se lei complementar e respeitando-se a não-cumulatividade. A tese de que o imposto residual seria inválido por exigir lei ordinária é falsa, pois o art. 154, inciso I, da CF/88 exige expressamente lei complementar. A alegação de que a competência residual pertenceria aos estados e ao Distrito Federal é incorreta, pois os entes estaduais não possuem competência para impostos residuais. Por fim, o imposto não viola a tipicidade estrita, já que a própria Constituição autoriza expressamente a criação de tributos residuais.",
       "referencias": [
         {
           "titulo": "Constituição da República Federativa do Brasil de 1988",
           "autores": "Art. 154, I"
+        }
+      ]
+    },
+    {
+      "vinheta": "Competência Tributária e Contribuições de Seguridade Social",
+      "enunciado": "A União Federal instituiu, por meio de lei ordinária, uma nova contribuição social destinada ao custeio do sistema de seguridade social, incidente sobre o faturamento das empresas de tecnologia da informação. A referida norma estabeleceu que o produto da arrecadação seria integralmente destinado ao financiamento de despesas correntes de custeio administrativo da administração pública federal centralizada, sem qualquer vinculação à saúde, previdência ou assistência social.\n\nDiante do questionamento levantado pela Federação Nacional das Empresas de Tecnologia quanto à constitucionalidade da exação, você, como consultor jurídico, deve analisar se a destinação da receita e o veículo legislativo adotado guardam consonância com o texto constitucional vigente.\n\nAssinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Tributário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A contribuição é inconstitucional, pois as contribuições sociais possuem destinação vinculada à seguridade social, sendo vedado o desvio de finalidade para custeio de despesas administrativas gerais da administração pública.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A exação é legítima, pois a competência residual da União permite a criação de novas fontes de custeio para a administração pública, desde que respeitado o princípio da anterioridade nonagesimal e a lei complementar.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O tributo é válido, uma vez que a destinação dos recursos arrecadados por contribuições sociais é discricionária do Poder Executivo, podendo ser alocada no orçamento fiscal para cobrir despesas correntes de qualquer natureza.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A instituição da contribuição por meio de lei ordinária é válida, pois o princípio da legalidade tributária permite a criação de contribuições sociais por lei ordinária, sendo irrelevante a destinação da receita para a validade do tributo.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Sistema Tributário Nacional, Espécies Tributárias e Competência"
+      ],
+      "comentario": "Gabarito: Letra A. As contribuições sociais, nos termos dos Art. 149 e Art. 195 da Constituição Federal, possuem natureza vinculada. A finalidade do custeio da seguridade social é elemento essencial da hipótese de incidência e da destinação do produto da arrecadação. O desvio da verba para o custeio de atividades administrativas gerais (orçamento fiscal) viola a finalidade constitucional do tributo, configurando vício material. Embora as contribuições sociais possam ser criadas por lei ordinária, a destinação é constitucionalmente vinculada, tornando nula a norma que altera a finalidade específica do tributo.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil de 1988",
+          "autores": "Art. 149 e Art. 195"
+        }
+      ]
+    },
+    {
+      "vinheta": "Repartição Constitucional de Receitas e Impostos Estaduais",
+      "enunciado": "O Estado Alfa, com o objetivo de aumentar a arrecadação para investimentos em infraestrutura urbana, editou lei estadual instituindo um adicional sobre o Imposto sobre a Propriedade de Veículos Automotores (IPVA) de veículos de luxo. A lei determinou que 50% do montante arrecadado com esse adicional seria repassado aos Municípios em cujo território os veículos estivessem licenciados.\n\nInconformada, a Associação dos Proprietários de Veículos de Luxo questiona a validade da repartição das receitas e a própria competência do Estado para instituir o adicional com destinação específica, consultando você sobre a legalidade da medida, considerando que a Constituição Federal não prevê a criação de adicionais ao IPVA.\n\nAssinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Tributário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A repartição de receitas é matéria que pode ser disciplinada por lei estadual, desde que haja autorização prévia da Assembleia Legislativa, respeitando-se a autonomia financeira dos entes federativos locais.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A lei estadual é inconstitucional por vício de competência, pois a Constituição Federal não autoriza a instituição de adicionais sobre o IPVA, sendo a repartição de 50% aos municípios uma regra imutável sobre o imposto original.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A instituição do adicional é válida, pois o IPVA é imposto de competência estadual e o ente federativo possui autonomia plena para definir a alíquota, a base de cálculo e a repartição do produto da arrecadação.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O Estado possui competência para instituir adicionais sobre impostos estaduais, desde que assegure o repasse de pelo menos 25% do produto arrecadado aos Municípios, seguindo a regra geral de repartição do ICMS.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Sistema Tributário Nacional, Espécies Tributárias e Competência"
+      ],
+      "comentario": "Gabarito: Letra B. O Art. 158, III, da Constituição Federal estabelece que pertence aos Municípios 50% do produto da arrecadação do IPVA. Trata-se de uma regra constitucional rígida de repartição de receitas tributárias. O ente estadual não possui competência para criar adicionais sobre impostos estaduais que não estejam expressamente previstos na Constituição, nem modificar a regra de partilha ou criar mecanismos que alterem a distribuição constitucionalmente estabelecida, sob pena de violação ao pacto federativo e à autonomia municipal.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil de 1988",
+          "autores": "Art. 158, inciso III"
         }
       ]
     },
@@ -859,6 +1085,46 @@
       ]
     },
     {
+      "vinheta": "Limitações ao Poder de Tributar: Princípio da Anterioridade Anual",
+      "enunciado": "O Estado Alfa, enfrentando grave desequilíbrio nas contas públicas, publicou no dia 15 de novembro de 2026 uma lei ordinária estadual instituindo um novo imposto de sua competência, com a alíquota fixada em lei.\n\nO secretário da fazenda estadual determinou a cobrança do referido imposto a partir de 1º de janeiro de 2027, alegando que o princípio da anterioridade já estaria devidamente atendido com a virada do exercício financeiro.\n\nA sociedade empresária Alpha Comércio Ltda., inconformada com a exigência imediata, procurou seu escritório de advocacia para saber se a cobrança planejada pelo Estado respeita as normas constitucionais de regência.\n\nConsiderando que a lei não previu nenhuma outra condição específica de eficácia além da própria publicação, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Tributário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A exigência do imposto a partir de 1º de janeiro de 2027 é inconstitucional por ofender exclusivamente o princípio da anterioridade anual, visto que o exercício financeiro não pode ser fracionado.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A cobrança pretendida pelo Estado Alfa em 1º de janeiro de 2027 viola o princípio da anterioridade nonagesimal, pois devem transcorrer noventa dias da publicação da lei, mesmo respeitado o exercício financeiro.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A cobrança a partir de 1º de janeiro de 2027 é válida, pois a anterioridade nonagesimal não se aplica aos impostos estaduais, restando exigível apenas a anterioridade de exercício.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A conduta do Estado Alfa está integralmente correta, pois a instituição de imposto por lei publicada em novembro respeita plenamente tanto a anterioridade anual quanto a nonagesimal com a virada do ano.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Limitações ao Poder de Tributar: Princípios Tributários e Imunidades"
+      ],
+      "comentario": "Gabarito: Letra B. A questão aborda a aplicação cumulativa dos princípios da anterioridade anual e da anterioridade nonagesimal. Conforme o Artigo 150, inciso III, alíneas 'b' e 'c', da Constituição Federal, é vedado aos entes federados cobrar tributos antes de decorrido o exercício financeiro em que haja sido publicada a lei que os instituiu ou aumentou, bem como antes de decorridos noventa dias da data da publicação. No caso narrado, a lei foi publicada em 15 de novembro de 2026. Embora a anterioridade anual seja respeitada com a cobrança em 1º de janeiro do ano seguinte, a anterioridade nonagesimal não foi cumprida, pois não transcorreu o prazo mínimo de noventa dias entre a publicação e a cobrança. A tese que aponta a violação da anterioridade nonagesimal é a correta. As demais alternativas são falsas porque afirmam a validade integral da cobrança ignorando o prazo nonagesimal, limitam a inconstitucionalidade apenas à anterioridade anual ou afastam incorretamente a aplicação da noventena para impostos estaduais.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil de 1988",
+          "autores": "Artigo 150, inciso III, alíneas 'b' e 'c'"
+        }
+      ]
+    },
+    {
       "vinheta": "Princípio da Isonomia Tributária",
       "enunciado": "O Estado Beta editou lei ordinária em 10 de janeiro de 2026 estabelecendo alíquotas progressivas de IPVA de acordo com a capacidade contributiva presumida pelo valor venal dos veículos terrestres automotores.\n\nContudo, a mesma lei previu expressamente uma alíquota zero para todos os veículos fabricados dentro do território estadual, enquanto manteve a alíquota padrão de 4% para os veículos idênticos fabricados em outros estados da federação.\n\nA associação representativa de concessionárias de veículos importados e de outros estados procurou você, na qualidade de advogado(a), para prestar a devida orientação jurídica acerca da validade da referida norma.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
       "nivel": "medio",
@@ -1059,6 +1325,90 @@
       ]
     },
     {
+      "vinheta": "Imunidade tributária dos fonogramas e videofonogramas musicais (Imunidade Musical)",
+      "enunciado": "A sociedade empresária Gravadora Ritmos do Brasil Ltda. produziu, em estúdio localizado no território nacional, um álbum com canções inéditas compostas e interpretadas por artistas brasileiros. A distribuição do álbum foi planejada em duas modalidades: venda de discos em mídias ópticas físicas (CDs) e disponibilização de arquivos digitais para download pago.\n\nO Estado Alfa notificou a sociedade empresária exigindo o recolhimento do Imposto sobre Operações relativas à Circulação de Mercadorias e Prestação de Serviços (ICMS) sobre todas as vendas realizadas. O fisco estadual sustentou que a imunidade tributária abrange apenas livros e periódicos impressos, não se aplicando à indústria fonográfica física ou digital.\n\nDiante desse cenário fático, os administradores da gravadora procuraram você para, na qualidade de advogado(a), prestar a devida orientação jurídica. Assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Tributário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A cobrança é indevida apenas para as vendas físicas efetuadas a órgãos públicos, permanecendo os arquivos digitais e as vendas ao público geral plenamente tributáveis.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A cobrança do ICMS é indevida em ambas as modalidades, pois a imunidade constitucional alcança fonogramas e videofonogramas produzidos no Brasil, seus suportes materiais e arquivos digitais.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A cobrança do ICMS é devida em relação às mídias físicas e aos arquivos digitais, pois a imunidade fonográfica beneficia exclusivamente os autores e intérpretes pessoas físicas.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A cobrança é legítima em relação aos arquivos digitais, mas indevida quanto às mídias físicas, uma vez que a imunidade constitucional se restringe a bens materiais tangíveis.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Limitações ao Poder de Tributar: Princípios Tributários e Imunidades"
+      ],
+      "comentario": "Gabarito: Letra B. A tese correta decorre da regra estampada no Art. 150, inciso VI, alínea 'e', da Constituição Federal, acrescido pela Emenda Constitucional nº 75/2013. O dispositivo veda a instituição de impostos sobre fonogramas e videofonogramas musicais produzidos no Brasil contendo obras musicais ou literomusicais de autores brasileiros e/ou obras em geral interpretadas por artistas brasileiros, bem como os suportes materiais ou arquivos digitais que os contenham. Portanto, o ICMS não incide sobre a venda das mídias físicas nem sobre o download dos arquivos digitais produzidos sob as condições constitucionais. As demais teses são falsas por limitarem indevidamente a imunidade tributária, seja restringindo-a a bens tangíveis, seja afastando-a dos arquivos digitais, ou criando condicionantes de vendas a órgãos públicos e restrições a pessoas jurídicas sem amparo constitucional.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil de 1988",
+          "autores": "Art. 150, VI, 'e'"
+        }
+      ]
+    },
+    {
+      "vinheta": "Imunidade tributária subjetiva e a restrição às entidades sindicais dos trabalhadores",
+      "enunciado": "O Sindicato dos Trabalhadores na Indústria Metalúrgica do Município Beta e o Sindicato das Indústrias Metalúrgicas do Estado Gama (entidade patronal) adquiriram, cada qual, um prédio urbano situado no Município Beta com a finalidade exclusiva de ali instalarem suas sedes administrativas e prestar serviços institucionais.\n\nNo exercício financeiro seguinte, a Secretaria de Finanças do Município Beta efetuou o lançamento do Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU) sobre os imóveis de ambas as entidades. Inconformadas, as diretorias de ambos os sindicatos apresentaram impugnação administrativa alegando o gozo de imunidade tributária constitucional.\n\nDiante dessa situação hipotética, assinale a opção que apresenta, corretamente, a orientação jurídica prestada aos sindicatos.",
+      "nivel": "medio",
+      "area": "Direito Tributário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Apenas o Sindicato dos Trabalhadores faz jus à imunidade tributária do IPTU, visto que a Constituição Federal não estendeu essa garantia às entidades sindicais patronais.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Nenhum dos dois sindicatos goza de imunidade tributária, haja vista que o IPTU é imposto de natureza real incidente sobre a propriedade imobiliária e não sobre a renda.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Ambas as entidades são imunes ao IPTU apenas se comprovarem que revertem o valor equivalente ao tributo dispensado na concessão de bolsas de estudo aos associados.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Ambas as entidades sindicais fazem jus à imunidade do IPTU, pois a garantia constitucional estende-se indistintamente a todos os sindicatos e associações de classe registradas.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Limitações ao Poder de Tributar: Princípios Tributários e Imunidades"
+      ],
+      "comentario": "Gabarito: Letra A. A orientação correta baseia-se no Art. 150, inciso VI, alínea 'c', da Constituição Federal, o qual prevê a imunidade de impostos sobre o patrimônio, renda e serviços das entidades sindicais dos trabalhadores. O Supremo Tribunal Federal possui jurisprudência pacificada no sentido de que o texto constitucional contemplou expressamente apenas os sindicatos dos trabalhadores, excluindo da garantia de imunidade tributária as entidades sindicais patronais. Ademais, a imunidade alcança o IPTU de imóvel próprio utilizado nas atividades essenciais da entidade beneficiada. As teses opostas erram ao equiparar sindicatos patronais aos de trabalhadores, ao afastar a imunidade de impostos reais das entidades imunes ou ao criar condicionantes sem previsão em lei complementar.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil de 1988",
+          "autores": "Art. 150, VI, 'c'"
+        },
+        {
+          "titulo": "Jurisprudência do Supremo Tribunal Federal",
+          "autores": "STF - RE 376.536/RS e ARE 954.550/SP"
+        }
+      ]
+    },
+    {
       "vinheta": "Princípio da Liberdade de Tráfego",
       "enunciado": "O Estado Delta, com o objetivo de custear a manutenção e a ampliação de sua malha rodoviária estadual intermunicipal, editou lei ordinária instituindo taxa de conservação viária cobrada de todos os veículos automotores emplacados em outras unidades da federação que ingressem em seu território por meio de rodovias estaduais pavimentadas.\n\nA norma gerou intensa repercussão e revolta entre transportadores autônomos de cargas e empresas de logística interestadual que utilizam regularmente as vias daquele estado para escoamento de produtos rumo aos portos da região.\n\nPreocupada com a legalidade da exação e com o impacto financeiro em suas operações, a associação de transportadores contratou você como advogado(a) para emitir parecer técnico sobre a constitucionalidade da cobrança, considerando que a via é mantida diretamente pelo poder público.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
       "nivel": "dificil",
@@ -1170,10 +1520,14 @@
       "topicos": [
         "Limitações ao Poder de Tributar: Princípios Tributários e Imunidades"
       ],
-      "comentario": "Gabarito: Letra D. O STF firmou tese no sentido de que é constitucional a adoção de alíquotas progressivas para o IPVA em razão do valor venal do veículo (Súmula Vinculante nº 29: 'É constitucional a adoção de alíquotas progressivas para o Imposto sobre a Propriedade de Veículos Automotores - IPVA em razão do valor do veículo'). A capacidade contributiva manifesta-se, nos impostos reais como o IPVA, de forma objetiva por meio da grandeza econômica do bem ostentado pelo contribuinte. Logo, a alternativa A está correta e as demais divergem da jurisprudência vinculante.",
+      "comentario": "Gabarito: Letra D. A progressividade das alíquotas do IPVA em função do valor do veículo é constitucional. O art. 155, § 6º, inciso II, da CF/88, com a redação dada pela Emenda Constitucional nº 132/2023, autoriza expressamente que o IPVA tenha alíquotas diferenciadas em função do tipo, do valor, da utilização e do impacto ambiental do veículo. Além disso, o Supremo Tribunal Federal, no julgamento do RE 562.045, afastou a tese de que impostos reais não admitem progressividade, reconhecendo que o princípio da capacidade contributiva (art. 145, § 1º, da CF/88) se aplica aos impostos em geral, manifestando-se nos impostos reais de forma objetiva pela grandeza econômica do bem. A tese de que, por ser imposto real, o IPVA não admitiria alíquotas progressivas é falsa pelas mesmas razões. A tese de que a capacidade contributiva seria inaplicável aos impostos estaduais é falsa, pois o art. 145, § 1º, da CF/88 não faz essa restrição. A tese de que a progressividade só seria admitida se vinculada à função ambiental é falsa, pois o valor do veículo é critério expressamente autorizado pela Constituição.",
       "referencias": [
         {
-          "titulo": "Súmula Vinculante nº 29 do STF",
+          "titulo": "Constituição Federal, art. 155, § 6º, II (redação da EC nº 132/2023)",
+          "autores": "CF/88"
+        },
+        {
+          "titulo": "RE 562.045",
           "autores": "Supremo Tribunal Federal"
         }
       ]
@@ -1194,12 +1548,12 @@
         {
           "letra": "B",
           "texto": "A cobrança dos tributos aduaneiros sobre os componentes importados é legítima, pois o STF firmou entendimento de que a imunidade de livros, jornais e periódicos não se estende aos aparelhos leitores de livros eletrônicos, ainda que exclusivos, tampouco aos insumos empregados em sua fabricação.",
-          "is_correta": true
+          "is_correta": false
         },
         {
           "letra": "C",
           "texto": "A imunidade cultural alcança os leitores de livros eletrônicos (e-readers), desde que exclusivos para essa finalidade, mas não abrange os insumos e componentes importados isoladamente utilizados em sua industrialização.",
-          "is_correta": false
+          "is_correta": true
         },
         {
           "letra": "D",
@@ -1210,11 +1564,19 @@
       "topicos": [
         "Limitações ao Poder de Tributar: Princípios Tributários e Imunidades"
       ],
-      "comentario": "Gabarito: Letra B. Segundo a jurisprudência do Supremo Tribunal Federal, a imunidade tributária prevista no Art. 150, VI, 'd', da CF/88 alcança o livro eletrônico (e-book) e os suportes exclusivamente dedicados a sua leitura (como os e-readers), mas não se estende aos insumos, componentes e peças utilizados na fabricação desses aparelhos, que se submetem às regras normais de tributação. Portanto, a exigência fiscal sobre os componentes importados é válida, tornando correta a alternativa B.",
+      "comentario": "Gabarito: Letra C. Nos termos da Súmula Vinculante 57 do STF, a imunidade tributária do art. 150, inciso VI, alínea 'd', da CF/88 aplica-se à importação e à comercialização do livro eletrônico (e-book) e dos suportes exclusivamente utilizados para fixá-lo, como os leitores de livros eletrônicos (e-readers), ainda que possuam funcionalidades acessórias. A proteção, porém, não alcança os insumos, componentes e peças importados isoladamente para a fabricação desses aparelhos, que se submetem às regras normais de tributação; por isso, a exigência do Imposto de Importação e do IPI sobre os componentes é válida. A tese de que a imunidade não se estende aos e-readers, ainda que exclusivos, é falsa, pois contraria frontalmente a Súmula Vinculante 57. A tese de que a exigência seria inconstitucional, por equiparação dos componentes ao papel destinado à impressão, é falsa, pois a imunidade não abrange esses insumos eletrônicos. A tese de que os componentes se beneficiariam da imunidade recíproca é falsa, pois essa imunidade (art. 150, inciso VI, alínea 'a', da CF/88) protege apenas patrimônio, renda e serviços dos entes federativos, não se estendendo a empresas editoriais privadas.",
       "referencias": [
         {
-          "titulo": "Jurisprudência do STF sobre Imunidade de Livros Eletrônicos",
-          "autores": "RE 330.817 / STF"
+          "titulo": "Súmula Vinculante 57 do STF",
+          "autores": "Supremo Tribunal Federal"
+        },
+        {
+          "titulo": "RE 330.817 (Tema 593)",
+          "autores": "Supremo Tribunal Federal"
+        },
+        {
+          "titulo": "Constituição Federal, art. 150, VI, 'a' e 'd'",
+          "autores": "CF/88"
         }
       ]
     },
@@ -1255,6 +1617,86 @@
         {
           "titulo": "Constituição da República Federativa do Brasil de 1988",
           "autores": "Art. 150, IV"
+        }
+      ]
+    },
+    {
+      "vinheta": "Capacidade Contributiva e Impostos Excessivos",
+      "enunciado": "A sociedade empresária Metalúrgica Aço Frio Ltda., estabelecida no Estado Beta, adquiriu novos fornos industriais de alta tecnologia para modernizar sua linha de produção e ampliar o volume de mercadorias industrializadas.\n\nPara o registro e circulação interestadual dos equipamentos, a empresa deparou-se com a cobrança de um imposto estadual instituído no exercício financeiro anterior cuja alíquota foi fixada por lei ordinária de forma a absorver integralmente o valor venal do maquinário adquirido em um único exercício fiscal.\n\nInconformada com a carga tributária exorbitante que inviabiliza a continuidade de suas atividades industriais, a sociedade empresária procura você, como advogado(a) especialista, para obter a devida orientação jurídica.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Tributário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O tributo em questão é plenamente válido, pois a liberdade de fixação de alíquotas pelos Estados decorre da soberania fiscal e da autonomia financeira federativa.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A única ilegalidade na cobrança reside na desobediência à anterioridade nonagesimal, sendo lícita a alíquota confiscatória desde que respeitado o exercício financeiro seguinte.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A exigência do tributo com alíquota equivalente ao valor venal do bem viola frontalmente a vedação constitucional ao confisco, bem como o princípio da capacidade contributiva.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A empresa não pode alegar violação ao princípio do não confisco, uma vez que a garantia constitucional de proteção contra tributos excessivos aplica-se exclusivamente a pessoas físicas.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Limitações ao Poder de Tributar: Princípios Tributários e Imunidades"
+      ],
+      "comentario": "Gabarito: Letra C. A ordem jurídica brasileira consagra expressamente a vedação ao uso de tributo com efeito de confisco, conforme o Artigo 150, inciso IV, da Constituição Federal. O Supremo Tribunal Federal possui jurisprudência pacífica no sentido de que a carga tributária que absorve o valor integral do bem ou da operação atenta contra a capacidade contributiva e reveste-se de caráter confiscatório, invalidando a exação independentemente de o contribuinte ser pessoa física ou jurídica. As demais teses são incorretas porque a autonomia federativa encontra limites intransponíveis nas garantias fundamentais do contribuinte, a anterioridade nonagesimal não convalida alíquotas confiscatórias, e a proibição ao confisco protege tanto pessoas naturais quanto jurídicas.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil de 1988",
+          "autores": "Art. 150, IV"
+        }
+      ]
+    },
+    {
+      "vinheta": "Imunidade Recíproca e Empresas Prestadoras de Serviços Públicos",
+      "enunciado": "A sociedade de economia mista federal Alfa Serviços de Saneamento S/A atua na prestação de serviços públicos essenciais de saneamento básico em regime de exclusividade e sem finalidade lucrativa em diversos municípios do Estado Beta.\n\nO Município Gama, buscando incrementar sua arrecadação, lançou o Imposto Predial e Territorial Urbano (IPTU) sobre os imóveis de propriedade da referida sociedade empresária que são efetivamente utilizados na consecução de suas finalidades institucionais e operacionais, conforme expressamente previsto no respectivo estatuto social da entidade.\n\nA diretoria da empresa pública contesta a exigência fiscal sob o argumento de imunidade, gerando um impasse administrativo com a municipalidade.\n\nDiante desse cenário, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Tributário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "As sociedades de economia mista possuem imunidade recíproca automática e irrestrita, independentemente de sua atuação concorrencial ou de possuírem capital social exclusivamente público.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A imunidade recíproca é restrita à União, aos Estados, ao Distrito Federal e aos Municípios, sendo vedada a sua extensão a qualquer tipo de entidade da administração indireta.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A sociedade de economia mista faz jus à imunidade tributária recíproca se for prestadora de serviço público obrigatório e exclusivo, sem finalidade lucrativa e sem distribuição de dividendos a acionistas privados.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O Município pode exigir validamente o IPTU de qualquer empresa estatal prestadora de serviços públicos, visto que a imunidade tributária recíproca aplica-se exclusivamente a impostos federais.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Limitações ao Poder de Tributar: Princípios Tributários e Imunidades"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme a jurisprudência vinculante do Supremo Tribunal Federal, a imunidade recíproca prevista no Artigo 150, inciso VI, alínea 'a', da Constituição Federal pode ser estendida às empresas públicas e sociedades de economia mista prestadoras de serviços públicos essenciais, desde que cumpridos os requisitos de atuação em regime de monopólio ou sem intuito lucrativo, sem distribuição de dividendos a particulares, a fim de evitar desequilíbrio concorrencial. As demais opções são falsas porque a imunidade não é automática para estatais que atuam na exploração econômica em regime de concorrência, ela alcança a administração indireta quando preenchidos os requisitos jurisprudenciais, e não se restringe apenas a impostos federais.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil de 1988",
+          "autores": "Art. 150, VI, 'a'"
         }
       ]
     },
@@ -1455,6 +1897,46 @@
         {
           "titulo": "Código Tributário Nacional",
           "autores": "Artigo 113, §§ 2º e 3º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Substituição tributária progressiva e responsabilidade do substituído",
+      "enunciado": "A sociedade empresária Comercial de Bebidas Alfa Ltda. atua no comércio varejista e adquiriu de uma indústria cervejeira mercadorias sujeitas ao regime de substituição tributária progressiva para frente, tendo o imposto devido nas operações subsequentes sido retido e recolhido antecipadamente pelo substituto tributário.\n\nContudo, no momento da venda ao consumidor final, a sociedade empresária Comercial de Bebidas Alfa Ltda. realizou a operação por valor efetivamente inferior à base de cálculo presumida que serviu de pauta para o cálculo do tributo retido pela indústria, existindo expressa previsão na legislação estadual disciplinando a matéria.\n\nDiante dessa situação hipotética, na qualidade de advogado(a) consultor(a) da empresa varejista, assinale a afirmativa correta sobre o direito à restituição do valor pago a mais.",
+      "nivel": "facil",
+      "area": "Direito Tributário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A sociedade empresária faz jus à restituição imediata e incondicionada do imposto pago a maior por substituição tributária, independentemente de qualquer comprovação sobre o encargo financeiro.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A restituição é indevida, pois a base de cálculo presumida possui caráter definitivo e imutável para todos os efeitos legais, não admitindo restituição de valores sob nenhuma hipótese.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O direito à restituição fica condicionado exclusivamente à prévia anulação judicial do respectivo convênio ICMS que instituiu a substituição tributária progressiva para o setor.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A sociedade empresária faz jus à restituição do imposto pago por substituição tributária, pois se realizou o fato gerador efetivo em valor inferior ao presumido, conforme entendimento vinculante do STF.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Obrigação Tributária, Sujeição Passiva, Responsabilidade e Denúncia Espontânea"
+      ],
+      "comentario": "Gabarito: Letra D. Conforme o entendimento pacificado pelo Supremo Tribunal Federal em sede de repercussão geral (Tema 201), é devida a restituição da diferença do imposto pago a mais no regime de substituição tributária progressiva para frente se a base de cálculo efetiva da operação for inferior à presumida. A tese de que a base seria definitiva foi integralmente superada pela jurisprudência vinculante da Corte. As demais alternativas estão incorretas porque a tese da definitividade da base de cálculo presumida não prevalece no ordenamento jurídico atual, a restituição não ocorre de forma incondicionada sem a observância das regras de regência e comprovação cabível quando exigida, e tampouco há necessidade de anulação judicial de convênio para o reconhecimento do direito subjetivo do contribuinte substituído.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal e Supremo Tribunal Federal - Tema 201 da Repercussão Geral",
+          "autores": "STF"
         }
       ]
     },
@@ -1667,6 +2149,86 @@
       ]
     },
     {
+      "vinheta": "Responsabilidade por Infrações e Multas Punitivas",
+      "enunciado": "A sociedade empresária Metalúrgica Aço Purificado Ltda., sediada no Estado de Minas Gerais, foi autuada pelo Fisco estadual em razão do descumprimento de obrigação tributária acessória consistente na entrega extemporânea de declaração fiscal obrigatória. Durante o trâmite do processo administrativo fiscal, a referida sociedade empresária foi absorvida integralmente por meio de operação de incorporação societária realizada pela empresa Conglomerado Siderúrgico S.A., que assumiu todas as suas atividades e o respectivo acervo patrimonial. A infração ocorreu antes da sucessão e a multa já estava formalmente constituída por auto de infração lavrado contra a sucedida. Diante da sucessão empresarial ocorrida, a diretoria da empresa sucessora procurou você, na qualidade de advogado(a) especialista, para esclarecer sobre a responsabilidade pelo pagamento da penalidade pecuniária aplicada à empresa extinta. À luz do Código Tributário Nacional, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Tributário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A responsabilidade da empresa sucessora restringe-se aos tributos principais, sendo vedada a transferência de multas punitivas, visto que estas possuem caráter pessoal e intransferível, extinguindo-se com a dissolução da pessoa jurídica sucedida.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A empresa sucessora responde apenas pelas multas moratórias, ficando isenta das multas punitivas, uma vez que a responsabilidade sucessória prevista no CTN não abrange penalidades que visam punir o comportamento ilícito da empresa extinta.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A empresa sucessora responde integralmente tanto pelos tributos devidos pela empresa sucedida quanto pelas multas de natureza moratória ou punitivas já formalizadas ou constituídas à época da sucessão.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A incorporação societária opera a sucessão apenas das obrigações tributárias principais, sendo que as multas punitivas, por possuírem natureza de sanção administrativa, não se transmitem à sucessora, salvo se houver previsão expressa no contrato de incorporação.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Obrigação Tributária, Sujeição Passiva, Responsabilidade e Denúncia Espontânea"
+      ],
+      "comentario": "Gabarito: Letra C. A responsabilidade sucessória em casos de incorporação societária, conforme o Artigo 132 do CTN, abrange a totalidade do crédito tributário, o que inclui o tributo principal, os juros de mora e as multas, sejam elas de caráter moratório ou punitivo. A jurisprudência do STJ é pacífica no sentido de que a sucessão empresarial transfere a responsabilidade por todas as penalidades pecuniárias decorrentes de fatos geradores ou infrações ocorridas até a data da sucessão, não havendo que se falar em caráter pessoal da multa tributária que impeça a sucessão. As demais teses estão incorretas por tentarem restringir a responsabilidade da sucessora ou condicionar a transmissão da multa a elementos estranhos à norma cogente do CTN.",
+      "referencias": [
+        {
+          "titulo": "Código Tributário Nacional - CTN",
+          "autores": "Artigo 132"
+        }
+      ]
+    },
+    {
+      "vinheta": "Domicílio Tributário e Recusa de Indicação",
+      "enunciado": "A sociedade empresária Nova Era Comércio de Eletrônicos Ltda., com sede formal registrada em cartório no Município de São Paulo, exerce suas atividades comerciais de forma descentralizada, possuindo diversos estabelecimentos comerciais e depósitos logísticos espalhados por diferentes municípios paulistas. Em virtude de divergências sobre a arrecadação de tributos municipais, a referida sociedade empresária deixou de indicar expressamente o seu domicílio tributário perante a Fazenda Pública do Município de Campinas, onde mantém um de seus principais centros de distribuição, embora pratique fatos geradores no local. Diante da omissão da empresa em eleger e comunicar formalmente o seu domicílio fiscal, a autoridade administrativa municipal pretende arbitrar o local para fins de exigência dos tributos devidos. Considerando a situação narrada, a ausência de eleição de domicílio pelo contribuinte e as regras de fixação do domicílio tributário, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Tributário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A omissão do contribuinte em eleger o domicílio tributário implica a nulidade do lançamento fiscal, devendo a autoridade administrativa intimar o contribuinte para que este realize a escolha, sob pena de preclusão do direito de cobrar o tributo.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Na ausência de indicação, o domicílio tributário deve ser fixado obrigatoriamente no local onde a empresa possui o maior volume de faturamento, sendo vedado o arbitramento com base na situação dos bens ou ocorrência dos fatos geradores.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A autoridade administrativa municipal poderá considerar como domicílio tributário o lugar da situação dos bens ou da ocorrência dos atos que deram origem à obrigação, diante da recusa ou omissão do contribuinte.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O domicílio tributário é fixado exclusivamente no local da sede da administração da pessoa jurídica, sendo vedado à autoridade administrativa considerar o local da ocorrência do fato gerador como domicílio, sob pena de violação ao princípio da segurança jurídica.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Obrigação Tributária, Sujeição Passiva, Responsabilidade e Denúncia Espontânea"
+      ],
+      "comentario": "Gabarito: Letra C. O Código Tributário Nacional, em seu Artigo 127, estabelece as regras para a fixação do domicílio tributário. Quando o contribuinte não elege o domicílio na forma da lei, ou quando há recusa em fazê-lo, o § 2º do referido artigo confere à autoridade administrativa a competência para considerar como domicílio tributário o lugar da situação dos bens ou da ocorrência dos atos ou fatos que deram origem à obrigação. As demais alternativas estão incorretas por criarem limitações inexistentes na lei, como a obrigatoriedade de fixação na sede administrativa ou a exigência de critérios de faturamento, ou ainda por sugerirem a nulidade do lançamento, o que contraria a prerrogativa legal de arbitramento conferida ao Fisco.",
+      "referencias": [
+        {
+          "titulo": "Código Tributário Nacional - CTN",
+          "autores": "Artigo 127, parágrafo 2º"
+        }
+      ]
+    },
+    {
       "vinheta": "Substituição Tributária Progressiva e Restituição",
       "enunciado": "A sociedade empresária Comercial de Bebidas Delta Ltda. atua como substituída tributária em operações de saída de cervejas no Estado Ômega, tendo recolhido o ICMS por substituição tributária com base na margem de valor agregado fixada em ato normativo estadual.\n\nContudo, no exercício fiscal de 2025, a mercadoria foi efetivamente comercializada ao consumidor final por preço inferior àquele adotado como base de cálculo presumida para o recolhimento antecipado do imposto.\n\nConsiderando que a legislação estadual do Estado Ômega silencia sobre a restituição e que não houve edição prévia de convênio pelo Confaz autorizando o ajuste financeiro, e buscando a restituição da diferença paga a mais, o diretor financeiro procurou você, na qualidade de advogado, para prestar a devida orientação jurídica com base no entendimento vinculante do Supremo Tribunal Federal.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
       "nivel": "dificil",
@@ -1875,6 +2437,86 @@
       ]
     },
     {
+      "vinheta": "Responsabilidade por infrações e denúncia espontânea no parcelamento",
+      "enunciado": "A sociedade empresária Metalúrgica Aço Nobre Ltda. constatou, por meio de auditoria interna realizada em 2026, que deixou de recolher o ICMS relativo a fatos geradores ocorridos no exercício de 2024, cujos valores constavam devidamente declarados em guias de informação periódicas exigidas pela legislação estadual.\n\nPretendendo regularizar a situação fiscal antes de qualquer início de procedimento fiscalizatório, a empresa protocolou, junto à Secretaria de Estado da Fazenda, um pedido administrativo de parcelamento do débito principal acrescido de juros de mora, pleiteando expressamente o afastamento da multa moratória e da multa punitiva com base no instituto da denúncia espontânea.\n\nConsiderando que a declaração prévia do tributo constituiu definitiva e integralmente o crédito tributário e que o pedido administrativo consistiu exclusivamente em parcelamento posterior, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Tributário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A apresentação de declaração contendo o débito tributário, seguida do seu pagamento parcelado, não configura denúncia espontânea quando o tributo já havia sido declarado e constituído.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Tratando-se de tributo sujeito a lançamento por homologação previamente declarado pelo contribuinte, o posterior parcelamento do débito não elide a multa moratória nem a punitiva.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O simples parcelamento de tributo declarado e não pago configura denúncia espontânea apta a excluir integralmente a responsabilidade pelas multas punitivas aplicadas pelo Fisco estadual.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A confissão da dívida por meio de declaração, seguida do parcelamento deferido, caracteriza denúncia espontânea própria, afastando automaticamente a exigência das multas de caráter moratório.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Obrigação Tributária, Sujeição Passiva, Responsabilidade e Denúncia Espontânea"
+      ],
+      "comentario": "Gabarito: Letra A. Conforme entendimento pacificado pelo Superior Tribunal de Justiça sob o rito dos recursos repetitivos, o parcelamento de débito tributário confessado por meio de declaração prévia não configura denúncia espontânea. Nos tributos sujeitos a lançamento por homologação, quando o débito é declarado pelo contribuinte e não pago, constitui-se o crédito tributário de forma definitiva, dispensando qualquer outra atividade da administração. Assim, a posterior confissão por meio de pedido de parcelamento não traz novidade ou espontaneidade capaz de afastar as penalidades, aplicando-se o verbete da súmula correspondente, segundo o qual o benefício da denúncia espontânea não se aplica aos tributos sujeitos a lançamento por homologação regularmente declarados, mas pagos a destempo. As demais alternativas são incorretas pois admitem equivocadamente que o parcelamento ou a mera declaração geraria o efeito extintivo da multa em tributos já declarados.",
+      "referencias": [
+        {
+          "titulo": "Superior Tribunal de Justiça - STJ (Tema Repetitivo 376 e Súmula 360)",
+          "autores": "Art. 138 do Código Tributário Nacional"
+        }
+      ]
+    },
+    {
+      "vinheta": "Responsabilidade de terceiros por infrações e atuação com excesso de poderes",
+      "enunciado": "A sociedade empresária Delta Construções e Empreendimentos S.A., em grave crise financeira, deixou de recolher tributos federais retidos na fonte nos anos de 2024 e 2025. Diante disso, a Fazenda Nacional imputou a responsabilidade pessoal pelos débitos tributários ao Diretor-Presidente da companhia, apontando infração à lei por ter dado causa à inadimplência fiscal deliberada.\n\nO Diretor-Presidente comprova documentalmente que atuou rigorosamente dentro dos limites do estatuto social e da lei societária, sem praticar atos de dolo, fraude, simulação ou excesso de poderes, tendo a inadimplência decorrido exclusivamente de grave insolvência conjuntural e inadimplemento de grandes clientes da construtora.\n\nConsiderando que a atuação societária ocorreu estritamente dentro dos limites legais e estatutários e que não houve prática de fraude ou simulação, assinale a afirmativa correta sobre a responsabilidade tributária imputada ao administrador.",
+      "nivel": "dificil",
+      "area": "Direito Tributário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A responsabilidade pessoal do dirigente fiscalizado somente é afastada caso ocorra a regular decretação judicial de falência da sociedade empresária com encerramento formal.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O simples inadimplemento de obrigações tributárias pela sociedade, por si só, não configura infração à lei apta a gerar a responsabilidade pessoal e solidária dos diretores.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Os diretores de sociedades anônimas respondem solidariamente e de forma objetiva por todos os tributos inadimplidos pela empresa, independentemente de comprovação de dolo.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A retenção na fonte não repassada ao Fisco caracteriza infração legal automática e objetiva, transferindo a responsabilidade patrimonial integral aos administradores da pessoa jurídica.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Obrigação Tributária, Sujeição Passiva, Responsabilidade e Denúncia Espontânea"
+      ],
+      "comentario": "Gabarito: Letra B. A jurisprudência pacificada do Superior Tribunal de Justiça firmou a tese de que o mero inadimplemento de obrigação tributária não caracteriza, por si só, infração à lei capaz de ensejar a responsabilidade pessoal dos diretores, gerentes ou representantes de pessoas jurídicas prevista na legislação tributária nacional. Para a responsabilização do terceiro, é indispensável a comprovação de que o administrador agiu com excesso de poderes, infração à lei, contrato social ou estatuto, ou mediante fraude ou simulação, o que não se confunde com a mera falta de pagamento decorrente de crise financeira. As demais alternativas contrariam diretamente a jurisprudência vinculante e a interpretação sistemática das regras de responsabilidade de terceiros.",
+      "referencias": [
+        {
+          "titulo": "Superior Tribunal de Justiça - STJ (REsp 1.101.728/SP - Resp Repetitivo)",
+          "autores": "Art. 135, III, do Código Tributário Nacional"
+        }
+      ]
+    },
+    {
       "vinheta": "Modalidades de Lançamento Tributário",
       "enunciado": "A sociedade empresária Metalúrgica S/A realizou a importação de maquinário industrial estrangeiro e procedeu ao registro da Declaração de Importação no sistema aduaneiro competente, submetendo-se à legislação regente da espécie.\n\nDiante da sistemática aplicável a essa obrigação fiscal, a referida declaração foi apresentada pelo próprio contribuinte, que calculou o montante devido de imposto e efetuou o pagamento antecipado do tributo, restando à autoridade fiscal apenas conferir os dados posteriormente.\n\nConsiderando a situação hipotética e as normas gerais de Direito Tributário, assinale a afirmativa correta.",
       "nivel": "facil",
@@ -2071,6 +2713,46 @@
         {
           "titulo": "Código Tributário Nacional",
           "autores": "Art. 178"
+        }
+      ]
+    },
+    {
+      "vinheta": "Exclusão do Crédito Tributário: Remissão",
+      "enunciado": "A sociedade empresária Nova Alvorada Ltda., com sede em município que teve decreto estadual de calamidade pública reconhecido, sofreu graves prejuízos financeiros. Diante da situação de insolvência temporária para adimplir tributos municipais já lançados e definitivamente constituídos, a direção da empresa busca a liberação total desses montantes devidos, sem pagamento ou parcelamento. Considerando a situação hipotética e os mecanismos previstos no Código Tributário Nacional, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Tributário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A empresa poderá ser beneficiada pela remissão, que constitui modalidade de exclusão do crédito tributário e implica o perdão legal do débito.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A calamidade pública permite a compensação automática dos tributos em aberto com os prejuízos materiais suportados pela sociedade empresária, independentemente de lei específica.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A situação fática autoriza a suspensão da exigibilidade do crédito tributário por meio de moratória concedida por lei municipal, a qual extingue o débito de forma definitiva.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Os prejuízos decorrentes de calamidade pública configuram hipótese de anistia, modalidade que extingue o crédito tributário principal constituído por lançamento.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Crédito Tributário: Lançamento, Suspensão, Extinção e Exclusão"
+      ],
+      "comentario": "Gabarito: Letra A. A remissão é causa de exclusão do crédito tributário, operando o perdão da dívida tributária conforme o Art. 172 do CTN. A moratória, embora suspenda a exigibilidade, não extingue o crédito, tornando incorreta a afirmação de que ela promove a extinção definitiva. A anistia, nos termos do Art. 180 do CTN, aplica-se apenas às infrações cometidas anteriormente à vigência da lei que a concede, não alcançando o tributo principal. Por fim, a compensação exige lei específica e não ocorre de forma automática por mera apuração de prejuízos, sendo vedada a compensação de prejuízos materiais com tributos sem autorização legislativa expressa.",
+      "referencias": [
+        {
+          "titulo": "Código Tributário Nacional (CTN)",
+          "autores": "Arts. 151, I; 156, IV; 172 e 180"
         }
       ]
     },
@@ -2287,6 +2969,86 @@
       ]
     },
     {
+      "vinheta": "Extinção do Crédito Tributário por Dação em Pagamento de Bens Imóveis",
+      "enunciado": "A sociedade empresária Metalúrgica Sideral Ltda. acumulou uma dívida considerável de Imposto sobre a Circulação de Mercadorias e Serviços (ICMS) perante o Estado Alfa, já devidamente constituída e inscrita em dívida ativa, totalizando o montante de R$ 3.500.000,00.\n\nBuscando regularizar sua situação fiscal, a diretoria da empresa protocolou um requerimento administrativo pleiteando a extinção total do respectivo crédito tributário mediante a dação em pagamento de um imóvel urbano de sua propriedade, avaliado judicialmente em R$ 3.800.000,00, sem que houvesse previsão em lei ordinária estadual específica autorizando tal modalidade, nos termos estritos da legislação de regência e da jurisprudência pátria.\n\nDiante da recusa liminar da Procuradoria-Geral do Estado Alfa baseada na ausência de lei local regulamentadora, a sociedade empresária procurou você, como advogado(a), para obter a devida orientação jurídica acerca do cabimento da extinção.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "medio",
+      "area": "Direito Tributário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O crédito tributário poderá ser extinto por dação em pagamento de bens imóveis por ato exclusivo do Poder Executivo estadual, uma vez que se trata de matéria afeta à gestão financeira e negociação patrimonial do Estado.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A pretensão da empresa não prospera, pois a dação em pagamento de bens imóveis, como modalidade de extinção do crédito tributário, depende de prévia e expressa autorização em lei específica do ente competente.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A recusa do Estado é abusiva, pois o Código Tributário Nacional prevê expressamente a dação em pagamento como modalidade de extinção imediata de obrigações tributárias principais de qualquer natureza independentemente de regulação.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A dação em pagamento de bens imóveis é forma de extinção do crédito tributário aplicável de forma automática por ato do Chefe do Executivo, independentemente de lei específica, bastando a aceitação da Fazenda Pública.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Crédito Tributário: Lançamento, Suspensão, Extinção e Exclusão"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme o artigo 156, inciso XI, do Código Tributário Nacional (CTN), a dação em pagamento em bens imóveis é modalidade de extinção do crédito tributário, mas a sua aplicação é estritamente condicionada à existência de lei específica do ente federado competente que a autorize, respeitados os requisitos e condições estabelecidos na referida legislação. Portanto, sem lei ordinária estadual que discipline o procedimento e autorize a modalidade, a Fazenda Pública não pode aceitar o bem em dação, tornando correta a recusa e a exigência de lei prévia. As demais opções divergem do texto expresso da lei e do princípio da estrita legalidade tributária, que governa as formas de extinção do crédito fiscal, ao sugerirem automatismo ou dispensa de lei.",
+      "referencias": [
+        {
+          "titulo": "Código Tributário Nacional - CTN",
+          "autores": "Artigo 156, inciso XI"
+        }
+      ]
+    },
+    {
+      "vinheta": "Suspensão da Exigibilidade do Crédito Tributário por Depósito Integral",
+      "enunciado": "O contribuinte Rogério ajuizou ação anulatória de débito fiscal em face do Município Beta, objetivando desconstituir lançamento de Imposto Predial e Territorial Urbano (IPTU) relativo ao exercício financeiro corrente, alegando vício formal insanável na apuração da base de cálculo.\n\nCom o intuito de evitar a prática de atos de constrição patrimonial e obter certidão positiva com efeitos de negativa, Rogério efetuou tempestivamente o depósito judicial em dinheiro do montante integral da exigência tributária discutida, devidamente corrigido, antes de qualquer medida de execução fiscal, preenchendo todos os requisitos legais da medida suspensiva.\n\nDias após o depósito, a autoridade fiscal municipal promoveu a inscrição do débito em dívida ativa e ajuizou a respectiva execução fiscal, alegando que o depósito judicial efetuado não possui o condão de suspender a exigibilidade do crédito tributário em litígio.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Tributário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O depósito judicial integral suspende apenas a incidência de juros de mora e multa punitiva, permitindo que a Fazenda Pública prossiga com os atos de cobrança extrajudicial e inscrição cadastral.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O depósito do montante integral em dinheiro é hipótese de suspensão da exigibilidade do crédito tributário, tornando ilegítima a inscrição em dívida ativa e o ajuizamento da execução fiscal.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O ajuizamento da execução fiscal pelo Município extingue automaticamente a eficácia do depósito judicial, obrigando o contribuinte a garantir o juízo por meio de seguro garantia ou fiança bancária.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A exigibilidade do crédito tributário somente fica suspensa mediante o depósito administrativo prévio em conta vinculada do próprio órgão municipal arrecadador, sendo inválidos os depósitos judiciais para este fim.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Crédito Tributário: Lançamento, Suspensão, Extinção e Exclusão"
+      ],
+      "comentario": "Gabarito: Letra B. Nos termos do artigo 151, inciso II, do Código Tributário Nacional (CTN), o depósito do montante integral é uma das hipóteses expressas de suspensão da exigibilidade do crédito tributário. Uma vez suspensa a exigibilidade, a Fazenda Pública fica impedida de praticar atos de cobrança, tais como a inscrição em dívida ativa e o ajuizamento da execução fiscal, sendo plenamente válido o depósito realizado em juízo na ação anulatória. As demais alternativas contrariam o mandamento legal do CTN ao restringirem o alcance, exigirem requisitos administrativos não previstos na legislação de regência ou atribuírem ao ajuizamento da execução o condão de extinguir a eficácia suspensiva do depósito integral.",
+      "referencias": [
+        {
+          "titulo": "Código Tributário Nacional - CTN",
+          "autores": "Artigo 151, inciso II"
+        }
+      ]
+    },
+    {
       "vinheta": "Extinção do Crédito Tributário por Conversão de Depósito em Renda",
       "enunciado": "A sociedade empresária Metalúrgica Titan Ltda. ajuizou ação anulatória de débito fiscal, objetivando desconstituir lançamento de imposto estadual, tendo efetuado o depósito em dinheiro do montante integral da exação para fins de suspensão da exigibilidade do crédito tributário, conforme previsto na legislação.\n\nApós trâmite processual, sobreveio sentença de improcedência dos pedidos da sociedade empresária, transitada em julgado, com a consequente revogação da tutela e liberação dos valores depositados em favor do Estado Alfa.\n\nInconformada com os consectários legais aplicados, a empresa procura você, na qualidade de advogado(a), para esclarecer sobre a extinção do crédito tributário.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
       "nivel": "dificil",
@@ -2487,6 +3249,86 @@
       ]
     },
     {
+      "vinheta": "Extinção do crédito tributário por transação",
+      "enunciado": "A sociedade empresária Metalúrgica Sidera S.A. possui diversos débitos de ICMS inscritos em dívida ativa junto ao Estado Beta, totalizando um montante elevado. Diante da dificuldade financeira e da existência de litígios judiciais pendentes sobre a constitucionalidade de certas alíquotas, a empresa manifestou interesse em aderir a um programa de transação tributária instituído por lei estadual específica.\n\nO fisco estadual, contudo, questiona se a celebração do acordo de transação implicaria a extinção imediata do crédito tributário ou se a exigibilidade do crédito permaneceria suspensa até o cumprimento integral das parcelas acordadas, consultando o setor jurídico sobre a natureza jurídica e os efeitos do referido instituto, considerando a inexistência de cláusula resolutória expressa em sentido diverso na lei.\n\nDiante da situação hipotética e à luz do Código Tributário Nacional, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Tributário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A transação tributária constitui modalidade de extinção do crédito tributário, operando seus efeitos a partir da celebração do acordo, ainda que condicionado ao cumprimento das obrigações estabelecidas em lei.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A transação não extingue o crédito tributário, mas apenas suspende a sua exigibilidade, nos termos do rol taxativo previsto no Art. 151 do Código Tributário Nacional.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A transação tributária é equiparada à moratória, sendo causa de suspensão da exigibilidade do crédito, somente extinguindo-se o débito após o pagamento da última parcela ajustada.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A transação tributária depende de homologação judicial obrigatória para produzir efeitos, não configurando hipótese de extinção do crédito tributário prevista no Código Tributário Nacional.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Crédito Tributário: Lançamento, Suspensão, Extinção e Exclusão"
+      ],
+      "comentario": "Gabarito: Letra A. A transação é expressamente prevista no rol do Art. 156, inciso III, do CTN como modalidade de extinção do crédito tributário. Diferentemente das causas de suspensão previstas no Art. 151, a transação, uma vez celebrada nos termos da lei, extingue o crédito, embora possa ser resolúvel pelo descumprimento das condições pactuadas. Não é hipótese de mera suspensão, nem exige homologação judicial como requisito de validade da extinção, sendo um ato administrativo de autocomposição.",
+      "referencias": [
+        {
+          "titulo": "Código Tributário Nacional",
+          "autores": "Artigo 156, inciso III"
+        }
+      ]
+    },
+    {
+      "vinheta": "Decadência tributária em lançamento por homologação com dolo",
+      "enunciado": "A empresa Varejo Digital Ltda., sujeita ao regime de apuração por homologação, omitiu deliberadamente receitas em suas declarações de faturamento entre os anos de 2020 e 2022, apresentando documentos contábeis falsos para reduzir a base de cálculo do ICMS. Em setembro de 2026, o fisco estadual identificou a fraude mediante procedimento de fiscalização e lavrou o auto de infração correspondente.\n\nA empresa sustenta que o crédito tributário referente ao ano de 2020 já estaria fulminado pela decadência, visto que o prazo quinquenal teria se esgotado antes da notificação tempestiva do lançamento de ofício, sob a alegação de que o dolo não altera a contagem do prazo decadencial.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "dificil",
+      "area": "Direito Tributário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A existência de dolo ou fraude do contribuinte afasta a aplicação da regra de decadência do Código Tributário Nacional, tornando o crédito tributário imprescritível até a sua efetiva descoberta pelo fisco.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O prazo decadencial para o lançamento de ofício em tributos sujeitos a homologação inicia-se na data da ocorrência do fato gerador, independentemente da existência de dolo ou fraude do contribuinte.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O prazo decadencial em casos de dolo, fraude ou simulação conta-se da data da entrega da declaração inexata, tornando definitiva a constituição do crédito após o decurso do prazo de cinco anos.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Tratando-se de hipótese de dolo, fraude ou simulação, o prazo decadencial para o lançamento de ofício é de cinco anos contados do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Crédito Tributário: Lançamento, Suspensão, Extinção e Exclusão"
+      ],
+      "comentario": "Gabarito: Letra D. Nos tributos sujeitos a lançamento por homologação, quando ocorre dolo, fraude ou simulação, afasta-se a aplicação do artigo 150, § 4º, do CTN, incidindo a regra geral do Art. 173, inciso I, do CTN. O prazo de cinco anos passa a ser contado do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado. Portanto, a tese de que o prazo corre da data do fato gerador ou da entrega da declaração em casos de dolo está incorreta, assim como a tese de imprescritibilidade.",
+      "referencias": [
+        {
+          "titulo": "Código Tributário Nacional",
+          "autores": "Artigo 173, inciso I e Súmula 555 do STJ"
+        }
+      ]
+    },
+    {
       "vinheta": "Imposto sobre a Propriedade de Veículos Automotores — IPVA",
       "enunciado": "A sociedade empresária Transporte Veloz Ltda., com sede na capital do Estado Alfa, possui uma frota de ônibus emplacados nesse mesmo Estado, utilizados exclusivamente para o transporte urbano regular de passageiros.\n\nDurante o planejamento tributário anual, o diretor financeiro da empresa questionou a equipe contábil sobre a incidência do Imposto sobre a Propriedade de Veículos Automotores (IPVA) sobre os referidos ônibus.\n\nDiante da situação fática apresentada, considerando a repartição constitucional de competências, assinale a afirmativa correta sobre a competência e a incidência do IPVA.",
       "nivel": "facil",
@@ -2683,6 +3525,46 @@
         {
           "titulo": "Superior Tribunal de Justiça — STJ (Tema 1.113 dos Recursos Repetitivos)",
           "autores": "Jurisprudência Vinculante"
+        }
+      ]
+    },
+    {
+      "vinheta": "Execução Fiscal — Lei nº 6.830/80 (LEF) e Bens Impenhoráveis",
+      "enunciado": "A sociedade empresária Comercial Delta Ltda. figura como executada em execução fiscal proposta pelo Estado Alfa, tramitando perante a Vara de Execuções Fiscais, para a cobrança de créditos tributários inadimplidos.\n\nDurante a fase de constrição patrimonial, o oficial de justiça penhorou os livros, as máquinas, as ferramentas e os utensílios necessários ao exercício da atividade econômica e profissional da sociedade empresária devedora, havendo nos autos expressa comprovação de que tais bens são essenciais e indispensáveis ao funcionamento da empresa.\n\nIncomodada com a constrição, a sociedade empresária procura você, na qualidade de advogado(a), para obter a devida orientação jurídica acerca da validade da medida constritiva realizada.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Tributário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A constrição de bens essenciais ao funcionamento da empresa é legítima por expressa previsão da Lei de Execução Fiscal, independentemente de qualquer outra condição.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O ato processual de constrição é nulo exclusivamente se recair sobre imóveis da empresa, não alcançando os bens móveis de uso profissional ou comercial.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A penhora realizada é ilegal, pois os livros, as máquinas e os utensílios necessários ao exercício da atividade da empresa são absolutamente impenhoráveis, conforme a legislação processual aplicável.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A penhora é plenamente válida e legal, visto que os bens móveis que guarnecem o estabelecimento comercial não possuem qualquer proteção contra constrição judicial em sede de execução fiscal.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Impostos em Espécie, Reforma Tributária, Dívida Ativa e Execução Fiscal"
+      ],
+      "comentario": "Gabarito: Letra C. A questão exige o conhecimento das regras de impenhorabilidade aplicadas no âmbito da execução fiscal, disciplinadas pela Lei de Execução Fiscal (Lei nº 6.830/80) e subsidiariamente pelo Código de Processo Civil. Nos termos do art. 833, inciso V, do CPC (aplicável às execuções fiscais), são impenhoráveis os livros, as máquinas, as ferramentas, os utensílios, os instrumentos ou os bens móveis necessários ou úteis ao exercício da profissão do executado. Portanto, a penhora recaída sobre esses bens é ilegal. A tese que valida a penhora erra ao afirmar que bens móveis comerciais não possuem proteção. Afirmar que a constrição é legítima independentemente de condição contraria a norma protetiva, e a restrição não se limita exclusivamente a imóveis.",
+      "referencias": [
+        {
+          "titulo": "Código de Processo Civil e Lei nº 6.830/80",
+          "autores": "Art. 833, inciso V, do CPC c/c art. 1º da Lei nº 6.830/80"
         }
       ]
     },
@@ -2903,6 +3785,86 @@
       ]
     },
     {
+      "vinheta": "Imposto sobre a Propriedade Territorial Rural — ITR",
+      "enunciado": "O Município Gama, localizado na região central do país, celebrou convênio regular com a Secretaria da Receita Federal do Brasil para o fim de fiscalizar e cobrar o Imposto sobre a Propriedade Territorial Rural — ITR, nos termos autorizados pela Constituição Federal.\n\nApós realizar procedimento fiscalizatório em uma grande propriedade rural situada no território municipal, observando os limites legais sem implicar redução ou renúncia fiscal, o Auditor Fiscal do Município lavrou auto de infração exigindo o ITR não pago, acrescido de multa de mora e juros.\n\nInconformado com a exigência fiscal efetuada por agentes públicos municipais, o proprietário rural procurou você, na qualidade de advogado(a), para prestar-lhe a devida orientação jurídica.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Tributário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A delegação de competência tributária para fiscalização do ITR aos Municípios é vedada pela Constituição Federal, sendo a cobrança de competência exclusiva e indelegável da União.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O Município é competente para celebrar convênio e fiscalizar o ITR, mas a totalidade da arrecadação desse imposto federal passará a pertencer integralmente ao ente municipal conveniado apenas se houver prévia autorização por lei estadual.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O Município poderá fiscalizar e arrecadar o ITR por meio de convênio, contudo, a receita obtida continuará sendo repartida obrigatoriamente com o Estado em que se localiza o imóvel rural.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A atuação do Município é plenamente legítima mediante convênio regular, hipótese em que fará jus à integralidade da receita do ITR cobrado e fiscalizado em seu território.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Impostos em Espécie, Reforma Tributária, Dívida Ativa e Execução Fiscal"
+      ],
+      "comentario": "Gabarito: Letra D. A Constituição Federal estabelece, em seu Art. 153, § 4º, III, que o Imposto sobre a Propriedade Territorial Rural — ITR poderá ser fiscalizado e cobrado pelos Municípios que assim optarem, desde que não implique redução do imposto ou qualquer outra forma de renúncia fiscal, fazendo jus os Municípios conveniados à totalidade da arrecadação do imposto referente aos imóveis situados em seus respectivos territórios. Portanto, a atuação municipal mediante convênio é constitucional e garante a percepção de 100% da receita do imposto fiscalizado. As demais opções são incorretas por distorcerem a regra de repartição de receitas exigindo intervenção estadual inexistente, negarem a possibilidade expressa de convênio prevista na Carta Magna, ou afirmarem incorretamente que a receita continua sendo repartida com o Estado.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil de 1988",
+          "autores": "Artigo 153, § 4º, inciso III"
+        }
+      ]
+    },
+    {
+      "vinheta": "Reforma Tributária — Imposto sobre Bens e Serviços — IBS",
+      "enunciado": "No contexto da transição para o novo sistema tributário instituído pela Emenda Constitucional nº 132/2023, o Estado Beta debate com os Municípios de seu território a implementação e a gestão do futuro Imposto sobre Bens e Serviços — IBS.\n\nDurante uma assembleia de consultores jurídicos, discutiu-se a natureza jurídica desse novo imposto não cumulativo, bem como a competência para a sua instituição, administração e arrecadação compartilhada entre os entes federativos.\n\nUm dos gestores públicos municipais questionou se a instituição do IBS se daria por lei federal ou se haveria exigência de legislação própria de cada ente federado.\n\nDiante desse cenário, à luz das diretrizes constitucionais da Reforma Tributária, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Tributário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O IBS será instituído por lei complementar federal, cabendo a cada Estado, ao Distrito Federal e aos Municípios estabelecer as suas respectivas alíquotas por meio de leis próprias.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Os Estados e os Municípios não possuem competência legislativa sobre o IBS, sendo o imposto integralmente administrado e regulado por normas gerais editadas privativamente pelo Senado Federal.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A instituição do Imposto sobre Bens e Serviços dar-se-á exclusivamente por meio de lei ordinária federal, aplicando-se uma alíquota única e uniforme fixada pela União em todo o território nacional.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O IBS possui caráter monofásico e sua cobrança competirá privativamente à União, que posteriormente repassará as respectivas cotas-partes aos Estados e Municípios.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Impostos em Espécie, Reforma Tributária, Dívida Ativa e Execução Fiscal"
+      ],
+      "comentario": "Gabarito: Letra A. Conforme as diretrizes introduzidas pela Emenda Constitucional nº 132/2023, o Imposto sobre Bens e Serviços — IBS tem sua criação prevista mediante lei complementar federal, que estabelecerá normas gerais uniformes, cabendo contudo a cada Estado, ao Distrito Federal e aos Municípios fixarem suas respectivas alíquotas mediante leis próprias, respeitando o princípio da não cumulatividade plena. As demais alternativas erram ao atribuir competência exclusiva à União para alíquotas e exigência de lei ordinária, ignorarem a autonomia dos entes federados locais na fixação de alíquotas por meio de leis próprias sob normas gerais do Congresso Nacional e não do Senado, ou tratarem o imposto como federal e monofásico.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil de 1988 (com redação dada pela EC nº 132/2023)",
+          "autores": "Artigo 156-A"
+        }
+      ]
+    },
+    {
       "vinheta": "Reforma Tributária — CBS (EC 132/2023)",
       "enunciado": "A sociedade empresária Metalúrgica Delta Ltda., estabelecida no Estado do Rio de Janeiro, celebra contrato para fornecimento de insumos industriais a uma filial situada na Zona Franca de Manaus. No planejamento tributário da transação, o departamento fiscal indaga sobre o tratamento aplicável à nova Contribuição Social sobre Bens e Serviços (CBS), instituída pela Emenda Constitucional nº 132/2023.\n\nO contador da empresa sustenta que, por se tratar de operação destinada à Zona Franca de Manaus, o regime de apuração não cumulativa da CBS não se aplica, devendo ocorrer a incidência integral da exação sem qualquer modalidade de desoneração, para equiparar o polo industrial às demais regiões do país.\n\nInsegura com a orientação contábil recebida, a diretoria da companhia busca a orientação de um advogado especialista em direito tributário para esclarecer a regra constitucional de incidência da CBS sobre as operações destinadas à referida área incentivada, considerando expressamente a vigência da EC nº 132/2023.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
       "nivel": "dificil",
@@ -3099,6 +4061,86 @@
         {
           "titulo": "Superior Tribunal de Justiça — Tema 1113 dos Recursos Repetitivos",
           "autores": "REsp 1.937.821/SP"
+        }
+      ]
+    },
+    {
+      "vinheta": "Imposto de Exportação (IE) e Competência Federal",
+      "enunciado": "A República Federativa do Brasil edita decreto presidencial, com base em lei ordinária federal que previamente fixou as condições e os limites autorizativos, majorando as alíquotas do Imposto sobre a Exportação de produtos nacionais não industrializados, com o objetivo estritamente regulatório de equilibrar a balança comercial interna frente a uma crise cambial súbita.\n\nA sociedade empresária Café do Cerrado Exportação Ltda., com contratos de remessa internacional já firmados e cargas despachadas para o porto no mesmo dia da publicação do decreto, insurge-se contra a exigência imediata da nova alíquota, pleiteando a aplicação da anterior.\n\nDiante da situação hipotética apresentada, considerando expressamente a literalidade do texto constitucional e as diretrizes constitucionais aplicáveis aos impostos federais extrafiscais, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Tributário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Imposto sobre a Exportação tem sua alíquota majorada por decreto e constitui exceção ao princípio da anterioridade de exercício, podendo ser cobrado imediatamente após a sua publicação.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O Imposto sobre a Exportação pode ter suas alíquotas alteradas por ato do Poder Executivo, desde que respeitadas as condições e os limites estabelecidos em lei, sujeitando-se, contudo, à anterioridade anual.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A majoração do Imposto sobre a Exportação por decreto presidencial submete-se integralmente à noventena ou anterioridade nonagesimal, exigindo o decurso de noventa dias para a eficácia da nova carga tributária.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O Poder Executivo detém competência plena para instituir e majorar o Imposto sobre a Exportação independentemente de lei prévia, em virtude da sua exclusiva natureza extrafiscal e finalidade regulatória.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Impostos em Espécie, Reforma Tributária, Dívida Ativa e Execução Fiscal"
+      ],
+      "comentario": "Gabarito: Letra A. O Imposto sobre a Exportação (IE), de competência da União (Art. 153, II, da CF/88), possui natureza eminentemente extrafiscal e constitui uma das exceções expressas ao princípio da anterioridade de exercício (anterioridade anual), nos termos do Art. 150, § 1º, da Constituição Federal. Além disso, o parágrafo único do Art. 153 da CF/88 autoriza o Poder Executivo a alterar as alíquotas do IE, nas condições e nos limites estabelecidos em lei. É fundamental destacar que o Imposto de Exportação não se sujeita à anterioridade nonagesimal (noventena), ao contrário do Imposto de Importação e de outras exações. Portanto, o decreto pode majorar a alíquota com eficácia imediata. Os demais itens são falsos por atribuírem obrigatoriedades de prazos de anterioridade anual ou nonagesimal que a Constituição expressamente afasta para o IE, ou por exigir lei em sentido estrito para alteração de alíquotas já previstas constitucionalmente.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil de 1988",
+          "autores": "Art. 150, § 1º, e Art. 153, II e § 1º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Execução Fiscal e Prescrição Intercorrente",
+      "enunciado": "O Estado Beta ajuizou execução fiscal em face da empresa Metalúrgica Aço Forte Ltda. para a cobrança de créditos estaduais devidamente inscritos em dívida ativa, citando validamente a sociedade devedora em 10 de janeiro de 2020.\n\nApós infrutíferas diligências para a localização de bens penhoráveis passíveis de satisfação do débito, o juízo competente determinou a suspensão da execução fiscal pelo prazo de um ano, sem que fossem encontrados bens no referido interregno.\n\nDecorrido o prazo da suspensão de um ano, passou a fluir o prazo da prescrição intercorrente, vindo o executado a requerer a decretação da extinção do feito após o decurso do prazo quinquenal, sem que a Fazenda Pública tenha localizado bens úteis nesse período, constatando-se a ausência de causas suspensivas ou interruptivas da prescrição após o termo inicial.\n\nDiante desse cenário processual, à luz do Código Tributário Nacional e da Lei de Execução Fiscal, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Tributário",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A prescrição intercorrente em execução fiscal submete-se ao prazo decenal previsto no Código Civil, visto que o Código Tributário Nacional silencia sobre o tema da paralisação executiva prolongada.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A prescrição intercorrente opera-se de ofício pelo magistrado após o decurso do prazo de cinco anos da ciência da suspensão, independentemente de prévia manifestação da Fazenda Pública.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O transcurso do prazo de suspensão faz reiniciar automaticamente o prazo prescricional quinquenal ordinário, sem prejuízo da reabertura de novas oportunidades de citação por edital do devedor sumido.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O prazo da prescrição intercorrente conta-se a partir do término do prazo da suspensão de um ano, exigindo-se a comprovação de localização de bens úteis para que o fluxo prescricional seja interrompido.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Impostos em Espécie, Reforma Tributária, Dívida Ativa e Execução Fiscal"
+      ],
+      "comentario": "Gabarito: Letra D. Nos termos do Art. 40 da Lei nº 6.830/80 (LEF) e da jurisprudência pacificada pelo Superior Tribunal de Justiça (Súmula 314 do STJ e Tema Repetitivo 566), suspensa a execução fiscal por não terem sido encontrados bens do devedor, começa a correr o prazo da prescrição intercorrente após o decurso do prazo máximo de um ano de suspensão. O fluxo da prescrição intercorrente é interrompido apenas pela efetiva localização de bens penhoráveis úteis à satisfação do crédito tributário. As demais alternativas são incorretas por distorcerem a contagem do prazo, aplicarem prazos prescricionais de outra seara jurídica ou ignorarem a sistemática própria da Lei de Execução Fiscal.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 6.830/1980 (LEF) e Súmula 314 do STJ",
+          "autores": "Art. 40 da LEF e Jurisprudência Vinculante do STJ"
         }
       ]
     }

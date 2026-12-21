@@ -2,18 +2,74 @@
   "fase": 1,
   "disciplina": "Ética e Estatuto da OAB",
   "peso_prova_1_fase": 8,
+  "status": "concluida",
   "gerado_em": "2026-12-17T03:25:41.332364Z",
-  "total_questoes": 60,
+  "atualizado_em": "2026-12-21T03:42:36.584690Z",
+  "meta_questoes": 100,
+  "meta_disciplina": 100,
+  "total_questoes": 100,
+  "topicos_concluidos": 4,
+  "total_topicos": 4,
+  "progresso_topicos": {
+    "Atividade de Advocacia, Direitos e Prerrogativas": {
+      "facil": 8,
+      "medio": 9,
+      "dificil": 8,
+      "total": 25,
+      "meta": 25,
+      "meta_por_nivel": {
+        "facil": 8,
+        "medio": 9,
+        "dificil": 8
+      }
+    },
+    "Inscrição, Sociedade de Advogados e Advogado Empregado": {
+      "facil": 8,
+      "medio": 9,
+      "dificil": 8,
+      "total": 25,
+      "meta": 25,
+      "meta_por_nivel": {
+        "facil": 8,
+        "medio": 9,
+        "dificil": 8
+      }
+    },
+    "Incompatibilidades, Impedimentos e Honorários Advocatícios": {
+      "facil": 8,
+      "medio": 9,
+      "dificil": 8,
+      "total": 25,
+      "meta": 25,
+      "meta_por_nivel": {
+        "facil": 8,
+        "medio": 9,
+        "dificil": 8
+      }
+    },
+    "Infrações, Sanções Disciplinares, Processo na OAB e Publicidade": {
+      "facil": 8,
+      "medio": 9,
+      "dificil": 8,
+      "total": 25,
+      "meta": 25,
+      "meta_por_nivel": {
+        "facil": 8,
+        "medio": 9,
+        "dificil": 8
+      }
+    }
+  },
   "distribuicao_niveis": {
-    "facil": 20,
-    "medio": 20,
-    "dificil": 20
+    "facil": 32,
+    "medio": 36,
+    "dificil": 32
   },
   "distribuicao_gabaritos": {
-    "D": 12,
-    "A": 15,
-    "C": 14,
-    "B": 19
+    "D": 24,
+    "A": 26,
+    "C": 22,
+    "B": 28
   },
   "questoes": [
     {
@@ -48,7 +104,7 @@
       "topicos": [
         "Atividade de Advocacia, Direitos e Prerrogativas"
       ],
-      "comentario": "A alternativa D está correta nos termos do Art. 1º, inciso II, e § 1º, da Lei nº 8.906/94 (Estatuto da OAB), que estabelecem que a atividade de advocacia, compreendendo a consultoria, a assessoria e a direção jurídicas, é privativa de advogado inscrito na OAB, sendo nulos os atos praticados por pessoa não inscrita. A alternativa A está incorreta porque a consultoria e a assessoria jurídicas são privativas. A alternativa B está incorreta na parte final ao afirmar nulidade específica para contrato social, sendo que a regra geral do Estatuto abrange a consultoria e assessoria. A alternativa C está incorreta pois inclui os Juizados Especiais onde a postulação pessoal (jus postulandi) é permitida em algumas instâncias, além de divergir do caput do art. 1º do EAOAB.",
+      "comentario": "Gabarito: Letra D. A tese de que a atividade de advocacia, compreendendo a consultoria, a assessoria e a direção jurídicas, é privativa de advogado inscrito na OAB, sendo nulos os atos praticados por não inscrito, está correta nos termos do Art. 1º, inciso II, e § 1º, da Lei nº 8.906/94 (Estatuto da OAB). A tese de que Carlos pode praticar a consultoria jurídica preventiva livremente é falsa, pois a consultoria e a assessoria são privativas. A tese de que o visto de advogado seria meramente facultativo é falsa na parte final ao afirmar nulidade específica para contrato social, sendo que a regra geral do Estatuto abrange a consultoria e assessoria. A tese de que a consultoria seria privativa apenas de pessoas jurídicas de direito público é falsa, pois inclui os Juizados Especiais onde a postulação pessoal é permitida em algumas instâncias, além de divergir do caput do art. 1º do EAOAB.",
       "referencias": [
         {
           "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
@@ -88,7 +144,7 @@
       "topicos": [
         "Atividade de Advocacia, Direitos e Prerrogativas"
       ],
-      "comentario": "A alternativa A está correta conforme o Art. 26 do Regulamento Geral da OAB (RGOAB), que dispõe que o substabelecimento do mandato com reserva de poderes é válido em regra, mas o substabelecimento sem reserva de poderes exige expresso consentimento do cliente. Caso haja proibição expressa de substabelecer no instrumento de mandato, o ato praticado em desrespeito a tal cláusula é inválido perante o mandante. As demais alternativas estão incorretas pois ignoram a vinculação do mandatário aos limites expressos do instrumento de mandato e as regras específicas do Estatuto e Regulamento Geral sobre o substabelecimento.",
+      "comentario": "Gabarito: Letra A. A tese de que o substabelecimento sem reserva de poderes feito por Beatriz é nulo perante o cliente e ineficaz em juízo, respondendo Beatriz pelos prejuízos causados ante a proibição expressa, está correta conforme o Art. 26 do Regulamento Geral da OAB (RGOAB), que dispõe que o substabelecimento do mandato com reserva de poderes é válido em regra, mas o substabelecimento sem reserva de poderes exige expresso consentimento do cliente. Caso haja proibição expressa de substabelecer no instrumento de mandato, o ato praticado em desrespeito a tal cláusula é inválido perante o mandante. A tese de que o substabelecimento seria plenamente válido e autônomo é falsa por ignorar a vinculação do mandatário aos limites expressos do instrumento de mandato. A tese de que a proibição impediria apenas o substabelecimento com reserva é falsa, assim como a tese de que Beatriz poderia realizar o substabelecimento desde que notifique o cliente posteriormente, pois ambas contrariam as regras específicas do Estatuto e Regulamento Geral sobre o substabelecimento.",
       "referencias": [
         {
           "titulo": "Regulamento Geral da OAB",
@@ -128,7 +184,7 @@
       "topicos": [
         "Atividade de Advocacia, Direitos e Prerrogativas"
       ],
-      "comentario": "A alternativa C está correta com base no Art. 7º, inciso II, da Lei nº 8.906/94 (EAOAB), que garante a inviolabilidade do escritório ou local de trabalho do advogado, bem como de seus instrumentos de trabalho, de sua correspondência escrita, eletrônica, telefônica e telemática, desde que relativas ao exercício da advocacia. Além disso, o dispositivo exige mandado específico e motivado, e a presença de representante da OAB para o cumprimento da diligência. As alternativas A, B e D estão incorretas por violarem diretamente as garantias legais expressas no Estatuto.",
+      "comentario": "Gabarito: Letra C. A tese de que o escritório de Lucas é inviolável, salvo em caso de ordem judicial específica e motivada, sendo obrigatória a presença de representante da OAB para o cumprimento da medida, está correta com base no Art. 7º, inciso II, da Lei nº 8.906/94 (EAOAB), que garante a inviolabilidade do escritório ou local de trabalho do advogado, bem como de seus instrumentos de trabalho, de sua correspondência escrita, eletrônica, telefônica e telemática, desde que relativas ao exercício da advocacia. A tese de que a busca e apreensão seria válida com representante do Ministério Público e sem representante da OAB é falsa. A tese de que o mandado judicial pode ser genérico desde que haja fundadas suspeitas é falsa. A tese de que a inviolabilidade abrangeria apenas documentos físicos e permitiria devassar e-mails é falsa por violar diretamente as garantias legais expressas no Estatuto.",
       "referencias": [
         {
           "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
@@ -168,7 +224,7 @@
       "topicos": [
         "Atividade de Advocacia, Direitos e Prerrogativas"
       ],
-      "comentario": "A alternativa B está correta conforme o Art. 18 e o Art. 7º, inciso XVII, da Lei nº 8.906/94 c/c o Regulamento Geral da OAB, dispondo que o desagravo público é direito do advogado ofendido no exercício da profissão ou em razão dele, sendo um instrumento de defesa das prerrogativas da classe promovido pela OAB. A alternativa A está incorreta porque o desagravo não se limita a agressões físicas e não é mera faculdade potestativa sem critérios quando preenchidos os requisitos. A alternativa C está incorreta pois o desagravo é ato corporis da OAB, sem depender de aval judicial. A alternativa D está incorreta porque o desagravo não tem natureza pecuniária ou indenizatória.",
+      "comentario": "Gabarito: Letra B. A tese de que o desagravo público é direito do advogado que tenha sido ofendido no exercício da profissão ou em razão dele, constituindo ato oficial de desagravo promovido pelo Conselho competente, está correta conforme o Art. 18 e o Art. 7º, inciso XVII, da Lei nº 8.906/94 c/c o Regulamento Geral da OAB. A tese de que o desagravo seria medida facultativa aplicável exclusivamente quando houver agressão física é falsa, pois ele não se limita a agressões físicas e não é mera faculdade sem critérios quando preenchidos os requisitos. A tese de que a concessão depende de prévia autorização judicial é falsa, pois o desagravo é ato corporis da OAB, sem depender de aval judicial. A tese de que o desagravo possui natureza estritamente indenizatória e pecuniária fixada pelo Conselho Federal é falsa, pois o instituto não tem tal natureza.",
       "referencias": [
         {
           "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
@@ -208,11 +264,131 @@
       "topicos": [
         "Atividade de Advocacia, Direitos e Prerrogativas"
       ],
-      "comentario": "A alternativa B está correta nos termos do Art. 7º, inciso V, da Lei nº 8.906/94 (EAOAB), que assegura ao advogado o direito de não ser recolhido preso, antes de sentença transitada em julgado, senão em sala de Estado Maior, com instalações e segurança condignas, e, na sua falta, em prisão domiciliar. A prerrogativa vale independentemente de o crime ter sido cometido no exercício ou fora do exercício da profissão, desde que antes do trânsito em julgado. As demais alternativas contrariam diretamente o dispositivo legal e a jurisprudência pacificada do STF sobre a matéria.",
+      "comentario": "Gabarito: Letra B. A tese de que Gabriela tem direito a não ser recolhida a prisão antes do trânsito em julgado, senão em sala de Estado Maior, e, na falta desta, em prisão domiciliar, está correta nos termos do Art. 7º, inciso V, da Lei nº 8.906/94 (EAOAB), que assegura ao advogado tal direito independentemente de o crime ter sido cometido no exercício ou fora dele, desde que antes do trânsito em julgado. A tese de que Gabriela perderia o direito por ter cometido crime fora do exercício da profissão é falsa. A tese de que a autoridade policial pode mantê-la em cela comum com consentimento da Subseção é falsa. A tese de que a prerrogativa de sala de Estado Maior aplica-se unicamente aos crimes cometidos no estrito e direto exercício da advocacia é falsa, contrariando o dispositivo legal e a jurisprudência pacificada do STF sobre a matéria.",
       "referencias": [
         {
           "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
           "autores": "Art. 7º, V"
+        }
+      ]
+    },
+    {
+      "vinheta": "Direitos e prerrogativas profissionais - Condução à delegacia sem mandado ou flagrante",
+      "enunciado": "O advogado Bernardo dirigiu-se a uma Delegacia de Polícia do Estado Gama com o objetivo de acompanhar seu cliente em um depoimento investigativo prévio. Ao chegar ao local, o delegado de plantão, irritado com a insistência de Bernardo em examinar os autos do inquérito policial antes da oitiva, determinou verbalmente que o advogado fosse algemado e conduzido coercitivamente à sala ao lado por desacato supostamente praticado.\n\nDiante da conduta arbitrária da autoridade policial, Bernardo procurou você, na qualidade de advogado, para obter a devida orientação jurídica acerca de suas prerrogativas violadas.\n\nSobre a situação narrada, à luz do Estatuto da Advocacia e da OAB, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O uso de algemas é expressamente vedado em qualquer hipótese para o advogado, constituindo crime de abuso de autoridade por parte da autoridade policial.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O advogado tem direito a não ser preso em flagrante senão por motivo de crime inafiançável, com a presença de representante da OAB.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A autoridade policial pode conduzir o advogado coercitivamente sempre que houver discordância profissional durante a fase inquisitorial da investigação criminal.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O advogado não pode ser preso em flagrante por motivo ligado ao exercício da profissão, senão em virtude de decisão judicial transitada em julgado.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Atividade de Advocacia, Direitos e Prerrogativas"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme preceitua o Art. 7º, inciso V, da Lei nº 8.906/1994 (Estatuto da OAB), constitui direito do advogado não ser preso em flagrante, senão por motivo de crime inafiançável, caso em que deverá ser lavrado auto de prisão e comunicado imediatamente o Conselho Seccional da OAB, com a presença obrigatória de representante da entidade. A prisão em flagrante por crime afiançável ou a condução coercitiva arbitrária por divergência no exercício profissional violam diretamente as prerrogativas da advocacia. As demais opções são falsas por distorcerem a regra legal da imunidade relativa à prisão em flagrante (que é admitida apenas para crimes inafiançáveis) e por ignorarem os requisitos protetivos da profissão.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
+          "autores": "Art. 7º, inciso V"
+        }
+      ]
+    },
+    {
+      "vinheta": "Atos privativos de advogado - Atuação em órgão administrativo",
+      "enunciado": "A sociedade empresária Comercial Delta Ltda. pretende protocolar um recurso administrativo complexo perante uma autarquia federal, discutindo a aplicação de uma multa fiscal volumosa. Para economizar recursos, a diretoria da empresa decidiu nomear Carlos, seu gerente administrativo e funcionário registrado com ampla experiência em licitações, para representá-la formalmente naqueles autos administrativos, com exigência de postulação judicial exclusiva por causídico habilitado.\n\nInconformado com a rejeição do protocolo do recurso pela autarquia sob o argumento de incapacidade postulatória do preposto, o gerente procurou você para esclarecer se os atos privativos de advocacia alcançam instâncias administrativas.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Os atos privativos de advogado abrangem a postulação a qualquer órgão do Poder Judiciário e aos juizados especiais, sendo livres os órgãos administrativos.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A atividade de advocacia privativa é exigida em qualquer procedimento judicial, bem como nos processos administrativos perante órgãos públicos em geral.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "São privativas da advocacia a atividade de postulação a qualquer órgão do Poder Judiciário e aos juizados especiais, além dos atos definidos no Estatuto.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Não se incluem na atividade privativa de advocacia a postulação a qualquer órgão do Poder Judiciário e os juizados especiais cíveis.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Atividade de Advocacia, Direitos e Prerrogativas"
+      ],
+      "comentario": "Gabarito: Letra C. De acordo com o Art. 1º, inciso I, da Lei nº 8.906/1994, são privativas da advocacia a postulação a qualquer órgão do Poder Judiciário e aos juizados especiais. O Estatuto da OAB estabelece claramente os limites dos atos privativos, não englobando de forma ampla e absoluta todos os procedimentos administrativos corporativos ou fiscais sem previsão específica de obrigatoriedade de advogado. As demais alternativas trazem conceitos equivocados quanto à extensão legal da postulação privativa perante o Poder Judiciário e os juizados especiais ou distorcem a abrangência administrativa.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
+          "autores": "Art. 1º, inciso I"
+        }
+      ]
+    },
+    {
+      "vinheta": "Prerrogativas profissionais - Consulta a autos findos ou em andamento sem procuração",
+      "enunciado": "A advogada Patrícia foi procurada por um potencial cliente que desejava avaliar a viabilidade de propor uma ação indenizatória contra uma instituição financeira. Para analisar os fundamentos de uma demanda anterior similar que tramitou na comarca, Patrícia dirigiu-se à secretaria da vara cível competente, onde o processo já havia sido arquivado definitivamente, sem incidência de sigilo legal, solicitando o exame integral dos autos físicos.\n\nO chefe de secretaria recusou o acesso aos autos sob a alegação de que Patrícia ainda não possuía instrumento de mandato juntado aos autos, tampouco representava uma das partes originárias daquele processo.\n\nDiante da situação narrada, à luz do Estatuto da Advocacia e da OAB, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Patrícia tem direito de examinar, em qualquer órgão dos Poderes Judiciário e Legislativo, autos de processos findos ou em andamento, mesmo sem procuração.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O acesso aos autos de processos findos é restrito exclusivamente aos advogados que tenham procuração com poderes especiais outorgados pelas partes.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O servidor público pode condicionar a consulta de autos em andamento ou findos à prévia apresentação de instrumento de mandato com firma reconhecida.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A prerrogativa de exame de autos sem procuração aplica-se apenas aos processos em andamento, sendo vedada em processos arquivados definitivamente.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Atividade de Advocacia, Direitos e Prerrogativas"
+      ],
+      "comentario": "Gabarito: Letra A. Nos termos do Art. 7º, inciso XIII, da Lei nº 8.906/1994, é direito do advogado examinar, em qualquer órgão dos Poderes Judiciário e Legislativo, ou da administração pública em geral, autos de processos findos ou em andamento, mesmo sem procuração, quando não estejam sujeitos a sigilo, assegurada a obtenção de cópias, podendo tomar apontamentos. A exigência de procuração para vista de autos públicos não sigilosos fere frontalmente a prerrogativa profissional. As demais opções são incorretas por imporem restrições ilegais à prerrogativa de consulta e exame de autos.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
+          "autores": "Art. 7º, inciso XIII"
         }
       ]
     },
@@ -248,7 +424,7 @@
       "topicos": [
         "Atividade de Advocacia, Direitos e Prerrogativas"
       ],
-      "comentario": "A alternativa C está correta pois, nos termos do Art. 7º, inciso III, da Lei nº 8.906/1994 (EAOAB), é direito do advogado comunicar-se com seus clientes, pessoal e reservadamente, mesmo sem procuração, ainda que estes se encontrem presos ou detidos em estabelecimentos civis ou militares, considerados indispensáveis a ordem, a segurança e a inviolabilidade da sala de entrevista, sendo ilegal a imposição de acompanhamento policial. As alternativas A, B e D estão incorretas por violarem diretamente as prerrogativas profissionais expressas no Estatuto da OAB.",
+      "comentario": "Gabarito: Letra C. A tese de que Júlio tem o direito assegurado de conversar reservadamente com Bruno, ainda que sem procuração, sendo vedada a presença de qualquer agente público na diligência, está correta, pois, nos termos do Art. 7º, inciso III, da Lei nº 8.906/1994 (EAOAB), é direito do advogado comunicar-se com seus clientes, pessoal e reservadamente, mesmo sem procuração, ainda que estes se encontrem presos ou detidos em estabelecimentos civis ou militares. A tese de que a autoridade policial agiu de forma legítima e que a procuração seria indispensável é falsa. A tese de que a presença policial seria regular mediante fundamentação é incorreta, sendo ilegal a imposição de acompanhamento. A tese de que seria exigido o acompanhamento de membro da Comissão de Prerrogativas não encontra respaldo legal.",
       "referencias": [
         {
           "titulo": "Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
@@ -288,7 +464,7 @@
       "topicos": [
         "Atividade de Advocacia, Direitos e Prerrogativas"
       ],
-      "comentario": "A alternativa A está correta porque, conforme o Art. 1º, inciso II, e o Art. 4º da Lei nº 8.906/1994, a atividade de consultoria, assessoria e direção jurídicas é privativa de advogado, exigindo inscrição na OAB. O Art. 4º estabelece que são nulos os atos privativos de advogado praticados por pessoa não inscrita. As demais alternativas contrariam frontalmente o Estatuto da OAB ao mitigarem a exigência de inscrição para atividades privativas.",
+      "comentario": "Gabarito: Letra A. A tese de que Carlos praticou atos privativos de advocacia, sendo nulos os atos por ele praticados nessa condição, ressalvada a atuação em juízo que permanece válida, está correta porque, conforme o Art. 1º, inciso II, e o Art. 4º da Lei nº 8.906/1994, a atividade de consultoria, assessoria e direção jurídicas é privativa de advogado, exigindo inscrição na OAB, sendo nulos os atos praticados por pessoa não inscrita. A tese de que a consultoria sob regime celetista independe de inscrição na OAB é falsa. A tese de que o exercício por bacharel sem inscrição seria lícito por contrato exclusivo é incorreta. A tese de que a representação perante órgãos administrativos federais constitui ato de livre exercício profissional viola o Estatuto.",
       "referencias": [
         {
           "titulo": "Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
@@ -328,7 +504,7 @@
       "topicos": [
         "Atividade de Advocacia, Direitos e Prerrogativas"
       ],
-      "comentario": "A alternativa B está correta. Conforme estabelece o Regulamento Geral da OAB e o Código de Processo Civil (aplicado subsidiariamente), a procuração para o foro em geral habilita o advogado a praticar todos os atos judiciais, mas depende de poderes especiais (expressos) para transigir, firmar compromisso, confessar, renúncias, desistir, receber e dar quitação. As alternativas A, C e D incorrem em erro jurídico sobre os limites do mandato judicial comum e a forma de outorga.",
+      "comentario": "Gabarito: Letra B. A tese de que Fernanda não pode transigir ou renunciar ao direito sem poderes especiais outorgados em procuração específica para essa finalidade está correta. Conforme estabelece o Regulamento Geral da OAB e o Código de Processo Civil, a procuração para o foro em geral habilita o advogado a praticar todos os atos judiciais, mas depende de poderes especiais e expressos para transigir, firmar compromisso, confessar, renunciar, desistir, receber e dar quitação. A tese de que os poderes gerais para o foro abrangeriam atos de disposição é falsa. A tese de que o mandato particular seria nulo de pleno direito está errada. A tese de que Fernanda poderia firmar o acordo mediante substabelecimento de reservas é incorreta.",
       "referencias": [
         {
           "titulo": "Regulamento Geral da OAB e Lei 8.906/1994",
@@ -368,7 +544,7 @@
       "topicos": [
         "Atividade de Advocacia, Direitos e Prerrogativas"
       ],
-      "comentario": "A alternativa D está correta. Conforme o Art. 7º, inciso II, da Lei nº 8.906/1994, o advogado tem direito à inviolabilidade de seu escritório de advocacia, sendo que a busca e apreensão só pode ser determinada por ordem judicial específica e escrita, obrigatoriamente com a presença de representante da OAB, sendo vedada a utilização de documentos ou mídias estranhos ao objeto da investigação. As demais alternativas violam frontalmente as prerrogativas profissionais.",
+      "comentario": "Gabarito: Letra D. A tese de que a apreensão deve limitar-se aos objetos da investigação, sendo obrigatória a presença de representante da OAB para evitar violação do sigilo profissional, está correta, pois, conforme o Art. 7º, inciso II, da Lei nº 8.906/1994, o advogado tem direito à inviolabilidade de seu escritório, sendo a busca e apreensão determinada por ordem judicial específica com obrigatoriamente a presença de representante da OAB, vedada a utilização de documentos estranhos ao objeto. A tese de que a busca e apreensão seria vedada em absoluto é falsa. A tese de que a autoridade policial poderia apreender documentos de clientes estranhos está incorreta. A tese de que a diligência seria válida sem a presença de representante da OAB viola as prerrogativas.",
       "referencias": [
         {
           "titulo": "Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
@@ -408,11 +584,171 @@
       "topicos": [
         "Atividade de Advocacia, Direitos e Prerrogativas"
       ],
-      "comentario": "A alternativa C está correta. O desagravo público é prerrogativa e direito do advogado ofendido no exercício da profissão ou em razão dela, sendo medida de competência do Conselho Seccional da OAB (ou do Conselho Federal, conforme o caso), nos termos do Art. 7º, inciso XVII, e do Regulamento Geral da OAB. As alternativas A, B e D estão incorretas pois distorcem a competência, a finalidade e a natureza jurídica do instituto do desagravo público.",
+      "comentario": "Gabarito: Letra C. A tese de que o desagravo público é medida de competência do Conselho Seccional, cabível quando o advogado for ofendido no exercício da profissão ou em razão dela, está correta, nos termos do Art. 7º, inciso XVII, e do Regulamento Geral da OAB. A tese de que o desagravo seria de competência privativa do Conselho Federal, vedada a delegação, é falsa. A tese de que o desagravo dependeria de concordância prévia da autoridade ofensora é incorreta. A tese de que a concessão do desagravo possui natureza de sanção disciplinar aplicável aos magistrados pela própria OAB distorce a natureza jurídica do instituto.",
       "referencias": [
         {
           "titulo": "Lei nº 8.906/1994 e Regulamento Geral da OAB",
           "autores": "Art. 7º, XVII, do EAOAB e arts. 18 e 19 do RGOAB"
+        }
+      ]
+    },
+    {
+      "vinheta": "Prerrogativas profissionais — Férias do advogado e suspensão de prazos",
+      "enunciado": "O advogado Hélio, inscrito regularmente na OAB, notificou tempestivamente o juízo da 2ª Vara Cível da Comarca de Florianópolis sobre o gozo de suas férias anuais regulamentares, requerendo a suspensão dos prazos processuais nos processos em que atua com exclusividade, preenchendo todos os requisitos legais aplicáveis à espécie.\n\nContudo, o magistrado prolator da decisão ignorou a comunicação e proferiu sentença desfavorável a um dos clientes de Hélio exatamente no período de trinta dias de ausência do advogado, certidão que foi juntada aos autos com a devida comprovação tempestiva do protocolo.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Serão considerados nulos os atos processuais e a contagem de prazos em desfavor dos constituintes do advogado Hélio, desde que o patrono atue com exclusividade no processo e haja comunicado o gozo de férias ao juízo com antecedência.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O direito de férias do advogado suspende apenas os prazos de audiências e sessões de julgamento, mantendo-se inalterados os prazos para interposição de recursos e manifestações escritas, independentemente de atuação exclusiva.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A suspensão dos prazos processuais por motivo de férias do advogado depende impreterivelmente da concordância expressa da parte contrária em cada um dos processos em andamento, sob pena de prosseguimento regular do feito.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "São tempestivos e devem ser considerados válidos todos os atos processuais praticados e os prazos processuais computados em desfavor dos clientes do advogado Hélio durante o período de suas férias devidamente comunicadas.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Atividade de Advocacia, Direitos e Prerrogativas"
+      ],
+      "comentario": "Gabarito: Letra A. Nos termos do Estatuto da Advocacia e da OAB, é direito do advogado suspender os prazos processuais nos processos em que atua com exclusividade, ao gozar de férias, desde que comunique ao juízo antes do início do período. Os atos processuais praticados em desrespeito a essa prerrogativa são nulos. As demais opções são incorretas por imporem restrições não previstas em lei, condicionarem a prerrogativa à anuência da parte contrária ou limitarem indevidamente o alcance da suspensão processual.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
+          "autores": "Art. 7º, inciso XIX e parágrafos"
+        }
+      ]
+    },
+    {
+      "vinheta": "Atos privativos de advocacia — Atuação em juizados arbitrais",
+      "enunciado": "A sociedade empresária Inovação Tech Ltda. resolveu submeter um litígio comercial de alta complexidade à arbitragem institucional e contratou o consultor financeiro Carlos, bacharel em Direito mas não inscrito nos quadros da OAB, para representá-la tecnicamente e praticar todos os atos defensivos perante o Tribunal Arbitral, conforme expressamente estipulado no contrato de prestação de serviços.\n\nO árbitro presidente da câmara arbitral, ao constatar a ausência de inscrição na Ordem dos Advogados do Brasil, questionou a regularidade da representação técnica e abriu prazo para a regularização do polo processual da empresa.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Carlos poderá atuar validamente desde que obtenha uma autorização provisória especial emitida pelo Conselho Federal da OAB, por se tratar de arbitragem comercial internacional com repercussão econômica de grande monta.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A atuação de Carlos é perfeitamente lícita, pois a Lei de Arbitragem estabelece expressamente que as partes podem ser representadas por quem escolherem, dispensando a exigência de inscrição na OAB para atuar em juizados arbitrais.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A representação judicial e extrajudicial, inclusive perante os tribunais arbitrais, constitui atividade privativa de advogado, exigindo-se a inscrição principal ou suplementar na OAB para o exercício da defesa técnica.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A exigência de advogado é restrita aos órgãos do Poder Judiciário, sendo livre o exercício profissional em qualquer instância administrativa, comissões de conciliação e câmaras de arbitragem, sem necessidade de inscrição.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Atividade de Advocacia, Direitos e Prerrogativas"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme o Estatuto da Advocacia e da OAB, a postulação a órgãos do Poder Judiciário e aos juizados especiais, bem como as atividades de consultoria, assessoria e direção jurídicas, privam o advogado inscrito na OAB de tais prerrogativas. A jurisprudência e o próprio regulamento aplicam-se à defesa técnica em juízos arbitrais, que exige capacidade postulatória inerente à advocacia. As demais alternativas contrariam frontalmente o Estatuto ao flexibilizar ou afastar a exigência legal de inscrição na OAB para representação técnica em instâncias de resolução de conflitos.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
+          "autores": "Art. 1º, incisos I e II"
+        }
+      ]
+    },
+    {
+      "vinheta": "Prerrogativas profissionais — Ingresso e permanência em repartições públicas",
+      "enunciado": "A advogada Patrícia compareceu à sede da Secretaria de Administração Tributária do Município Gama para examinar documentos fiscais de interesse de seu cliente, no horário de expediente ao público, portando sua carteira de identidade profissional da OAB e sem o acompanhamento de instrumento de mandato.\n\nO servidor público responsável pela recepção exigiu a apresentação de procuração específica com firma reconhecida em cartório para permitir o ingresso de Patrícia nas dependências internas de atendimento, recusando o acesso aos papéis sob a alegação de sigilo fiscal absoluto.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O acesso irrestrito garantido ao advogado aplica-se exclusivamente aos órgãos do Poder Judiciário e delegacias de polícia, não abrangendo os órgãos da administração pública direta ou indireta municipal.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O servidor agiu corretamente, pois o acesso a repartições públicas e documentos fiscais por advogados depende sempre da apresentação prévia de instrumento de mandato com firma reconhecida para resguardar o sigilo fiscal.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A entrada da advogada nas dependências da repartição pública é condicionada à prévia marcação de horário e à expressa autorização do dirigente máximo do órgão municipal competente.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Patrícia tem o direito assegurado de ingressar livremente em qualquer repartição pública, independentemente de procuração, para examinar autos ou documentos, salvo se sujeitos a sigilo absoluto determinado judicialmente.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Atividade de Advocacia, Direitos e Prerrogativas"
+      ],
+      "comentario": "Gabarito: Letra D. Nos termos do Estatuto da Advocacia e da OAB, é direito do advogado ingressar livremente nas salas e dependências de audiências dos juízos, cartórios, delegacias de polícia e estabelecimentos oficiais, bem como em repartições públicas, em geral, onde deva praticar ato ou exercer serviço profissional, sem necessidade de prévia procuração ou autorização, desde que observadas as normas de identificação funcional. As demais alternativas erram ao condicionar o ingresso a formalidades inexistentes na lei ou restringir o direito apenas ao Poder Judiciário.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
+          "autores": "Art. 7º, inciso VI"
+        }
+      ]
+    },
+    {
+      "vinheta": "Desagravo público — Cabimento, requisitos e natureza da medida",
+      "enunciado": "O advogado Bruno, durante a defesa oral dos interesses de seu cliente perante uma comissão parlamentar de inquérito municipal, foi ofendido em sua honra profissional pelo presidente da mesa, que determinou sua retirada imediata da sessão com o auxílio da força pública, sem fundamentação legal e no estrito exercício da profissão.\n\nDiante da grave violação às prerrogativas profissionais sofrida, Bruno representou formalmente perante o Conselho Seccional da OAB competente para a adoção de medidas cabíveis.\n\nSobre o desagravo público pleiteado, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A concessão do desagravo público depende da prévia concordância da autoridade ofensora e tem natureza exclusivamente indenizatória, visando reparar os danos patrimoniais suportados pelo profissional ofendido.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O desagravo público é um direito do advogado que sofre ofensa no exercício da profissão ou em razão dela, consubstanciando-se em medida de competência do Conselho Seccional da OAB, revestida de caráter político-institucional.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O desagravo público é competência exclusiva do Conselho Federal da OAB, devendo ser julgado em sessão plenária solene com a presença obrigatória de representantes do Ministério Público.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Trata-se de sanção disciplinar de natureza punitiva aplicável diretamente à autoridade pública infratora, com efeitos de inelegibilidade e interdição temporária de cargo público.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Atividade de Advocacia, Direitos e Prerrogativas"
+      ],
+      "comentario": "Gabarito: Letra B. O desagravo público é um instrumento de defesa das prerrogativas profissionais do advogado, de competência do Conselho Seccional da OAB (ou do Conselho Federal, conforme o caso), quando o profissional é ofendido no exercício da profissão ou em razão dela. Possui natureza político-institucional e não tem caráter de sanção punitiva à autoridade nem de reparação patrimonial. As demais alternativas estão incorretas por distorcerem a competência, a finalidade ou a natureza jurídica do instituto do desagravo.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.906/1994 e Regulamento Geral da OAB",
+          "autores": "Art. 7º, XVII, da Lei 8.906/94 e arts. 18 e 19 do Regulamento Geral"
         }
       ]
     },
@@ -448,7 +784,7 @@
       "topicos": [
         "Atividade de Advocacia, Direitos e Prerrogativas"
       ],
-      "comentario": "A alternativa A está correta pois, nos termos do art. 7º, inciso XXI, da Lei nº 8.906/1994 (Estatuto da OAB), é direito do advogado assistir a seus clientes aos depoimentos prestados em delegacia de polícia, inclusive com a nulidade absoluta do ato e de todas as provas decorrentes caso seja impedido injustificadamente. A alternativa B está incorreta pois o sigilo do inquérito policial não se oponho ao defensor constituído quanto aos elementos já dokumentados, mas a presença no ato de oitiva é garantida. A alternativa C está incorreta porque o EAOAB assegura a assistência em interrogatórios. A alternativa D está incorreta porque a prerrogativa é indisponível pelo cliente no ato de oitiva inquisitorial quando há advogado constituído presente e diligente.",
+      "comentario": "Gabarito: Letra A. A tese de que Sofia tem o direito líquido e certo de assistir ao cliente durante o interrogatório policial está correta, pois, nos termos do art. 7º, inciso XXI, da Lei nº 8.906/1994 (Estatuto da OAB), é direito do advogado assistir a seus clientes aos depoimentos prestados em delegacia de polícia, inclusive com a nulidade absoluta do ato e de todas as provas decorrentes caso seja impedido injustificadamente. A tese de que a autoridade policial pode restringir o acesso se o inquérito estiver acobertado por sigilo é falsa, pois o sigilo do inquérito policial não se opõe ao defensor constituído quanto aos elementos já documentados, sendo a presença no ato de oitiva garantida. A tese de que o direito se restringe à consulta reservada após a lavratura do flagrante é incorreta, porque o Estatuto assegura expressamente a assistência em interrogatórios. Por fim, a tese de que a vontade do indiciado em ser ouvido sem defensor prevaleceria sobre a prerrogativa é incorreta, pois a prerrogativa é indisponível pelo cliente no ato de oitiva inquisitorial quando há advogado constituído presente e diligente.",
       "referencias": [
         {
           "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
@@ -488,7 +824,7 @@
       "topicos": [
         "Atividade de Advocacia, Direitos e Prerrogativas"
       ],
-      "comentario": "A alternativa C é a correta, pois reproduz com exatidão o art. 7º, inciso XIII, da Lei nº 8.906/1994, que garante ao advogado examinar em qualquer órgão da administração pública direta e indireta, autos de processos findos ou em andamento, mesmo sem procuração, quando não sujeitos a sigilo, assegurada a obtenção de cópias e a tomada de apontamentos. As demais alternativas justificam restrições ilegais rechaçadas pelo Estatuto.",
+      "comentario": "Gabarito: Letra C. Constitui direito do advogado examinar autos de processos findos ou em andamento, mesmo sem procuração, quando não sujeitos a sigilo, independentemente de agendamento burocrático restritivo, conforme o art. 7º, inciso XIII, da Lei nº 8.906/1994. A tese de que a exigência de agendamento seria plenamente válida é falsa, pois restringe prerrogativas profissionais legalmente asseguradas. O argumento de que o exame sem procuração é vedado não prospera, visto que a lei autoriza a vista dos autos independentemente de mandato nos casos sem sigilo. Por fim, a afirmação de que o acesso imediato se restringe a processos judiciais é incorreta, pois a garantia abrange órgãos da administração pública direta e indireta.",
       "referencias": [
         {
           "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
@@ -528,7 +864,7 @@
       "topicos": [
         "Atividade de Advocacia, Direitos e Prerrogativas"
       ],
-      "comentario": "A alternativa D está correta, nos termos do art. 7º, inciso X, da Lei nº 8.906/1994, que confere ao advogado o direito de usar da palavra, pela ordem, em qualquer juízo ou tribunal, mediante intervenção para esclarecer equívoco ou dúvida surgida em relação a fatos, documentos ou afirmações, bem como para reclamar contra a inobservância de preceito de lei, regulamento ou regimento. As alternativas A, B e C estão incorretas pois legitimam abusos contra prerrogativas processuais do advogado.",
+      "comentario": "Gabarito: Letra D. A tese de que é direito do advogado usar da palavra, pela ordem, em qualquer juízo ou tribunal, para esclarecer equívoco ou dúvida, bem como para reclamar contra a violação de direito ou prerrogativa profissional, está correta, nos termos do art. 7º, inciso X, da Lei nº 8.906/1994. A tese de que o magistrado agiu dentro de seu poder de polícia ao interromper a sustentação oral é falsa, pois extrapola os limites legais e fere prerrogativas. A tese de que a prerrogativa cessa caso o relator demonstre votação unânime é incorreta e carece de amparo legal. A tese de que Carlos teria perdido o direito de reclamar por não ter impetrado mandado de segurança preventivo é falsa, pois o Estatuto garante a intervenção imediata durante a sessão de julgamento.",
       "referencias": [
         {
           "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
@@ -568,7 +904,7 @@
       "topicos": [
         "Atividade de Advocacia, Direitos e Prerrogativas"
       ],
-      "comentario": "A alternativa B está correta. Nos termos do art. 7º, inciso II, alínea 'b' e parágrafos do Estatuto da OAB (com as alterações da Lei nº 14.365/2022), são invioláveis os seus locais e instrumentos de trabalho, bem como a sua correspondência escrita, eletrônica, telefônica e telemática, desde que relativas ao exercício da advocacia. A interceptação e utilização de provas dessas comunicações são expressamente vedadas, salvo ordem judicial fundamentada em investigação de crime cometido pelo próprio advogado. A alternativa A descreve parcialmente a regra mas omite o rigor normativo completo do gabarito oficial atualizado. C e D estão incorretas pelas restrições indevidas e autorizações ilegais de busca sem mandado/resguardo legal.",
+      "comentario": "Gabarito: Letra B. A tese de que a inviolabilidade das comunicações do advogado abrange os documentos e arquivos eletrônicos sob sua custódia ou em trânsito com o cliente, sendo vedada a utilização de provas obtidas por meio de interceptação, salvo em hipóteses de crimes próprios praticados pelo causídico, está correta, nos termos do art. 7º, inciso II, alínea 'b' e parágrafos do Estatuto da OAB (com as alterações da Lei nº 14.365/2022). A tese de que as comunicações podem ser livremente interceptadas em crimes inafiançáveis é falsa por omitir o rigor normativo completo. A tese de que o sigilo aplica-se exclusivamente aos escritórios físicos é incorreta, pois alcança servidores de e-mail e nuvem. A tese de que a autoridade policial pode apreender correspondências e e-mails independentemente de ordem judicial específica é falsa, pois viola a inviolabilidade garantida pela legislação.",
       "referencias": [
         {
           "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
@@ -608,11 +944,143 @@
       "topicos": [
         "Atividade de Advocacia, Direitos e Prerrogativas"
       ],
-      "comentario": "A alternativa C está correta. Nos termos do art. 5º, § 1º, da Lei nº 8.906/1994, o advogado pode atuar sem procuração para evitar preclusão, decadência ou exercício de ato urgente, obrigando-se a regularizar sua representação no prazo de 15 (quinze) dias, prorrogável por igual período por despacho do juiz. A extinção prematura sem concessão do prazo legal viola o Estatuto da OAB.",
+      "comentario": "Gabarito: Letra C. O advogado pode atuar sem procuração para evitar preclusão, decadência ou exercício de ato urgente, devendo regularizar a representação no prazo de 15 dias, prorrogável por igual período por despacho do juiz, nos termos do art. 5º, § 1º, da Lei nº 8.906/1994. O argumento de que a atuação sem procuração é vedada em qualquer hipótese no plantão judiciário é falso. A tese de que o prazo seria de 48 horas contraria o dispositivo legal específico que estabelece o prazo de 15 dias prorrogáveis. A alegação de que a extinção foi correta por inobservância das formalidades do Código de Processo Civil desconsidera a norma especial do Estatuto da Advocacia que rege a matéria.",
       "referencias": [
         {
           "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
           "autores": "Art. 5º, § 1º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Imunidade profissional do advogado e limites penalmente protegidos",
+      "enunciado": "Durante a sustentação oral perante uma Turma Recursal dos Juizados Especiais Cíveis, o advogado Leonardo, no calor do debate e com o objetivo de defender seu cliente, proferiu palavras contundentes contra o preposto da parte contrária, acusando-o de mentir intencionalmente para induzir o juízo a erro, conduta que caracterizou manifesta ofensa à sua honra subjetiva (injúria). Além disso, na mesma oportunidade, dirigiu-se ao magistrado de forma desrespeitosa, desacatando-o no exercício da função pública.\n\nInconformado com a postura do patrono, o magistrado determinou a lavratura de termo circunstanciado de ocorrência contra Leonardo pela suposta prática dos crimes de injúria e desacato. Di diante desse cenário, Leonardo procurou a sua assessoria jurídica para saber quais das condutas proferidas no exercício da advocacia estariam cobertas pela inviolabilidade e imunidade profissional.\n\nSobre a situação fática descrita, à luz da Lei nº 8.906/1994 e do entendimento consolidado do Supremo Tribunal Federal, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A imunidade profissional abrange as ofensas caracterizadas como injúria e difamação proferidas no exercício da atividade, mas não exclui a tipicidade do crime de desacato cometido contra o magistrado.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A inviolabilidade constitucional da advocacia assegura imunidade penal absoluta ao advogado, afastando a tipicidade tanto da injúria quanto do desacato, respondendo ele apenas administrativamente perante a OAB.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A imunidade profissional do advogado protege contra o crime de desacato perante autoridades judiciárias, contudo não afasta a responsabilidade penal pela prática de injúria proferida contra a parte contrária ou seu preposto.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A inviolabilidade do advogado no exercício da profissão afasta o desacato e a injúria no âmbito penal, desde que as declarações sejam ratificadas posteriormente por escrito na petição dos autos.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Atividade de Advocacia, Direitos e Prerrogativas"
+      ],
+      "comentario": "Gabarito: Letra A. De acordo com o Art. 7º, § 2º, da Lei nº 8.906/1994, o advogado goza de imunidade profissional, não constituindo injúria ou difamação punível qualquer manifestação de sua parte, no exercício de sua atividade, em juízo ou fora dele, sem prejuízo das sanções disciplinares perante a OAB pelos excessos que cometer. O Supremo Tribunal Federal, no julgamento da ADI 1.127/DF, declarou a inconstitucionalidade da expressão 'ou desacato' contida no referido parágrafo. Assim, a imunidade penal do advogado alcança os delituosos atos de injúria e difamação, mas não abrange o desacato (tampouco a calúnia). Logo, a conduta imputada como injúria contra o preposto está resguardada pela imunidade profissional, enquanto o desacato contra o magistrado subsiste como infração penal. São incorretas as demais teses por defenderem a imunidade quanto ao desacato, por suporem imunidade penal absoluta ou por condicionarem o benefício legal à ratificação posterior por escrito.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
+          "autores": "Art. 7º, § 2º"
+        },
+        {
+          "titulo": "Ação Direta de Inconstitucionalidade 1.127/DF",
+          "autores": "Supremo Tribunal Federal"
+        }
+      ]
+    },
+    {
+      "vinheta": "Prerrogativas da advogada gestante e suspensão de prazos processuais",
+      "enunciado": "Renata, advogada, é a única patrona constituída nos autos de uma ação de cobrança pelo rito comum perante a Vara Cível da Comarca de Juiz de Fora. No decurso do prazo para a apresentação de réplica à contestação, Renata deu à luz seu primeiro filho. Após efetuar a devida notificação por escrito ao seu cliente, a advogada peticionou nos autos requerendo a suspensão do prazo processual pelo período legalmente previsto.\n\nO juiz da causa indeferiu o pedido de suspensão do prazo, sob o argumento de que a maternidade da causídica não obstaria a obtenção de substabelecimento a outro profissional para o cumprimento do ato, determinando o prosseguimento do feito. Diante da negativa judicial, Renata procurou você para orientá-la quanto às prerrogativas conferidas pela legislação aplicável.\n\nCom base no disposto na Lei nº 8.906/1994 e no Código de Processo Civil, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A suspensão dos prazos processuais decorrente do parto exige prévia autorização da Seccional da OAB e fica condicionada à expressa concordância da parte contrária no processo.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A legislação assegura à advogada que der à luz apenas a preferência na realização de audiências e sustentações orais, exigindo-se a outorga de substabelecimento para a suspensão de prazos.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Renata tem direito à suspensão dos prazos pelo período de 120 dias correspondente à licença-maternidade, independentemente de ser a única advogada constituída nos autos ou da prévia comunicação ao cliente.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Renata tem direito à suspensão do prazo processual por 30 dias a contar do parto, desde que notifique o cliente, sendo indevida a exigência judicial de substabelecimento a outro advogado.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Atividade de Advocacia, Direitos e Prerrogativas"
+      ],
+      "comentario": "Gabarito: Letra D. Conforme dispõe o Art. 7º-A, IV e § 2º, da Lei nº 8.906/1994 (incluído pela Lei nº 13.363/2016), combinado com o Art. 313, IX e § 6º, do CPC, são direitos da advogada que der à luz ou adotar a suspensão dos prazos processuais pelo período de 30 (trinta) dias, contados a partir da data do parto ou da adoção, desde que seja a única patrona da causa e notifique por escrito o seu cliente. Por essa razão, é ilegal a exigência judicial de substabelecimento a outro advogado como condição para deferir a suspensão. A tese que aponta 120 dias é incorreta, pois este é o prazo de licença previdenciária e não o prazo de suspensão processual previsto no EAOAB e no CPC. Também é incorreto afirmar que a prerrogativa se limita a preferências em audiências/sustentações ou que depende de aval prévio da OAB ou concordância do adverso.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
+          "autores": "Art. 7º-A, IV e § 2º"
+        },
+        {
+          "titulo": "Lei nº 13.105/2015 (Código de Processo Civil)",
+          "autores": "Art. 313, IX e § 6º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Direito de recusa a depor como testemunha e inviolabilidade do sigilo profissional",
+      "enunciado": "O advogado Fernando prestou consultoria jurídica e defendeu os interesses do empresário Gustavo em diversas transações imobiliárias ao longo de três anos. Em razão de desdobramentos de uma investigação penal contra Gustavo por suposta lavagem de dinheiro, o Ministério Público arrolou Fernando como testemunha de acusação, a fim de prestar depoimento sobre os negócios de seu antigo cliente.\n\nIntimado pelo magistrado para depor na audiência de instrução sob pena de condução coercitiva, Fernando foi procurado por Gustavo, que afirmou ter interesse na elucidação dos fatos e, por isso, assinou uma declaração expressa autorizando o advogado a depor livremente. Em dúvida sobre sua conduta ética e legal, Fernando procurou você para a devida orientação profissional.\n\nDiante da situação hipotética apresentada, com base no Estatuto da Advocacia e da OAB, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Fernando somente poderá recusar-se a depor como testemunha se houver prévia autorização do Tribunal de Ética e Disciplina da OAB, que deverá homologar a renúncia ao sigilo profissional.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Fernando é obrigado a prestar o depoimento judicial, porquanto a expressa autorização outorgada pelo constituinte afasta o sigilo profissional e supre o dever de reserva previsto no Estatuto da Advocacia.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Fernando tem o direito e o dever de recusar-se a depor como testemunha sobre fatos relacionados a seu cliente, prevalecendo o sigilo profissional mesmo com a autorização expressa do constituinte.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Fernando tem a faculdade de depor como testemunha no processo penal, ficando a seu exclusivo critério ético escolher se prestará o depoimento autorizado ou se exercerá a prerrogativa de recusa.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Atividade de Advocacia, Direitos e Prerrogativas"
+      ],
+      "comentario": "Gabarito: Letra C. Nos termos do Art. 7º, XIX, da Lei nº 8.906/1994, é direito e dever do advogado recusar-se a depor como testemunha em processo no qual funcionou ou deva funcionar, ou sobre fato relacionado com pessoa de quem seja ou foi advogado, mesmo quando autorizado ou solicitado pelo constituinte, bem como sobre fato que constitua sigilo profissional. O sigilo profissional decorre de ordem pública e visa resguardar a própria função social da advocacia (Art. 25 do Código de Ética e Disciplina da OAB), não se subordinando à mera vontade de livre disposição do cliente ou a aval do Tribunal de Ética. Portanto, a autorização de Gustavo não obriga nem faculta ao advogado depor como testemunha sobre os fatos confiados em razão do exercício profissional.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
+          "autores": "Art. 7º, XIX"
+        },
+        {
+          "titulo": "Código de Ética e Disciplina da OAB",
+          "autores": "Art. 25"
         }
       ]
     },
@@ -648,7 +1116,7 @@
       "topicos": [
         "Inscrição, Sociedade de Advogados e Advogado Empregado"
       ],
-      "comentario": "A alternativa C está correta pois reproduz os requisitos essenciais previstos no Art. 8º da Lei nº 8.906/94 (EAOAB) para a inscrição como advogado. A alternativa A está incorreta pois aborda apenas uma condição negativa (impedimento/incompatibilidade) e omite os demais requisitos fundamentais da inscrição. A alternativa B erra ao afirmar que o cargo administrativo gera incompatibilidade. A alternativa D está incorreta pois a prestação de compromisso perante o Conselho é requisito obrigatório.",
+      "comentario": "Gabarito: Letra C. Para a obtenção da inscrição principal na OAB, o interessado deve preencher cumulativamente requisitos como a graduação em direito, aprovação no Exame de Ordem, gozo dos direitos civis, idoneidade moral e prestar compromisso perante o Conselho, conforme o art. 8º da Lei nº 8.906/1994. A tese de que o exercício de cargo público que não seja incompatível bastaria desconsidera a necessidade de preenchimento dos demais requisitos legais exigidos. O argumento de que a função geraria incompatibilidade absoluta é falso, pois a atividade administrativa não privativa de órgão jurídico não impede a inscrição. A alegação de que o compromisso solene seria dispensável erra ao omitir uma exigência formal obrigatória para o deferimento.",
       "referencias": [
         {
           "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/94)",
@@ -728,7 +1196,7 @@
       "topicos": [
         "Inscrição, Sociedade de Advogados e Advogado Empregado"
       ],
-      "comentario": "A alternativa A está correta, pois o Art. 17 da Lei nº 8.906/94 (aplicável às sociedades de advogados e estendida às unipessoais) determina que o sócio/titular responde subsidiária e ilimitadamente pelos danos causados aos clientes por ação ou omissão no exercício da advocacia, sem prejuízo da responsabilidade disciplinar. As alternativas B, C e D incorrem em erro ao afastar ou alterar a natureza da responsabilidade subsidiária e ilimitada do advogado titular.",
+      "comentario": "Gabarito: Letra A. O advogado titular da sociedade unipessoal de advocacia responde subsidiária e ilimitadamente pelos danos causados aos clientes por ação ou omissão no exercício da advocacia, sem prejuízo da responsabilidade da sociedade, conforme o art. 17 da Lei nº 8.906/1994. A tese de que o patrimônio pessoal jamais responderia pelas obrigações é falsa, pois afasta a responsabilidade subsidiária e ilimitada do profissional. O argumento de que haveria solidariedade por todas as obrigações civis e comerciais da pessoa jurídica erra ao estender a responsabilidade para além dos atos profissionais. A afirmação de que a responsabilidade seria limitada ao capital social integralizado contraria expressamente o regime jurídico aplicável às sociedades de advogados.",
       "referencias": [
         {
           "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/94)",
@@ -808,11 +1276,131 @@
       "topicos": [
         "Inscrição, Sociedade de Advogados e Advogado Empregado"
       ],
-      "comentario": "A alternativa A está correta pois reproduz fielmente o Art. 21, caput, da Lei nº 8.906/94, o qual determina que os honorários de sucumbência, percebidos por advogado empregado, pertencem a este, acumulando-se com o salário da sua função. As alternativas B, C e D contrariam frontalmente o dispositivo legal aplicável.",
+      "comentario": "Gabarito: Letra A. Os honorários de sucumbência decorrentes das causas em que atue o advogado empregado pertencem a este, acumulando-se com o salário mensal estipulado no contrato individual de trabalho, nos termos do art. 21 da Lei nº 8.906/1994. A tese de que tais honorários pertenceriam exclusivamente ao empregador é falsa, pois contraria a norma estatutária expressa. O argumento de que haveria divisão em partes iguais entre o empregado e a empresa não encontra amparo legal. A alegação de que o profissional faria jus apenas ao salário contratual, revertendo os honorários para o sindicato, desrespeita a titularidade conferida por lei ao advogado.",
       "referencias": [
         {
           "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/94)",
           "autores": "Art. 21, caput"
+        }
+      ]
+    },
+    {
+      "vinheta": "Licenciamento da inscrição na OAB por exercício de atividade incompatível",
+      "enunciado": "O advogado Bernardo, inscrito regularmente nos quadros da Ordem dos Advogados do Brasil há cinco anos, foi aprovado em concurso público e nomeado para o cargo efetivo de Diretor de Secretaria de um Tribunal de Justiça, cuja função exige dedicação exclusiva e proíbe expressamente o exercício da advocacia.\n\nPreocupado com suas obrigações estatutárias e profissionais, Bernardo procura você, na qualidade de colega, para saber qual providência deve adotar perante o Conselho Seccional onde possui sua inscrição principal.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Bernardo deve solicitar o cancelamento definitivo de sua inscrição na OAB, pois qualquer investidura em cargo público extingue automaticamente o registro profissional anterior.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Bernardo pode manter sua inscrição ativa sem qualquer modificação, bastando abster-se de assinar peças processuais enquanto estiver no exercício do referido cargo público no Tribunal.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Bernardo deve requerer obrigatoriamente o licenciamento de sua inscrição na OAB, uma vez que assumiu cargo público com exigência de dedicação exclusiva incompatível com a advocacia.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Bernardo deve requerer a suspensão preventiva de seus direitos políticos e profissionais perante o Tribunal de Ética e Disciplina da OAB durante o período do contrato público.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Inscrição, Sociedade de Advogados e Advogado Empregado"
+      ],
+      "comentario": "Gabarito: Letra C. A legislação estatutária da advocacia estabelece que o profissional deve requerer o licenciamento da sua inscrição quando passar a exercer atividade incompatível com a advocacia, em caráter temporário ou definitivo, como é o caso de cargos públicos com dedicação exclusiva. O cancelamento ocorre em hipóteses específicas como falecimento, perda de requisitos profissionais ou pedido próprio, não sendo obrigatório para o simples licenciamento temporário. A manutenção da inscrição ativa com abstenção de atos é vedada quando há incompatibilidade legal. A suspensão de direitos profissionais ocorre por sanção disciplinar, e não por investidura em cargo público legal.",
+      "referencias": [
+        {
+          "titulo": "Lei Federal nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
+          "autores": "Art. 12, inciso I"
+        }
+      ]
+    },
+    {
+      "vinheta": "Requisitos para inscrição principal e idoneidade moral",
+      "enunciado": "Juliana concluiu recentemente o curso de graduação em Direito em uma instituição de ensino reconhecida e obteve a respectiva certidão de colação de grau. Preenchidos todos os demais requisitos formais, ela iniciou os preparativos para requerer sua inscrição principal nos quadros da OAB do seu Estado.\n\nContudo, Juliana possui contra si uma condenação criminal transitada em julgado há dois anos por crime culposo decorrente de acidente de trânsito, sem cumprimento de pena privativa de liberdade severa, gerando dúvidas quanto à sua idoneidade.\n\nConsiderando a inexistência de outras condenações ou processos pendentes, sobre os requisitos de inscrição e o conceito de idoneidade moral, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Juliana preenche o requisito da idoneidade moral para a inscrição, visto que a exigência legal de idoneidade moral desconsidera condenações por crimes culposos e contravenções penais.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A condenação criminal transitada em julgado por crime culposo impede automaticamente o deferimento da inscrição principal de Juliana, independentemente da natureza da infração penal cometida.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O Conselho Seccional poderá indeferir discricionariamente o pedido de inscrição de Juliana caso entenda que qualquer condenação criminal afeta a reputação ilibada exigida pela profissão.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Juliana atende ao requisito de idoneidade moral, pois a exigência legal de idoneidade veda a inscrição apenas nos casos de condenação por crimes infamantes, o que não abrange a modalidade culposa.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Inscrição, Sociedade de Advogados e Advogado Empregado"
+      ],
+      "comentario": "Gabarito: Letra A. O Estatuto da Advocacia e da OAB dispõe expressamente que a idoneidade moral exigida para inscrição nos quadros da OAB é validada pelos requisitos legais, sendo certo que a condenação por crime culposo ou contravenção penal não retira a idoneidade moral do requerente, diferentemente dos crimes infamantes ou dolosos específicos previstos na lei. Por isso, a mera condenação culposa não constitui óbice para o deferimento do registro profissional.",
+      "referencias": [
+        {
+          "titulo": "Lei Federal nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
+          "autores": "Art. 8º, § 4º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Jornada de trabalho e regime de dedicação exclusiva do advogado empregado",
+      "enunciado": "O advogado Caio foi contratado sob o regime da Consolidação das Leis do Trabalho por uma grande empresa comercial para atuar exclusivamente no departamento jurídico interno, exercendo a advocacia corporativa.\n\nO contrato de trabalho assinado entre as partes estabelece expressamente uma jornada de quarenta horas semanais, sob o regime de dedicação exclusiva, constando expressamente no instrumento contratual a previsão da remuneração adicional correspondente a essa condição.\n\nDiante da situação hipotética e das regras aplicáveis ao advogado empregado, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O regime de dedicação exclusiva deve estar previsto expressamente em cláusula contratual própria, sendo devida ao advogado remuneração correspondente a esse regime diferenciado.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A legislação trabalhista aplicável veda absolutamente a contratação de advogados empregados para jornadas superiores a vinte horas semanais, mesmo mediante dedicação exclusiva.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A jornada de trabalho do advogado empregado não pode ultrapassar o limite de quatro horas diárias e vinte horas semanais, sendo nula qualquer estipulação contratual em sentido contrário.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O advogado empregado submetido ao regime de dedicação exclusiva pode cumular legitimamente cargos de direção em sociedades concorrentes durante o mesmo horário de expediente.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Inscrição, Sociedade de Advogados e Advogado Empregado"
+      ],
+      "comentario": "Gabarito: Letra A. O Estatuto da Advocacia e da OAB estabelece que a jornada normal de trabalho do advogado empregado não excederá a oito horas diárias e quarenta horas semanais quando houver dedicação exclusiva, mas condiciona expressamente a validade desse regime à sua previsão em cláusula contratual escrita, assegurando ao profissional remuneração específica e superior àquela devida no regime comum. As demais alternativas contêm premissas falsas sobre limites absolutos incondicionados ou permissões de cumulação ilegal.",
+      "referencias": [
+        {
+          "titulo": "Lei Federal nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
+          "autores": "Art. 20"
         }
       ]
     },
@@ -928,7 +1516,7 @@
       "topicos": [
         "Inscrição, Sociedade de Advogados e Advogado Empregado"
       ],
-      "comentario": "A alternativa C está correta. Nos termos do Art. 3º, § 2º, da Lei nº 8.906/1994, o estagiário inscrito na OAB pode praticar os atos previstos no art. 1º, desde que conjuntamente com o advogado e sob a responsabilidade deste. A atuação isolada ou sem a supervisão/assinatura conjunta configura infração e exercício irregular. As alternativas A, B e D estão incorretas por violarem a exigência legal de atuação conjunta com o advogado.",
+      "comentario": "Gabarito: Letra C. A tese de que Juliana somente poderá praticar atos privativos de advocacia, incluindo a assinatura de petições, em conjunto com o advogado e sob a responsabilidade deste está correta. Nos termos do Art. 3º, § 2º, da Lei nº 8.906/1994, o estagiário inscrito na OAB pode praticar os atos previstos no art. 1º, desde que conjuntamente com o advogado e sob a responsabilidade deste. A tese de que o estagiário inscrito na OAB pode praticar atos privativos de advocacia de forma isolada é falsa, assim como a alegação de que a prática depende de autorização escrita do cliente e a afirmação de que o estagiário com inscrição suplementar está autorizado a assinar petições de forma autônoma, pois todas violam a exigência legal de atuação conjunta com o advogado.",
       "referencias": [
         {
           "titulo": "Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
@@ -968,7 +1556,7 @@
       "topicos": [
         "Inscrição, Sociedade de Advogados e Advogado Empregado"
       ],
-      "comentario": "A alternativa B está correta. Conforme o Art. 17 do Estatuto da Advocacia e da OAB, além da sociedade, o sócio e o associado respondem subsidiária e ilimitadamente pelos danos causados aos clientes por ação ou omissão no exercício da advocacia, nos atos praticados com dolo ou culpa, sem prejuízo da responsabilidade disciplinar. Os demais sócios que não praticaram o ato danoso não respondem pessoalmente de forma solidária com o patrimônio particular por ato exclusivo de outro sócio, respeitados os limites da sociedade em relação aos atos não profissionais.",
+      "comentario": "Gabarito: Letra B. A tese de que, além da sociedade de advocacia, a sócia Carla responde subsidiária e ilimitadamente pelos danos causados por sua culpa, enquanto os demais sócios não respondem pessoalmente é verdadeira, pois, conforme o Art. 17 do Estatuto da Advocacia e da OAB, além da sociedade, o sócio e o associado respondem subsidiária e ilimitadamente pelos danos causados aos clientes por ação ou omissão no exercício da advocacia nos atos praticados com dolo ou culpa, não respondendo os demais sócios solidariamente de forma pessoal por ato exclusivo de outro. As teses de que todos os sócios respondem solidária e ilimitadamente independentemente de culpa própria, de que a responsabilidade recai exclusivamente sobre o patrimônio da sociedade blindando os bens dos sócios, ou de que todos respondem solidariamente prevalecendo a regra das sociedades comerciais comuns são falsas por contrariarem as normas estatutárias específicas da OAB.",
       "referencias": [
         {
           "titulo": "Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
@@ -1013,6 +1601,166 @@
         {
           "titulo": "Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
           "autores": "Art. 19"
+        }
+      ]
+    },
+    {
+      "vinheta": "Inscrição suplementar",
+      "enunciado": "O advogado Ricardo possui inscrição principal na Seccional da OAB do Rio de Janeiro. Devido ao aumento de sua demanda profissional, ele passou a manter, de forma habitual, um escritório físico com estrutura administrativa própria na cidade de São Paulo, onde realiza atendimentos presenciais e despacha regularmente com magistrados há mais de seis meses, prestando serviços sem caráter eventual.\n\nDiante da necessidade de regularizar sua situação perante a Seccional paulista para atuar com plena autonomia no estado, Ricardo consulta você sobre o procedimento adequado a ser adotado perante o Conselho Seccional.\n\nAssinale a afirmativa correta sobre a situação narrada, à luz do Estatuto da Advocacia e da OAB.",
+      "nivel": "medio",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Ricardo é obrigado a promover a inscrição suplementar na OAB/SP, visto que a manutenção de base física e a habitualidade de atendimento em base territorial diversa da inscrição principal configuram exercício profissional que excede o limite de cinco causas por ano.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Ricardo está dispensado de promover nova inscrição, bastando que comunique ao Conselho Federal da OAB a abertura de sua filial, uma vez que a inscrição principal habilita o advogado a exercer a profissão em todo o território nacional sem restrições territoriais ou temporais.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Ricardo não necessita de inscrição suplementar, pois a legislação permite que o advogado atue livremente em qualquer estado da federação, independentemente da habitualidade ou da manutenção de base física, desde que o volume de processos sob sua responsabilidade não supere dez causas anuais.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Ricardo deve solicitar a transferência definitiva de sua inscrição para a OAB/SP, sendo obrigatória a anulação da inscrição principal no Rio de Janeiro assim que decida fixar residência ou escritório em outro estado da federação.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Inscrição, Sociedade de Advogados e Advogado Empregado"
+      ],
+      "comentario": "Gabarito: Letra A. A inscrição suplementar é obrigatória quando o advogado passa a exercer a profissão em base territorial diversa daquela em que possui inscrição principal, sempre que houver habitualidade ou manutenção de escritório, conforme o Art. 10, § 2º, do Estatuto da Advocacia e a OAB (Lei 8.906/94). A regra de cinco causas por ano aplica-se apenas para a atuação eventual, não sendo o caso do enunciado, que descreve a manutenção de estrutura física e habitualidade. As demais alternativas estão incorretas porque a simples comunicação ao Conselho Federal ou a atuação livre sem limite de causas contrariam o texto legal expresso sobre a exigência de inscrição suplementar.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Advocacia e a OAB (Lei 8.906/94)",
+          "autores": "Art. 10, § 2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Sociedade de advogados e denominação",
+      "enunciado": "A advogada Helena e o advogado Marcos decidiram constituir uma sociedade de advogados para atuar no ramo empresarial. Após a elaboração do contrato social, que contou com a anuência dos sócios fundadores, surgiu uma dúvida sobre a denominação a ser utilizada, pois desejam homenagear um antigo mentor, já falecido, que não era advogado e nunca integrou os quadros da OAB.\n\nEles procuram você para verificar a viabilidade jurídica de incluir o nome desse mentor na razão social da sociedade de advogados que pretendem registrar perante o Conselho Seccional competente.\n\nÀ luz das normas estatutárias vigentes, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A inclusão de nome de pessoa falecida na denominação social é permitida sem restrições, desde que a sociedade de advogados demonstre perante o órgão registrador que o homenageado possuía notório saber jurídico, mesmo que nunca tenha sido inscrito nos quadros da Ordem.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A denominação da sociedade de advogados deve ser composta obrigatoriamente pelo nome, completo ou abreviado, de um ou mais advogados responsáveis, sendo vedada a inclusão de nome de pessoa que não seja sócia ou que não possua inscrição na OAB.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A sociedade pode adotar nome de fantasia ou denominação social desvinculada do nome dos sócios, desde que a razão social contenha o termo 'Sociedade de Advogados' e o registro seja aprovado por maioria absoluta na assembleia do Conselho Seccional.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "É permitida a inclusão de nome de pessoa que não seja advogado na denominação social, desde que haja autorização expressa dos herdeiros e que o mentor tenha contribuído significativamente para a formação técnica dos sócios fundadores.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Inscrição, Sociedade de Advogados e Advogado Empregado"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme o Art. 16 do Estatuto da Advocacia e a OAB, a sociedade de advogados deve ter denominação composta obrigatoriamente pelo nome, completo ou abreviado, de um ou mais advogados responsáveis. É vedada a inclusão de nome de pessoa que não seja inscrita na OAB ou que esteja licenciada ou suspensa. Portanto, a inclusão de nome de não advogado é proibida por lei, invalidando as opções que admitem tal prática ou o uso de nomes de fantasia.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Advocacia e a OAB (Lei 8.906/94)",
+          "autores": "Art. 16, § 1º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Advogado empregado e honorários de sucumbência",
+      "enunciado": "Júlia é advogada empregada em uma grande empresa de tecnologia, cumprindo jornada de 40 horas semanais sob o regime da CLT. Em seu contrato de trabalho, devidamente assinado pelas partes, não consta nenhuma cláusula específica sobre a destinação dos honorários de sucumbência fixados judicialmente em processos em que ela atua em nome da empregadora.\n\nApós obter êxito em uma demanda de vultosa monta, a empresa pretende reter a totalidade dos honorários de sucumbência, alegando que o salário mensal de Júlia já remunera integralmente suas atividades. Júlia discorda e busca orientação jurídica sobre o seu direito aos honorários.\n\nAssinale a afirmativa correta, com base no Estatuto da Advocacia e a OAB.",
+      "nivel": "medio",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A empresa pode reter os honorários de sucumbência, visto que o advogado empregado não possui natureza jurídica de profissional liberal em decorrência do vínculo celetista, sendo vedado o recebimento de verba honorária adicional ao seu salário fixo.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Os honorários de sucumbência percebidos por advogado empregado integram o salário apenas se houver previsão expressa no contrato de trabalho, caso contrário, pertencem exclusivamente ao advogado, independentemente da jornada exercida.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Os honorários de sucumbência devem ser divididos obrigatoriamente na proporção de 50% para o advogado e 50% para a empresa, regra aplicada subsidiariamente aos contratos de trabalho de advogados empregados quando há silêncio no instrumento contratual.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Os honorários de sucumbência pertencem originariamente à empresa empregadora, pois o advogado empregado atua sob regime de subordinação e a remuneração integral pelo trabalho jurídico já está compreendida no salário pago mensalmente pela companhia.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Inscrição, Sociedade de Advogados e Advogado Empregado"
+      ],
+      "comentario": "Gabarito: Letra B. De acordo com o Art. 14 do Regulamento Geral do Estatuto da Advocacia e a OAB, os honorários de sucumbência pertencem ao advogado empregado, integrando o salário apenas se houver acordo escrito em sentido contrário ou previsão em convenção coletiva. Na ausência de previsão contratual, os valores pertencem integralmente ao profissional, afastando as teses de retenção total ou divisão obrigatória.",
+      "referencias": [
+        {
+          "titulo": "Regulamento Geral do Estatuto da Advocacia e a OAB",
+          "autores": "Art. 14"
+        }
+      ]
+    },
+    {
+      "vinheta": "Sociedade unipessoal de advocacia",
+      "enunciado": "Carlos, advogado com cinco anos de inscrição definitiva na OAB, deseja otimizar sua carga tributária e formalizar sua estrutura de trabalho. Ele pretende constituir uma Sociedade Unipessoal de Advocacia (SUA) e indaga se poderá manter, simultaneamente, outra sociedade pluripessoal de advogados da qual já é sócio, visando separar as áreas de atuação cível e trabalhista na mesma base territorial.\n\nDiante da consulta de Carlos, você deve esclarecer as regras estatutárias sobre a participação de advogados em sociedades de advocacia.\n\nAssinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A vedação de participar de mais de uma sociedade de advogados aplica-se apenas às sociedades pluripessoais, sendo livre a constituição de sociedade unipessoal por advogado que já seja sócio de outra sociedade de advogados na mesma comarca.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O advogado não pode integrar, simultaneamente, duas ou mais sociedades de advogados com sede ou filial na mesma base territorial do Conselho Seccional, vedação que se estende à constituição de sociedade unipessoal.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "É permitida a participação livre do advogado em quantas sociedades de advogados desejar, desde que os objetos sociais sejam distintos e não haja conflito de interesses entre as demandas geridas em cada uma das entidades.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O advogado pode integrar diversas sociedades de advogados na mesma base territorial, desde que comunique formalmente ao Conselho Federal da OAB e obtenha autorização prévia de ambos os conselhos seccionais envolvidos.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Inscrição, Sociedade de Advogados e Advogado Empregado"
+      ],
+      "comentario": "Gabarito: Letra B. O Art. 15, § 4º, do Estatuto da Advocacia e a OAB estabelece que o advogado não pode integrar, simultaneamente, duas ou mais sociedades de advogados, nem integrar, simultaneamente, sociedade de advogados e sociedade unipessoal de advocacia, com sede ou filial na mesma base territorial do Conselho Seccional. A proibição visa garantir a unicidade de atuação e evitar conflitos éticos, tornando falsas as afirmações que admitem tal multiplicidade societária na mesma base territorial.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Advocacia e a OAB (Lei 8.906/94)",
+          "autores": "Art. 15, § 4º"
         }
       ]
     },
@@ -1088,7 +1836,7 @@
       "topicos": [
         "Inscrição, Sociedade de Advogados e Advogado Empregado"
       ],
-      "comentario": "A alternativa B está correta. Conforme o art. 16, § 6º, da Lei nº 8.906/94, a razão social da sociedade de advogados não pode incluir nome de sócio falecido salvo previsão expressa, e a quota do sócio falecido deve ser apurada e paga aos herdeiros, resolvendo-se a sociedade em relação a ele, pois é vedada a participação de pessoas não inscritas na OAB como sócias de sociedade de advocacia. As demais alternativas violam frontalmente o Estatuto ao permitirem a ingerência ou permanência de leigos na sociedade advocatícia.",
+      "comentario": "Gabarito: Letra B. A tese de que a quota de Marcelo deve ser transferida a outro advogado e a sociedade resolvida quanto a ele é verdadeira, pois, conforme o art. 16, § 6º, da Lei nº 8.906/94, a razão social da sociedade de advogados não pode incluir nome de sócio falecido salvo previsão expressa, e a quota do sócio falecido deve ser apurada e paga aos herdeiros, resolvendo-se a sociedade em relação a ele, pois é vedada a participação de pessoas não inscritas na OAB como sócias de sociedade de advocacia. A tese de que os herdeiros sucedem automaticamente o falecido na administração é falsa, assim como a tese de que adquirem a condição de sócios mediante nomeação de advogado mandatário e a tese de que a morte acarreta a dissolução total e imediata, pois todas violam frontalmente o Estatuto ao permitirem a ingerência ou permanência de leigos na sociedade advocatícia.",
       "referencias": [
         {
           "titulo": "Lei nº 8.906/1994 (EAOAB)",
@@ -1128,7 +1876,7 @@
       "topicos": [
         "Inscrição, Sociedade de Advogados e Advogado Empregado"
       ],
-      "comentario": "A alternativa A está correta. Conforme o art. 3º, § 2º, do Estatuto da Advocacia e da OAB (Lei nº 8.906/94), o estagiário inscrito na OAB pode praticar os atos previstos no art. 1º, desde que sob a responsabilidade e em conjunto com o advogado contratante ou supervisor. A atuação isolada em atos privativos e audiências sem a companhia ou expressa autorização conjunta regulamentada configura infração. As alternativas B, C e D erram ao ampliar indevidamente as prerrogativas do estagiário ou afastar sua responsabilidade pessoal.",
+      "comentario": "Gabarito: Letra A. A tese de que Juliana praticou infração disciplinar por atuar de forma isolada em audiência é verdadeira, pois, conforme o art. 3º, § 2º, do Estatuto da Advocacia e da OAB (Lei nº 8.906/94), o estagiário inscrito na OAB pode praticar os atos previstos no art. 1º, desde que sob a responsabilidade e em conjunto com o advogado contratante ou supervisor, configurando infração a atuação isolada sem a companhia ou autorização conjunta. A tese de que a conduta é plenamente válida por possuir capacidade postulatória plena é falsa, assim como a tese de que não cometeu irregularidade por ser prerrogativa do estágio avançado e a tese de que a responsabilidade recai exclusivamente sobre o advogado, pois todas erram ao ampliar indevidamente as prerrogativas do estagiário ou afastar sua responsabilidade pessoal.",
       "referencias": [
         {
           "titulo": "Lei nº 8.906/1994 (EAOAB)",
@@ -1208,11 +1956,131 @@
       "topicos": [
         "Inscrição, Sociedade de Advogados e Advogado Empregado"
       ],
-      "comentario": "A alternativa A está correta. Conforme o art. 8º, inciso VI, da Lei nº 8.906/94, a idoneidade moral é requisito para a inscrição, sendo que a existência de processo ou condenação criminal exige análise rigorosa e fundamentada pelo Conselho Seccional, não podendo ser invocada de forma automática quando já operada a reabilitação ou se tratarem de crimes culposos sem repercussão direta na ética profissional. As alternativas B, C e D trazem teses equivocadas sobre a discricionariedade e os efeitos da reabilitação criminal.",
+      "comentario": "Gabarito: Letra A. A tese de que a condenação anterior não constitui óbice intransponível quando extinta a punibilidade e ocorrida a reabilitação é verdadeira, pois, conforme o art. 8º, inciso VI, da Lei nº 8.906/94, a idoneidade moral é requisito para a inscrição, sendo que a existência de processo ou condenação criminal exige análise rigorosa e fundamentada pelo Conselho Seccional, não podendo ser invocada de forma automática quando já operada a reabilitação ou se tratarem de crimes culposos. A tese de que qualquer condenação gera presunção perpétua de inidoneidade é falsa, assim como a tese de que o requisito é de preenchimento discricionário e a tese de que a reabilitação restringe efeitos apenas para fins eleitorais, pois todas trazem teses equivocadas sobre a discricionariedade e os efeitos da reabilitação criminal.",
       "referencias": [
         {
           "titulo": "Lei nº 8.906/1994 (EAOAB)",
           "autores": "Artigo 8º, VI e § 3º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Sociedade pluriprofissional de advogados e restrições de denominação e objeto social",
+      "enunciado": "A sociedade \"Almeida & Souza Advocacia e Consultoria Empresarial S/S\", regularmente registrada no Conselho Seccional competente, pretende expandir seus negócios inserindo em seu objeto social a prestação de serviços de auditoria contábil e assessoria tributária estratégica, a serem executados diretamente por contadores parceiros não inscritos na OAB.\n\nDiante da necessidade de alteração contratual para essa reestruturação, os sócios fundadores consultaram um especialista em prerrogativas e regras estatutárias para verificar a viabilidade jurídica da inclusão de tais atividades e da manutenção da denominação societária.\n\nSobre o caso narrado, à luz do Estatuto da Advocacia e da OAB, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A restrição de objeto social aplica-se apenas às sociedades unipessoais de advocacia, sendo facultado às sociedades pluriprofissionais agregar serviços de consultoria técnica e contábil em sua sede.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A denominação da sociedade poderá ser mantida sem alterações, bastando que os contadores figurem no contrato social como colaboradores terceirizados sem direito ao exercício de atos privativos de advocacia.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A inclusão de serviços contábeis é permitida desde que a sociedade adote o regime de responsabilidade solidária e ilimitada dos profissionais não advogados perante o Tribunal de Ética e Disciplina da OAB.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A sociedade de advogados não pode incluir em seu objeto social atividades estranhas à advocacia, sendo vedada a associação de advogados com não advogados para a prestação de serviços interdisciplinares sob a mesma razão social.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Inscrição, Sociedade de Advogados e Advogado Empregado"
+      ],
+      "comentario": "Gabarito: Letra D. A atuação em sociedade de advogados é regida por estritas normas deontológicas e estatutárias. Nos termos da Lei nº 8.906/94, as sociedades de advogados adquirem personalidade jurídica com o registro aprovado pelo Conselho Seccional, sendo expressamente vedada a inclusão de atividades estranhas à advocacia no objeto social, bem como a associação com pessoas não inscritas na OAB para a realização de atos privativos da profissão. A tese contrária é inválida porque a exclusividade e a natureza da advocacia não toleram a interdisciplinaridade societária com outras profissões regulamentadas sob a mesma razão social, tampouco se admite responsabilidade perante o TED para não inscritos ou distinção de tratamento entre sociedades pluriprofissionais e unipessoais quanto ao objeto social.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/94)",
+          "autores": "Artigo 15 e Artigo 16"
+        }
+      ]
+    },
+    {
+      "vinheta": "Advogado empregado, regime de dedicação exclusiva e horas extraordinárias",
+      "enunciado": "Carolina foi contratada sob o regime da CLT para exercer a função de advogada empregada na instituição financeira Delta S.A., figurando expressamente em seu contrato individual de trabalho a cláusula de dedicação exclusiva. O pacto laboral estabelecia jornada de quarenta horas semanais, com remuneração fixa mensal compatível com o cargo.\n\nNo entanto, por exigência operacional do departamento jurídico do banco, Carolina passou a cumprir rotineiramente jornadas de cinquenta horas semanais, além de realizar plantões quinzenais aos sábados. Ao pleitear o pagamento das horas extraordinárias excedentes à oitava diária e quadragésima semanal, o banco recusou a quitação sob o argumento de que a cláusula de dedicação exclusiva absorveria eventuais excedentes.\n\nSobre o caso narrado, à luz da legislação aplicável ao advogado empregado, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A cláusula de dedicação exclusiva não autoriza a prestação de labor ilimitado, sendo devidas como horas extraordinárias as excedentes à oitava diária e quadragésima semanal, mesmo sob tal regime.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O regime de dedicação exclusiva afasta integralmente o direito ao recebimento de horas extraordinárias, uma vez que a remuneração estipulada remunera de forma global toda a carga horária despendida.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A jornada máxima permitida para o advogado empregado em regime de dedicação exclusiva é de quarenta e quatro horas semanais, não havendo que se falar em labor extraordinário abaixo desse limite.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "As horas extraordinárias do advogado empregado submetido à dedicação exclusiva somente podem ser exigidas mediante autorização prévia e expressa do Conselho Seccional da OAB.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Inscrição, Sociedade de Advogados e Advogado Empregado"
+      ],
+      "comentario": "Gabarito: Letra A. Conforme o Estatuto da Advocacia e da OAB e a jurisprudência pacificada do TST, a jornada de trabalho do advogado empregado não pode exceder a duração de oito horas diárias e quarenta horas semanais. Mesmo quando o contrato prevê regime de dedicação exclusiva, as horas trabalhadas que ultrapassem esse limite devem ser remuneradas como extraordinárias, pois a dedicação exclusiva impõe impedimento ao exercício da advocacia externa, mas não autoriza labor potestativo ilimitado. As alternativas incorretas defendem teses superadas de quitação global de extras por dedicação exclusiva, exigência de autorização do Conselho Seccional para o labor extraordinário ou fixação de teto semanal de quarenta e quatro horas, que contraria o padrão legal da categoria.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/94)",
+          "autores": "Artigo 20 e Artigo 20, § 2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Sociedade pluriprofissional de advogados e vedação de registro de sociedade com sócio inabilitado",
+      "enunciado": "A advogada Cláudia e o bacharel em direito Gustavo pretendem constituir uma sociedade pluriprofissional de advogados para atuar na área de direito empresarial no Estado de Minas Gerais. O contrato social foi devidamente redigido prevendo expressamente que Cláudia será a única sócia responsável pela assinatura de peças e representação judicial, enquanto Gustavo figurará como sócio administrador não inscrito nos quadros da OAB, detendo cotas de participação financeira e gerencial estritamente administrativa.\n\nDiante da pretensão de protocolizar o referido ato constitutivo no Conselho Seccional competente da OAB, os fundadores procuram um advogado especialista para obter a orientação jurídica adequada sobre a viabilidade do registro.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada à luz do Estatuto da Advocacia e da OAB.",
+      "nivel": "dificil",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A sociedade poderá ser registrada normalmente, desde que o contrato social preveja a atuação do bacharel exclusivamente como consultor de negócios não jurídicos.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O registro da sociedade de advogados será negado pelo Conselho Seccional, pois é vedada a participação de pessoa não inscrita na OAB como sócia, mesmo que restrita à administração financeira.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A sociedade pluriprofissional poderá ser arquivada diretamente no Registro Civil de Pessoas Jurídicas, independentemente de prévia autorização da OAB.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O ato constitutivo será admitido pelo Conselho Seccional sob a condição de que Gustavo obtenha a inscrição suplementar no prazo de sessenta dias contados do protocolo.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Inscrição, Sociedade de Advogados e Advogado Empregado"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme preceitua o Estatuto da Advocacia e da OAB (Lei nº 8.906/1994), as sociedades de advogados adquirem personalidade jurídica com o registro aprovado pelo Conselho Seccional da OAB em cuja base territorial tiver sede. A lei veda expressamente a participação de pessoas não inscritas como sócias, bem como qualquer forma ou associação que importe em realização de atos privativos de advocacia por pessoas estranhas à profissão. Portanto, é vedada a inclusão de sócio não inscrito nos quadros da OAB, ainda que suas funções sejam puramente administrativas ou financeiras. As demais opções são incorretas por violarem diretamente a exigência legal de exclusividade de inscrição na OAB para todos os integrantes de sociedade de advocacia, por criarem prazos inexistentes na legislação ou por afastarem indevidamente a competência privativa da OAB para o registro.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
+          "autores": "Artigo 15, § 3º"
         }
       ]
     },
@@ -1248,7 +2116,7 @@
       "topicos": [
         "Incompatibilidades, Impedimentos e Honorários Advocatícios"
       ],
-      "comentario": "A alternativa B está correta. Nos termos do Art. 28, inciso V, do Estatuto da Advocacia e da OAB (Lei nº 8.906/1994), a advocacia é incompatível, mesmo em causa própria, com os ocupantes de cargos ou funções vinculados direta ou indiretamente a atividade policial de qualquer espécie, o que acarreta o cancelamento da inscrição. As demais alternativas estão incorretas porque confundem incompatibilidade (cancelamento e proibição total) com impedimento (proibição parcial) ou admitem incorretamente o exercício da profissão.",
+      "comentario": "Gabarito: Letra B. A tese de que a atividade policial exercida por Marcela gera incompatibilidade total e o cancelamento da inscrição é verdadeira, pois, nos termos do Art. 28, inciso V, do Estatuto da Advocacia e da OAB (Lei nº 8.906/1994), a advocacia é incompatível, mesmo em causa própria, com os ocupantes de cargos ou funções vinculados direta ou indiretamente a atividade policial de qualquer espécie. A tese de que Marcela poderá continuar exercendo a advocacia contra terceiros é falsa, assim como a tese de que configura mero impedimento parcial e a tese de que ocorrerá apenas o licenciamento durante o estágio probatório, pois todas incorrem em erro ao confundir incompatibilidade com impedimento ou admitir incorretamente o exercício da profissão.",
       "referencias": [
         {
           "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
@@ -1328,7 +2196,7 @@
       "topicos": [
         "Incompatibilidades, Impedimentos e Honorários Advocatícios"
       ],
-      "comentario": "A alternativa D está correta, pois reproduz o comando expresso do Art. 23 do Estatuto da Advocacia e da OAB (Lei nº 8.906/1994), que estabelece que os honorários incluídos na condenação pertencem ao advogado, tendo este direito autônomo para executar a sentença nessa parte. As demais alternativas contrariam frontalmente o dispositivo legal ao atribuir a titularidade ao cliente ou propor divisão arbitrária.",
+      "comentario": "Gabarito: Letra D. A tese de que os honorários de sucumbência pertencem ao advogado, constituindo direito autônomo com execução própria, é verdadeira, pois reproduz o comando expresso do Art. 23 do Estatuto da Advocacia e da OAB (Lei nº 8.906/1994). A tese de que os honorários pertencem exclusivamente ao cliente é falsa, assim como a tese de que a execução depende de outorga de nova autorização e a tese de que devem ser divididos em partes iguais, pois todas contrariam frontalmente o dispositivo legal ao atribuir a titularidade ao cliente ou propor divisão arbitrária.",
       "referencias": [
         {
           "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
@@ -1408,11 +2276,131 @@
       "topicos": [
         "Incompatibilidades, Impedimentos e Honorários Advocatícios"
       ],
-      "comentario": "A alternativa D está correta, refletindo o teor do Art. 22, § 2º, do EAOAB, o qual determina que, na falta de estipulação ou de acordo, os honorários são fixados por arbitramento judicial, remunerando com dignidade o trabalho e o valor econômico da questão, atendidos os critérios estabelecidos no próprio Estatuto. As demais alternativas trazem afirmações falsas que desrespeitam a justa remuneração do advogado dativo.",
+      "comentario": "Gabarito: Letra D. A tese de que, na falta de estipulação ou de acordo, os honorários são fixados judicialmente em remuneratória compatibilidade com o trabalho e o valor econômico está correta, refletindo o teor do Art. 22, § 2º, do EAOAB, o qual determina que, na falta de estipulação ou de acordo, os honorários são fixados por arbitramento judicial, remunerando com dignidade o trabalho e o valor econômico da questão, atendidos os critérios estabelecidos no próprio Estatuto. A tese de que o juiz fixará os honorários de forma simbólica é falsa, pois o múnus não é gratuito por excelência. A assertiva de que o arbitramento deve corresponder invariavelmente ao teto máximo da tabela é incorreta, assim como a tese de que os honorários decorrem exclusivamente do valor econômico da causa, desprezando-se a complexidade.",
       "referencias": [
         {
           "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
           "autores": "Artigo 22, parágrafo 2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Impedimento de Membros de Órgãos dos Juizados Especiais",
+      "enunciado": "O advogado Carlos atua regularmente perante a comarca de Beta e foi nomeado recentemente para compor, na qualidade de membro, um dos Juizados Especiais Cíveis daquela comarca, exercendo função remunerada integrada à estrutura do Poder Judiciário.\n\nDiante da nova função pública exercida por Carlos, surgiu dúvida quanto à possibilidade de ele continuar patrocinando causas particulares perante órgãos da Justiça comum estadual que não integram o sistema dos juizados especiais.\n\nConsiderando a situação descrita e as normas do Estatuto da Advocacia e da OAB sobre impedimentos, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Carlos está impedido de exercer a advocacia apenas contra a Fazenda Pública que remunera o órgão em que presta seus serviços públicos.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Carlos está proibido totalmente de exercer a advocacia, devendo ter seu registro profissional cancelado de imediato em virtude da incompatibilidade.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Carlos está impedido de exercer a advocacia em qualquer órgão do Poder Judiciário, mesmo fora do âmbito dos Juizados Especiais em que atua.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Carlos é impedido de exercer a advocacia apenas perante os órgãos da Justiça da qual faz parte, podendo atuar livremente nas demais esferas.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Incompatibilidades, Impedimentos e Honorários Advocatícios"
+      ],
+      "comentario": "Gabarito: Letra D. A questão aborda o regime de impedimento parcial aplicável aos membros de órgãos dos Juizados Especiais, conforme o Art. 30, inciso II, do Estatuto da Advocacia e da OAB. O dispositivo estabelece expressamente que os membros de órgãos do Poder Judiciário, do Ministério Público e de órgãos vinculados aos Juizados Especiais são impedidos de exercer a advocacia apenas perante os órgãos da Justiça de que fazem parte. Assim, Carlos sofre impedimento restrito aos Juizados Especiais, sendo permitida a atuação nas demais varas e instâncias da Justiça comum. As demais alternativas erram ao generalizar o impedimento para todo o Poder Judiciário, confundir com restrições contra a Fazenda Pública ou classificar incorretamente a hipótese como incompatibilidade total geradora de cancelamento.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.906/1994 (EAOAB)",
+          "autores": "Art. 30, inciso II"
+        }
+      ]
+    },
+    {
+      "vinheta": "Honorários Convencionados e Ausência de Contrato Escrito",
+      "enunciado": "A advogada Daniela foi contratada verbalmente pelo cliente Roberto para atuar em uma ação de divórcio consensual, prestando todos os serviços jurídicos necessários até a homologação judicial do acordo.\n\nApós o êxito na demanda e a entrega da prestação jurisdicional favorável, Roberto recusou-se a pagar os honorários advocatícios convencionados ao argumento de que não havia contrato escrito assinado pelas partes.\n\nDiante da situação hipotética e dos ditames do Estatuto da Advocacia e da OAB sobre a cobrança de honorários, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Daniela perdeu o direito aos honorários convencionados, restando-lhe apenas a possibilidade de postular honorários arbitrados judicialmente por arbitramento.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Daniela poderá provar a contratação verbal por qualquer meio admissível em direito, inclusive testemunhal, para cobrar os honorários advocatícios convencionados.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Daniela não poderá cobrar os honorários convencionados, pois a validade da contratação de serviços advocatícios exige obrigatoriamente a formalização por instrumento escrito.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Daniela deverá submeter obrigatoriamente o litígio ao Tribunal de Ética e Disciplina da OAB antes de ajuizar qualquer ação de cobrança.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Incompatibilidades, Impedimentos e Honorários Advocatícios"
+      ],
+      "comentario": "Gabarito: Letra B. A questão aborda a comprovação e exigibilidade dos honorários convencionados na ausência de instrumento escrito. Conforme o art. 22, § 2º, do Estatuto da Advocacia e da OAB, na falta de estipulação ou de acordo, os honorários são fixados por arbitramento judicial, mas a lei e a jurisprudência admitem a prova da contratação verbal por outros meios admitidos em direito para a cobrança do que foi avençado, não sendo o instrumento escrito requisito solene e exclusivo de validade para fins de cobrança entre o advogado e o próprio cliente contratante quando comprovada a prestação do serviço. As assertivas que exigem obrigatoriedade de contrato escrito para qualquer cobrança ou que condicionam o recebimento ao TED da OAB estão incorretas.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.906/1994 (EAOAB)",
+          "autores": "Art. 22, § 2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Prescrição da Ação de Cobrança de Honorários",
+      "enunciado": "O advogado Fernando prestou serviços de consultoria jurídica para a sociedade empresária Delta Ltda., com término da execução do mandato e encerramento definitivo dos serviços no dia 10 de janeiro de 2023.\n\nInerte quanto ao pagamento voluntário por parte da empresa contratante, Fernando ajuizou ação autônoma de cobrança de seus honorários advocatícios em 15 de fevereiro de 2028, sem que tenha havido qualquer causa interruptiva ou suspensiva da prescrição anterior.\n\nSobre a pretensão de cobrança formulada por Fernando, à luz do Estatuto da Advocacia e da OAB, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A pretensão de cobrança de honorários está prescrita, pois o prazo aplicável é de cinco anos contados do vencimento do contrato.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A pretensão de cobrança de honorários não está prescrita, pois o prazo aplicável é decenal, regido pelas regras gerais do Código Civil para obrigações contratuais.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A pretensão de cobrança de honorários está prescrita, pois prescreve em cinco anos a ação do advogado para a cobrança de honorários, contados do trânsito em julgado da decisão que os houver fixado.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A pretensão de cobrança de honorários está prescrita, pois o prazo prescricional aplicável à espécie é de cinco anos, contado a partir do término do contrato ou da conclusão dos serviços.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Incompatibilidades, Impedimentos e Honorários Advocatícios"
+      ],
+      "comentario": "Gabarito: Letra D. A questão aborda o prazo prescricional para a cobrança de honorários advocatícios. De acordo com o Art. 25, inciso V, do Estatuto da Advocacia e da OAB, prescreve em cinco anos a ação do advogado para a cobrança de seus honorários, contados do término do contrato ou da conclusão dos serviços. Como o término ocorreu em 10 de janeiro de 2023 e a ação foi ajuizada em 15 de fevereiro de 2028, escoou-se o prazo quinquenal, operando-se a prescrição. As demais alternativas erram ao estipular termos iniciais incorretos (como trânsito em julgado, aplicável a honorários de sucumbência ou arbitramento judicial específico, mas não à regra geral de cobrança de honorários contratuais de consultoria) ou ao indicar prazo decenal.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.906/1994 (EAOAB)",
+          "autores": "Art. 25, inciso V"
         }
       ]
     },
@@ -1488,7 +2476,7 @@
       "topicos": [
         "Incompatibilidades, Impedimentos e Honorários Advocatícios"
       ],
-      "comentario": "A alternativa D está correta. Conforme o entendimento consolidado pelo STJ e as regras do Estatuto da OAB (art. 22 e art. 24, § 4º), o advogado que renuncia ao mandato conserva o direito aos honorários convencionados proporcionalmente ao trabalho realizado. Quanto aos honorários de sucumbência, havendo destaque dos honorários contratuais nos autos antes da renúncia ou revogação, o profissional mantém o direito ao rateio proporcional da verba sucumbencial correspondente à sua atuação, o que invalida as demais opções que negam direitos ou estabelecem regras genéricas de perda integral.",
+      "comentario": "Gabarito: Letra D. A tese de que Daniela conserva o direito aos honorários convencionados proporcionalmente ao trabalho prestado e, caso tenha feito o destaque antes da renúncia, os honorários de sucumbência devem ser rateados proporcionalmente está correta. Conforme o entendimento consolidado pelo STJ e as regras do Estatuto da OAB (art. 22 e art. 24, § 4º), o advogado que renuncia ao mandato conserva o direito aos honorários convencionados proporcionalmente ao trabalho realizado. Quanto aos honorários de sucumbência, havendo destaque dos honorários contratuais nos autos antes da renúncia ou revogação, o profissional mantém o direito ao rateio proporcional da verba sucumbencial correspondente à sua atuação. A tese de que Daniela perde integralmente o direito aos honorários é falsa, assim como a alegação de que faz jus apenas aos de sucumbência proporcionais ou que perde a sucumbência conservando integralmente os convencionados.",
       "referencias": [
         {
           "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
@@ -1528,7 +2516,7 @@
       "topicos": [
         "Incompatibilidades, Impedimentos e Honorários Advocatícios"
       ],
-      "comentario": "A alternativa A está correta. Nos termos do art. 22, § 2º, do EAOAB, na falta de estipulação ou de acordo, os honorários são fixados judicialmente em função dos serviços prestados, podendo ser utilizada a tabela de honorários recomendada pelo Conselho Seccional da OAB como referência. A ausência de contrato escrito não anula o direito à remuneração, desde que comprovada a efetiva prestação do serviço por meio de ação de cobrança regular, afastando as demais assertivas que impõem restrições descabidas.",
+      "comentario": "Gabarito: Letra A. A tese de que Carlos poderá cobrar os honorários mediante ação de cobrança comum, comprovada a prestação dos serviços, servindo a tabela de honorários da OAB como parâmetro subsidiário de arbitramento judicial está correta. Nos termos do art. 22, § 2º, do EAOAB, na falta de estipulação ou de acordo, os honorários são fixados judicialmente em função dos serviços prestados, podendo ser utilizada a tabela de honorários recomendada pelo Conselho Seccional da OAB como referência. A ausência de contrato escrito não anula o direito à remuneração, tornando falsa a tese de que a dívida seria inexigível de pleno direito. Do mesmo modo, são falsas as teses de que Carlos perde a legitimidade ativa exigindo comissão prévia ou de que a pretensão prescreve em prazo decadencial de cento e oitenta dias.",
       "referencias": [
         {
           "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
@@ -1568,7 +2556,7 @@
       "topicos": [
         "Incompatibilidades, Impedimentos e Honorários Advocatícios"
       ],
-      "comentario": "A alternativa B está correta. Conforme o art. 28, inciso V, do EAOAB, os ocupantes de cargos ou funções vinculadas direta ou indiretamente à atividade policial de qualquer espécie (como os delegados de polícia) sofrem incompatibilidade total com o exercício da advocacia, o que implica o cancelamento de sua inscrição nos termos do art. 11, inciso IV, da mesma lei. As demais alternativas contrariam frontalmente o texto expresso da legislação estatutária.",
+      "comentario": "Gabarito: Letra B. A tese de que Bruno está sujeito à incompatibilidade total com o exercício da advocacia, devendo ocorrer o cancelamento de sua inscrição na OAB enquanto permanecer no cargo policial está correta. Conforme o art. 28, inciso V, do EAOAB, os ocupantes de cargos ou funções vinculadas direta ou indiretamente à atividade policial de qualquer espécie (como os delegados de polícia) sofrem incompatibilidade total com o exercício da advocacia, o que implica o cancelamento de sua inscrição nos termos do art. 11, inciso IV, da mesma lei. A tese de que Bruno encontra-se em situação de impedimento parcial é falsa, bem como a afirmação de que poderia advogar em causas de menor complexidade e a tese de que mantém sua inscrição regular sem restrições.",
       "referencias": [
         {
           "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
@@ -1608,11 +2596,175 @@
       "topicos": [
         "Incompatibilidades, Impedimentos e Honorários Advocatícios"
       ],
-      "comentario": "A alternativa B está correta. De acordo com o art. 22 e o entendimento pacificado do Superior Tribunal de Justiça (STJ), os honorários advocatícios (tanto os contratuais quanto os de sucumbência) possuem natureza alimentar, equiparando-se aos salários e vencimentos para fins de proteção legal e impenhorabilidade, ressalvadas as exceções legais relativas a prestações alimentícias propriamente ditas ou honorários anteriores. A alternativa D erra ao afirmar que os honorários de sucumbência pertencem ao cliente (o art. 23 do EAOAB estabelece que pertencem ao advogado), e as demais ignoram a proteção alimentar da verba.",
+      "comentario": "Gabarito: Letra B. Os honorários advocatícios, sejam convencionados ou de sucumbência, possuem natureza alimentar, equiparando-se aos salários e vencimentos para fins de proteção legal e impenhorabilidade, nos termos do art. 22 do Estatuto da OAB e do entendimento pacificado pelo Superior Tribunal de Justiça (STJ), ressalvadas as exceções legais relativas a prestações alimentícias propriamente ditas ou honorários anteriores. A tese de que possuem natureza estritamente patrimonial e comercial e podem ser penhorados integralmente é falsa, pois ignora a referida proteção alimentar da verba. Da mesma forma, é incorreto restringir a impenhorabilidade exclusivamente aos valores recebidos por advogados que integrem sociedades unipessoais. Por fim, a alegação de que os honorários de sucumbência pertencem originariamente ao cliente é equivocada, visto que o art. 23 do EAOAB estabelece expressamente que tais honorários pertencem ao advogado.",
       "referencias": [
         {
           "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
           "autores": "Art. 22 e Art. 23; Jurisprudência pacificada do STJ"
+        }
+      ]
+    },
+    {
+      "vinheta": "Impedimento de Servidor do Poder Judiciário",
+      "enunciado": "Lucas exerce o cargo público efetivo de analista judiciário do Tribunal de Justiça do Estado de São Paulo. Aprovado recentemente no Exame de Ordem, Lucas pretende inscrever-se nos quadros da OAB, mas planeja atuar privativamente na advocacia privada, inclusive propondo ações em face do próprio Tribunal de Justiça onde trabalha, desde que perante as varas de competência cível e não criminal.\n\nPreocupado com as restrições ao seu exercício profissional e buscando orientações sobre a possibilidade de patrocínio de causas contra a Fazenda Pública que o remunera, Lucas consulta você sobre o alcance das normas do Estatuto da Advocacia e da OAB.\n\nDiante dessa situação hipotética, considerando que Lucas possui vínculo efetivo com o Poder Judiciário estadual, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Lucas pode exercer livremente a advocacia contra o Tribunal de Justiça, desde que a atuação ocorra exclusivamente perante os juizados cíveis e fora do seu horário de expediente.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Lucas é totalmente incompatibilizado para o exercício da advocacia, sendo vedada a sua inscrição nos quadros da OAB em razão do vínculo efetivo com o Poder Judiciário estadual.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Lucas possui impedimento parcial, podendo se inscrever na OAB, mas é expressamente proibido de advogar contra a Fazenda Pública que o remunera ou a qual seja vinculada.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Lucas está sujeito a impedimento total, podendo manter sua inscrição na OAB, mas ficando impedido de praticar qualquer ato privativo de advogado em todo o território nacional.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Incompatibilidades, Impedimentos e Honorários Advocatícios"
+      ],
+      "comentario": "Gabarito: Letra C. Nos termos do Art. 30, inciso I, da Lei nº 8.906/1994, os servidores do Poder Judiciário possuem impedimento parcial para o exercício da advocacia, sendo-lhes vedado advogar contra a Fazenda Pública que os remunera ou a ela vinculada. Portanto, o servidor pode obter sua inscrição principal nos quadros da OAB, mas sofrerá a restrição legal específica de patrocínio de causas em face do ente público ao qual presta serviços, diferenciando-se dos casos de incompatibilidade total previstos no Art. 28 do mesmo diploma, que proíbem o exercício da advocacia por completo e impedem a inscrição.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
+          "autores": "Art. 28 e Art. 30, inciso I"
+        }
+      ]
+    },
+    {
+      "vinheta": "Natureza Alimentar dos Honorários e Compensação",
+      "enunciado": "A advogada Patrícia atuou com êxito na defesa dos interesses de Roberto em uma complexa ação de cobrança, logrando êxito na condenação da parte contrária ao pagamento de verba honorária de sucumbência fixada em dez por cento sobre o valor da condenação. Ocorre que Roberto é devedor inadimplente de obrigações civis particulares perante a mesma parte contrária do processo judicial.\n\nTentando se esquivar do pagamento, o devedor da ação judicial pretende realizar a compensação dos honorários sucumbenciais devidos a Patrícia com a dívida cível particular que possui com o réu vencido, sem a anuência prévia e expressa da advogada.\n\nDiante da situação hipotética, considerando a existência de sucumbência parcial na demanda e a ausência de acordo prévio, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Os honorários advocatícios constituem direito autônomo do advogado e possuem natureza alimentar, sendo vedada a compensação em caso de sucumbência parcial sem anuência do profissional.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Roberto pode realizar a compensação da dívida particular diretamente com a verba honorária de Patrícia, visto que os honorários pertencem originariamente à parte vencedora da demanda.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A compensação de honorários advocatícios de sucumbência é plenamente válida e automática quando as partes do processo principal forem reciprocamente credoras e devedoras.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A compensação de honorários de sucumbência é permitida por lei, desde que seja homologada pelo juiz da causa após manifestação favorável do Ministério Público.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Incompatibilidades, Impedimentos e Honorários Advocatícios"
+      ],
+      "comentario": "Gabarito: Letra A. Conforme o Art. 23 da Lei nº 8.906/1994 e o entendimento consolidado pelo Superior Tribunal de Justiça e pela Súmula Vinculante nº 47 do STF, os honorários de sucumbência pertencem ao advogado, constituindo verba de natureza alimentar. Por essa razão, é vedada a compensação de honorários sucumbenciais em caso de sucumbência parcial ou total quando houver prejuízo ao direito autônomo do patrono, não podendo a parte dispor ou compensar tais valores com dívidas particulares estranhas ao processo sem a expressa concordância do profissional.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
+          "autores": "Art. 22 e Art. 23"
+        },
+        {
+          "titulo": "Súmula Vinculante 47 do STF",
+          "autores": "Supremo Tribunal Federal"
+        }
+      ]
+    },
+    {
+      "vinheta": "Contrato Verbal de Honorários e Tabela da OAB",
+      "enunciado": "O advogado Bernardo prestou serviços de consultoria jurídica e representação extrajudicial para o empresário Carlos, mediante ajuste estritamente verbal, sem a celebração de instrumento particular de contrato de honorários advocatícios. Após a conclusão bem-sucedida dos serviços, Carlos recusou-se a efetuar o pagamento da remuneração reclamada, alegando a inexistência de pactuação escrita prévia.\n\nDiante da recusa injustificada, Bernardo ajuizou ação de cobrança de honorários profissionais, pleiteando a fixação judicial da verba com base nos valores mínimos recomendados pela tabela de honorários do Conselho Seccional da OAB.\n\nSobre a exigibilidade e os parâmetros de cobrança dos honorários profissionais na hipótese narrada de contrato verbal, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A ausência de contrato escrito torna os honorários inexigíveis judicialmente, impedindo o advogado de pleitear qualquer remuneração pelos serviços prestados na via cível.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A tabela de honorários da OAB possui caráter meramente indicativo ético, sendo vedada a sua utilização pelo Poder Judiciário como parâmetro subsidiário de arbitramento.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Na falta de estipulação ou de acordo, os honorários são fixados por arbitramento judicial, remunerando-se o trabalho segundo os usos e costumes do lugar e a tabela da OAB.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O advogado pode cobrar livremente qualquer valor que julgar adequado, aplicando multas contratuais verbais independentemente de comprovação de anuência prévia do cliente.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Incompatibilidades, Impedimentos e Honorários Advocatícios"
+      ],
+      "comentario": "Gabarito: Letra C. Nos termos do Art. 22, caput e § 2º, da Lei nº 8.906/1994, a prestação de serviço profissional assegura aos inscritos na OAB o direito aos honorários convencionados, aos fixados por arbitramento judicial e aos de sucumbência. Na falta de estipulação ou de acordo, os honorários são fixados por arbitramento judicial, remunerando-se o profissional conforme os usos e costumes do lugar e observando-se subsidiariamente os valores recomendados pela tabela de honorários do Conselho Seccional da OAB.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
+          "autores": "Art. 22, caput e § 2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Prescrição da Ação de Cobrança de Honorários",
+      "enunciado": "A advogada Daniela concluiu o patrocínio de uma ação ordinária de cobrança para a cliente Juliana em 15 de março de 2020, data em que houve o trânsito em julgado da decisão final e a efetiva revogação tácita do mandato pela entrega dos documentos. Transcorridos os anos, sem que houvesse qualquer pagamento voluntário dos honorários convencionados por parte da cliente, Daniela resolveu ajuizar a competente ação de cobrança.\n\nO ajuizamento da ação ocorreu em 20 de maio de 2025, postulando o recebimento integral da verba honorária pactuada em instrumento escrito celebrado entre as partes, com base no trânsito em julgado ocorrido na data mencionada.\n\nConsiderando as regras de prescrição aplicáveis à pretensão de cobrança de honorários advocatícios, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A pretensão de cobrança prescreve em dez anos, regra geral aplicável aos contratos civis em geral, independentemente de previsão específica no Estatuto da OAB.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A pretensão de cobrança de honorários advocatícios prescreve em cinco anos, contados a partir da data de vencimento da última parcela pactuada no contrato escrito.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O prazo prescricional aplicável à cobrança de honorários advocatícios contratuais é de três anos, contados da data de assinatura do respectivo instrumento particular.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A ação de cobrança de honorários prescreve em cinco anos, contados do trânsito em julgado da decisão que houver encerrado o litígio ou da revogação do mandato.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Incompatibilidades, Impedimentos e Honorários Advocatícios"
+      ],
+      "comentario": "Gabarito: Letra D. Conforme estabelece expressamente o art. 25-A da Lei nº 8.906/1994, prescreve em cinco anos a ação de cobrança de honorários advocatícios, contados nos termos do seu inciso II, a partir do trânsito em julgado da decisão que houver encerrado o litígio ou da revogação do mandato. Como o trânsito em julgado ocorreu em 15 de março de 2020 e a ação foi ajuizada em 20 de maio de 2025, operou-se a prescrição quinquenal da pretensão de cobrança.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
+          "autores": "Art. 25-A, inciso II"
         }
       ]
     },
@@ -1728,7 +2880,7 @@
       "topicos": [
         "Incompatibilidades, Impedimentos e Honorários Advocatícios"
       ],
-      "comentario": "A alternativa C está correta. Nos termos do art. 22 do Estatuto da Advocacia e da OAB (Lei nº 8.906/94), a prestação de serviços profissionais assegura às inscrições na OAB o direito aos honorários convencionados, aos fixados por arbitramento judicial e aos de sucumbência. A falta de contrato escrito impede a propositura de execução de título extrajudicial, mas não extingue o direito do advogado de cobrar os honorários por meio de ação de cobrança comum ou procedimento de arbitramento, provando a prestação do serviço. A alternativa A está incorreta pois há direito à cobrança dos honorários pactuados verbalmente, e não apenas enriquecimento sem causa. A alternativa B está incorreta porque o contrato verbal não é nulo, apenas carece de eficácia executiva extrajudicial. A alternativa D está incorreta pois os serviços profissionais nunca se presumem gratuitos.",
+      "comentario": "Gabarito: Letra C. A tese de que a falta de contrato escrito impede unicamente a utilização da ação de execução de título extrajudicial, subsistindo para a advogada o direito de cobrar os honorários mediante ação de cobrança ordinária ou arbitramento, está correta. Nos termos do art. 22 do Estatuto da Advocacia e da OAB (Lei nº 8.906/94), a prestação de serviços profissionais assegura às inscrições na OAB o direito aos honorários convencionados, aos fixados por arbitramento judicial e aos de sucumbência. A falta de contrato escrito impede a propositura de execução de título extrajudicial, mas não extingue o direito do advogado de cobrar os honorários por meio de ação de cobrança comum ou procedimento de arbitramento, provando a prestação do serviço. A tese de que a ausência de contrato escrito torna inexigível qualquer verba honorária é falsa, pois há direito à cobrança dos honorários pactuados verbalmente, e não apenas enriquecimento sem causa. A tese de que o contrato verbal é absolutamente nulo para todos os efeitos legais é falsa porque o contrato verbal não é nulo, apenas carece de eficácia executiva extrajudicial. A tese de que os honorários convencionados de forma verbal presumem-se gratuitos e renunciados é falsa pois os serviços profissionais nunca se presumem gratuitos.",
       "referencias": [
         {
           "titulo": "Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
@@ -1768,7 +2920,7 @@
       "topicos": [
         "Incompatibilidades, Impedimentos e Honorários Advocatícios"
       ],
-      "comentario": "A alternativa C está correta. Conforme o art. 25, inciso V, da Lei nº 8.906/1994 (EAOAB), prescreve em cinco anos a ação de cobrança de honorários advocatícios, contados da data do vencimento do contrato, se houver, ou do encerramento do serviço ou da revogação do mandato. Como o mandato foi revogado em 15/03/2021 e a ação foi ajuizada em 20/03/2026 (após o transcurso do quinquênio prescricional), a pretensão está prescrita. A alternativa A está incorreta pois o prazo não é decenal. A alternativa B está incorreta porque o termo inicial no caso de revogação/encerramento é a própria data do ato de término do mandato, e não o trânsito em julgado. A alternativa D está incorreta pois o prazo previsto especificamente no EAOAB para honorários é de 5 anos.",
+      "comentario": "Gabarito: Letra C. A tese de que a pretensão de cobrança está atingida pela prescrição, uma vez que o prazo prescricional aplicável é de cinco anos, contados a partir do encerramento do contrato ou da revogação do mandato, ocorrendo a consumação em março de 2026, está correta. Conforme o art. 25, inciso V, da Lei nº 8.906/1994 (EAOAB), prescreve em cinco anos a ação de cobrança de honorários advocatícios, contados da data do vencimento do contrato, se houver, ou do encerramento do serviço ou da revogação do mandato. Como o mandato foi revogado em 15/03/2021 e a ação foi ajuizada em 20/03/2026 (após o transcurso do quinquênio prescricional), a pretensão está prescrita. A tese de que a pretensão de cobrança prescreve em dez anos é falsa pois o prazo não é decenal. A tese de que a ação de cobrança foi proposta tempestivamente com prazo inicial no trânsito em julgado é falsa porque o termo inicial no caso de revogação/encerramento é a própria data do ato de término do mandato, e não o trânsito em julgado. A tese de que o prazo prescricional é trienal é falsa pois o prazo previsto especificamente no EAOAB para honorários é de 5 anos.",
       "referencias": [
         {
           "titulo": "Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
@@ -1808,7 +2960,7 @@
       "topicos": [
         "Incompatibilidades, Impedimentos e Honorários Advocatícios"
       ],
-      "comentario": "A alternativa B está correta. Nos termos do art. 22, § 4º, do Estatuto da Advocacia e da OAB (Lei nº 8.906/94), se o advogado fizer juntar aos autos o seu contrato de prestação de serviços antes de expedir-se o mandado de levantamento ou precatório, o juiz deve determinar que lhe sejam pagos diretamente, por dedução da quantia a ser recebida pelo constituinte. A Súmula Vinculante nº 47 do STF e a jurisprudência reforçam esse direito autônomo. A alternativa A está incorreta pois o destaque não é faculdade judicial, mas direito do advogado. A alternativa C está incorreta pois o destaque cabe tanto em precatórios quanto em RPVs. A alternativa D está incorreta pois o destaque legal não configura infração disciplinar, mas exercício regular de direito.",
+      "comentario": "Gabarito: Letra B. A tese de que o advogado tem direito autônomo de requerer o destaque dos honorários convencionados diretamente no montante da requisição de pagamento, desde que junte o contrato antes da expedição do mandado ou da ordem, está correta. Nos termos do art. 22, § 4º, do Estatuto da Advocacia e da OAB (Lei nº 8.906/94), se o advogado fizer juntar aos autos o seu contrato de prestação de serviços antes de expedir-se o mandado de levantamento ou precatório, o juiz deve determinar que lhe sejam pagos diretamente, por dedução da quantia a ser recebida pelo constituinte. A Súmula Vinculante nº 47 do STF e a jurisprudência reforçam esse direito autônomo. A tese de que o magistrado agiu corretamente por ser mera faculdade judicial é falsa pois o destaque não é faculdade judicial, mas direito do advogado. A tese de que o destaque é vedado em sede de RPV é falsa pois o destaque cabe tanto em precatórios quanto em RPVs. A tese de que a retenção constitui infração disciplinar grave é falsa pois o destaque legal não configura infração disciplinar, mas exercício regular de direito.",
       "referencias": [
         {
           "titulo": "Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
@@ -1817,6 +2969,126 @@
         {
           "titulo": "Supremo Tribunal Federal - Súmula Vinculante nº 47",
           "autores": "STF"
+        }
+      ]
+    },
+    {
+      "vinheta": "Impedimento de servidor público da administração direta e exercício da advocacia contra a Fazenda pública que o remunera",
+      "enunciado": "Juliano, servidor público ocupante de cargo efetivo na Secretaria de Estado da Fazenda do Estado Delta, possui inscrição principal nos quadros da OAB, observando o regime de impedimento parcial aplicável aos servidores da administração direta. O advogado foi contratado por um contribuinte para atuar em uma ação judicial de repetição de indébito tributário em face do próprio Estado Delta, postulando a restituição de tributos estaduais. O trânsito em julgado da decisão final ainda não ocorreu. Diante da contratação, Juliano indaga sobre a regularidade ética de sua atuação processual e sobre as possíveis consequências no âmbito do Estatuto da Advocacia e da OAB. Assinale a opção que apresenta, corretamente, a orientação jurídica aplicável ao caso narrado.",
+      "nivel": "dificil",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Por ocupar cargo efetivo na administração pública direta, Juliano sofre incompatibilidade total para o exercício da advocacia, devendo requerer o cancelamento de sua inscrição nos quadros da OAB.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O impedimento de Juliano restringe-se exclusivamente aos órgãos da administração federal, sendo plenamente lícita a advocacia contra a Fazenda Pública estadual que o remunera.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A atuação de Juliano é lícita, visto que o impedimento previsto no Estatuto da Advocacia não se aplica a servidores da área fazendária, desde que o patrocínio ocorra fora do horário de expediente.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Juliano está impedido de exercer a advocacia contra a Fazenda Pública que o remunera, razão pela qual a atuação no caso é vedada, sob pena de infração disciplinar.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Incompatibilidades, Impedimentos e Honorários Advocatícios"
+      ],
+      "comentario": "Gabarito: Letra D. Nos termos do Art. 30, inciso I, da Lei Federal nº 8.906/1994, são impedidos de exercer a advocacia os servidores públicos da administração direta, autárquica e fundacional, contra a Fazenda Pública que os remunera ou à qual sejam vinculados. Como Juliano é servidor da Fazenda do Estado Delta e atua contra o próprio Estado Delta, configura-se o impedimento legal, tornando a atuação vedada e passível de punição disciplinar. As demais opções são falsas porque confundem o impedimento parcial com incompatibilidade total, limitam incorretamente a vedação à esfera federal ou criam exceções não previstas em lei para o exercício em horário extraordinário.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
+          "autores": "Art. 30, I"
+        }
+      ]
+    },
+    {
+      "vinheta": "Renúncia ao mandato e direito aos honorários advocatícios proporcionais",
+      "enunciado": "A advogada Camila foi contratada por meio de contrato escrito de prestação de serviços advocatícios, com cláusula de êxito e estipulação de valor fixo, para atuar na defesa de um cliente em uma complexa demanda cível. Após o saneamento do processo e a produção de provas periciais relevantes, Camila renunciou justificadamente ao mandato por motivo de foro íntimo, comunicando o cliente de forma inequívoca. O processo ainda não possui sentença definitiva. Diante da renúncia sem que a causa estivesse encerrada, instaurou-se controvérsia sobre o recebimento dos honorários contratuais proporcionalmente ao trabalho já realizado. Assinale a opção que apresenta, corretamente, a orientação jurídica aplicável ao caso.",
+      "nivel": "dificil",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O direito aos honorários contratuais fica condicionado ao trânsito em julgado da sentença, sendo vedada a cobrança de qualquer valor antes da extinção do processo.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Camila perde integralmente o direito aos honorários convencionados, visto que a renúncia voluntária ao mandato antes do término da causa implica renúncia tácita à remuneração.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Camila somente fará jus aos honorários advocatícios se o novo advogado contratado pelo cliente obtiver êxito integral na demanda judicial em curso.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A advogada tem direito aos honorários proporcionais ao trabalho efetivamente prestado até o momento da renúncia, calculados com base no contrato ou na tabela da OAB.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Incompatibilidades, Impedimentos e Honorários Advocatícios"
+      ],
+      "comentario": "Gabarito: Letra D. Conforme o entendimento consolidado e o Estatuto da Advocacia, o advogado que renuncia ao mandato sem culpa do cliente conserva o direito aos honorários proporcionais ao trabalho efetivamente realizado até a data da cessação da representação. A renúncia justificada não elimina o direito à remuneração pelo serviço prestado, afastando a tese de perda integral ou de condicionamento ao êxito futuro com outro patrono. As demais opções divergem da jurisprudência e da regulação profissional ao impor sanções patrimoniais indevidas ou condicionantes ilegítimas.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
+          "autores": "Art. 22 e Regulamento Geral"
+        }
+      ]
+    },
+    {
+      "vinheta": "Prescrição da ação de cobrança de honorários advocatícios e termo inicial",
+      "enunciado": "O advogado Bernardo prestou serviços jurídicos consultivos e contenciosos para a sociedade empresária Progresso S/A, com base em contrato verbal de honorários advocatícios. O último ato de patrocínio no processo judicial ocorreu em 15 de março de 2021, data em que houve o trânsito em julgado da decisão final, sem que a verba honorária houvesse sido integralmente quitada. Inerte a sociedade empresária quanto ao pagamento amigável, Bernardo ajuizou a competente ação de cobrança de honorários advocatícios em 20 de março de 2026, pleiteando os valores devidos. À luz do Estatuto da Advocacia e da OAB, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A pretensão de cobrança prescreve em três anos, contados da data de constituição do contrato verbal entre as partes, independentemente do término da causa.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Não há incidência de prescrição, pois a verba honorária possui natureza alimentar, sendo imprescritível a ação de cobrança decorrente da prestação de serviços advocatícios.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A pretensão de cobrança está prescrita, pois o prazo prescricional aplicável é de cinco anos, contados a partir do trânsito em julgado da decisão final do processo.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A ação de cobrança é tempestiva, uma vez que o prazo prescricional para cobrança de honorários sem contrato escrito é de dez anos, contado da data da conclusão do serviço.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Incompatibilidades, Impedimentos e Honorários Advocatícios"
+      ],
+      "comentario": "Gabarito: Letra C. Nos termos do Art. 25, inciso V, da Lei Federal nº 8.906/1994, prescreve em cinco anos a ação de cobrança de honorários advocatícios, contado o prazo a partir do trânsito em julgado da decisão final, da última atuação judicial ou do término dos serviços extrajudiciais. Como os serviços se encerraram com o trânsito em julgado em 15/03/2021 e a ação foi ajuizada em 20/03/2026, operou-se a prescrição quinquenal, pois o quinquênio completou-se em março de 2026. As demais assertivas erram ao indicar prazos diversos ou defender a tese de imprescritibilidade.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
+          "autores": "Art. 25, V"
         }
       ]
     },
@@ -1852,7 +3124,7 @@
       "topicos": [
         "Infrações, Sanções Disciplinares, Processo na OAB e Publicidade"
       ],
-      "comentario": "A alternativa B está correta pois, nos termos do art. 54, inciso V, da Lei nº 8.906/94 (EAOAB), compete ao Conselho Federal editar o Regulamento Geral, o Código de Ética e Disciplina e os Provimentos. A alternativa A está incorreta pois o exame de ordem e suas diretrizes são de competência nacional do Conselho Federal. A alternativa C está incorreta pois as Caixas de Assistência não possuem função normativa. A alternativa D está incorreta pois subseções não têm competência para suspender normas federais da OAB.",
+      "comentario": "Gabarito: Letra B. A tese de que o Conselho Federal possui competência privativa para editar o Regulamento Geral, o Código de Ética e Disciplina e os Provimentos, além de editar resoluções de alcance nacional, está correta pois, nos termos do art. 54, inciso V, da Lei nº 8.906/94 (EAOAB), compete ao Conselho Federal editar o Regulamento Geral, o Código de Ética e Disciplina e os Provimentos. A tese de que compete exclusivamente às Seccionais da OAB legislar sobre o exame de ordem é falsa pois o exame de ordem e suas diretrizes são de competência nacional do Conselho Federal. A tese de que a edição depende de aprovação das Caixas de Assistência dos Advogados é falsa pois as Caixas de Assistência não possuem função normativa. A tese de que as Subseções possuem competência concorrente para suspender provimentos federais é falsa pois subseções não têm competência para suspender normas federais da OAB.",
       "referencias": [
         {
           "titulo": "Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
@@ -1932,7 +3204,7 @@
       "topicos": [
         "Infrações, Sanções Disciplinares, Processo na OAB e Publicidade"
       ],
-      "comentario": "A alternativa D está incorreta porque a contratação de agências não é vedada. A alternativa C está correta pois, conforme o Código de Ética e Disciplina e o Provimento 205/2021, a publicidade deve ser sóbria e discreta, sendo vedada a utilização de outdoors (meios inadequados de publicidade assemelhados à captação mercantil) e a promessa de resultados. A alternativa A está incorreta pelo uso vedado de outdoors. A alternativa B está incorreta porque o impulsionamento em redes sociais é permitido, desde que respeitados os limites éticos e sem ostentação.",
+      "comentario": "Gabarito: Letra C. A tese de que a utilização de outdoors e a promessa de resultados certos em demandas judiciais constituem infrações éticas e violam as normas do Código de Ética e Disciplina está correta, pois, conforme o Código de Ética e Disciplina e o Provimento 205/2021, a publicidade deve ser sóbria e discreta, sendo vedada a utilização de outdoors (meios inadequados de publicidade assemelhados à captação mercantil) e a promessa de resultados. A tese de que a conduta de Carla é plenamente lícita com uso de outdoors é falsa pelo uso vedado de outdoors. A tese de que o impulsionamento de publicidade jurídica é totalmente vedado é falsa porque o impulsionamento em redes sociais é permitido, desde que respeitados os limites éticos e sem ostentação. A tese de que é vedada apenas a contratação de agências profissionais é falsa porque a contratação de agências não é vedada.",
       "referencias": [
         {
           "titulo": "Código de Ética e Disciplina da OAB e Provimento 205/2021",
@@ -1972,7 +3244,7 @@
       "topicos": [
         "Infrações, Sanções Disciplinares, Processo na OAB e Publicidade"
       ],
-      "comentario": "A alternativa A está correta porque, nos termos do Regulamento Geral da OAB e do Estatuto, caso o advogado regularmente citado não apresente defesa, o Presidente do TED designar-lhe-á defensor dativo. A alternativa B está incorreta pois a revelia na OAB não gera pena imediata de exclusão. A alternativa C está incorreta pois o processo não é extinto. A alternativa D está incorreta pois não se aplica a confissão ficta civil de forma absoluta no processo disciplinar sem a devida instrução probatória.",
+      "comentario": "Gabarito: Letra A. A tese de que o presidente do TED deve designar um defensor dativo para apresentar a defesa prévia do representado está correta, pois, nos termos do Regulamento Geral da OAB e do Estatuto, caso o advogado regularmente citado não apresente defesa, o Presidente do TED designar-lhe-á defensor dativo, assegurando-se o contraditório e a ampla defesa. A tese de que a ausência de defesa prévia gera a revelia automática com a consequente aplicação imediata da pena de exclusão é falsa, pois a revelia na OAB não gera pena imediata de exclusão. A tese de que o processo disciplinar será extinto sem resolução de mérito é falsa, pois o processo não é extinto. A tese de que o silêncio importa confissão ficta é falsa, pois não se aplica a confissão ficta civil de forma absoluta no processo disciplinar sem a devida instrução probatória.",
       "referencias": [
         {
           "titulo": "Lei nº 8.906/1994 e Regulamento Geral da OAB",
@@ -2012,11 +3284,131 @@
       "topicos": [
         "Infrações, Sanções Disciplinares, Processo na OAB e Publicidade"
       ],
-      "comentario": "A alternativa B está correta de acordo com o art. 41, parágrafo único, da Lei nº 8.906/94, que dispõe que a reabilitação pode ser requerida após um ano da data da efetivação da exclusão, cumpridos os requisitos legais. A alternativa A está incorreta pois há exigência de prazo mínimo de um ano. A alternativa C está incorreta pois a exclusão não é perpétua no sentido de impossibilitar reabilitação. A alternativa D está incorreta pois a competência para julgar a reabilitação é do Conselho Seccional que aplicou a sanção.",
+      "comentario": "Gabarito: Letra B. A tese de que a reabilitação pode ser requerida após decorridos um ano da data da exclusão, desde que o profissional prove a sua reabilitação civil e criminal, está correta de acordo com o art. 41, parágrafo único, da Lei nº 8.906/94, que dispõe que a reabilitação pode ser requerida após um ano da data da efetivação da exclusão, cumpridos os requisitos legais. A tese de que pode ser requerida a qualquer tempo é falsa, pois há exigência de prazo mínimo de um ano. A tese de que a pena de exclusão possui caráter perpétuo absoluto é falsa, pois a exclusão não é perpétua no sentido de impossibilitar reabilitação. A tese de que a concessão compete exclusivamente ao Conselho Federal é falsa, pois a competência para julgar a reabilitação é do Conselho Seccional que aplicou a sanção.",
       "referencias": [
         {
           "titulo": "Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
           "autores": "Art. 41"
+        }
+      ]
+    },
+    {
+      "vinheta": "Eleições e Votação no Conselho Federal da OAB",
+      "enunciado": "O advogado Bernardo atua há muitos anos na advocacia corporativa e acompanha de perto os desdobramentos institucionais do Conselho Federal da Ordem dos Advogados do Brasil. Durante o período que antecede o pleito para a escolha da nova diretoria da instituição, Bernardo decide consultar as normas estatutárias referentes ao sistema eleitoral e à elegibilidade para os cargos de direção nacional, considerando a composição do colegiado e o direito de voto.\n\nNesse contexto, Bernardo busca compreender quais são os requisitos obrigatórios e as restrições impostas aos votantes e candidatos na referida eleição federal da OAB.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Qualquer advogado regularmente inscrito na OAB, independentemente de tempo de inscrição ou de exercício profissional, pode votar e ser votado diretamente nas eleições do Conselho Federal.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "As eleições para a diretoria do Conselho Federal ocorrem mediante sufrágio universal e direto de todos os advogados inscritos nos quadros de cada uma das Subseções do país.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Os membros honorários vitalícios do Conselho Federal possuem direito a voto deliberativo nas eleições para a escolha da diretoria daquela entidade representativa de classe.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O Conselho Federal compõe-se dos Conselheiros Federais, eleitos pelas Seccionais, os quais possuem direito a voto nas eleições da diretoria nacional, observado o sistema de representação por Estado.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Infrações, Sanções Disciplinares, Processo na OAB e Publicidade"
+      ],
+      "comentario": "Gabarito: Letra D. A questão aborda a composição e o processo eleitoral no âmbito do Conselho Federal da OAB, conforme estabelece expressamente a Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB). O Conselho Federal compõe-se dos Conselheiros Federais, que são representantes eleitos de cada um dos Estados e do Distrito Federal, sendo estes os responsáveis por votar na eleição da diretoria do Conselho Federal. As demais opções são incorretas porque a eleição do Conselho Federal não é direta pela advocacia geral, mas sim pelo próprio colegiado de Conselheiros Federais, e os membros honorários vitalícios possuem direito a voz, mas não a voto nas deliberações e eleições da diretoria.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
+          "autores": "Artigos 45, 51 e 53"
+        }
+      ]
+    },
+    {
+      "vinheta": "Competência e Atribuições das Subseções da OAB",
+      "enunciado": "A advogada Camila atende em seu escritório situado em um município do interior do Estado e pretende formular um requerimento voltado à defesa de prerrogativas profissionais que foram violadas por uma autoridade local. Como o caso envolve órgãos da administração pública municipal sediados na mesma comarca, Camila tem dúvidas sobre qual instância da Ordem dos Advogados do Brasil possui a competência originária para atuar no caso e receber seu pleito.\n\nPara solucionar a questão procedimental, Camila analisa as normas que disciplinam a divisão funcional, a criação e a atuação dos órgãos da OAB em âmbito regional e local, observando os limites territoriais de cada órgão.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada sobre a competência no âmbito da OAB.",
+      "nivel": "facil",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "As Subseções possuem competência exclusiva para julgar originariamente os processos disciplinares instaurados contra advogados inscritos em qualquer Seccional do território nacional.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Compete privativamente ao Conselho Federal da OAB processar e julgar os pedidos de desagravo público decorrentes de violações de prerrogativas ocorridas em âmbito municipal.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Compete à Subseção dar cumprimento às finalidades da OAB no seu âmbito territorial, cabendo-lhe intervir perante as autoridades locais para assegurar as prerrogativas profissionais dos advogados.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A criação de uma Subseção depende exclusivamente da vontade dos advogados locais, dispensando-se a aprovação e o registro formal pelo Conselho Seccional correspondente.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Infrações, Sanções Disciplinares, Processo na OAB e Publicidade"
+      ],
+      "comentario": "Gabarito: Letra C. A questão exige o conhecimento das atribuições das Subseções da OAB nos termos do Estatuto da Advocacia e da OAB. Conforme a legislação de regência, compete à Subseção dar cumprimento às finalidades da OAB em sua base territorial, o que inclui intervir perante as autoridades locais para garantir o respeito às prerrogativas da advocacia. As demais opções são incorretas porque o julgamento de processos disciplinares e a concessão de desagravos possuem regras de competência específicas atribuídas aos Conselhos Seccionais e seus órgãos fracionários, e a criação de Subseções exige deliberação e aprovação do Conselho Seccional respectivo, e não mera liberalidade.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
+          "autores": "Artigo 60 e Artigo 61"
+        }
+      ]
+    },
+    {
+      "vinheta": "Sanções Disciplinares de Censura e Reabilitação na OAB",
+      "enunciado": "O advogado Daniel sofreu uma sanção disciplinar de censura, aplicada pelo Tribunal de Ética e Disciplina do Conselho Seccional competente, em virtude de infração cometida no exercício profissional. A decisão transitou em julgado e a pena foi devidamente cumprida, com o registro respectivo nos assentamentos cadastrais do profissional mantidos pela Ordem.\n\nApós o decurso do prazo legal de um ano exigido e preenchidos os demais requisitos de bom comportamento previstos no Estatuto da Advocacia e da OAB, Daniel pretende obter a reabilitação para limpar seu histórico disciplinar perante a instituição.\n\nSobre a sanção de censura e o instituto da reabilitação na OAB, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A sanção de censura acarreta necessariamente a suspensão temporária do exercício profissional pelo prazo mínimo de noventa dias, convertendo-se em exclusão em caso de reincidência.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A sanção de censura é aplicável em casos de violação a deveres éticos de menor gravidade e pode ser tornada análoga a sigilo, admitindo reabilitação após um ano do seu cumprimento.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A pena de censura impede permanentemente o advogado de requerer a reabilitação disciplinar, permanecendo o registro público em seus antecedentes pelo resto da vida profissional.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A reabilitação disciplinar no âmbito da OAB é concedida de forma automática pelo sistema informatizado no exato dia em que o trânsito em julgado da condenação é certificado.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Infrações, Sanções Disciplinares, Processo na OAB e Publicidade"
+      ],
+      "comentario": "Gabarito: Letra B. A alternativa correta reflete o disposto no Estatuto da Advocacia e da OAB no tocante à sanção disciplinar de censura e à reabilitação. A censura é aplicada nos casos previstos no Estatuto e no Código de Ética e Disciplina, sendo possível a reabilitação um ano após o cumprimento da sanção, desde que o advogado tenha tido bom comportamento. As demais alternativas estão incorretas porque a reabilitação não é automática (exige requerimento e preenchimento de requisitos), a censura não importa em suspensão do exercício profissional (que é pena autônoma e mais grave) e a pena de censura não possui caráter perpétuo, havendo previsão expressa de reabilitação.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
+          "autores": "Artigos 36, 37 e 41"
         }
       ]
     },
@@ -2132,7 +3524,7 @@
       "topicos": [
         "Infrações, Sanções Disciplinares, Processo na OAB e Publicidade"
       ],
-      "comentario": "A alternativa B está correta. Embora o Provimento 205/2021 e o CED permitam o marketing jurídico digital e o patrulhamento/anúncios pagos, vedam expressamente a utilização de expressões de cunho mercantilista, a mercantilização da profissão e a captação de clientela por meio de ofertas de serviços gratuitos de forma ostensiva ou desmedida. As alternativas A, C e D contêm preceitos contrários às normas regulamentares da publicidade na OAB.",
+      "comentario": "Gabarito: Letra B. A tese de que Daniel incorreu em infração ética ao utilizar expressões comerciais, apelo mercantilista e oferta de serviços gratuitos de forma ostensiva para captação de clientela está correta. Embora o Provimento 205/2021 e o CED permitam o marketing jurídico digital e o patrulhamento/anúncios pagos, vedam expressamente a utilização de expressões de cunho mercantilista, a mercantilização da profissão e a captação de clientela por meio de ofertas de serviços gratuitos de forma ostensiva ou desmedida. A tese de que a publicidade é plenamente lícita sem restrições, a tese de que a oferta de consultas gratuitas constitui prerrogativa e a tese de que o advogado pode utilizar rádio e televisão são falsas, pois contêm preceitos contrários às normas regulamentares da publicidade na OAB.",
       "referencias": [
         {
           "titulo": "Código de Ética e Disciplina da OAB e Provimento nº 205/2021",
@@ -2172,7 +3564,7 @@
       "topicos": [
         "Infrações, Sanções Disciplinares, Processo na OAB e Publicidade"
       ],
-      "comentario": "A alternativa A está correta. Conforme o Art. 54 e seguintes do Estatuto da Advocacia e da OAB, a Caixa de Assistência dos Advogados (CAA) tem finalidade estritamente assistencial, criando benefício, seguridade e assistência aos inscritos, sem qualquer competência jurisdicional, disciplinar ou de fiscalização do exercício profissional, que cabem exclusivamente aos Conselhos Seccionais e ao Tribunal de Ética e Disciplina (TED). As demais alternativas são incorretas por atribuirem competências disciplinares ou fiscalizatórias estranhas à CAA.",
+      "comentario": "Gabarito: Letra A. A tese de que a Caixa de Assistência dos Advogados não possui competência para fiscalizar o exercício profissional nem para aplicar sanções disciplinares, sendo órgão de atuação assistencial, está correta. Conforme o Art. 54 e seguintes do Estatuto da Advocacia e da OAB, a Caixa de Assistência dos Advogados (CAA) tem finalidade estritamente assistencial, criando benefício, seguridade e assistência aos inscritos, sem qualquer competência jurisdicional, disciplinar ou de fiscalização do exercício profissional, que cabem exclusivamente aos Conselhos Seccionais e ao Tribunal de Ética e Disciplina (TED). As teses que atribuem competência concorrente, personalidade para fiscalizar ou validade por ratificação do Conselho Federal são incorretas por atribuirem competências disciplinares ou fiscalizatórias estranhas à CAA.",
       "referencias": [
         {
           "titulo": "Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
@@ -2212,11 +3604,171 @@
       "topicos": [
         "Infrações, Sanções Disciplinares, Processo na OAB e Publicidade"
       ],
-      "comentario": "A alternativa A está correta. O processo disciplinar na OAB tramita primeiramente perante o Tribunal de Ética e Disciplina (TED) e o Conselho Seccional competente para julgamento colegiado. Recursos ao Conselho Federal (CFOAB) apenas cabem em face de decisões definitivas proferidas pelos Conselhos Seccionais (quando não unânimes ou em hipóteses de ofensa ao Estatuto/provimentos), sendo incabível apelação direta perante o Conselho Federal contra mero relatório ou antes do exaurimento da jurisdição seccional. As demais alternativas contrariam as regras procedimentais do Estatuto da OAB e do Regulamento Geral.",
+      "comentario": "Gabarito: Letra A. A tese de que o recurso interposto é incabível no momento processual atual, pois o julgamento compete originariamente ao Conselho Seccional, cabendo recurso ao Conselho Federal apenas das decisões definitivas, está correta. O processo disciplinar na OAB tramita primeiramente perante o Tribunal de Ética e Disciplina (TED) e o Conselho Seccional competente para julgamento colegiado. Recursos ao Conselho Federal (CFOAB) apenas cabem em face de decisões definitivas proferidas pelos Conselhos Seccionais (quando não unânimes ou em hipóteses de ofensa ao Estatuto/provimentos), sendo incabível apelação direta perante o Conselho Federal contra mero relatório ou antes do exaurimento da jurisdição seccional. As demais teses contrariam as regras procedimentais do Estatuto da OAB e do Regulamento Geral.",
       "referencias": [
         {
           "titulo": "Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
           "autores": "Arts. 68 a 78"
+        }
+      ]
+    },
+    {
+      "vinheta": "Competência e Atribuições do Conselho Federal da OAB",
+      "enunciado": "O Conselho Seccional do Estado Delta editou uma resolução interna que contraria frontalmente um provimento de caráter normativo expedido pelo Conselho Federal da Ordem dos Advogados do Brasil, gerando intenso debate sobre a hierarquia das normas corporativas e a autonomia administrativa regional.\n\nDiante da celeuma institucional instalada entre as instâncias corporativas, o presidente do Conselho Seccional Delta procurou a consultoria jurídica institucional para saber se o Conselho Federal detém competência para anular o ato normativo regional conflitante.\n\nCom base nas normas do Estatuto da Advocacia e da OAB, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Conselho Federal possui competência exclusiva para anular atos de Conselhos Seccionais que violem suas normas ou resoluções, zelando pela unidade e uniformidade institucional.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A anulação de resoluções de Conselhos Seccionais que contrariem o Conselho Federal depende exclusivamente de decisão unânime do Colégio de Presidentes de Seccionais.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O Conselho Federal não pode anular atos administrativos de Conselhos Seccionais devido ao princípio federativo interno e à autonomia financeira e administrativa plena das seccionais.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Os Conselhos Seccionais possuem soberania normativa absoluta em seus respectivos territórios estaduais, prevalecendo suas decisões sobre os provimentos gerais do Conselho Federal.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Infrações, Sanções Disciplinares, Processo na OAB e Publicidade"
+      ],
+      "comentario": "Gabarito: Letra A. O Conselho Federal da OAB é o órgão supremo da instituição, detendo expressamente competência para anular atos de qualquer órgão ou instância inferior, incluindo os Conselhos Seccionais, quando contrariarem o Estatuto, o Regulamento Geral, o Código de Ética e Disciplina ou os provimentos editados. As demais opções são incorretas porque subestimam a supremacia normativa e hierárquica do Conselho Federal, que visa garantir a uniformidade da aplicação da legislação profissional em todo o território nacional, afastando a tese de soberania absoluta ou autonomia ilimitada das seccionais.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
+          "autores": "Artigo 54, inciso VII"
+        }
+      ]
+    },
+    {
+      "vinheta": "Impedimentos e Quórum de Instalação no Processo Disciplinar",
+      "enunciado": "A advogada Clarice responde a um processo ético-disciplinar perante o Tribunal de Ética e Disciplina de seu Conselho Seccional, sob a acusação de captação indevida de clientela. Na data designada para o julgamento, constata-se que o relator sorteado originariamente é irmão conselheiro de um dos sócios do escritório que figura como denunciante no procedimento.\n\nDiante da situação de impedimento evidente do relator e da necessidade de resguardar a lisura do julgamento, Clarice consulta você sobre os efeitos processuais decorrentes do vínculo familiar e a regularidade da composição do órgão julgador.\n\nÀ luz do Estatuto da Advocacia e da OAB e do Regulamento Geral, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O relator está impedido de atuar no processo por laço de parentesco colateral, devendo abster-se imediatamente e ser substituído na forma regimental para evitar a nulidade dos atos.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A participação de relator impedido acarreta apenas mera irregularidade administrativa sanável, convalescida automaticamente caso o acórdão disciplinar seja aprovado por unanimidade.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O relator impedido poderá proferir voto, desde que declare expressamente seu grau de parentesco em ata e obtenha autorização verbal da maioria simples do Tribunal de Ética.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O impedimento por parentesco colateral só se aplica a magistrados togados, sendo livre a atuação de membros da OAB em processos de colegas, independentemente de laços familiares.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Infrações, Sanções Disciplinares, Processo na OAB e Publicidade"
+      ],
+      "comentario": "Gabarito: Letra A. Os membros dos órgãos da OAB e dos Tribunais de Ética e Disciplina estão sujeitos às regras de impedimento e suspeição aplicáveis aos juízes, devendo abster-se de atuar em processos de interesse de cônjuges, parentes consanguíneos ou afins até o quarto grau. A atuação de membro impedido contamina o ato processual, devendo ocorrer o imediato afastamento e substituição regimental. As demais alternativas são incorretas por mitigarem a imparcialidade obrigatória nos processos ético-disciplinares da ordem profissional.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.906/1994 e Regulamento Geral da OAB",
+          "autores": "Artigo 58, V, da EAOAB c/c regras de impedimento processual"
+        }
+      ]
+    },
+    {
+      "vinheta": "Publicidade Profissional e Redes Sociais",
+      "enunciado": "O advogado Bernardo, buscando expandir sua carteira de clientes na área criminal, contratou uma empresa especializada em tráfego pago para impulsionar publicações diárias em uma rede social. Nas postagens, Bernardo exibe ostensivamente valores de honorários cobrados, oferece descontos progressivos para contratações fechadas no mesmo dia e ostenta bens de luxo supostamente adquiridos com o êxito de suas causas.\n\nIncomodado com a conduta, um colega de profissão representou contra Bernardo perante o Tribunal de Ética e Disciplina. Analisando o caso sob a égide do Provimento 205/2021 do Conselho Federal da OAB e do Código de Ética e Disciplina, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O impulsionamento de publicações em redes sociais é totalmente livre para advogados no Brasil, desde que haja pagamento regular de impostos sobre a atividade de marketing jurídico.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A ostentação de bens de luxo constitui exercício regular da liberdade de expressão do profissional, não havendo qualquer restrição ética quanto à demonstração de sucesso financeiro.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A divulgação de valores de honorários e tabelas promocionais é permitida desde que restrita a redes sociais de acesso fechado e exclusivo para clientes previamente cadastrados.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A conduta de Bernardo configura infração disciplinar, pois o Provimento 205/2021 veda a mercantilização da advocacia, a ostentação de riqueza e a oferta de descontos ou preços de serviços.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Infrações, Sanções Disciplinares, Processo na OAB e Publicidade"
+      ],
+      "comentario": "Gabarito: Letra D. O Provimento 205/2021 e o Código de Ética e Disciplina estabelecem que a publicidade profissional deve ter caráter meramente informativo e primar pela sobriedade e discrição, sendo expressamente vedada a mercantilização da advocacia, a captação de clientela por meio mercantilista, a oferta de honorários com descontos, a mercantilização de preços e a ostentação de bens de luxo ou de resultados de demandas. As demais alternativas são falsas porque contrariam frontalmente as diretrizes éticas de publicidade na OAB.",
+      "referencias": [
+        {
+          "titulo": "Código de Ética e Disciplina da OAB e Provimento 205/2021",
+          "autores": "Artigos 39 a 47 do CED c/c Provimento 205/2021 do CFOAB"
+        }
+      ]
+    },
+    {
+      "vinheta": "Prescrição da Pretensão Punitiva e Interrupção no Processo Disciplinar",
+      "enunciado": "O advogado Daniel cometeu infração disciplinar grave tipificada no Estatuto da OAB no dia 10 de janeiro de 2020. O processo disciplinar foi instaurado regularmente perante o Tribunal de Ética e Disciplina em 15 de fevereiro de 2021, tendo a citação válida do representado ocorrido em 10 de março de 2021. Após diversos trâmites procedimentais, a decisão condenatória de primeira instância foi proferida em 20 de outubro de 2025.\n\nDiante da demora na tramitação do feito e visando alegar a extinção da punibilidade, Daniel consulta você sobre o cômputo dos prazos prescricionais previstos na legislação da OAB.\n\nCom base no Estatuto da Advocacia e da OAB, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A pretensão punitiva disciplinar prescreve em cinco anos, contados da data da constatação oficial do fato, sendo interrompida pela notificação ou citação válida do representado.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A prescrição da pretensão punitiva disciplinar ocorre no prazo fatal de três anos, contados da data do fato, sem possibilidade de interrupção por nenhum ato processual.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O prazo prescricional aplicável aos processos disciplinares da OAB é imprescritível, dada a relevância pública e a natureza constitucional da defesa intransigente da ordem jurídica.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A prescrição na OAB submete-se às regras do Código Penal Comum, prescrevendo em dois anos para penas de censura e em oito anos para penas de suspensão ou exclusão.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Infrações, Sanções Disciplinares, Processo na OAB e Publicidade"
+      ],
+      "comentario": "Gabarito: Letra A. A pretensão punitiva disciplinar da OAB prescreve em cinco anos, contados da data da constatação oficial do fato. O prazo prescricional interrompe-se pela instauração do processo disciplinar ou pela notificação válida, bem como por decisão condenatória recorrível. As demais alternativas erram ao fixar prazos prescricionais inexistentes na lei especial da OAB, prever imprescritibilidade descabida ou aplicar analogia indevida com o Código Penal comum.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
+          "autores": "Artigo 43, caput e parágrafos"
         }
       ]
     },
@@ -2252,7 +3804,7 @@
       "topicos": [
         "Infrações, Sanções Disciplinares, Processo na OAB e Publicidade"
       ],
-      "comentario": "A alternativa B está correta. De acordo com o art. 12, inciso I, da Lei nº 8.906/1994 (Estatuto da Advocacia e da OAB), licencia-se o profissional que assim o requeira, por motivo justificado, ou que passe a exercer cargo ou função incompatível com o exercício da advocacia, em caráter temporário. O licenciamento é obrigatório e impede o exercício profissional durante o período. A alternativa A está incorreta porque o cargo incompatível gera licenciamento, e não cancelamento. A alternativa C está incorreta pois a comunicação e o requerimento formal de licença são obrigatórios. A alternativa D está incorreta pois o quadro suplementar serve para atuação em outro estado da federação, acima de cinco causas por ano, e não para hipóteses de incompatibilidade funcional.",
+      "comentario": "Gabarito: Letra B. A tese de que a advogada deve requerer imediatamente o licenciamento de seu exercício profissional junto ao Conselho Seccional está correta, pois, de acordo com o art. 12, inciso I, da Lei nº 8.906/1994, licencia-se o profissional que passe a exercer cargo ou função incompatível com o exercício da advocacia, em caráter temporário, sendo o ato formal obrigatório e impeditivo do exercício profissional durante o período. A tese de que haveria cancelamento definitivo da inscrição principal é falsa, visto que o cargo incompatível gera licenciamento, e não cancelamento. A tese de que a profissional estaria dispensada de qualquer comunicação formal é incorreta, pois o requerimento de licença é obrigatório. Por fim, a tese de conversão para o quadro suplementar é equivocada, pois esta modalidade serve para atuação em outro estado da federação, e não para hipóteses de incompatibilidade funcional.",
       "referencias": [
         {
           "titulo": "Lei Federal nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
@@ -2332,7 +3884,7 @@
       "topicos": [
         "Infrações, Sanções Disciplinares, Processo na OAB e Publicidade"
       ],
-      "comentario": "A alternativa A está correta. Nos termos do art. 39 do Código de Ética e Disciplina (CED) e das diretrizes do Provimento nº 205/2021 do CFOAB, a publicidade profissional do advogado deve ser discreta e sóbria, sendo expressamente vedada a veiculação de anúncios em rádio, televisão e cinema, bem como a utilização de promessas de resultados ou captação mercantilista de clientela. A alternativa B é incorreta porque a autorização prévia não convalida a utilização de meio expressamente vedado. A alternativa C erra ao afirmar que a veiculação em rádio seria livre. A alternativa D erra ao afastar a competência disciplinar da OAB.",
+      "comentario": "Gabarito: Letra A. A tese de que a conduta de Carlos viola frontalmente as normas éticas da OAB é a correta, pois, nos termos do art. 39 do Código de Ética e Disciplina e das diretrizes do Provimento nº 205/2021 do CFOAB, a publicidade profissional do advogado deve ser discreta e sóbria, sendo expressamente vedada a veiculação de anúncios em rádio, televisão e cinema, bem como a utilização de promessas de resultados ou captação mercantilista de clientela. A tese de que a publicidade seria lícita mediante autorização prévia é falsa, pois tal medida não convalida a utilização de meio expressamente vedado. A tese de que o anúncio seria irregular apenas pelo prazo recorde é incorreta ao afirmar que a veiculação em rádio seria livre. A tese de que a infração restringe-se ao âmbito civil é equivocada por afastar a competência disciplinar da OAB.",
       "referencias": [
         {
           "titulo": "Código de Ética e Disciplina da OAB",
@@ -2421,6 +3973,126 @@
         {
           "titulo": "Lei Federal nº 8.906/1994 (Estatuto da Advocacia e da OAB)",
           "autores": "Artigo 70, § 3º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Competência para julgamento de representação disciplinar contra dirigente de Conselho Seccional",
+      "enunciado": "O advogado Bernardo, membro titular do Conselho Seccional da OAB do Estado Delta, foi acusado de cometer infração disciplinar grave, consistente no uso de expressões injuriosas em petição apresentada perante o Tribunal de Justiça local, violando preceitos do Código de Ética e Disciplina. Diante da gravidade dos fatos narrados, a representação disciplinar foi formalmente instaurada para apurar a conduta de Bernardo, gerando intensos debates internos sobre qual órgão da Ordem detém a competência originária para processar e julgar o conselheiro estadual em exercício. Considerando a situação hipotética e as normas de competência disciplinar previstas no Estatuto da Advocacia e da OAB, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A competência originária para processar e julgar qualquer conselheiro seccional, independentemente da natureza da infração, pertence exclusivamente ao Conselho Federal da OAB.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A competência originária para processar e julgar a representação disciplinar contra Bernardo pertence ao Conselho Seccional onde o conselheiro possui inscrição principal, salvo se a infração for cometida no exercício do mandato de conselheiro, hipótese em que a competência seria do Conselho Federal.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A competência para o julgamento é do Tribunal de Ética e Disciplina da respectiva Subseção onde ocorreu a prática da infração, assegurando-se o duplo grau de jurisdição ordinário.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A competência originária recai sobre a Caixa de Assistência dos Advogados, que possui jurisdição exclusiva para processar dirigentes e conselheiros em âmbito estadual.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Infrações, Sanções Disciplinares, Processo na OAB e Publicidade"
+      ],
+      "comentario": "Gabarito: Letra B. A competência para processar e julgar conselheiros seccionais é, em regra, do Conselho Seccional. Contudo, o Conselho Federal detém competência originária para julgar seus próprios membros, os Presidentes de Conselhos Seccionais e os Presidentes de Caixas de Assistência. A subseção não possui competência jurisdicional disciplinar, sendo esta restrita aos Conselhos Seccionais. A Caixa de Assistência possui natureza assistencial, sem qualquer função correcional ou disciplinar.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
+          "autores": "Artigo 58, inciso IX"
+        }
+      ]
+    },
+    {
+      "vinheta": "Publicidade profissional e utilização de patrocínio pago em redes sociais",
+      "enunciado": "A advogada Patrícia, especialista em direito previdenciário, contratou uma agência de marketing digital para impulsionar publicações informativas em sua página profissional no Instagram, utilizando a ferramenta de anúncios patrocinados da plataforma para atingir segurados que tiveram benefícios negados. O conteúdo impulsionado continha estritamente orientações jurídicas de caráter geral, sem promessa de resultados, sem ostentação de riqueza e sem o uso de expressões mercantilistas, mas direcionava o público diretamente para o WhatsApp profissional da advogada mediante link pago. Diante da fiscalização exercida pelo Tribunal de Ética e Disciplina, assinale a opção que apresenta, corretamente, a orientação jurídica aplicável à conduta de Patrícia à luz do Provimento nº 205/2021 do Conselho Federal da OAB.",
+      "nivel": "dificil",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A conduta configura infração disciplinar, pois o Provimento nº 205/2021 proíbe expressamente o uso de ferramentas de impulsionamento pago, permitindo apenas a publicidade orgânica em redes sociais.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A utilização de links patrocinados em redes sociais é infração ética grave tipificada no Código de Ética e Disciplina, sendo vedada em qualquer hipótese a veiculação de anúncios pagos por advogados.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O impulsionamento de publicações é permitido apenas para sociedades de advogados de grande porte, sendo expressamente proibido para profissionais autônomos e sociedades individuais de advocacia.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A conduta de Patrícia é lícita, pois o Provimento nº 205/2021 autoriza o impulsionamento de publicações informativas, desde que respeitados o caráter sóbrio e a vedação à mercantilização, sendo permitido o direcionamento para canais de atendimento profissional.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Infrações, Sanções Disciplinares, Processo na OAB e Publicidade"
+      ],
+      "comentario": "Gabarito: Letra D. O Provimento nº 205/2021 admite o uso de ferramentas de publicidade paga, como links patrocinados e impulsionamento, desde que o conteúdo tenha caráter informativo, educacional e sóbrio. A vedação à mercantilização e à captação de clientela permanece, mas o impulsionamento de conteúdo informativo não se confunde com a captação ilícita. As demais alternativas sustentam proibições absolutas que não encontram respaldo no atual marco regulatório da publicidade na OAB.",
+      "referencias": [
+        {
+          "titulo": "Provimento nº 205/2021 do Conselho Federal da OAB",
+          "autores": "Artigos 2º e 4º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Aplicação e efeitos da sanção de suspensão por inadimplemento de anuidades",
+      "enunciado": "O advogado Carlos, inscrito nos quadros da OAB do Estado Gama, deixou de recolher as anuidades devidas à Seccional por três exercícios consecutivos, mantendo-se inerte mesmo após ser regularmente notificado para regularizar o seu débito pecuniário. Após o devido procedimento administrativo no âmbito do Conselho Seccional, foi aplicada a sanção de suspensão do exercício profissional até a efetiva satisfação integral do débito, com a devida anotação em seu cadastro profissional. Sobre os efeitos e desdobramentos jurídicos dessa sanção disciplinar, à luz do Estatuto da Advocacia e da OAB, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Ética e Estatuto da OAB",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A suspensão por falta de pagamento é uma medida de natureza meramente administrativa, não possuindo caráter disciplinar e, portanto, não gera anotação no prontuário do advogado.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A sanção de suspensão decorrente de inadimplemento de anuidades possui prazo fixo de doze meses, independentemente do pagamento prévio dos valores em atraso devidos à OAB.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O inadimplemento reiterado de anuidades constitui infração ética punível exclusivamente com a pena de exclusão dos quadros da OAB, sendo vedada a aplicação da penalidade de suspensão.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A suspensão aplicada por falta de pagamento de anuidades acarreta a proibição do exercício da advocacia em todo o território nacional, perdurando até que ocorra a efetiva satisfação integral da dívida.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Infrações, Sanções Disciplinares, Processo na OAB e Publicidade"
+      ],
+      "comentario": "Gabarito: Letra D. A suspensão por falta de pagamento de anuidades é uma sanção disciplinar prevista no Estatuto da Advocacia (Lei nº 8.906/1994), que perdura até a quitação integral do débito. Diferente de outras suspensões disciplinares, esta não possui prazo fixo, sendo vinculada à condição de adimplência. A exclusão é medida extrema reservada a outras hipóteses, e a suspensão, por ser sanção, deve ser anotada no prontuário do profissional.",
+      "referencias": [
+        {
+          "titulo": "Estatuto da Advocacia e da OAB (Lei nº 8.906/1994)",
+          "autores": "Artigo 37, § 1º"
         }
       ]
     }

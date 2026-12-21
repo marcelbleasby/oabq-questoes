@@ -4,58 +4,84 @@
   "peso_prova_1_fase": 4,
   "status": "concluida",
   "gerado_em": "2026-12-17T19:42:21.957372Z",
-  "atualizado_em": "2026-12-17T19:53:40.649686Z",
-  "meta_questoes": 75,
-  "total_questoes": 75,
+  "atualizado_em": "2026-12-21T03:52:03.837030Z",
+  "meta_questoes": 100,
+  "meta_disciplina": 100,
+  "total_questoes": 100,
   "topicos_concluidos": 5,
   "total_topicos": 5,
   "progresso_topicos": {
     "Empresário, Registro, Nome, Estabelecimento Empresarial e ME/EPP": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 6,
+      "medio": 7,
+      "dificil": 7,
+      "total": 20,
+      "meta": 20,
+      "meta_por_nivel": {
+        "facil": 6,
+        "medio": 7,
+        "dificil": 7
+      }
     },
     "Propriedade Industrial (Patentes e Marcas) e Contratos Empresariais": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 6,
+      "medio": 7,
+      "dificil": 7,
+      "total": 20,
+      "meta": 20,
+      "meta_por_nivel": {
+        "facil": 6,
+        "medio": 7,
+        "dificil": 7
+      }
     },
     "Direito Societário: Sociedades Simples, Limitada e Sociedades por Ações": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 6,
+      "medio": 7,
+      "dificil": 7,
+      "total": 20,
+      "meta": 20,
+      "meta_por_nivel": {
+        "facil": 6,
+        "medio": 7,
+        "dificil": 7
+      }
     },
     "Títulos de Crédito e Protesto Cambiário": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 6,
+      "medio": 7,
+      "dificil": 7,
+      "total": 20,
+      "meta": 20,
+      "meta_por_nivel": {
+        "facil": 6,
+        "medio": 7,
+        "dificil": 7
+      }
     },
     "Recuperação Judicial, Extrajudicial e Falência (Lei nº 11.101/2005)": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 6,
+      "medio": 7,
+      "dificil": 7,
+      "total": 20,
+      "meta": 20,
+      "meta_por_nivel": {
+        "facil": 6,
+        "medio": 7,
+        "dificil": 7
+      }
     }
   },
   "distribuicao_niveis": {
-    "facil": 25,
-    "medio": 25,
-    "dificil": 25
+    "facil": 30,
+    "medio": 35,
+    "dificil": 35
   },
   "distribuicao_gabaritos": {
-    "A": 16,
-    "B": 22,
-    "D": 18,
-    "C": 19
+    "A": 20,
+    "B": 30,
+    "D": 24,
+    "C": 26
   },
   "questoes": [
     {
@@ -263,6 +289,46 @@
       ]
     },
     {
+      "vinheta": "Escrituração e Obrigatoriedade de Livros Contábeis",
+      "enunciado": "A sociedade empresária Alfa Comércio de Alimentos Ltda., devidamente inscrita na Junta Comercial, iniciou suas atividades no último ano e obteve expressivo faturamento em suas operações varejistas. Durante uma reunião interna, os sócios divergiram a respeito da obrigatoriedade legal de adoção e escrituração de livros contábeis, questionando se o pequeno volume de funcionários ou o regime tributário escolhido dispensariam tal formalidade. Considerando que a sociedade não se enquadra como Microempreendedor Individual (MEI), assinale a opção que apresenta, corretamente, a orientação jurídica prestada à luz do Código Civil.",
+      "nivel": "facil",
+      "area": "Direito Empresarial",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A exigência de escrituração contábil regular restringe-se exclusivamente às sociedades anônimas, sendo facultativa para as sociedades limitadas, independentemente do porte.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O empresário e a sociedade empresária são obrigados a seguir um sistema de contabilidade, mecanizado ou não, e a autenticar o Livro Diário no órgão competente.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A escrituração contábil e a adoção de livros obrigatórios tornam-se facultativas para sociedades limitadas que possuam menos de dez empregados contratados, conforme norma de desburocratização.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O empresário e a sociedade empresária estão dispensados de escrituração contábil caso optem pelo regime de tributação do Simples Nacional, visto que a legislação tributária prevalece sobre a civil.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Empresário, Registro, Nome, Estabelecimento Empresarial e ME/EPP"
+      ],
+      "comentario": "Gabarito: Letra B. O Código Civil, em seu artigo 1.179, estabelece a obrigatoriedade de o empresário e a sociedade empresária seguirem um sistema de contabilidade, com base na escrituração uniforme de seus livros e a levantar anualmente o balanço patrimonial e o de resultado econômico, sendo obrigatória a autenticação do Livro Diário. A obrigatoriedade é regra geral para o empresário e a sociedade empresária, não sendo afastada pelo tipo societário (limitada), pelo número de empregados ou pelo regime de tributação (Simples Nacional), ressalvada apenas a figura do Microempreendedor Individual (MEI), que possui tratamento diferenciado. As demais teses falham ao criar exceções não previstas em lei ou ao restringir a norma a tipos societários específicos.",
+      "referencias": [
+        {
+          "titulo": "Código Civil brasileiro",
+          "autores": "Artigo 1.179"
+        }
+      ]
+    },
+    {
       "vinheta": "Empresário rural e inscrição potestativa no Registro Público de Empresas",
       "enunciado": "Joaquim explora atividade rural em grande escala na Fazenda Santa Rita, utilizando maquinário pesado, contratando dezenas de empregados fixos e mantendo estrutura empresarial complexa.\n\nEmbora exerça atividade tipicamente rural, Joaquim nunca requereu sua inscrição voluntária no Registro Público de Empresas Mercantis, mantendo-se formalmente informal perante a Junta Comercial do Estado.\n\nDiante da necessidade de obter crédito agrícola subsidiado e celebrar contratos de parceria com sociedades empresárias, Joaquim consulta você sobre sua real situação jurídica e a exigibilidade do registro.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
       "nivel": "medio",
@@ -459,6 +525,86 @@
         {
           "titulo": "Lei Complementar nº 123/2006",
           "autores": "Art. 3º, II"
+        }
+      ]
+    },
+    {
+      "vinheta": "Exclusão do Regime de Empresário e Profissão Intelectual de Natureza Científica",
+      "enunciado": "Rogério, renomado médico cardiologista, resolveu estruturar sua clínica de atendimento particular em grande escala, contratando diversos funcionários, investindo em equipamentos médicos de última geração, adotando uma complexa organização de insumos e realizando ampla campanha publicitária de seus serviços.\n\nApesar da intensa organização empresarial e da assunção dos riscos típicos da atividade econômica, Rogério pretende requerer a sua inscrição formal como empresário individual no Registro Público de Empresas Mercantis da Junta Comercial, inexistindo previsão de exercício da atividade em conjunto com outros profissionais médicos.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Empresarial",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A inscrição no Registro Público de Empresas será obrigatória, pois a exploração de atividade econômica organizada para a produção de serviços afasta a exclusão legal da profissão intelectual.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A pretensão de Rogério não poderá ser atendida, pois o exercício de profissão intelectual, de natureza científica, constitui atividade excluída da caracterização de empresário, ainda que haja elemento de empresa.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Rogério poderá ser registrado como empresário individual, uma vez que a contratação de empregados e a utilização de alta tecnologia superam a natureza intelectual da profissão médica, transformando-a em ato mercantil puro.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O registro pretendido como empresário individual é juridicamente viável, desde que Rogério adote a modalidade unipessoal por meio de sociedade limitada unipessoal, sendo vedada apenas a atuação isolada.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Empresário, Registro, Nome, Estabelecimento Empresarial e ME/EPP"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme o parágrafo único do Art. 966 do Código Civil, não se considera empresário quem exerce profissão intelectual, de natureza científica, literária ou artística, ainda com o concurso de colaboradores ou auxiliares, salvo se o exercício da profissão constituir elemento de empresa. A jurisprudência e a doutrina majoritária esclarecem que, se o fator intelectual permanece como a essência da prestação do serviço, a atividade permanece excluída do conceito de empresário, independentemente da complexidade estrutural ou da organização de insumos. As demais alternativas estão incorretas porque a simples contratação de empregados e o uso de tecnologia avançada não transformam o profissional intelectual em empresário individual, sendo a constituição de sociedade unipessoal regida por regras societárias distintas da caracterização originária do art. 966.",
+      "referencias": [
+        {
+          "titulo": "Código Civil",
+          "autores": "Artigo 966, parágrafo único"
+        }
+      ]
+    },
+    {
+      "vinheta": "Obrigatoriedade e Inscrição Facultativa do Empresário Rural",
+      "enunciado": "Joaquim explora atividade exclusivamente agrícola em sua vasta extensão de terras, cultivando grãos em larga escala com o auxílio de maquinário moderno e de dezenas de empregados registrados, realizando operações comerciais de grande vulto com tradings internacionais.\n\nPretendendo obter benefícios creditícios exclusivos concedidos a sociedades regularmente registradas, Joaquim procura a Junta Comercial do Estado para formalizar sua inscrição originária como empresário rural, preenchendo todos os requisitos procedimentais exigidos.\n\nDiante da situação hipotética apresentada, assinale a opção que apresenta a orientação jurídica correta sobre o registro pretendido.",
+      "nivel": "medio",
+      "area": "Direito Empresarial",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O produtor rural é absolutamente impedido por lei de realizar qualquer forma de inscrição na Junta Comercial, devendo seus atos mercantis ser registrados exclusivamente no Cartório de Registro Civil de Pessoas Jurídicas.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A inscrição de Joaquim no Registro Público de Empresas Mercantis é facultativa, adquirindo a qualidade de empresário rural apenas a partir do momento em que efetivar o referido registro.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A atividade agrícola desenvolvida em larga escala por Joaquim descaracteriza a condição de produtor rural pessoa física, impondo compulsoriamente a adoção do tipo societário de sociedade limitada.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O registro pretendido por Joaquim é obrigatório e constitui condição indispensável para a validade e a eficácia de todos os negócios jurídicos por ele firmados com as empresas exportadoras.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Empresário, Registro, Nome, Estabelecimento Empresarial e ME/EPP"
+      ],
+      "comentario": "Gabarito: Letra B. Nos termos do Art. 970 e do Art. 971 do Código Civil, o empresário rural que exerce atividade agropecuária pode, facultativamente, requerer a inscrição no Registro Público de Empresas Mercantis, caso em que, depois de inscrita, equiparar-se-á, para todos os efeitos, ao empresário sujeito a registro. Trata-se de inscrição potestativa, diferentemente do empresário comum urbano, cuja inscrição é obrigatória antes do início das atividades. As demais alternativas erram ao afirmar que o registro é obrigatório para validade de negócios, que a escala descaracteriza o produtor rural pessoa física ou que há vedação absoluta de registro na Junta Comercial.",
+      "referencias": [
+        {
+          "titulo": "Código Civil",
+          "autores": "Artigos 970 e 971"
         }
       ]
     },
@@ -663,6 +809,86 @@
       ]
     },
     {
+      "vinheta": "Responsabilidade do adquirente no trespasse e sucessão empresarial",
+      "enunciado": "A sociedade empresária 'Logística Veloz Ltda.' adquiriu, por meio de contrato de trespasse devidamente averbado à margem da inscrição no Registro Público de Empresas, o estabelecimento comercial pertencente à 'Transportes Rápido S.A.'. O contrato de trespasse foi omisso quanto à responsabilidade por dívidas anteriores à transferência do estabelecimento. O crédito em questão é anterior à alienação e estava regularmente contabilizado nos livros da sociedade alienante.\n\nPosteriormente, um credor da 'Transportes Rápido S.A.' ajuizou ação de cobrança em face da 'Logística Veloz Ltda.', pleiteando o pagamento da dívida. A adquirente, alegando desconhecimento da extensão do passivo, busca orientação jurídica sobre sua responsabilidade.\n\nÀ luz do Código Civil, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Empresarial",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A responsabilidade da adquirente é subsidiária, exigindo-se a prévia desconsideração da personalidade jurídica da alienante para que o credor possa exigir o pagamento do débito contabilizado.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A ausência de previsão expressa no contrato de trespasse acerca da assunção das dívidas anteriores desonera o adquirente, transferindo a responsabilidade integral ao alienante perante terceiros.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A responsabilidade do adquirente por dívidas anteriores é limitada ao valor do capital social da sociedade adquirente, independentemente da contabilização dos débitos nos livros da alienante.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O adquirente do estabelecimento responde pelo pagamento dos débitos anteriores à transferência, desde que regularmente contabilizados, ainda que o contrato de trespasse seja omisso ou estipule em sentido contrário.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Empresário, Registro, Nome, Estabelecimento Empresarial e ME/EPP"
+      ],
+      "comentario": "Gabarito: Letra D. Conforme o Art. 1.146 do Código Civil, o adquirente do estabelecimento responde pelo pagamento dos débitos anteriores à transferência, desde que regularmente contabilizados, continuando o devedor primitivo solidariamente obrigado pelo prazo de um ano. A responsabilidade do adquirente é legal e decorre da sucessão empresarial, não podendo ser afastada por cláusula contratual entre as partes, que apenas gera efeitos internos, sem prejudicar terceiros credores. A responsabilidade não é subsidiária, nem limitada ao capital social, e a contabilização é requisito essencial para a sucessão do passivo.",
+      "referencias": [
+        {
+          "titulo": "Código Civil Brasileiro",
+          "autores": "Artigo 1.146"
+        }
+      ]
+    },
+    {
+      "vinheta": "Capacidade empresarial e impedimento legal para o exercício da atividade",
+      "enunciado": "Júlio, servidor público federal ocupante de cargo comissionado de direção em autarquia federal, pretende constituir uma sociedade empresária limitada para atuar no ramo de comércio varejista de vestuário, figurando como sócio-administrador. O estatuto da entidade a que se vincula não prevê vedação específica além daquelas contidas na legislação federal pertinente.\n\nPreocupado com a legalidade de sua investidura na administração da sociedade, Júlio consulta um advogado para saber se, na qualidade de servidor público, poderia exercer a atividade empresarial como sócio-administrador, ou se haveria algum óbice legal à luz da legislação de regência.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "dificil",
+      "area": "Direito Empresarial",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A vedação ao exercício da administração societária pelo servidor público aplica-se apenas às sociedades anônimas, sendo livre a administração de sociedades limitadas, dada a natureza privada da responsabilidade dos sócios.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O servidor público possui impedimento absoluto para figurar em qualquer tipo de sociedade empresária, sendo vedada tanto a participação como sócio quanto o exercício da administração, sob pena de nulidade do registro.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O impedimento do servidor público para a administração de sociedade empresária é relativo, podendo ser afastado mediante autorização expressa da autoridade máxima do órgão ao qual o servidor está vinculado.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Ao servidor público é permitido participar de sociedade empresária como sócio ou acionista, contudo, é vedada a administração da sociedade, sob pena de infração ao regime disciplinar dos servidores públicos federais.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Empresário, Registro, Nome, Estabelecimento Empresarial e ME/EPP"
+      ],
+      "comentario": "Gabarito: Letra D. De acordo com o Art. 117, inciso X, da Lei nº 8.112/1990, ao servidor é proibido participar de gerência ou administração de sociedade privada, personificada ou não personificada, exceto a participação nos conselhos de administração e fiscal de empresas em que a União detenha participação do capital social. Contudo, a participação como sócio ou acionista é permitida, desde que não exerça a administração. A vedação é absoluta quanto à gerência e não depende de autorização da chefia, nem se restringe a tipos societários específicos, visando evitar conflito de interesses e o uso do cargo público em benefício da atividade privada.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.112/1990 (Estatuto dos Servidores Públicos)",
+          "autores": "Artigo 117, inciso X"
+        }
+      ]
+    },
+    {
       "vinheta": "Patente de Modelo de Utilidade",
       "enunciado": "A sociedade empresária Inovação Técnica Ltda. desenvolveu e registrou no Instituto Nacional da Propriedade Industrial (INPI) um objeto de uso prático, consistente em uma ferramenta manual com nova disposição e formato que proporciona melhoria funcional significativa em seu uso e fabricação. Preocupada com a entrada de concorrentes no mercado, a diretoria da empresa buscou assessoria jurídica para entender os contornos legais da proteção conferida por esse tipo específico de criação, considerando que o registro foi regularmente depositado e concedido. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada sobre a proteção concedida à referida criação.",
       "nivel": "facil",
@@ -859,6 +1085,46 @@
         {
           "titulo": "Lei nº 4.886/1965 (Lei da Representação Comercial)",
           "autores": "Artigo 27, alínea 'j'"
+        }
+      ]
+    },
+    {
+      "vinheta": "Desenho Industrial",
+      "enunciado": "A sociedade empresária Inova Móveis Ltda. desenvolveu e registrou validamente perante o Instituto Nacional da Propriedade Industrial (INPI) o desenho industrial de uma nova cadeira ergonômica com padrão ornamental tridimensional inovador, dentro do prazo legal de vigência ordinária e sem previsão de prorrogação extraordinária aplicável ao caso. Determinado concorrente, visando aproveitar-se da estética atrativa do produto, passou a fabricar e comercializar cópias fiéis e exatas da mesma cadeira sem a devida autorização da titular.\n\nDiante da comercialização não autorizada e buscando proteger sua exclusividade de exploração comercial, a Inova Móveis Ltda. procurou você para prestar a devida orientação jurídica acerca da proteção conferida pelo registro do desenho industrial.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada à luz da Lei nº 9.279/1996.",
+      "nivel": "facil",
+      "area": "Direito Empresarial",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A proteção conferida ao desenho industrial restringe-se exclusivamente à proibição da importação do produto, sendo inteiramente livre a fabricação nacional de cópias para fins estritamente comerciais.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O registro de desenho industrial assegura ao titular monopólio perpétuo e imprescritível de exploração, impedindo indefinidamente que concorrentes reproduzam a forma ornamental.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A comercialização não autorizada de produto protegido por desenho industrial configura infração civil e penal apenas se houver o registro prévio e concomitante como patente de invenção.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O registro de desenho industrial garante ao seu titular o direito de impedir terceiros, durante o prazo de vigência, de fabricar, usar, colocar à venda, comercializar ou importar o objeto protegido sem a sua autorização.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Propriedade Industrial (Patentes e Marcas) e Contratos Empresariais"
+      ],
+      "comentario": "Gabarito: Letra D. A tese jurídica correta fundamenta-se no artigo 109 da Lei da Propriedade Industrial (Lei nº 9.279/1996), que confere ao titular do registro de desenho industrial o direito de impedir terceiros de produzir, usar, colocar à venda, importar ou exportar o objeto protegido sem o seu consentimento. A tese que restringe a proteção apenas à importação é falsa, pois o ordenamento protege amplamente a fabricação e a comercialização nacional. A tese que defende monopólio perpétuo é incorreta, visto que o desenho industrial possui vigência temporal limitada em lei. Por fim, a tese que condiciona a proteção à existência de patente de invenção é juridicamente descabida, pois o desenho industrial constitui modalidade autônoma de propriedade industrial voltada exclusivamente à forma ornamental plástica.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.279/1996 (Lei da Propriedade Industrial)",
+          "autores": "Artigo 109"
         }
       ]
     },
@@ -1063,6 +1329,86 @@
       ]
     },
     {
+      "vinheta": "Extinção de Marca e Prazo de Caducidade",
+      "enunciado": "A sociedade empresária Delta Confecções Ltda. é titular do registro da marca 'Vanguarda' para assinalar produtos do ramo vestuário, concedido pelo Instituto Nacional da Propriedade Industrial (INPI) há exatos oito anos. Ocorre que, por reestruturação de mercado, a empresa deixou totalmente de comercializar e de utilizar a referida marca em território nacional durante os últimos cinco anos consecutivos, sem apresentar qualquer motivo legítimo para a interrupção.\n\nA sociedade concorrente Gamma Moda S.A., interessada em utilizar o mesmo sinal distintivo para os seus produtos da mesma classe, procura você, na qualidade de advogado(a) especialista em propriedade industrial, para obter orientação sobre a medida cabível para liberar o signo.\n\nConsiderando que a contagem do prazo quinquenal ocorreu integralmente após a concessão e que não houve nenhuma causa de força maior ou motivo legítimo para a ausência de uso, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Empresarial",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O transcurso do prazo de cinco anos sem uso da marca gera a perda automática do direito, operada de pleno direito sem necessidade de procedimento administrativo.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O registro da marca poderá ser anulado de ofício pelo INPI, independentemente de requerimento de terceiros, por falta de uso contínuo superior a três anos.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A caducidade da marca só pode ser pleiteada exclusivamente pelo titular anterior do registro, por meio de ação judicial ordinária proposta perante a Justiça Estadual.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A marca estará sujeita à caducidade, a requerimento de qualquer pessoa com legítimo interesse, caso não tenha sido usada no Brasil por mais de cinco anos consecutivos.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Propriedade Industrial (Patentes e Marcas) e Contratos Empresariais"
+      ],
+      "comentario": "Gabarito: Letra D. A questão aborda o instituto da caducidade do registro de marca previsto na Lei nº 9.279/1996 (Lei da Propriedade Industrial - LPI). Conforme o Art. 143 da LPI, caducará o registro, a requerimento de qualquer pessoa com legítimo interesse, se, decorridos cinco anos da sua concessão, na data do requerimento, o uso da marca houver se interrompido por mais de cinco anos consecutivos, ou se a marca não tiver sido usada no Brasil. A medida deve ser postulada em âmbito administrativo perante o INPI, não ocorrendo de forma automática e nem sendo competência da Justiça Estadual. As demais alternativas apresentam prazos equivocados, formas de extinção incorretas ou legitimidade passiva e ativa distorcidas.",
+      "referencias": [
+        {
+          "titulo": "Lei da Propriedade Industrial (Lei nº 9.279/1996)",
+          "autores": "Artigo 143"
+        }
+      ]
+    },
+    {
+      "vinheta": "Contrato de Arrendamento Mercantil (Leasing) e Inadimplemento",
+      "enunciado": "A sociedade empresária Orion Logística S.A. celebrou contrato de arrendamento mercantil financeiro (leasing) com determinada instituição financeira para a aquisição de uma frota de caminhões essenciais à sua atividade econômica. Após o pagamento de diversas contraprestações, a empresa arrendatária atravessou crise financeira e inadimpliu as parcelas mensais estipuladas, existindo cláusula resolutiva expressa prevendo o vencimento antecipado do contrato em caso de falta de pagamento.\n\nA instituição financeira pretende reaver imediatamente a posse direta dos bens e busca orientação jurídica para saber qual medida processual é adequada e se é indispensável a prévia constituição em mora da devedora por via postal com aviso de recebimento.\n\nDiante da situação narrada, assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "medio",
+      "area": "Direito Empresarial",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O arrendador poderá ajuizar imediatamente ação de cobrança sumária, prescindindo da constituição prévia em mora, uma vez que o contrato de leasing possui cláusula resolutiva expressa.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A instituição financeira deverá ajuizar ação de reintegração de posse, sendo imprescindível a prévia constituição em mora do arrendatário por meio de notificação extrajudicial com aviso de recebimento.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A medida processual cabível é a ação de busca e apreensão regulada pelo Decreto-Lei nº 911/1969, dispensando-se qualquer tipo de notificação prévia ao devedor inadimplente.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O inadimplemento das parcelas do leasing autoriza a execução direta de título executivo extrajudicial, independentemente de interpelação ou comprovação de mora por via postal.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Propriedade Industrial (Patentes e Marcas) e Contratos Empresariais"
+      ],
+      "comentario": "Gabarito: Letra B. No contrato de arrendamento mercantil (leasing), o inadimplemento das contraprestações autoriza o arrendador a pleitear a reintegração de posse do bem. De acordo com a Súmula 369 do STJ, a constituição em mora do arrendatário é imprescindível para ajuizamento da ação de reintegração de posse nos contratos de arrendamento mercantil, sendo exigida a comprovação da mora por meio de notificação extrajudicial realizada por cartório de títulos e documentos ou por carta com aviso de recebimento. As alternativas que indicam busca e apreensão via Decreto-Lei 911/69 sem ressalvas, execução direta ou dispensa de mora estão incorretas à luz da jurisprudência consolidada.",
+      "referencias": [
+        {
+          "titulo": "Súmula 369 do Superior Tribunal de Justiça (STJ)",
+          "autores": "Jurisprudência Vinculada"
+        }
+      ]
+    },
+    {
       "vinheta": "Patente de Invenção e Requisitos de Patentearia (Novidade)",
       "enunciado": "A sociedade empresária Inovação Tech S/A desenvolveu um componente eletrônico inédito voltado para a otimização de redes de fibra óptica. O engenheiro-chefe da empresa apresentou o invento em um simpósio internacional de tecnologia de grande circulação e, seis meses após a referida publicação, a companhia protocolou o pedido formal de patente de invenção junto ao Instituto Nacional da Propriedade Industrial (INPI). Concorrentes comerciais da Inovação Tech S/A apresentaram oposição administrativa ao pedido de patente, sustentando que a divulgação prévia realizada pelo próprio inventor destruiu a novidade indispensável para a concessão do privilégio técnico. Diante desse impasse comercial, a diretoria da Inovação Tech S/A procurou você, na qualidade de advogado(a) especialista em propriedade industrial, para prestar a devida orientação jurídica acerca da viabilidade da concessão da patente. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada à luz da Lei da Propriedade Industrial.",
       "nivel": "dificil",
@@ -1263,8 +1609,88 @@
       ]
     },
     {
+      "vinheta": "Patente de Invenção - Certificado de Adição e Requisitos",
+      "enunciado": "A sociedade empresária Delta Tecnologia S.A. obteve, há exatamente dois anos, a concessão judicial e administrativa definitiva de uma patente de invenção para um inovador equipamento médico de ultrassonografia portátil. Recentemente, a equipe de engenheiros da empresa desenvolveu um aperfeiçoamento técnico nesse mesmo equipamento, que resultou em substancial ganho de eficiência energética, mantendo o conceito inventivo original.\n\nPretendendo resguardar essa nova criação, a diretoria da companhia consultou seu departamento jurídico sobre a via procedimental adequada para proteger o aprimoramento, questionando se deveria postular um pedido de patente autônomo ou se haveria forma específica na Lei da Propriedade Industrial.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Empresarial",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A empresa deverá formular um pedido de patente de invenção totalmente autônomo, pois a legislação brasileira proíbe expressamente a proteção de melhorias em invenções já registradas.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O aperfeiçoamento técnico de invenção já patenteada obrigatoriamente constitui patente de modelo de utilidade independente, sendo vedada por lei qualquer vinculação processual ao registro anterior.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A Delta Tecnologia S.A. poderá requerer certificado de adição para proteger o aperfeiçoamento, o qual será vinculado à patente principal e terá a mesma data de vigência desta.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O aperfeiçoamento de patente existente configura modalidade exclusiva de desenho industrial, exigindo depósito específico no INPI para garantir a exclusividade de exploração comercial.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Propriedade Industrial (Patentes e Marcas) e Contratos Empresariais"
+      ],
+      "comentario": "Gabarito: Letra C. Nos termos da Lei nº 9.279/1996, o inventor ou o titular da patente poderá requerer, mediante pagamento da taxa própria, certificado de adição para proteger aperfeiçoamento ou desenvolvimento introduzido no objeto da invenção, mesmo que difira do conceito inventivo, desde que se refira à mesma invenção. O certificado de adição é acessório da patente, com ela se extinguindo, e possui a mesma data de vigência da patente principal. As teses concorrentes são falsas porque a legislação não obriga a criação de modelo de utilidade independente, não proíbe a proteção de melhorias por meio de certificado acessório e não classifica tal aprimoramento como desenho industrial.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.279/1996 (Lei da Propriedade Industrial)",
+          "autores": "Artigos 76 e 77"
+        }
+      ]
+    },
+    {
+      "vinheta": "Contrato de Representação Comercial - Indenização por Rescisão Imotivada",
+      "enunciado": "A sociedade empresária Omega Distribuidora Ltda. mantinha contrato escrito de representação comercial autônoma, regido por prazo indeterminado, com o representante comercial Roberto, que atuava na Região Sul havia exatamente doze anos, sem cláusula de exclusividade territorial e sem qualquer restrição a outras atividades. Sem nenhuma justificativa baseada em inadimplemento de obrigações contratuais por parte de Roberto, a empresa notificou formalmente a rescisão imotivada do ajuste com antecedência exata de trinta dias.\n\nInconformado com a ruptura contratual por iniciativa da representada, Roberto procurou advogado para analisar o cabimento de verbas indenizatórias decorrentes do término abrupto.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada à luz da Lei nº 4.886/1965.",
+      "nivel": "dificil",
+      "area": "Direito Empresarial",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A rescisão imotivada de contrato por prazo indeterminado gera exclusivamente o direito ao aviso prévio de trinta dias, sendo expressamente vedada qualquer indenização pecuniária suplementar.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A indenização devida pela rescisão imotivada será calculada obrigatoriamente com base na média dos últimos doze meses de remuneração, limitada ao teto legal de cinco salários-mínimos.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Roberto faz jus ao recebimento de indenização não inferior a um trinta avos da totalidade da remuneração percebida durante o tempo em que vigorou o contrato.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O representante comercial somente terá direito à indenização rescisória caso comprove judicialmente a ocorrência de culpa grave ou dolo específico por parte da sociedade representada.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Propriedade Industrial (Patentes e Marcas) e Contratos Empresariais"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme o Artigo 27, alínea 'j', da Lei nº 4.886/1965, o contrato por prazo indeterminado deve prever indenização por ocasião da rescisão, por iniciativa do comitente, não inferior a um trinta avos (1/30) do total da remuneração percebida durante o tempo em que o contrato vigorou. As demais alternativas estão incorretas porque a lei garante expressamente a referida indenização patrimonial além do aviso prévio, não exige prova de dolo do comitente para a rescisão sem justa causa e não estabelece cálculo por média anual ou teto em salários-mínimos para essa verba.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 4.886/1965",
+          "autores": "Artigo 27, alínea 'j', e Artigo 34"
+        }
+      ]
+    },
+    {
       "vinheta": "Sociedade em Conta de Participação",
-      "enunciado": "A sociedade empresária Alfa Engenharia Ltda. celebrou contrato de sociedade em conta de participação com Carlos, figurando a Alfa como sócia ostensiva e Carlos como sócio participante, com o objetivo de financiar a construção de um edifício residencial. Durante a execução das obras, a sociedade ostensiva contraiu diversas dívidas trabalhistas e tributárias que restaram inadimplidas, levando os credores a ajuizarem execuções diretamente em desfavor de Carlos, apontando-o como corresponsável pelas obrigações sociais. Carlos não interveio em nenhum momento nas negociações com terceiros. Diante disso, Carlos procurou você, para, na qualidade de advogado, prestar-lhe a devida orientação jurídica acerca de sua responsabilidade patrimonial pelas dívidas contraídas pela sócia ostensiva.",
+      "enunciado": "A sociedade empresária Alfa Engenharia Ltda. celebrou contrato de sociedade em conta de participação com Carlos, figurando a Alfa como sócia ostensiva e Carlos como sócio participante, com o objetivo de financiar a construção de um edifício residencial. Durante a execução das obras, a sociedade ostensiva contraiu diversas dívidas trabalhistas e tributárias que restaram inadimplidas, levando os credores a ajuizarem execuções diretamente em desfavor de Carlos, apontando-o como corresponsável pelas obrigações sociais. Carlos não interveio em nenhum momento nas negociações com terceiros. Diante disso, Carlos procurou você, para, na qualidade de advogado, prestar-lhe a devida orientação jurídica acerca de sua responsabilidade patrimonial pelas dívidas contraídas pela sócia ostensiva.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
       "nivel": "facil",
       "area": "Direito Empresarial",
       "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
@@ -1304,7 +1730,7 @@
     },
     {
       "vinheta": "Sociedade Limitada Unipessoal",
-      "enunciado": "Juliana decidiu constituir uma sociedade empresária para explorar o ramo de comércio varejista de vestuário, optando por estruturar o negócio sob a forma de sociedade limitada unipessoal, figurando como única sócia detentora de cem por cento do capital social. Após o registro regular dos atos constitutivos na Junta Comercial competente, Juliana integralizou o capital social com bens particulares e passou a gerir pessoalmente as atividades comerciais da empresa. Não houve desvio de finalidade ou confusão patrimonial. Diante de dúvidas sobre a extensão de sua responsabilidade civil pelas obrigações contraídas pela pessoa jurídica, Juliana procurou assessoria jurídica especializada.",
+      "enunciado": "Juliana decidiu constituir uma sociedade empresária para explorar o ramo de comércio varejista de vestuário, optando por estruturar o negócio sob a forma de sociedade limitada unipessoal, figurando como única sócia detentora de cem por cento do capital social. Após o registro regular dos atos constitutivos na Junta Comercial competente, Juliana integralizou o capital social com bens particulares e passou a gerir pessoalmente as atividades comerciais da empresa. Não houve desvio de finalidade ou confusão patrimonial. Diante de dúvidas sobre a extensão de sua responsabilidade civil pelas obrigações contraídas pela pessoa jurídica, Juliana procurou assessoria jurídica especializada.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
       "nivel": "facil",
       "area": "Direito Empresarial",
       "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
@@ -1344,7 +1770,7 @@
     },
     {
       "vinheta": "Sociedade Simples pura",
-      "enunciado": "Três médicos constituíram uma sociedade simples pura para prestação conjunta de serviços de cardiologia, constando expressamente do contrato social que a atividade constitui exercício de profissão intelectual, de natureza científica e literária, sem caráter de empresa. Durante a rotina de atendimento, um dos profissionais cometeu equívoco no diagnóstico de um paciente, gerando danos materiais e morais que ensejaram reparação judicial. A sociedade não possui bens suficientes para a reparação. Diante da situação de inadimplência da sociedade perante o paciente prejudicado, os demais médicos sócios procuraram você para saber como respondem pela referida obrigação civil.",
+      "enunciado": "Três médicos constituíram uma sociedade simples pura para prestação conjunta de serviços de cardiologia, constando expressamente do contrato social que a atividade constitui exercício de profissão intelectual, de natureza científica e literária, sem caráter de empresa. Durante a rotina de atendimento, um dos profissionais cometeu equívoco no diagnóstico de um paciente, gerando danos materiais e morais que ensejaram reparação judicial. A sociedade não possui bens suficientes para a reparação. Diante da situação de inadimplência da sociedade perante o paciente prejudicado, os demais médicos sócios procuraram você para saber como respondem pela referida obrigação civil.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
       "nivel": "facil",
       "area": "Direito Empresarial",
       "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
@@ -1384,7 +1810,7 @@
     },
     {
       "vinheta": "Sociedade Anônima: Órgãos e Governança",
-      "enunciado": "Determinada sociedade anônima de capital fechado possui, em sua estrutura de governança corporativa, previsão estatutária obrigatória de funcionamento permanente do conselho fiscal. Durante o exercício social em curso, três acionistas minoritários, detentores isoladamente de dez por cento do capital com direito a voto, desejaram indicar e eleger um membro efetivo e respectivo suplente para compor o referido conselho fiscal da companhia. A assembleia foi regularmente convocada e o quórum de instalação atingido. Diante da divergência com os acionistas controladores sobre o rito de votação, a diretoria consultou a assessoria jurídica para orientá-los corretamente.",
+      "enunciado": "Determinada sociedade anônima de capital fechado possui, em sua estrutura de governança corporativa, previsão estatutária obrigatória de funcionamento permanente do conselho fiscal. Durante o exercício social em curso, três acionistas minoritários, detentores isoladamente de dez por cento do capital com direito a voto, desejaram indicar e eleger um membro efetivo e respectivo suplente para compor o referido conselho fiscal da companhia. A assembleia foi regularmente convocada e o quórum de instalação atingido. Diante da divergência com os acionistas controladores sobre o rito de votação, a diretoria consultou a assessoria jurídica para orientá-los corretamente.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
       "nivel": "facil",
       "area": "Direito Empresarial",
       "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
@@ -1424,7 +1850,7 @@
     },
     {
       "vinheta": "Sociedade Limitada: Deliberação de Sócios",
-      "enunciado": "A sociedade empresária Horizonte Comércio Ltda., composta por quatro sócios com quotas em proporções variadas, convocou assembleia geral de sócios para deliberar sobre a aprovação de alteração do contrato social, especificamente para mudança do objeto social da empresa. Instalada a assembleia em primeira convocação, verificou-se a presença de sócios que representavam exatamente sessenta por cento do capital social total da sociedade empresária. Não há previsão de quórum diferenciado no contrato social. Diante da controvérsia instaurada entre os sócios presentes sobre a suficiência do quórum para aprovação da matéria, a administração procurou você para dirimir a dúvida jurídica à luz do Código Civil.",
+      "enunciado": "A sociedade empresária Horizonte Comércio Ltda., composta por quatro sócios com quotas em proporções variadas, convocou assembleia geral de sócios para deliberar sobre a aprovação de alteração do contrato social, especificamente para mudança do objeto social da empresa. Instalada a assembleia em primeira convocação, verificou-se a presença de sócios que representavam exatamente sessenta por cento do capital social total da sociedade empresária. Não há previsão de quórum diferenciado no contrato social. Diante da controvérsia instaurada entre os sócios presentes sobre a suficiência do quórum para aprovação da matéria, a administração procurou você para dirimir a dúvida jurídica à luz do Código Civil.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
       "nivel": "facil",
       "area": "Direito Empresarial",
       "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
@@ -1459,6 +1885,46 @@
         {
           "titulo": "Código Civil",
           "autores": "Artigo 1.076, inciso I, da Lei nº 10.406/2002"
+        }
+      ]
+    },
+    {
+      "vinheta": "Direito Societário: Transformação, Incorporação, Fusão e Cisão",
+      "enunciado": "A sociedade empresária Metalúrgica Aço Forte S.A. decidiu, em assembleia geral extraordinária, realizar a incorporação da sociedade Beta Componentes S.A., a qual será extinta, sendo sucedida pela incorporadora em todos os seus direitos e obrigações. A operação foi devidamente aprovada pelos acionistas de ambas as companhias, observando-se os quóruns legais. Considere que não houve qualquer previsão em contrário no estatuto social da companhia e que a deliberação ocorreu regularmente em assembleia. Alguns acionistas dissidentes da Beta Componentes S.A., que não concordaram com a operação societária, procuraram seu escritório de advocacia para saber se possuem algum direito patrimonial específico em razão da referida operação de incorporação. Considerando o disposto na Lei nº 6.404/1976, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Empresarial",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O direito de retirada é condicionado à demonstração de prejuízo financeiro direto e imediato, sendo vedado o exercício desse direito caso a incorporação resulte em aumento do capital social da companhia incorporadora.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Os acionistas dissidentes possuem o direito de retirar-se da sociedade, mediante o reembolso do valor de suas ações, conforme as condições previstas na Lei das Sociedades por Ações.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A incorporação não confere direito de retirada aos acionistas, visto que a operação societária é ato de gestão interna que vincula a totalidade dos sócios, independentemente de sua manifestação de vontade ou quórum de aprovação.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O direito de retirada é prerrogativa exclusiva dos acionistas titulares de ações preferenciais sem direito a voto, não sendo extensível aos acionistas ordinários, que possuem poder de controle sobre as decisões assembleares.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Societário: Sociedades Simples, Limitada e Sociedades por Ações"
+      ],
+      "comentario": "Gabarito: Letra B. Nos termos do Art. 137, inciso II, da Lei nº 6.404/1976, a incorporação de companhia confere ao acionista dissidente o direito de retirar-se da sociedade, mediante o reembolso do valor de suas ações. Este direito é uma garantia fundamental do acionista minoritário diante de operações societárias que alteram a estrutura da companhia. As demais assertivas estão incorretas pois o direito de retirada é um direito subjetivo garantido por lei em casos específicos de deliberação assemblear, não se restringindo a uma classe específica de ações (ordinárias ou preferenciais) e não dependendo de demonstração de prejuízo ou de redução de capital para ser exercido.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 6.404/1976",
+          "autores": "Artigo 137, inciso II"
         }
       ]
     },
@@ -1663,6 +2129,86 @@
       ]
     },
     {
+      "vinheta": "Direito de retirada e apuração de haveres em Sociedade Limitada",
+      "enunciado": "A sociedade empresária 'Tecnologia Avançada Ltda.', composta por dois sócios, Arthur e Beatriz, possui contrato social omisso quanto aos critérios de apuração de haveres e ao prazo de pagamento. Após desentendimentos na condução dos negócios, Beatriz notificou a sociedade e o sócio remanescente de sua intenção de exercer o direito de retirada, em sociedade constituída por prazo indeterminado. Diante do impasse sobre o valor a ser reembolsado, Beatriz consultou um advogado para saber qual balanço deve ser utilizado para a apuração de seus haveres. Sobre o caso narrado, à luz do Código Civil, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Empresarial",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Na omissão do contrato social, a apuração de haveres deve ser feita com base no balanço de determinação, tomando-se por referência a data da notificação do exercício do direito de retirada.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O pagamento dos haveres deverá ocorrer obrigatoriamente no prazo de trinta dias a contar da notificação, sob pena de vencimento antecipado das obrigações sociais da empresa.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A retirada do sócio em sociedade por prazo indeterminado exige a comprovação de justa causa, sob pena de o sócio retirante responder por perdas e danos à sociedade pela dissolução parcial.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O valor dos haveres será apurado com base no valor patrimonial contábil constante no último balanço aprovado pelos sócios, ainda que este não reflita o valor real de mercado dos ativos da sociedade.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Societário: Sociedades Simples, Limitada e Sociedades por Ações"
+      ],
+      "comentario": "Gabarito: Letra A. O Código Civil, no Art. 1.031, § 2º, determina que, na omissão do contrato social, o valor dos haveres será apurado mediante balanço de determinação, considerando a data da notificação como termo final. O balanço contábil comum não é o critério legal para apuração de haveres em caso de retirada. O direito de retirada em sociedade por prazo indeterminado é um direito potestativo, não dependendo de justa causa. Por fim, o prazo legal para o pagamento dos haveres, na ausência de previsão contratual, é de 90 dias, e não de 30 dias.",
+      "referencias": [
+        {
+          "titulo": "Código Civil Brasileiro",
+          "autores": "Artigo 1.031, § 2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Direito de voto e conflito de interesses em Sociedade Anônima",
+      "enunciado": "A sociedade anônima 'Energia S.A.' convocou Assembleia Geral Extraordinária para deliberar sobre a aprovação de um contrato de prestação de serviços de consultoria com a 'Consultoria Beta Ltda.', empresa que pertence majoritariamente a um dos acionistas controladores da 'Energia S.A.'. Carlos, acionista minoritário, questionou a validade da participação do acionista controlador na votação, alegando que haveria um conflito de interesses evidente. Considerando que o estatuto social da companhia é omisso quanto a regras específicas de quórum de impedimento, assinale a opção que apresenta, corretamente, a orientação jurídica sobre o impedimento de voto em Sociedade Anônima.",
+      "nivel": "medio",
+      "area": "Direito Empresarial",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O acionista não pode votar em deliberações da assembleia geral sobre matéria que o beneficie de modo particular ou em que tiver interesse conflitante com o da companhia.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O impedimento de voto em caso de conflito de interesses aplica-se exclusivamente aos administradores da companhia, não alcançando os acionistas controladores, que possuem direito de voto absoluto.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O acionista controlador pode votar livremente em qualquer matéria, visto que o direito de voto é um direito essencial inerente à propriedade das ações, sendo vedada qualquer restrição legal.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A participação do acionista em votação com conflito de interesses gera apenas a obrigação de ressarcimento de eventuais prejuízos, não possuindo o condão de invalidar o resultado da deliberação assemblear.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Societário: Sociedades Simples, Limitada e Sociedades por Ações"
+      ],
+      "comentario": "Gabarito: Letra A. Conforme o Art. 115, § 1º, da Lei nº 6.404/1976, o acionista não pode votar em deliberações que envolvam interesse conflitante com o da companhia. O impedimento não se restringe aos administradores, alcançando qualquer acionista. O direito de voto não é absoluto e encontra limites na lei para proteger a companhia e os minoritários. O voto exercido em conflito de interesses é nulo, e a deliberação tomada com base em tal voto é passível de anulação, não se limitando a uma mera obrigação de indenizar.",
+      "referencias": [
+        {
+          "titulo": "Lei das Sociedades por Ações (Lei 6.404/76)",
+          "autores": "Artigo 115, § 1º"
+        }
+      ]
+    },
+    {
       "vinheta": "Aumento do Capital Social em Sociedade Anônima",
       "enunciado": "A Cia. Vento do Sul, sociedade anônima de capital aberto, decidiu realizar um aumento de capital social mediante a emissão de novas ações. O conselho de administração, com poderes conferidos pelo estatuto, aprovou a emissão e fixou o prazo para o exercício do direito de preferência. O estatuto social prevê expressamente a autorização para o aumento de capital pelo conselho de administração até determinado limite. Diante da consulta sobre a validade da deliberação do conselho de administração e as limitações ao direito de preferência, assinale a afirmativa correta.",
       "nivel": "dificil",
@@ -1859,6 +2405,86 @@
         {
           "titulo": "Código Civil Brasileiro",
           "autores": "Artigo 990"
+        }
+      ]
+    },
+    {
+      "vinheta": "Sociedades Anônimas: Aumento de Capital Social e Direito de Preferência",
+      "enunciado": "A Companhia Alvorada S.A., sociedade de capital aberto, decidiu realizar um aumento de capital social mediante a emissão de novas ações ordinárias para subscrição privada pelos atuais acionistas. O estatuto social da companhia nada dispõe sobre a supressão do direito de preferência, e a assembleia geral que deliberou pelo aumento fixou o prazo expressamente de 20 dias para o exercício do direito pelos acionistas.\n\nUm grupo de acionistas minoritários, detentores de 15% do capital votante, alega que o prazo fixado é insuficiente para a captação de recursos necessários e questiona a validade da deliberação que não previu a possibilidade de alienação do direito de preferência a terceiros, buscando orientações sobre a legalidade do procedimento e os prazos mínimos obrigatórios.\n\nDiante dessa situação hipotética, à luz das disposições da Lei nº 6.404/1976, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Empresarial",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O prazo de 20 dias é lícito, visto que a Lei das Sociedades por Ações estabelece o patamar de 15 dias como mínimo para companhias abertas, podendo a assembleia fixar prazo superior.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O aumento de capital por subscrição privada em companhia aberta exige, obrigatoriamente, a prévia autorização da Comissão de Valores Mobiliários para a fixação do prazo para exercício do direito de preferência.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O prazo para o exercício do direito de preferência em companhias abertas não pode ser inferior a 30 dias, e os acionistas possuem o direito de ceder o seu direito de preferência a terceiros.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A alienação do direito de preferência é vedada por lei em sociedades de capital aberto, sendo obrigatório que o acionista subscreva as ações pessoalmente ou renuncie ao seu direito de subscrição.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Societário: Sociedades Simples, Limitada e Sociedades por Ações"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme o Art. 171, § 4º, da Lei nº 6.404/1976, o prazo para o exercício do direito de preferência não pode ser inferior a 30 dias nas companhias abertas. Além disso, o § 2º do mesmo artigo garante ao acionista o direito de ceder seu direito de preferência a terceiros, salvo disposição em contrário no estatuto social, que não é o caso narrado. As demais opções falham ao ignorar o prazo mínimo legal correto ou ao criar restrições e regras fictícias não previstas no ordenamento jurídico societário.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 6.404/1976",
+          "autores": "Artigo 171, §§ 2º e 4º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Sociedade Limitada: Administração e Impedimento Legal",
+      "enunciado": "A empresa TechLogística Ltda., constituída por dois sócios, nomeou como administrador não sócio o Sr. Roberto, pessoa física residente no Brasil, por meio de cláusula específica no contrato social. Ocorre que Roberto foi condenado, com trânsito em julgado, por crime falimentar, tendo a pena de interdição para o exercício de atividade empresarial sido extinta há exatamente dois anos.\n\nOs sócios da TechLogística, ao tomarem conhecimento da situação pretérita de Roberto, consultam você sobre a validade da nomeação e a necessidade de alteração do contrato social para a destituição do administrador, considerando que o contrato social é omisso quanto aos requisitos de elegibilidade para o cargo.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Empresarial",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A nomeação é válida, pois, uma vez extinta a pena principal e a interdição, opera-se a reabilitação automática para fins comerciais, não subsistindo qualquer impedimento em sociedade limitada.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A nomeação é nula, pois é vedado o exercício da administração por pessoa condenada por crime falimentar enquanto não decorrido o prazo de cinco anos após a extinção da pena.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O administrador não sócio só pode ser destituído judicialmente, cabendo aos sócios apenas a suspensão imediata de seus poderes de gerência até o trânsito em julgado da ação de destituição.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A destituição do administrador não sócio depende de deliberação dos sócios que representem, no mínimo, dois terços do capital social, mesmo que a nomeação tenha ocorrido por contrato social.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direito Societário: Sociedades Simples, Limitada e Sociedades por Ações"
+      ],
+      "comentario": "Gabarito: Letra B. De acordo com o Art. 1.011, § 1º, do Código Civil, não pode ser administrador quem for condenado por crime falimentar, de prevaricação, peita ou suborno, concussão, peculato, ou contra a economia popular, enquanto perdurarem os efeitos da condenação ou até 5 anos após a extinção da pena. Como Roberto foi condenado e a pena foi extinta há apenas 2 anos, ele está impedido. As demais alternativas incorrem em erro ao afirmar que o prazo estaria superado, ao aplicar quórum incorreto ou ao exigir via judicial exclusiva para a destituição.",
+      "referencias": [
+        {
+          "titulo": "Código Civil Brasileiro",
+          "autores": "Artigo 1.011, § 1º e Artigo 1.063, § 1º"
         }
       ]
     },
@@ -2063,6 +2689,46 @@
       ]
     },
     {
+      "vinheta": "Cheque e Prazo de Apresentação",
+      "enunciado": "A sociedade empresária Comercial Alvorada Ltda. emitiu um cheque no valor de R$ 15.000,00, datado e emitido na mesma praça de seu pagamento, em favor de um de seus fornecedores, para quitação imediata de mercadorias. O beneficiário, contudo, manteve a cártula em seu poder por descuido e veio a apresentá-la para pagamento junto ao banco sacado somente após o decurso do prazo legal de trinta dias contado da data de emissão, tendo o título sido devolvido por insuficiência de fundos na conta do emitente. Considerando que não houve prescrição da pretensão executiva e que a ação é proposta exclusivamente contra o emitente, assinale a opção que apresenta, corretamente, a orientação jurídica prestada à luz da Lei nº 7.357/1985.",
+      "nivel": "facil",
+      "area": "Direito Empresarial",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A apresentação fora do prazo legal acarreta a caducidade da obrigação cambial, impedindo o ajuizamento de qualquer medida judicial para a cobrança do crédito representado pela cártula.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O decurso do prazo legal de apresentação não retira a força executiva do cheque contra o emitente, desde que a ação seja ajuizada dentro do prazo prescricional de seis meses contado do término do prazo de apresentação.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O emitente fica desobrigado de efetuar o pagamento do cheque apresentado após o prazo, visto que a inobservância do prazo de apresentação extingue a responsabilidade do emitente perante o beneficiário.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O cheque apresentado após o prazo legal perde a sua força executiva contra o emitente, sendo obrigatória a propositura de ação de conhecimento pelo rito comum para a constituição do título judicial.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Títulos de Crédito e Protesto Cambiário"
+      ],
+      "comentario": "Gabarito: Letra B. O cheque é uma ordem de pagamento à vista. O prazo de apresentação (30 dias na mesma praça ou 60 dias em praças distintas) visa garantir o direito de regresso contra endossantes e avalistas. Contudo, em relação ao emitente, o título mantém sua força executiva enquanto não operada a prescrição, que é de seis meses contados do término do prazo de apresentação. A perda do prazo de apresentação não retira a eficácia executiva do título contra o emitente, apenas impede o exercício do direito de regresso contra os coobrigados. As demais teses estão incorretas pois confundem a perda do direito de regresso com a extinção da obrigação principal do emitente ou com a necessidade de ação de conhecimento, o que não encontra respaldo na Lei nº 7.357/1985.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 7.357/1985 (Lei do Cheque)",
+          "autores": "Artigos 33, 47 e 59"
+        }
+      ]
+    },
+    {
       "vinheta": "Aceite na Letra de Câmbio",
       "enunciado": "A sociedade empresária Tecelagem Fios Ltda. sacou uma letra de câmbio contra a empresa Vestuário Elegante S.A., com vencimento para 60 dias, visando o pagamento de mercadorias entregues. A letra foi enviada à sacada para o aceite, porém, esta se recusou a apor sua assinatura no título.\n\nDiante da recusa da Vestuário Elegante S.A. em aceitar o título, a Tecelagem Fios Ltda. procurou você, na qualidade de advogado, para esclarecer se tal conduta da sacada impede o exercício de direitos cambiários contra os demais coobrigados ou se há medida específica a ser tomada.\n\nAssinale a opção que apresenta, à luz da Lei Uniforme de Genebra (LUG), a orientação jurídica correta.",
       "nivel": "medio",
@@ -2259,6 +2925,86 @@
         {
           "titulo": "Lei nº 5.474/1968 (Lei das Duplicatas)",
           "autores": "Artigo 13, § 1º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Nota Promissória e Aval Parcial",
+      "enunciado": "A sociedade empresária Delta Ltda. emitiu uma nota promissória no valor de R$ 100.000,00, com vencimento para data certa, em favor de Beta Comercial S.A. No verso do título, Carlos, sócio da emitente, apôs sua assinatura acompanhada da expressão \"aval parcial limitado à quantia de R$ 40.000,00\".\n\n\nPosteriormente, o título foi endossado a João, que, diante do inadimplemento no vencimento, ajuizou execução contra Carlos cobrando a integralidade do valor estampado na cártula, sob o argumento de que a restrição do aval seria juridicamente inválida.\n\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Empresarial",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A restrição do aval somente surte efeitos perante o primeiro tomador, tornando-se ineficaz perante terceiros de boa-fé que recebem o título por meio de endosso.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O aval concedido por sócio em favor da própria sociedade emitente é considerado juridicamente inexistente por confusão patrimonial, tornando inexigível o título perante o avalista.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O aval deve ser necessariamente puro e simples, sendo nula qualquer restrição quantitativa, o que obriga o avalista a responder pela totalidade do débito da nota promissória.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O aval parcial é admitido no direito cambial brasileiro, razão pela qual a cobrança em face de Carlos deve respeitar o limite máximo de R$ 40.000,00 por ele estipulado.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Títulos de Crédito e Protesto Cambiário"
+      ],
+      "comentario": "Gabarito: Letra D. Conforme o artigo 30 da Lei Uniforme de Genebra (LUG), aplicável às notas promissórias por força do art. 44 do mesmo decreto, o aval pode ser dado por toda a quantia ou parte dela. Portanto, o aval parcial é perfeitamente válido e eficaz, limitando a responsabilidade do avalista à quantia expressamente declarada. A tese de que o aval deve ser puro e simples confunde o instituto com o aceite, que não admite restrições. O aval por sócio é plenamente válido e a restrição quantitativa produz efeitos erga omnes, vinculando os portadores posteriores.",
+      "referencias": [
+        {
+          "titulo": "Decreto nº 57.663/1966 (LUG)",
+          "autores": "Artigos 30 e 44"
+        }
+      ]
+    },
+    {
+      "vinheta": "Cheque e Prazo de Apresentação",
+      "enunciado": "A sociedade empresária Comercial Alfa Ltda. emitiu um cheque no valor de R$ 50.000,00, datado de 10 de maio de 2026, em praça mesma da emissão, entregando-o a um fornecedor para pagamento de mercadorias. O beneficiário negociou o título com Mariana, que o recebeu por meio de endosso em 15 de junho de 2026.\n\n\nMariana apresentou o cheque ao banco sacado para compensação no dia 20 de junho de 2026, tendo o título sido devolvido por insuficiência de fundos. Diante da recusa, Mariana buscou orientação jurídica sobre a viabilidade de ajuizar a ação de execução cambiária contra a emitente e contra o endossante.\n\n\nDiante dessa situação hipotética, à luz da Lei nº 7.357/85, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Empresarial",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A apresentação fora do prazo legal acarreta a perda total da força executiva do cheque contra todos os signatários, obrigando a portadora a utilizar exclusivamente a ação de enriquecimento sem causa.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Por ter ocorrido endosso, o prazo de apresentação é prorrogado automaticamente por mais trinta dias, tornando tempestiva a apresentação e preservando a execução integral contra todos os obrigados.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Mariana perdeu o direito de ajuizar a ação de execução contra o endossante, pois o cheque foi apresentado após o prazo legal de trinta dias, mas mantém a execução contra a emitente.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Mariana poderá executar tanto a emitente quanto o endossante sem restrições, uma vez que a perda do direito de regresso por intempestividade só ocorre se o protesto não for lavrado.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Títulos de Crédito e Protesto Cambiário"
+      ],
+      "comentario": "Gabarito: Letra C. Nos termos da Lei do Cheque (Lei nº 7.357/85), o prazo de apresentação de cheque emitido no Brasil é de 30 dias quando emitido na mesma praça de pagamento. A apresentação realizada em 20 de junho ultrapassa o prazo legal contado de 10 de maio. De acordo com o art. 47 da referida lei, a perda do prazo de apresentação acarreta a decadência do direito de regresso contra os coobrigados (como o endossante), mas o portador ainda conserva a ação executiva contra o emitente e seu avalista, cuja exigibilidade prescreve em seis meses contados da expiração do prazo de apresentação.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 7.357/1985 (Lei do Cheque)",
+          "autores": "Artigos 33, 47 e 59"
         }
       ]
     },
@@ -2463,6 +3209,86 @@
       ]
     },
     {
+      "vinheta": "Nota Promissória e Vencimento à Vista",
+      "enunciado": "A sociedade empresária Delta Distribuidora de Alimentos S/A emitiu uma nota promissória no valor de R$ 150.000, tendo como beneficiária a empresa Omega Insumos Agrícolas Ltda., constando expressamente no título a cláusula de vencimento \"à vista\", sem indicação de data específica para a sua apresentação.\n\nPassados dezoito meses da emissão do título, sem que houvesse qualquer cobrança judicial ou extrajudicial, ou pagamento parcial, a Omega Insumos Agrícolas Ltda. apresentou o documento a protesto e ajuizou execução de título extrajudicial contra a emitente e contra o avalista.\n\nDiante dessa situação hipotética, à luz da Lei Uniforme de Genebra (LUG) aplicável às notas promissórias, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Empresarial",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A nota promissória emitida sem data de vencimento específica é considerada nula de pleno direito, pois o vencimento constitui requisito essencial de validade cartular do título.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O portador da nota promissória pagável à vista pode apresentá-la a qualquer tempo dentro do prazo prescricional quinquenal, independentemente do respeito ao prazo limite de apresentação para pagamento.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O prazo de apresentação da nota promissória à vista é de sessenta dias, aplicando-se por analogia o prazo decadencial previsto na legislação especial para os cheques.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A nota promissória pagável à vista deve ser apresentada a pagamento dentro do prazo de um ano a contar de sua data, sob pena de perda da eficácia executiva contra o emitente e seus avalistas.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Títulos de Crédito e Protesto Cambiário"
+      ],
+      "comentario": "Gabarito: Letra D. Nos termos do artigo 34, aplicado subsidiariamente às notas promissórias por força do artigo 77 da Lei Uniforme de Genebra (Decreto nº 57.663/1966), a nota promissória pagável à vista deve ser apresentada a pagamento dentro do prazo de um ano a contar de sua data. A apresentação fora desse prazo acarreta a perda da pretensão executiva contra os devedores cambiais. As demais alternativas incorrem em erro ao desconsiderar a regra especial de apresentação da LUG, confundindo o prazo de apresentação com o prazo prescricional ou aplicando analogias indevidas com o regime jurídico do cheque.",
+      "referencias": [
+        {
+          "titulo": "Decreto nº 57.663/1966 (Lei Uniforme de Genebra)",
+          "autores": "Artigos 34 e 77"
+        }
+      ]
+    },
+    {
+      "vinheta": "Cheque e Endosso Parcial",
+      "enunciado": "Juliano recebeu um cheque em seu favor, emitido pela sociedade empresária Comercial Vanguarda Ltda., no valor nominal de R$ 50.000. Pretendendo quitar parcialmente uma dívida pessoal que possuía perante seu fornecedor Roberto, Juliano redigiu e assinou no verso do título o endosso transferindo a quantia de R$ 30.000, conservando expressamente para si o direito de cobrar o saldo remanescente diretamente do emitente.\n\nRoberto, ao tentar descontar o título no banco sacado, teve o pagamento recusado por insuficiência de fundos, momento em que procurou a sua assessoria jurídica para saber como proceder em face do endosso recebido.\n\nDiante dessa situação hipotética, à luz da Lei do Cheque, assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "dificil",
+      "area": "Direito Empresarial",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O endosso parcial é nulo, nos termos da Lei nº 7.357/1985, aplicando-se a mesma consequência jurídica prevista para o aceite parcial na letra de câmbio.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O endosso parcial efetuado por Juliano produz efeitos válidos apenas em relação ao montante expressamente transferido de R$ 30.000 ao credor.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O endosso parcial confere ao endossatário legitimidade exclusiva para executar a fração líquida do crédito, subsistindo a coobrigação cambial proporcional.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O endosso parcial inserido no cheque é nulo de pleno direito, considerando-se o ato como se nunca tivesse sido escrito pelo endossante.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Títulos de Crédito e Protesto Cambiário"
+      ],
+      "comentario": "Gabarito: Letra A. Conforme o artigo 17 da Lei nº 7.357/1985 (Lei do Cheque), o endosso deve ser puro e simples, sendo considerada não escrita qualquer condição a que o subordine. O parágrafo único do mesmo dispositivo estabelece expressamente que o endosso parcial é nulo. Portanto, a tentativa de transferir apenas uma fração do valor do título contamina o ato cambial com a nulidade integral da cláusula de fracionamento, distinguindo-se do aceite na letra de câmbio, que tolera a modalidade restritiva. As demais alternativas erram ao validar parcial ou totalmente os efeitos de um ato expressamente reputado nulo pela legislação de regência.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 7.357/1985 (Lei do Cheque)",
+          "autores": "Artigo 17, caput e parágrafo único"
+        }
+      ]
+    },
+    {
       "vinheta": "Sujeitos abrangidos e excluídos da Lei 11.101/2005",
       "enunciado": "A sociedade empresária Horizonte Ltda., atuante no setor de comércio varejista de calçados, enfrenta graves dificuldades financeiras decorrentes da retração do mercado local e acumulou expressivos protestos de títulos. Paralelamente, os sócios administradores pretendem reestruturar as dívidas para evitar a inviabilidade do negócio. Considerando que a sociedade foi constituída há mais de dois anos e não se enquadra nas vedações do Art. 2º da Lei 11.101/2005, os administradores procuraram o advogado da empresa para saber se a sociedade possui legitimidade para requerer a recuperação judicial.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
       "nivel": "facil",
@@ -2659,6 +3485,46 @@
         {
           "titulo": "Lei nº 11.101/2005",
           "autores": "Artigo 102"
+        }
+      ]
+    },
+    {
+      "vinheta": "Afastamento temporário do devedor e nomeação de gestor judicial",
+      "enunciado": "A sociedade empresária Metalúrgica Sideral Ltda. teve seu pedido de recuperação judicial deferido pelo juízo competente. Durante o processamento do feito, constatou-se a prática de atos dolosos de desvio de bens por parte de um dos diretores, sem que tenha ocorrido a decretação de falência. Diante da gravidade da situação constatada e da necessidade de proteger a integridade patrimonial da empresa em crise, os credores requereram judicialmente o afastamento dos administradores. Considerando que não houve falência decretada e que o plano de recuperação judicial ainda está em fase de execução, assinale a opção que apresenta a orientação jurídica cabível à luz da Lei nº 11.101/2005.",
+      "nivel": "facil",
+      "area": "Direito Empresarial",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A gestão da empresa passará obrigatoriamente para o Comitê de Credores, que exercerá a administração direta da atividade empresarial até o encerramento do processo.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O afastamento da administração é vedado durante a recuperação judicial, sendo obrigatória a decretação imediata da falência da sociedade empresária em qualquer caso de irregularidade na gestão.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O juiz determinará o afastamento do devedor e nomeará um gestor judicial para assumir a administração da empresa em virtude da prática de atos dolosos.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O administrador judicial acumulará as funções de fiscal e de gestor direto da atividade empresarial, substituindo os diretores investigados por força de lei, independentemente de decisão judicial específica.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Recuperação Judicial, Extrajudicial e Falência (Lei nº 11.101/2005)"
+      ],
+      "comentario": "Gabarito: Letra C. A Lei nº 11.101/2005 estabelece expressamente em seu Art. 64 que, na recuperação judicial, o devedor manterá a administração de seus bens e suas atividades, salvo se houver prática de atos dolosos de desvio de bens ou ruína patrimonial, hipótese em que o juiz determinará o afastamento do devedor e nomeará um gestor judicial. A falência não é a única medida cabível para irregularidades na gestão, sendo o afastamento do administrador uma medida de preservação da empresa. O Comitê de Credores possui funções fiscalizatórias e consultivas, não sendo órgão de gestão direta da atividade empresarial. Por fim, o administrador judicial possui funções de fiscalização e auxílio ao juízo, sendo vedada a acumulação automática com a gestão da empresa, que exige a nomeação de um gestor judicial específico pelo magistrado.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 11.101/2005",
+          "autores": "Artigo 64"
         }
       ]
     },
@@ -2863,6 +3729,86 @@
       ]
     },
     {
+      "vinheta": "Divergência de classes e Assembleia Geral de Credores",
+      "enunciado": "A sociedade empresária Metalúrgica Sideral S.A. encontra-se em processo de recuperação judicial. Durante a fase de deliberação, o plano apresentado foi rejeitado pela classe dos credores com garantia real, mas aprovado pelas demais classes. O devedor requereu a aplicação do cram down, contudo, um dos credores quirografários, detentor de 35% do valor total dessa classe, votou contra o plano e manifestou oposição formal, alegando que o plano não preserva adequadamente seus interesses.\n\nDiante da complexidade do quórum e da necessidade de confirmação judicial do plano, expressamente previstas no Art. 58, § 1º, da Lei nº 11.101/2005, a administração da empresa busca orientação sobre os requisitos cumulativos para a homologação do plano rejeitado em uma das classes por decisão judicial.\n\nCom base na Lei nº 11.101/2005, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Empresarial",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O juiz poderá confirmar o plano rejeitado se obtiver voto favorável de credores que representem mais da metade do valor total dos créditos presentes à assembleia, desde que o plano não preveja supressão de garantias sem anuência do credor.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A homologação judicial do plano rejeitado exige que o plano tenha recebido voto favorável de credores que representem mais da metade do valor total de todos os créditos presentes na assembleia, independentemente de classes.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Para a confirmação do plano, é necessário o voto favorável de credores que representem mais da metade do valor total dos créditos presentes à assembleia e que, cumulativamente, o plano tenha sido aprovado por pelo menos duas classes de credores.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O plano poderá ser homologado se obtiver voto favorável de credores que representem mais da metade do valor total dos créditos de todas as classes ou, alternativamente, de pelo menos duas classes de credores.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Recuperação Judicial, Extrajudicial e Falência (Lei nº 11.101/2005)"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme o Art. 58, § 1º, da Lei nº 11.101/2005, o juiz poderá conceder a recuperação judicial com base em plano que não obteve aprovação em todas as classes, desde que, cumulativamente: I) tenha obtido o voto favorável de credores que representem mais da metade do valor total dos créditos presentes à assembleia; II) tenha obtido a aprovação de pelo menos duas das classes de credores; III) na classe que houve rejeição, tenha obtido o voto favorável de mais de um terço dos credores. A tese correta exige a presença cumulativa da maioria dos créditos presentes e a aprovação por pelo menos duas classes, enquanto as demais opções erram ao trazer requisitos parciais, confundir a regra de votação com unanimidade ou condicionar a homologação à aprovação de todas as classes.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 11.101/2005",
+          "autores": "Artigo 58, § 1º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Suspensão do curso da prescrição e encargos moratórios",
+      "enunciado": "A empresa Varejo Global Ltda. teve sua recuperação judicial deferida em 10 de maio de 2025, por meio de decisão interlocutória proferida pelo juízo competente. Na data do processamento, a empresa possuía diversos títulos de crédito vencidos e não pagos, com juros moratórios e correção monetária acumulados, além de ações de execução em curso movidas por fornecedores.\n\nO departamento jurídico da empresa questiona se a decretação da recuperação judicial suspende a prescrição das dívidas e qual o tratamento jurídico aplicável aos juros e correções monetárias dos créditos concursais durante o período compreendido entre o deferimento e a homologação do plano, considerando expressamente a regra da Lei nº 11.101/2005.\n\nAssinale a opção que apresenta, à luz do disposto na Lei nº 11.101/2005, a orientação jurídica correta.",
+      "nivel": "medio",
+      "area": "Direito Empresarial",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A decretação da recuperação judicial suspende o curso da prescrição das dívidas do devedor sujeitas ao regime da lei, mas não interrompe a fluência dos juros e correções monetárias previstos em contrato.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A decretação da recuperação judicial suspende o curso da prescrição das obrigações do devedor, sendo que a fluência de juros e correção monetária sobre os créditos sujeitos ao plano permanece suspensa até a homologação.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A recuperação judicial não suspende o curso da prescrição e os juros e correções monetárias continuam a incidir sobre os créditos até a data da homologação do plano de recuperação judicial.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A decretação da recuperação judicial suspende o curso da prescrição das obrigações do devedor e, também, suspende a fluência de juros e correções monetárias sobre os créditos sujeitos ao plano até a data de sua aprovação.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Recuperação Judicial, Extrajudicial e Falência (Lei nº 11.101/2005)"
+      ],
+      "comentario": "Gabarito: Letra B. De acordo com o Art. 6º, § 2º, da Lei 11.101/2005, a decretação da recuperação judicial suspende o curso da prescrição das obrigações do devedor sujeitas ao regime desta Lei. Ademais, o Art. 9º, II, e a interpretação conjunta do sistema concursal estabelecem que a fluência de juros e correção monetária sobre os créditos sujeitos ao plano fica suspensa a partir da data do deferimento do processamento da recuperação até a data da homologação do plano. As demais alternativas falham por afirmar indevidamente que a prescrição não é suspensa ou por equivocarem o marco final e os efeitos sobre os encargos financeiros.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 11.101/2005",
+          "autores": "Artigo 6º, § 2º e Artigo 9º"
+        }
+      ]
+    },
+    {
       "vinheta": "Conversão de Recuperação Judicial em Falência",
       "enunciado": "A sociedade empresária Metalúrgica Sideron Ltda. teve seu processamento de recuperação judicial deferido pelo juízo competente, cumprindo rigorosamente a apresentação das contas demonstrativas mensais e mantendo o andamento regular das atividades. No curso do biênio de supervisão judicial, a assembleia geral de credores regularmente instalada rejeitou o plano de recuperação judicial apresentado, sem que estivessem presentes os requisitos alternativos para a homologação forçada do plano por cram down, tendo a devedora esgotado todas as possibilidades de deliberação previstas em lei. Diante da frustração da deliberação assemblear, e considerando que não houve pedido de convolação por parte de credores, assinale a afirmativa correta à luz da Lei nº 11.101/2005.",
       "nivel": "dificil",
@@ -3059,6 +4005,86 @@
         {
           "titulo": "Lei nº 11.101/2005",
           "autores": "Art. 159, caput"
+        }
+      ]
+    },
+    {
+      "vinheta": "Plano de recuperação judicial apresentado por credores e obrigações trabalhistas",
+      "enunciado": "A sociedade empresária Borborema Têxtil S.A., em crise econômico-financeira, teve seu pedido de recuperação judicial deferido pelo juízo competente. Decorrido o prazo legal improrrogável de 180 dias sem a apresentação do plano pela devedora, abriu-se a oportunidade para que os credores pudessem apresentar um plano alternativo, nos termos expressos da Lei nº 11.101/2005.\n\nUm grupo qualificado de credores apresentou tempestivamente um plano de recuperação judicial concorrente, que previu a alienação de ativos essenciais da companhia e estabeleceu deságio de 60% para os créditos trabalhistas, com prazo de pagamento fixado em dez anos, sem correção monetária, sob a justificativa de preservação da atividade econômica.\n\nInconformado com as condições estipuladas, o sindicato representativo dos trabalhadores procurou você, na qualidade de advogado(a) especialista, para obter orientação jurídica sobre a legalidade das condições impostas pelo plano alternativo dos credores.\n\nDiante dessa situação hipotética, à luz da Lei nº 11.101/2005 e da jurisprudência consolidada, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Empresarial",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A previsão de alienação de ativos essenciais da companhia pelo plano dos credores depende de prévia autorização judicial específica, sendo plenamente válidos os prazos e deságios trabalhistas aprovados em assembleia geral de credores.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O plano apresentado pelos credores submete-se às mesmas regras do plano da devedora, sendo lícita qualquer forma de supressão de direitos trabalhistas desde que aprovada pelo quórum qualificado de credores em assembleia.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O plano apresentado pelos credores pode prever a alienação de ativos essenciais, mas o deságio e o prazo estipulados para os créditos trabalhistas violam os limites legais expressos na Lei de Recuperação Judicial e Falências.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O plano alternativo elaborado pelos credores é integralmente nulo, pois a prerrogativa de submeter plano de recuperação judicial em qualquer hipótese pertence exclusivamente à sociedade empresária devedora.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Recuperação Judicial, Extrajudicial e Falência (Lei nº 11.101/2005)"
+      ],
+      "comentario": "Gabarito: Letra C. A questão aborda o plano de recuperação judicial alternativo apresentado por credores. Embora a lei admita que os credores apresentem plano de recuperação judicial caso esgotado o prazo do devedor, o plano alternativo deve respeitar rigorosamente os limites legais de pagamento dos créditos trabalhistas, que possuem teto legal de prazo (1 ano para pagamento integral ou limites específicos quando há parcelamento via negociação coletiva) e vedação a supressão integral de garantias ou imposição de condições abusivas que extrapolem o teto legal da LRF. A tese correta reconhece a legitimidade do plano concorrente de prever alienação de ativos, mas aponta corretamente a violação aos limites protetivos dos créditos trabalhistas. As teses concorrentes são falsas porque: a lei expressamente autoriza os credores a apresentarem plano alternativo após o decurso do prazo do devedor; o plano dos credores não afasta os limites legais imperativos protetivos dos créditos trabalhistas; e os créditos trabalhistas gozam de superprivilégio legal e proteção contra prazos e deságios excessivos unilaterais, não podendo ser suprimidos arbitrariamente pelo quórum de credores.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 11.101/2005",
+          "autores": "Artigos 54 e 56, § 4º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Extinção das obrigações do falido e prescrição intercorrente",
+      "enunciado": "A sociedade empresária Delta Comércio de Alimentos Ltda. teve sua falência decretada judicialmente, com a arrecadação de bens insuficientes para a satisfação integral do passivo concursal. Após o encerramento formal do processo falimentar por sentença transitada em julgado, o sócio-gerente da massa falida permaneceu com obrigações pendentes perante diversos credores quirografários e fiscais.\n\nPassados três anos da decretação da falência, sem que tenha sobrevindo qualquer ato doloso ou condenação por crime falimentar transitada em julgado, o ex-sócio buscou a obtenção da declaração judicial de extinção de suas obrigações, visando ao benefício do fresh start.\n\nUm dos credores impugnou o pedido, alegando que as dívidas não foram integralmente pagas e que o prazo quinquenal seria indispensável para a liberação total do devedor pessoa física da sociedade falida.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Empresarial",
+      "fonte": "Inédita — Prova OAB / Padrão FGV",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O encerramento da falência acarreta a extinção das obrigações do falido, desde que decorrido o prazo legal de 3 (três) anos da decretação, ou de 2 (dois) anos se cumpridas as exigências do plano especial, inexistindo condenação por crime falimentar.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A extinção das obrigações do falido exige o transcurso do prazo decenal ordinário, aplicável às obrigações civis e comerciais, contado a partir da data da sentença de encerramento do processo falimentar.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "As obrigações do falido jamais se extinguem pelo decurso do tempo na via falimentar, subsistindo a responsabilidade patrimonial ilimitada do sócio-gerente até o efetivo e integral pagamento de todos os credores concursais.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O benefício do fresh start aplica-se exclusivamente às microempresas e empresas de pequeno porte em recuperação judicial, sendo vedado o seu reconhecimento no âmbito do processo de falência de sociedades limitadas.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Recuperação Judicial, Extrajudicial e Falência (Lei nº 11.101/2005)"
+      ],
+      "comentario": "Gabarito: Letra A. A questão aborda o instituto do fresh start e a extinção das obrigações do falido na Lei nº 11.101/2005, com as atualizações da Lei nº 14.112/2020. Nos termos do Art. 159 da LRF, decretada a falência, o devedor tem suas obrigações extintas após o decurso do prazo legal de 3 anos contados do decreto de falência, desde que não haja condenação por crime falimentar. A tese correta reproduz a regra do fresh start e o prazo legal estabelecido. As teses concorrentes são falsas porque: contrariam frontalmente a essência do instituto do fresh start, que visa justamente dar nova chance ao empresário devedor de boa-fé após determinado lapso temporal; aplicam prazos prescricionais civis genéricos em detrimento do regime especial da Lei nº 11.101/2005; e o instituto da extinção das obrigações do falido aplica-se ao empresário individual, ao sócio ilimitadamente responsável e às regras gerais da falência, não se limitando apenas a microempresas em recuperação.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 11.101/2005",
+          "autores": "Artigo 159"
         }
       ]
     }

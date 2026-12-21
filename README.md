@@ -52,6 +52,18 @@ python3 gerar_fase.py --fase 2
 python3 gerar_fase.py --fase 2 --ate-fase 6
 python3 gerar_fase.py --fase 1 --aprovar
 
+# Completar disciplinas até uma meta total (ex: 100 questões/disciplina).
+# O déficit é distribuído entre tópicos × níveis (slots com menos questões primeiro);
+# cada chamada ao agente pede no máximo --lote-max questões (padrão 5).
+python3 gerar_fase.py --listar --meta-disciplina 100
+python3 gerar_fase.py --fase 12 --ate-fase 20 --meta-disciplina 100
+python3 gerar_fase.py --fase 12 --aprovar --meta-disciplina 100
+
+# Propagar ao banco correções feitas no staging de questões JÁ gravadas
+# (enunciado, comentário, alternativas, referências). Sem --confirmar é só dry-run.
+python3 gerar_fase.py --sincronizar                 # todas as fases, dry-run
+python3 gerar_fase.py --sincronizar --fase 7 --confirmar
+
 # Listar todas as 20 disciplinas e os 88 tópicos do 48º Exame OAB
 python3 scraper/run_scraper.py --list-topicos
 

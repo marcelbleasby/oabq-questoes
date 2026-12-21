@@ -14,10 +14,17 @@ Fluxo:
 
   4. Aprovar e gravar no banco MySQL uma fase revisada:
      python3 gerar_fase.py --fase 1 --aprovar
+
+  5. Completar uma disciplina até uma meta TOTAL de questões (ex: 100), distribuindo
+     o déficit entre tópicos e níveis (slots com menos questões recebem primeiro):
+     python3 gerar_fase.py --listar --meta-disciplina 100
+     python3 gerar_fase.py --fase 12 --meta-disciplina 100
 """
 import os
 import re
 import json
+import math
+import heapq
 import threading
 import unicodedata
 import argparse
@@ -34,6 +41,41 @@ from scraper.run_scraper import salvar_questoes
 
 STAGING_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fases_staging")
 NIVEIS_ORDEM = ("facil", "medio", "dificil")
+# Desempate do water-filling da meta por disciplina: médio e difícil (perfil FGV) recebem antes do fácil
+PRIORIDADE_NIVEL_META = {"medio": 0, "dificil": 1, "facil": 2}
+
+
+def calcular_metas_slots(
+    topicos: list[dict],
+    contagens: dict[str, dict[str, int]],
+    por_nivel: int,
+    meta_disciplina: int = 0,
+) -> dict[str, dict[str, int]]:
+    """
+    Retorna a meta de cada slot {tópico: {nível: meta}}.
+
+    - Sem meta_disciplina: meta uniforme de `por_nivel` por slot (comportamento original).
+    - Com meta_disciplina: parte do que já existe em cada slot e distribui o déficit
+      (meta_disciplina - total existente) um a um para o slot com MENOS questões
+      (empate: médio > difícil > fácil, depois ordem do edital). Nunca reduz um slot.
+    """
+    if not meta_disciplina:
+        return {t["nome"]: {n: por_nivel for n in NIVEIS_ORDEM} for t in topicos}
+
+    metas = {t["nome"]: {n: contagens[t["nome"]][n] for n in NIVEIS_ORDEM} for t in topicos}
+    deficit = meta_disciplina - sum(sum(v.values()) for v in metas.values())
+    heap = [
+        (metas[t["nome"]][n], PRIORIDADE_NIVEL_META[n], idx, t["nome"], n)
+        for idx, t in enumerate(topicos)
+        for n in NIVEIS_ORDEM
+    ]
+    heapq.heapify(heap)
+    while deficit > 0 and heap:
+        qtd, prio, idx, nome, nivel = heapq.heappop(heap)
+        metas[nome][nivel] = qtd + 1
+        deficit -= 1
+        heapq.heappush(heap, (qtd + 1, prio, idx, nome, nivel))
+    return metas
 
 # Ordena as 20 disciplinas por maior peso na prova oficial (mantendo ordem do caderno como desempate)
 FASES_ORDENADAS = sorted(
@@ -70,7 +112,7 @@ def carregar_staging_existente(caminho: str) -> Optional[dict]:
     return None
 
 
-def listar_fases(por_nivel: int = 5):
+def listar_fases(por_nivel: int = 5, meta_disciplina: int = 0):
     db = SessionLocal()
     try:
         contagem_db = {}
@@ -82,10 +124,11 @@ def listar_fases(por_nivel: int = 5):
         db.close()
 
     por_topico = por_nivel * 3
+    rotulo_meta = f"Meta ({meta_disciplina}/disc)" if meta_disciplina else f"Meta ({por_topico}/tóp)"
     print("\n📋 PLANO DE GERAÇÃO EM 20 FASES POR CATEGORIA (48º EXAME OAB / FGV — INCREMENTAL)\n")
     print(
         f"{'Fase':<6} {'Disciplina':<38} {'Peso 1ªF':<9} {'Tópicos':<8} "
-        f"{f'Meta ({por_topico}/tóp)':<14} {'Staging':<14} {'No Banco'}"
+        f"{rotulo_meta:<14} {'Staging':<14} {'No Banco'}"
     )
     print("-" * 106)
 
@@ -96,14 +139,15 @@ def listar_fases(por_nivel: int = 5):
 
     for idx, (disc, peso) in enumerate(FASES_ORDENADAS, start=1):
         qtd_topicos = sum(1 for t in TOPICOS_EDITAL_OAB if t["area"] == disc)
-        meta = qtd_topicos * por_topico
         total_topicos_edital += qtd_topicos
-        total_meta += meta
 
         arq = caminho_staging_fase(idx, disc)
         dados_st = carregar_staging_existente(arq)
         qtd_staging = len(dados_st.get("questoes", [])) if dados_st else 0
         total_staging += qtd_staging
+
+        meta = max(meta_disciplina, qtd_staging) if meta_disciplina else qtd_topicos * por_topico
+        total_meta += meta
 
         qtd_banco = contagem_db.get(disc, 0)
         total_banco += qtd_banco
@@ -118,9 +162,13 @@ def listar_fases(por_nivel: int = 5):
         print(f"#{idx:02d}    {disc:<38} {peso:<9} {qtd_topicos:<8} {meta:<14} {st_str:<14} {qtd_banco} q.")
 
     print("-" * 106)
+    regra_meta = (
+        f"mín. {meta_disciplina}/disciplina" if meta_disciplina
+        else f"{por_nivel}F+{por_nivel}M+{por_nivel}D/tópico"
+    )
     print(
         f"TOTAIS: {total_topicos_edital} tópicos | Meta: {total_meta} questões "
-        f"({por_nivel}F+{por_nivel}M+{por_nivel}D/tópico) | "
+        f"({regra_meta}) | "
         f"Em Staging: {total_staging}/{total_meta} | No Banco: {total_banco}\n"
     )
 
@@ -140,6 +188,7 @@ class GerenciadorCheckpointFase:
         por_nivel: int,
         caminho: str,
         reset: bool = False,
+        meta_disciplina: int = 0,
     ):
         self.num_fase = num_fase
         self.disciplina = disciplina
@@ -147,8 +196,7 @@ class GerenciadorCheckpointFase:
         self.topicos = topicos
         self.por_nivel = por_nivel
         self.caminho = caminho
-        self.meta_por_topico = por_nivel * len(NIVEIS_ORDEM)
-        self.meta_total = len(topicos) * self.meta_por_topico
+        self.meta_disciplina = meta_disciplina
         self._lock = threading.Lock()
 
         # Estrutura indexada: {nome_topico: {"facil": [...], "medio": [...], "dificil": [...]}}
@@ -160,6 +208,21 @@ class GerenciadorCheckpointFase:
 
         if not reset:
             self._carregar_existente()
+
+        # Metas por slot (tópico × nível) calculadas a partir do que já foi carregado do checkpoint
+        self.metas = calcular_metas_slots(
+            topicos,
+            {nome: {n: len(niv[n]) for n in NIVEIS_ORDEM} for nome, niv in self.mapa.items()},
+            por_nivel,
+            meta_disciplina,
+        )
+        self.meta_total = sum(sum(v.values()) for v in self.metas.values())
+
+    def meta_slot(self, nome_topico: str, nivel: str) -> int:
+        return self.metas[nome_topico][nivel]
+
+    def meta_topico(self, nome_topico: str) -> int:
+        return sum(self.metas[nome_topico].values())
 
     def _carregar_existente(self):
         existente = carregar_staging_existente(self.caminho)
@@ -195,7 +258,7 @@ class GerenciadorCheckpointFase:
         if carregadas > 0:
             print(
                 f"🔄 Checkpoint encontrado em {os.path.basename(self.caminho)}: "
-                f"{carregadas}/{self.meta_total} questões já salvas serão reaproveitadas."
+                f"{carregadas} questões já salvas serão reaproveitadas."
             )
 
     @staticmethod
@@ -228,7 +291,7 @@ class GerenciadorCheckpointFase:
             bucket = por_niv[nivel]
 
             for q in lote:
-                if len(bucket) >= self.por_nivel:
+                if len(bucket) >= self.metas[nome_topico][nivel]:
                     break
                 if self._eh_duplicada(q, todas_topico):
                     continue
@@ -260,7 +323,8 @@ class GerenciadorCheckpointFase:
             c_medio = len(por_niv["medio"])
             c_dificil = len(por_niv["dificil"])
             c_total = c_facil + c_medio + c_dificil
-            if c_total >= self.meta_por_topico:
+            meta_t = sum(self.metas[t_nome].values())
+            if all(len(por_niv[n]) >= self.metas[t_nome][n] for n in NIVEIS_ORDEM):
                 topicos_completos += 1
 
             progresso_topicos[t_nome] = {
@@ -268,7 +332,8 @@ class GerenciadorCheckpointFase:
                 "medio": c_medio,
                 "dificil": c_dificil,
                 "total": c_total,
-                "meta": self.meta_por_topico,
+                "meta": meta_t,
+                "meta_por_nivel": dict(self.metas[t_nome]),
             }
             for n in NIVEIS_ORDEM:
                 todas_ordenadas.extend(por_niv[n])
@@ -293,6 +358,7 @@ class GerenciadorCheckpointFase:
             "gerado_em": self.gerado_em,
             "atualizado_em": utc_now_iso(),
             "meta_questoes": self.meta_total,
+            "meta_disciplina": self.meta_disciplina or None,
             "total_questoes": len(todas_ordenadas),
             "topicos_concluidos": topicos_completos,
             "total_topicos": len(self.topicos),
@@ -322,34 +388,42 @@ class GerenciadorCheckpointFase:
         return payload["total_questoes"], topicos_completos
 
 
-def processar_topico_incremental(topico_dict: dict, por_nivel: int, checkpoint: GerenciadorCheckpointFase):
+def processar_topico_incremental(
+    topico_dict: dict,
+    checkpoint: GerenciadorCheckpointFase,
+    lote_max: int = 5,
+):
     """
     Processa os níveis FÁCIL -> MÉDIO -> DIFÍCIL de um tópico pulando o que já estiver
     no checkpoint e gravando cada lote obtido imediatamente em disco.
+    Cada chamada ao agente pede no máximo `lote_max` questões (evita respostas longas/timeouts).
     """
     nome = topico_dict["nome"]
     area = topico_dict["area"]
     ementa = topico_dict["descricao"]
 
     contagens, subtemas_usados, _ = checkpoint.estado_topico(nome)
-    if all(contagens[n] >= por_nivel for n in NIVEIS_ORDEM):
-        print(f"⏭  [Completo no Checkpoint] '{nome}' ({sum(contagens.values())}/{por_nivel * 3} q.)")
+    if all(contagens[n] >= checkpoint.meta_slot(nome, n) for n in NIVEIS_ORDEM):
+        print(f"⏭  [Completo no Checkpoint] '{nome}' ({sum(contagens.values())}/{checkpoint.meta_topico(nome)} q.)")
         return
 
     agent = GeminiAgent(revisar_banca=True)
 
     for nivel in NIVEIS_ORDEM:
         contagens, subtemas_usados, _ = checkpoint.estado_topico(nome)
-        faltam = por_nivel - contagens[nivel]
+        meta_nivel = checkpoint.meta_slot(nome, nivel)
+        faltam = meta_nivel - contagens[nivel]
         if faltam <= 0:
             continue
 
+        # Lotes necessários + 2 tentativas extras para lotes descartados/duplicados
+        max_tentativas = math.ceil(faltam / max(1, lote_max)) + 2
         tentativas = 0
-        while faltam > 0 and tentativas < 3:
+        while faltam > 0 and tentativas < max_tentativas:
             tentativas += 1
             lote = agent.scrape(
                 topico=nome,
-                max_questoes=faltam,
+                max_questoes=min(faltam, lote_max),
                 nivel=nivel,
                 area=area,
                 ementa=ementa,
@@ -358,7 +432,10 @@ def processar_topico_incremental(topico_dict: dict, por_nivel: int, checkpoint: 
             if lote:
                 checkpoint.registrar_lote(nome, nivel, lote)
             contagens, subtemas_usados, _ = checkpoint.estado_topico(nome)
-            faltam = por_nivel - contagens[nivel]
+            faltam = meta_nivel - contagens[nivel]
+
+        if faltam > 0:
+            print(f"   ⚠️ '{nome[:50]}' | {nivel}: faltaram {faltam} q. após {tentativas} tentativas (rode de novo p/ retomar).")
 
 
 def executar_geracao_fase(
@@ -366,23 +443,15 @@ def executar_geracao_fase(
     por_nivel: int = 5,
     workers: int = 4,
     reset: bool = False,
+    meta_disciplina: int = 0,
+    lote_max: int = 5,
 ) -> str:
     if not (1 <= num_fase <= len(FASES_ORDENADAS)):
         raise ValueError(f"Fase inválida: {num_fase}. Escolha entre 1 e {len(FASES_ORDENADAS)}.")
 
     disciplina, peso = FASES_ORDENADAS[num_fase - 1]
     topicos = [t for t in TOPICOS_EDITAL_OAB if t["area"] == disciplina]
-    meta_total = len(topicos) * por_nivel * 3
     caminho = caminho_staging_fase(num_fase, disciplina)
-
-    print(f"\n======================================================================")
-    print(f"⚖️  FASE {num_fase:02d}/{len(FASES_ORDENADAS)} — {disciplina.upper()} (Peso {peso} na 1ª Fase)")
-    print(
-        f"   Tópicos: {len(topicos)} | Meta: {meta_total} questões "
-        f"({por_nivel} fáceis + {por_nivel} médias + {por_nivel} difíceis/tópico)"
-    )
-    print(f"   Modo: STAGING INCREMENTAL ATÔMICO ({os.path.basename(caminho)})")
-    print(f"======================================================================\n")
 
     checkpoint = GerenciadorCheckpointFase(
         num_fase=num_fase,
@@ -392,7 +461,20 @@ def executar_geracao_fase(
         por_nivel=por_nivel,
         caminho=caminho,
         reset=reset,
+        meta_disciplina=meta_disciplina,
     )
+    meta_total = checkpoint.meta_total
+    regra_meta = (
+        f"meta da disciplina {meta_disciplina}, déficit distribuído por tópico × nível"
+        if meta_disciplina
+        else f"{por_nivel} fáceis + {por_nivel} médias + {por_nivel} difíceis/tópico"
+    )
+
+    print(f"\n======================================================================")
+    print(f"⚖️  FASE {num_fase:02d}/{len(FASES_ORDENADAS)} — {disciplina.upper()} (Peso {peso} na 1ª Fase)")
+    print(f"   Tópicos: {len(topicos)} | Meta: {meta_total} questões ({regra_meta})")
+    print(f"   Modo: STAGING INCREMENTAL ATÔMICO ({os.path.basename(caminho)}) | Lote máx.: {lote_max}")
+    print(f"======================================================================\n")
 
     # Garante que o arquivo de staging já apareça imediatamente na pasta fases_staging/
     total_inicial, topicos_iniciais = checkpoint.persistir()
@@ -405,7 +487,7 @@ def executar_geracao_fase(
 
     max_w = max(1, min(workers, len(topicos)))
     executor = concurrent.futures.ThreadPoolExecutor(max_workers=max_w)
-    futures = [executor.submit(processar_topico_incremental, t, por_nivel, checkpoint) for t in topicos]
+    futures = [executor.submit(processar_topico_incremental, t, checkpoint, lote_max) for t in topicos]
     try:
         for fut in concurrent.futures.as_completed(futures):
             fut.result()
@@ -433,12 +515,17 @@ def executar_geracao_fase(
     return caminho
 
 
-def aprovar_fase(num_fase: int, por_nivel: int = 5, permitir_parcial: bool = False):
+def aprovar_fase(
+    num_fase: int,
+    por_nivel: int = 5,
+    permitir_parcial: bool = False,
+    meta_disciplina: int = 0,
+):
     if not (1 <= num_fase <= len(FASES_ORDENADAS)):
         raise ValueError(f"Fase inválida: {num_fase}.")
     disciplina, _ = FASES_ORDENADAS[num_fase - 1]
     topicos = [t for t in TOPICOS_EDITAL_OAB if t["area"] == disciplina]
-    meta_total = len(topicos) * por_nivel * 3
+    meta_total = meta_disciplina or len(topicos) * por_nivel * 3
     caminho = caminho_staging_fase(num_fase, disciplina)
 
     payload = carregar_staging_existente(caminho)
@@ -460,6 +547,94 @@ def aprovar_fase(num_fase: int, por_nivel: int = 5, permitir_parcial: bool = Fal
     print(f"🎉 {salvos} novas questões gravadas no banco com sucesso!")
 
 
+def sincronizar_fase(num_fase: int, gravar: bool = False) -> dict:
+    """
+    Propaga para o banco correções feitas no staging de questões JÁ gravadas (enunciado, comentário,
+    alternativas e referências). Casa staging ↔ banco pelo prefixo de 220 caracteres do enunciado,
+    o mesmo critério de deduplicação de salvar_questoes. Sem `gravar`, apenas relata as diferenças.
+    Questões do staging ainda não aprovadas aparecem como "pendentes" e não são tocadas.
+    """
+    from models import Alternativa, Referencia  # noqa: F401  (Alternativa usada via relationship)
+
+    disciplina, _ = FASES_ORDENADAS[num_fase - 1]
+    caminho = caminho_staging_fase(num_fase, disciplina)
+    payload = carregar_staging_existente(caminho)
+    if not payload:
+        print(f"❌ Staging não encontrado: {caminho}")
+        return {}
+
+    stats = Counter()
+    db = SessionLocal()
+    try:
+        for q in payload["questoes"]:
+            chave = (q.get("enunciado") or "").strip()[:220]
+            prefix = chave.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")
+            rows = db.query(Questao).filter(Questao.enunciado.like(prefix + "%", escape="\\")).all()
+            if not rows:
+                stats["pendentes"] += 1
+                continue
+            if len(rows) > 1:
+                stats["ambiguas"] += 1
+                print(f"  ⚠️ {len(rows)} questões no banco com o mesmo início: {chave[:60]}... (ignorada)")
+                continue
+            row = rows[0]
+
+            alts_st = {a["letra"]: a for a in q["alternativas"]}
+            alts_db = {a.letra: a for a in row.alternativas}
+            refs_st = [(r.get("titulo"), r.get("autores")) for r in (q.get("referencias") or [])]
+            refs_db = [(r.titulo, r.autores) for r in row.referencias]
+
+            campos = []
+            if row.enunciado != q["enunciado"]:
+                campos.append("enunciado")
+            if (row.comentario or "") != (q.get("comentario") or ""):
+                campos.append("comentario")
+            if set(alts_st) != set(alts_db):
+                stats["alternativas_incompativeis"] += 1
+                print(f"  ⚠️ Letras divergentes no banco (id={row.id}); ignorada.")
+                continue
+            if any(
+                alts_db[l].texto != alts_st[l]["texto"] or bool(alts_db[l].is_correta) != bool(alts_st[l]["is_correta"])
+                for l in alts_st
+            ):
+                campos.append("alternativas")
+            if refs_db != refs_st:
+                campos.append("referencias")
+            if not campos:
+                stats["iguais"] += 1
+                continue
+
+            stats["divergentes"] += 1
+            for c in campos:
+                stats[f"campo_{c}"] += 1
+            print(f"  ✏️  id={row.id} [{', '.join(campos)}] {(q.get('vinheta') or chave)[:70]}")
+
+            if gravar:
+                row.enunciado = q["enunciado"]
+                row.comentario = q.get("comentario")
+                for letra, alt in alts_st.items():
+                    alts_db[letra].texto = alt["texto"]
+                    alts_db[letra].is_correta = bool(alt["is_correta"])
+                if "referencias" in campos:
+                    row.referencias.clear()
+                    for r in q.get("referencias") or []:
+                        row.referencias.append(Referencia(titulo=r.get("titulo"), autores=r.get("autores")))
+        if gravar:
+            db.commit()
+    except Exception:
+        db.rollback()
+        raise
+    finally:
+        db.close()
+
+    modo = "GRAVADO" if gravar else "dry-run (use --confirmar para gravar)"
+    print(
+        f"🔁 Fase {num_fase:02d} ({disciplina}): {stats['divergentes']} divergentes, {stats['iguais']} iguais, "
+        f"{stats['pendentes']} pendentes de aprovação, {stats['ambiguas']} ambíguas — {modo}"
+    )
+    return dict(stats)
+
+
 def main():
     parser = argparse.ArgumentParser(
         description="Gerador Incremental em 20 Fases por Categoria — OAB 48º Exame (FGV)"
@@ -478,6 +653,19 @@ def main():
         default=5,
         help="Questões por nível em cada tópico (padrão: 5 -> 15/tópico)",
     )
+    parser.add_argument(
+        "--meta-disciplina",
+        type=int,
+        default=0,
+        help="Meta TOTAL de questões da disciplina (ex: 100). Distribui o déficit entre tópicos e níveis; "
+        "substitui --por-nivel como alvo",
+    )
+    parser.add_argument(
+        "--lote-max",
+        type=int,
+        default=5,
+        help="Máximo de questões pedidas ao agente por chamada (padrão: 5)",
+    )
     parser.add_argument("--workers", type=int, default=4, help="Tópicos processados em paralelo por fase")
     parser.add_argument(
         "--reset-fase",
@@ -490,10 +678,24 @@ def main():
         action="store_true",
         help="Permite gravar no banco uma fase cujo staging ainda esteja parcial",
     )
+    parser.add_argument(
+        "--sincronizar",
+        action="store_true",
+        help="Compara o staging com questões JÁ gravadas no banco e lista correções a propagar "
+        "(enunciado, comentário, alternativas, referências). Só grava com --confirmar",
+    )
+    parser.add_argument("--confirmar", action="store_true", help="Com --sincronizar: grava as correções no banco")
     args = parser.parse_args()
 
+    if args.sincronizar:
+        fase_ini = args.fase or 1
+        fase_fim = args.ate_fase or (args.fase or len(FASES_ORDENADAS))
+        for num_f in range(fase_ini, fase_fim + 1):
+            sincronizar_fase(num_f, gravar=args.confirmar)
+        return
+
     if args.listar or not args.fase:
-        listar_fases(por_nivel=args.por_nivel)
+        listar_fases(por_nivel=args.por_nivel, meta_disciplina=args.meta_disciplina)
         return
 
     fase_ini = args.fase
@@ -507,6 +709,7 @@ def main():
                 num_f,
                 por_nivel=args.por_nivel,
                 permitir_parcial=args.aprovar_parcial,
+                meta_disciplina=args.meta_disciplina,
             )
         else:
             executar_geracao_fase(
@@ -514,6 +717,8 @@ def main():
                 por_nivel=args.por_nivel,
                 workers=args.workers,
                 reset=args.reset_fase,
+                meta_disciplina=args.meta_disciplina,
+                lote_max=args.lote_max,
             )
 
 

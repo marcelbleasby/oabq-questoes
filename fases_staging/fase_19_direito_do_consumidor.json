@@ -4,44 +4,60 @@
   "peso_prova_1_fase": 2,
   "status": "concluida",
   "gerado_em": "2026-12-17T21:55:57.662341Z",
-  "atualizado_em": "2026-12-17T22:10:59.063851Z",
-  "meta_questoes": 45,
-  "total_questoes": 45,
+  "atualizado_em": "2026-12-21T03:58:16.039649Z",
+  "meta_questoes": 100,
+  "meta_disciplina": 100,
+  "total_questoes": 100,
   "topicos_concluidos": 3,
   "total_topicos": 3,
   "progresso_topicos": {
     "Relação de Consumo, Consumidor Equiparado, Fornecedor e Direitos Básicos": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 11,
+      "medio": 12,
+      "dificil": 11,
+      "total": 34,
+      "meta": 34,
+      "meta_por_nivel": {
+        "facil": 11,
+        "medio": 12,
+        "dificil": 11
+      }
     },
     "Responsabilidade pelo Fato e pelo Vício, Decadência, Prescrição e Desconsideração": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 11,
+      "medio": 11,
+      "dificil": 11,
+      "total": 33,
+      "meta": 33,
+      "meta_por_nivel": {
+        "facil": 11,
+        "medio": 11,
+        "dificil": 11
+      }
     },
     "Práticas Comerciais, Proteção Contratual, Bancos de Dados e Superendividamento": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 11,
+      "medio": 11,
+      "dificil": 11,
+      "total": 33,
+      "meta": 33,
+      "meta_por_nivel": {
+        "facil": 11,
+        "medio": 11,
+        "dificil": 11
+      }
     }
   },
   "distribuicao_niveis": {
-    "facil": 15,
-    "medio": 15,
-    "dificil": 15
+    "facil": 33,
+    "medio": 34,
+    "dificil": 33
   },
   "distribuicao_gabaritos": {
-    "C": 15,
-    "A": 4,
-    "D": 13,
-    "B": 13
+    "C": 23,
+    "A": 21,
+    "D": 26,
+    "B": 30
   },
   "questoes": [
     {
@@ -241,6 +257,246 @@
         {
           "titulo": "Código de Defesa do Consumidor",
           "autores": "Artigo 6º, inciso VIII, da Lei nº 8.078/1990"
+        }
+      ]
+    },
+    {
+      "vinheta": "Direitos Básicos do Consumidor - Modificação de cláusulas contratuais desproporcionais",
+      "enunciado": "Juliana celebrou contrato de financiamento para aquisição de veículo automotor com determinada instituição financeira, pactuando taxa de juros remuneratórios expressamente fixada no instrumento contratual.\n\nPassados alguns meses, Juliana constatou que os juros cobrados superavam de forma expressiva e injustificada a taxa média de mercado divulgada pelo Banco Central do Brasil para operações da mesma espécie, onerando excessivamente sua prestação mensal.\n\nDiante da situação fática narrada, considerando que o contrato foi devidamente assinado sem vício de consentimento inicial, Juliana procurou você, na qualidade de advogado(a), para obter a devida orientação sobre a possibilidade de revisão do contrato.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica adequada à luz do Código de Defesa do Consumidor.",
+      "nivel": "facil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O direito básico à modificação de cláusulas contratuais desproporcionais restringe-se exclusivamente aos contratos imobiliários e de habitação popular regidos pelo Sistema Financeiro da Habitação.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Constitui direito básico do consumidor a modificação de cláusulas contratuais que estabeleçam prestações desproporcionais ou sua revisão em razão de fatos supervenientes que as tornem excessivamente onerosas.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A modificação de cláusulas contratuais pelo Poder Judiciário em relações de consumo somente é admitida mediante prévia autorização administrativa do Banco Central.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A revisão de contratos de consumo por onerosidade excessiva depende da comprovação de dolo ou fraude por parte da instituição financeira no momento da celebração.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Relação de Consumo, Consumidor Equiparado, Fornecedor e Direitos Básicos"
+      ],
+      "comentario": "Gabarito: Letra B. A questão aborda diretamente o direito básico do consumidor previsto no artigo 6º, inciso V, do Código de Defesa do Consumidor, que assegura a modificação de cláusulas contratuais que estabeleçam prestações desproporcionais ou sua revisão em razão de fatos supervenientes que as tornem excessivamente onerosas. As demais opções são incorretas por imporem condicionantes legais inexistentes, como exigência de autorização administrativa, restrição a tipos específicos de contratos ou exigência de dolo.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor (Lei nº 8.078/1990)",
+          "autores": "Artigo 6º, inciso V"
+        }
+      ]
+    },
+    {
+      "vinheta": "Conceito de Fornecedor - Equiparação e Pessoa Jurídica de Direito Público",
+      "enunciado": "O Município Ômega instituiu taxa municipal de coleta de lixo e passou a gerenciar diretamente a prestação remunerada de serviços públicos específicos e compulsórios de saneamento e limpeza urbana aos munícipes.\n\nCarlos, morador local, identificou diversas falhas na prestação contínua do serviço público municipal e ajuizou demanda visando à reparação por danos materiais e morais com base nas normas protetivas consumeristas.\n\nDiante desse cenário, considerando que o serviço é prestado diretamente pelo ente público de forma remunerada por taxa, Carlos buscou orientação jurídica para saber se o ente municipal pode ser enquadrado como fornecedor perante as normas de proteção ao consumidor.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica aplicável à hipótese.",
+      "nivel": "facil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "As pessoas jurídicas de direito público, municipal ou estadual, estão expressamente excluídas do conceito de fornecedor, respondendo apenas pelos ditames do Direito Administrativo.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O ente público municipal enquadra-se no conceito legal de fornecedor, pois o Código de Defesa do Consumidor abrange expressamente as pessoas jurídicas de direito público quando prestam serviços.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A responsabilidade civil do município por falha na prestação de serviço público possui natureza estritamente subjetiva, afastando a aplicação da teoria objetiva consumerista.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A aplicação do Código de Defesa do Consumidor aos serviços públicos prestados por municípios exige prévia declaração de inconstitucionalidade da taxa cobrada.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Relação de Consumo, Consumidor Equiparado, Fornecedor e Direitos Básicos"
+      ],
+      "comentario": "Gabarito: Letra B. Nos termos do artigo 3º, caput, do Código de Defesa do Consumidor, fornecedor é toda pessoa física ou jurídica, pública ou privada, nacional ou estrangeira, bem como os entes despersonalizados, que desenvolvem atividades de produção, montagem, criação, construção, transformação, importação, exportação, distribuição ou comercialização de produtos ou prestação de serviços. Portanto, as pessoas jurídicas de direito público entram no conceito legal quando exercem atividade de fornecimento de produtos ou serviços. As demais alternativas contrariam o texto expresso da lei.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor (Lei nº 8.078/1990)",
+          "autores": "Artigo 3º, caput"
+        }
+      ]
+    },
+    {
+      "vinheta": "Consumidor por Equiparação - Vítima de Prática Comercial Abusiva (Art. 29 do CDC)",
+      "enunciado": "A sociedade empresária Brilho S/A veiculou em rede nacional de televisão uma campanha publicitária considerada enganosa e abusiva acerca das qualidades e durabilidade de seus produtos eletrodomésticos.\n\nRogério, embora não tenha adquirido nenhum produto da referida marca e tampouco celebrado qualquer contrato de consumo com a empresa, tomou conhecimento da peça publicitária e sentiu-se diretamente lesado pela prática comercial abusiva.\n\nDiante disso, Rogério procurou você, para, na qualidade de advogado(a), prestar-lhe a devida orientação jurídica sobre a possibilidade de invocar as regras protetivas do Código de Defesa do Consumidor no âmbito das práticas comerciais.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "facil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Para os efeitos do capítulo relativo às práticas comerciais e à proteção contratual, equiparam-se aos consumidores todas as pessoas determináveis ou não expostas às práticas nele previstas.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Rogério não pode invocar o Código de Defesa do Consumidor, pois a proteção legal restringe-se exclusivamente aos adquirentes diretos de produtos e serviços da marca.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O consumidor por equiparação decorrente de práticas comerciais possui legitimidade exclusiva para propor ações coletivas, sendo vedada ajuizamento de ação individual.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A aplicação do Código de Defesa do Consumidor a pessoas que não adquiriram o produto depende da comprovação prévia de dano moral coletivo por órgão legitimado.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Relação de Consumo, Consumidor Equiparado, Fornecedor e Direitos Básicos"
+      ],
+      "comentario": "Gabarito: Letra A. A questão exige o conhecimento do artigo 29 do Código de Defesa do Consumidor, que consagra o instituto do consumidor por equiparação no âmbito das práticas comerciais e da proteção contratual, estabelecendo que para tais efeitos equiparam-se aos consumidores todas as pessoas determináveis ou não expostas às práticas nele previstas. As demais opções trazem restrições descabidas e contrárias ao texto legal expresso.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor (Lei nº 8.078/1990)",
+          "autores": "Artigo 29"
+        }
+      ]
+    },
+    {
+      "vinheta": "Princípios da Política Nacional das Relações de Consumo - Educação e Informação",
+      "enunciado": "O poder público municipal de determinada capital elaborou diretrizes pedagógicas para inserir nos currículos da rede de ensino fundamental noções básicas sobre os direitos e deveres inerentes às relações de consumo.\n\nUm grupo de comerciantes locais ajuizou medida questionando a iniciativa estatal, sob o argumento de que a educação sobre consumo violaria a livre iniciativa e a livre concorrência.\n\nDiante dessa situação hipotética, considerando o plano de diretrizes pedagógicas devidamente aprovado pelo órgão competente, assinale a afirmativa correta à luz da Política Nacional das Relações de Consumo.",
+      "nivel": "facil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A educação para o consumo é um dos princípios da Política Nacional das Relações de Consumo, visando à melhoria do mercado e à formação de consumidores conscientes.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A Política Nacional das Relações de Consumo prioriza o estímulo à atividade econômica em detrimento da educação e da informação dos consumidores.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A iniciativa municipal é ilegal, pois a educação para o consumo constitui dever exclusivo dos fornecedores de produtos e serviços, sendo vedada a atuação do Estado.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O princípio da educação para o consumo aplica-se apenas aos contratos eletrônicos celebrados fora do estabelecimento comercial.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Relação de Consumo, Consumidor Equiparado, Fornecedor e Direitos Básicos"
+      ],
+      "comentario": "Gabarito: Letra A. O artigo 4º, inciso IV, do Código de Defesa do Consumidor estabelece expressamente que a Política Nacional das Relações de Consumo tem por objetivo o atendimento das necessidades dos consumidores, o respeito à sua dignidade, saúde e segurança, a proteção dos seus interesses econômicos, a melhoria da sua qualidade de vida, bem como a transparência e harmonia das relações de consumo, tendo como um de seus princípios a 'educação e informação de fornecedores e consumidores quanto aos seus direitos e deveres, com a melhoria do mercado de consumo'. Logo, a ação estatal está em perfeita harmonia com a lei.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor (Lei nº 8.078/1990)",
+          "autores": "Artigo 4º, inciso IV"
+        }
+      ]
+    },
+    {
+      "vinheta": "Direitos Básicos do Consumidor - Proteção contra a Publicidade Enganosa e Abusiva",
+      "enunciado": "A sociedade empresária Alvorada Cosméticos veiculou anúncios comerciais afirmando categoricamente que determinado creme facial possuía capacidade comprovada cientificamente de eliminar todas as rugas definitivas em apenas vinte e quatro horas.\n\nMarcela adquiriu o produto acreditando na promessa veiculada, mas constatou, após o uso regular, que o cosmético não produziu o resultado anunciado, gerando frustração e prejuízo financeiro.\n\nDiante disso, Marcela procurou você, para, na qualidade de advogado(a), prestar-lhe a devida orientação jurídica sobre seus direitos básicos resguardados pelo ordenamento pátrio.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "facil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A reparação por danos decorrentes de publicidade enganosa exige comprovação de dolo específico de enganar o consumidor por parte do executivo de marketing da empresa.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A publicidade comercial exagerada constitui mero artifício de marketing lícito, não gerando direito à reparação civil por parte do consumidor decepcionado.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O direito básico à proteção contra a publicidade enganosa restringe-se exclusivamente aos produtos de higiene pessoal e cosméticos regulamentados pela agência reguladora.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Constitui direito básico do consumidor a proteção contra a publicidade enganosa e abusiva, métodos comerciais coercitivos ou desleais, bem como contra práticas e cláusulas abusivas.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Relação de Consumo, Consumidor Equiparado, Fornecedor e Direitos Básicos"
+      ],
+      "comentario": "Gabarito: Letra D. A hipótese descreve o direito básico do consumidor previsto no artigo 6º, inciso IV, do Código de Defesa do Consumidor, que garante a proteção contra a publicidade enganosa e abusiva, métodos comerciais coercitivos ou desleais, bem como contra práticas e cláusulas abusivas ou impostas no fornecimento de produtos e serviços. As demais alternativas apresentam preceitos falsos e contrários à ordem jurídica protetiva.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor (Lei nº 8.078/1990)",
+          "autores": "Artigo 6º, inciso IV"
+        }
+      ]
+    },
+    {
+      "vinheta": "Direitos Básicos do Consumidor - Proteção contra a Saúde e a Segurança",
+      "enunciado": "Juliana adquiriu um ferro de passar roupas em um estabelecimento comercial local, fabricado pela sociedade empresária EletroDomésticos S.A. No terceiro dia de uso regular, o aparelho sofreu um curto-circuito repentino, explodiu em suas mãos e provocou queimaduras de segundo grau. O produto não apresentava qualquer sinal de mau uso ou violação de lacres. Diante da gravidade do acidente de consumo e dos danos sofridos, Juliana procurou você, na qualidade de advogado(a), para obter orientação sobre a proteção jurídica garantida pelo Código de Defesa do Consumidor quanto à sua integridade física.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Constitui direito básico do consumidor a efetiva prevenção e reparação de danos patrimoniais e morais, individuais, coletivos e difusos, decorrentes do fornecimento de produtos perigosos ou nocivos.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A proteção à saúde e segurança do consumidor restringe-se aos produtos fabricados no território nacional, sendo a responsabilidade por produtos importados exclusiva do consumidor final perante o fabricante estrangeiro.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O direito básico à prevenção de danos possui natureza meramente programática, impedindo o ajuizamento de ações indenizatórias antes da conclusão de processo administrativo junto ao órgão de proteção ao consumidor.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A reparação por danos materiais decorrentes de acidente de consumo prescreve em noventa dias, contados da data da aquisição do produto, prazo decadencial aplicável a vícios aparentes de fácil constatação.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Relação de Consumo, Consumidor Equiparado, Fornecedor e Direitos Básicos"
+      ],
+      "comentario": "Gabarito: Letra A. A situação narrada retrata um acidente de consumo que atinge a integridade física da consumidora, atraindo a incidência dos direitos básicos assegurados pelo Código de Defesa do Consumidor. Conforme o Art. 6º, inciso VI, da Lei nº 8.078/1990, são direitos básicos do consumidor a efetiva prevenção e reparação de danos patrimoniais e morais, individuais, coletivos e difusos. A tese sobre o prazo prescricional de noventa dias está incorreta, pois confunde o prazo decadencial para vícios do produto com o prazo prescricional quinquenal para a pretensão à reparação pelos danos causados pelo fato do produto, nos termos do Art. 27 do CDC. A restrição a produtos nacionais carece de amparo legal, visto que a proteção abrange todos os fornecedores no mercado de consumo, inclusive importadores. Por fim, o direito à prevenção não possui natureza meramente programática, nem condiciona o acesso ao Poder Judiciário ao exaurimento da via administrativa, em observância ao princípio da inafastabilidade da jurisdição.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor (Lei nº 8.078/1990)",
+          "autores": "Artigo 6º, inciso VI, e Artigo 27"
         }
       ]
     },
@@ -445,6 +701,286 @@
       ]
     },
     {
+      "vinheta": "Direito básico à inversão do ônus da prova",
+      "enunciado": "A sociedade empresária Laticínios do Campo Ltda. foi acionada judicialmente em 10/01/2026 por um consumidor que alegou ter sofrido intoxicação alimentar após ingerir um lote de iogurte produzido pela empresa, adquirido no dia anterior. O consumidor pleiteou, na petição inicial, a inversão judicial do ônus da prova, sob o argumento de que a empresa detém todos os registros de controle de qualidade.\n\nA empresa contestou o pedido no prazo legal, afirmando que a inversão do ônus da prova é medida excepcional e que o consumidor teria plena capacidade de produzir prova de sua alegação por meio de laudo médico e perícia no produto remanescente.\n\nDiante dessa situação hipotética, considerando as regras ordinárias de distribuição do encargo probatório e o Código de Defesa do Consumidor, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A inversão judicial do ônus da prova é vedada em ações de responsabilidade civil pelo fato do produto, visto que o encargo de provar o defeito e o nexo causal recai exclusivamente sobre o consumidor lesado, sem qualquer atenuação.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A inversão do ônus da prova opera-se de pleno direito nas relações de consumo sempre que houver alegação de defeito no produto, independentemente de qualquer análise judicial sobre a verossimilhança das alegações ou a hipossuficiência.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O juiz só pode determinar a inversão do ônus da prova se houver requerimento expresso e prévio do Ministério Público, agindo obrigatoriamente como fiscal da ordem jurídica na defesa dos interesses individuais homogêneos.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A inversão do ônus da prova é um direito básico do consumidor, podendo ser deferida pelo juiz quando for verossímil a alegação ou quando o consumidor for hipossuficiente, segundo as regras ordinárias de experiências.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Relação de Consumo, Consumidor Equiparado, Fornecedor e Direitos Básicos"
+      ],
+      "comentario": "Gabarito: Letra D. A inversão do ônus da prova constitui direito básico do consumidor e depende da discricionariedade regrada do magistrado, que poderá concedê-la quando houver verossimilhança na alegação ou quando o consumidor for hipossuficiente, segundo as regras ordinárias de experiência. A medida não ocorre de forma automática com a simples alegação, tampouco exige indispensável intervenção do Ministério Público ou sofre vedação nas demandas relativas a fato do produto.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Artigo 6º, inciso VIII"
+        }
+      ]
+    },
+    {
+      "vinheta": "Consumidor equiparado em coletividade",
+      "enunciado": "Um condomínio edilício regularmente constituído, representado por seu síndico devidamente eleito, adquiriu em 15/05/2025 um lote de lâmpadas LED de alta potência diretamente de um fabricante para a iluminação das áreas comuns do edifício. Após seis meses de uso contínuo, observou-se que 80% das lâmpadas queimaram prematuramente, causando prejuízo financeiro ao orçamento condominial e insegurança aos moradores.\n\nO síndico ajuizou demanda reparatória e a fornecedora contestou a aplicação do Código de Defesa do Consumidor, sob a alegação de que o condomínio não seria destinatário final fático e econômico dos produtos.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A relação jurídica é de natureza estritamente civil e paritária, pois o condomínio, ao adquirir produtos para áreas comuns, atua como fornecedor de serviços aos condôminos, o que afasta o microssistema consumerista.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O condomínio é equiparado a consumidor, pois a coletividade de pessoas que haja intervindo nas relações de consumo, ainda que indetermináveis, é considerada consumidora por equiparação legal.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O condomínio não pode ser considerado consumidor, pois possui personalidade jurídica própria de direito privado e atua com fins lucrativos na gestão patrimonial dos condôminos.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O condomínio só poderia ser classificado como consumidor se comprovasse documentalmente que a aquisição das lâmpadas foi feita visando o aumento direto da arrecadação financeira das unidades autônomas.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Relação de Consumo, Consumidor Equiparado, Fornecedor e Direitos Básicos"
+      ],
+      "comentario": "Gabarito: Letra B. O Superior Tribunal de Justiça possui entendimento consolidado no sentido de que o condomínio edilício se equipara a consumidor quando atua na defesa dos interesses de uma coletividade de pessoas, ainda que indetermináveis, que tenham intervindo na relação de consumo, aplicando-se o art. 2º, parágrafo único, do CDC. O condomínio não possui fins lucrativos e não assume papel de fornecedor perante os condôminos nessa hipótese.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Artigo 2º, parágrafo único"
+        }
+      ]
+    },
+    {
+      "vinheta": "Conceito de fornecedor e atividade habitual",
+      "enunciado": "Roberto, pessoa física civil, realiza a venda recorrente e habitual de produtos eletrônicos importados por meio de uma plataforma de marketplace digital, mantendo anúncios ativos durante os doze meses do ano e realizando cerca de trinta vendas mensais com intuito de lucro. Maria adquiriu um desses eletrônicos e, após o vício de funcionamento do produto constatado na vigência da garantia, pretende acionar Roberto sob a égide do CDC.\n\nRoberto alega em sua defesa prévia que, por ser pessoa física e não possuir inscrição no CNPJ, não se submete às normas consumeristas, tratando-se de relação civil paritária.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Roberto não se enquadra como fornecedor, uma vez que a venda realizada por meio de marketplace digital afasta integralmente a responsabilidade do vendedor individual, recaindo esta de forma exclusiva sobre a plataforma.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A aplicação do CDC depende exclusivamente da natureza imaterial do bem adquirido, sendo que eletrônicos importados comercializados por pessoa física são excluídos da garantia legal protetiva.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A relação não é de consumo, pois, para a caracterização jurídica do fornecedor, é requisito constitutivo e indispensável que o agente possua registro formal ativo no CNPJ e exerça empresa de forma regular.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Roberto é considerado fornecedor, pois o conceito legal de fornecedor abrange a pessoa física que desenvolve atividade de comercialização de produtos de forma habitual e profissional.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Relação de Consumo, Consumidor Equiparado, Fornecedor e Direitos Básicos"
+      ],
+      "comentario": "Gabarito: Letra D. Nos termos do Art. 3º do CDC, o conceito de fornecedor é amplo e abrange expressamente tanto a pessoa física quanto a jurídica que desenvolvem atividade de comercialização de produtos de forma habitual. A ausência de registro em CNPJ ou a atuação informal não descaracteriza a condição de fornecedor quando preenchida a habitualidade e o profissionalismo fático, tampouco a venda em marketplace afasta a responsabilidade do comerciante direto.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Artigo 3º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Direito básico à proteção da saúde e segurança",
+      "enunciado": "A sociedade empresária Móveis Conforto Ltda. comercializa sofás que, após testes técnicos realizados por órgãos públicos de proteção ao consumidor em 2025, revelaram-se altamente inflamáveis devido à carga química inadequada da espuma utilizada, descumprindo os parâmetros normativos de segurança do mercado de consumo.\n\nO Ministério Público ajuizou ação civil pública postulando reparação por danos morais coletivos e obrigação de fazer, baseando-se nos direitos fundamentais previstos no CDC.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A responsabilidade civil integral pela segurança dos produtos comercializados no mercado recai exclusivamente sobre o Estado, que detém o poder-dever de fiscalizar a fabricação antes da circulação mercantil.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "É direito básico do consumidor a proteção da vida e da saúde contra os riscos provocados por práticas no fornecimento de produtos considerados perigosos ou nocivos.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O direito básico à proteção da saúde só pode ser invocado judicialmente se o consumidor demonstrar prévia notificação administrativa ao fabricante com prazo de trinta dias para saneamento.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O consumidor não possui direito à segurança se o fornecedor tiver inserido no rodapé do contrato uma cláusula genérica eximindo-se de culpa por defeitos de fabricação ocultos.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Relação de Consumo, Consumidor Equiparado, Fornecedor e Direitos Básicos"
+      ],
+      "comentario": "Gabarito: Letra B. O Art. 6º, I, do CDC estabelece como direito básico e irrenunciável do consumidor a proteção da vida, saúde e segurança contra os riscos provocados por práticas no fornecimento de produtos e serviços considerados perigosos ou nocivos. A responsabilidade é primária do fornecedor, sendo nula qualquer tentativa contratual de eximi-lo, além de não se exigir exaurimento administrativo prévio.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Artigo 6º, I"
+        }
+      ]
+    },
+    {
+      "vinheta": "Consumidor por equiparação - Vítima do evento",
+      "enunciado": "Durante um show musical realizado em estádio de futebol em 10/12/2025, um espectador foi atingido por um painel de iluminação pesado que desabou devido a uma falha grave na estrutura de fixação montada pela empresa terceirizada contratada para o evento. O espectador não havia adquirido ingresso, pois encontrava-se no local a convite gratuito de um dos patrocinadores oficiais do espetáculo.\n\nA empresa organizadora alegou em defesa que não há relação de consumo, visto que o espectador não é destinatário final fático oneroso do serviço prestado, tratando-se de convidado gratuito.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O espectador é considerado consumidor por equiparação, pois, na qualidade de vítima do evento danoso (bystander), submete-se integralmente à proteção cogente das normas do CDC.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Não há relação de consumo aplicável ao caso, pois o espectador não pagou pelo ingresso, o que descaracteriza o elemento essencial da onerosidade exigido para a configuração de qualquer vínculo consumerista.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A responsabilidade civil da empresa organizadora perante o convidado gratuito é subjetiva, exigindo a comprovação inequívoca de culpa ou dolo na montagem do painel para gerar o dever de indenizar.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O espectador deve pleitear eventual indenização exclusivamente contra o patrocinador que o convidou, visto que este é o único legitimado passivo na cadeia de fornecimento do evento.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Relação de Consumo, Consumidor Equiparado, Fornecedor e Direitos Básicos"
+      ],
+      "comentario": "Gabarito: Letra A. O Art. 17 do CDC determina que se equiparam aos consumidores todas as vítimas do evento (bystanders). A jurisprudência do STJ é pacífica no sentido de que a responsabilidade por acidente de consumo alcança terceiros não contratantes atingidos pelo defeito do serviço, independentemente de onerosidade ou relação contratual prévia, aplicando-se a responsabilidade objetiva da cadeia de fornecimento.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Artigo 17"
+        }
+      ]
+    },
+    {
+      "vinheta": "Direito do Consumidor - Princípios da Política Nacional das Relações de Consumo e Dignidade",
+      "enunciado": "A sociedade empresária Saúde Pura Ltda., especializada na comercialização de suplementos alimentares, veiculou anúncios em horário nobre de televisão destacando que seus produtos eram capazes de erradicar doenças crônicas graves em poucos dias, ocultando totalmente advertências sobre contraindicações e efeitos colaterais severos.\n\nUm grupo de consumidores idosos, atraídos pela promessa milagrosa, adquiriu os produtos e sofreu graves intoxicações hepáticas, o que gerou ampla repercussão e questionamentos sobre a legalidade e a ética da veiculação publicitária praticada pela empresa.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A conduta da sociedade empresária viola frontalmente o princípio da proteção da saúde e da segurança do consumidor e o princípio da transparência, inerentes à Política Nacional das Relações de Consumo.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A divulgação de potencial terapêutico exagerado em campanhas comerciais constitui prática comercial lícita, desde que o produto comercializado possua registro prévio válido nos órgãos de vigilância sanitária competentes.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O princípio da boa-fé objetiva restringe-se exclusivamente à fase de execução do contrato de consumo, não alcançando o conteúdo informativo veiculado pelas mensagens publicitárias direcionadas ao público vulnerável.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A responsabilidade civil objetiva da fornecedora perante os consumidores idosos intoxicados é afastada de pleno direito quando o anúncio publicitário deixa de indicar expressamente o nome do médico responsável pela formulação.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Relação de Consumo, Consumidor Equiparado, Fornecedor e Direitos Básicos"
+      ],
+      "comentario": "Gabarito: Letra A. A questão aborda os princípios fundamentais da Política Nacional das Relações de Consumo, previstos no Art. 4º do Código de Defesa do Consumidor. A conduta da empresa viola o princípio do atendimento às necessidades dos consumidores, o respeito à sua dignidade, saúde e segurança, a proteção contra a publicidade enganosa e abusiva, bem como a transparência e a harmonia das relações de consumo. A tese correta aponta a violação direta à saúde, segurança e transparência. As demais alternativas são falsas porque o Código de Defesa do Consumidor veda veementemente a publicidade enganosa ou abusiva independentemente de registro sanitário, a responsabilidade civil não é afastada por omissão de nomes de profissionais e a boa-fé objetiva incide em todas as fases da relação de consumo, inclusive na pré-contratual e publicitária.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor - Lei nº 8.078/1990",
+          "autores": "Art. 4º, caput e incisos I, II e IV, e Art. 6º, incisos IV e VI"
+        }
+      ]
+    },
+    {
+      "vinheta": "Direito do Consumidor - Direitos Básicos e Educação para o Consumo",
+      "enunciado": "A associação civil sem fins lucrativos Defesa Cidadã, atuando na defesa coletiva dos interesses de consumidores de serviços de energia elétrica, constatou que milhares de usuários hipossuficientes vinham sofrendo cortes abruptos no fornecimento por inadimplência sem a devida notificação prévia regulamentar.\n\nA entidade decidiu promover campanhas educativas veiculadas em rádio e redes sociais para orientar os cidadãos sobre seus direitos fundamentais, além de exigir judicialmente a abolição da prática abusiva por parte da concessionária.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "As associações civis de defesa do consumidor estão impedidas legalmente de promover campanhas educativas de massa, competindo tal exclusividade aos órgãos públicos federais de proteção e defesa econômica.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A educação para o consumo constitui direito básico do consumidor, cabendo ao Estado e aos fornecedores promover ações direcionadas à conscientização e à prevenção de danos nas relações contratuais.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O direito básico à informação adequada sobre produtos e serviços exclui expressamente as concessionárias de serviços públicos essenciais, regidas exclusivamente por normas de direito administrativo puro.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A realização de cortes de energia elétrica sem aviso prévio configura exercício regular de direito da concessionária em caso de inadimplência, não havendo direito básico do consumidor apto a afastar essa prerrogativa.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Relação de Consumo, Consumidor Equiparado, Fornecedor e Direitos Básicos"
+      ],
+      "comentario": "Gabarito: Letra B. A alternativa correta reflete o disposto no Art. 6º, inciso II, do Código de Defesa do Consumidor, que assegura como direito básico do consumidor a educação e a informação sobre os produtos e serviços, com liberdade de escolha e igualdade nas contratações. As associações civis legitimadas também atuam na defesa dos interesses coletivos e difusos. As demais alternativas são incorretas porque as associações podem realizar campanhas educativas, as concessionárias de serviços públicos submetem-se integralmente ao Código de Defesa do Consumidor, conforme jurisprudência pacificada do Superior Tribunal de Justiça, e o corte de energia sem prévia notificação regulamentar é considerado prática abusiva ilegal, e não exercício regular de direito.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor - Lei nº 8.078/1990",
+          "autores": "Art. 6º, incisos II e III, e Súmula 548 do Superior Tribunal de Justiça"
+        }
+      ]
+    },
+    {
       "vinheta": "Coletividade de pessoas e consumidor equiparado",
       "enunciado": "A Associação de Moradores do Bairro Solar, sem fins lucrativos, adquiriu um sistema coletivo de filtragem de água para uso exclusivo dos condôminos em suas áreas comuns, buscando reduzir os custos com a compra de garrafões individuais. O equipamento apresentou defeito crônico que comprometeu a potabilidade da água, gerando despesas extras com exames médicos para os moradores. A aquisição foi realizada diretamente com a fabricante, sem intermediação de terceiros. Diante do impasse com a fabricante, que se recusa a realizar o reparo sob o argumento de que a associação não é a consumidora final do produto, a diretoria da entidade busca orientação jurídica para saber se podem ser tutelados pelo Código de Defesa do Consumidor. À luz do Código de Defesa do Consumidor, assinale a afirmativa correta.",
       "nivel": "dificil",
@@ -641,6 +1177,250 @@
         {
           "titulo": "Código de Defesa do Consumidor",
           "autores": "Artigos 14 e 17"
+        }
+      ]
+    },
+    {
+      "vinheta": "Princípio da vulnerabilidade e Teoria Finalista Mitigada",
+      "enunciado": "A sociedade empresária Soluções Agrícolas Ltda., de pequeno porte e com faturamento reduzido, adquiriu de um grande fabricante nacional um lote de fertilizantes químicos para aplicação direta em sua própria lavoura comercial. O produto apresentou vício de formulação que destruiu parte expressiva da safra agrícola da empresa compradora. Diante do enorme prejuízo financeiro e da recusa do fabricante em indenizar os danos sob a alegação de que a adquirente seria empresária e utilizou o insumo na cadeia produtiva, os sócios da Soluções Agrícolas procuraram você, na qualidade de advogado(a), para prestar a devida orientação jurídica. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada à luz da jurisprudência do Superior Tribunal de Justiça sobre a Teoria Finalista Mitigada.",
+      "nivel": "dificil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A empresa compradora é considerada consumidora, pois restou evidenciada sua vulnerabilidade técnica frente ao grande fabricante de fertilizantes, permitindo a incidência do Código de Defesa do Consumidor.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O pequeno porte da sociedade empresária gera presunção absoluta de vulnerabilidade econômica, aplicando-se o Código de Defesa do Consumidor independentemente da demonstração de qualquer espécie de vulnerabilidade.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A aplicação da Teoria Finalista Mitigada é restrita às pessoas naturais, sendo vedada a caracterização de qualquer pessoa jurídica como consumidora quando adquirir insumos para atividade produtiva.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A aquisição de fertilizantes para atividade agrícola afasta integralmente a proteção consumerista, uma vez que o insumo foi incorporado diretamente na cadeia de produção e circulação de riquezas, sendo irrelevante a análise de vulnerabilidade.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Relação de Consumo, Consumidor Equiparado, Fornecedor e Direitos Básicos"
+      ],
+      "comentario": "Gabarito: Letra A. A jurisprudência pacificada do Superior Tribunal de Justiça (STJ) adotou a teoria finalista mitigada, segundo a qual a pessoa jurídica que adquire produto ou serviço como insumo pode ser considerada consumidora se ficar demonstrada a sua vulnerabilidade frente ao fornecedor (técnica, jurídica ou fática). No caso narrado, a vulnerabilidade técnica justifica a incidência do CDC. A tese de que a proteção é restrita a pessoas naturais é falsa, assim como a exclusão absoluta de insumos agrícolas ou a presunção absoluta de vulnerabilidade pelo mero porte empresarial, que exige prova da vulnerabilidade no caso concreto.",
+      "referencias": [
+        {
+          "titulo": "Superior Tribunal de Justiça - Jurisprudência em Teses",
+          "autores": "STJ - Edição nº 55, Tese 1 e Informativo de Jurisprudência"
+        }
+      ]
+    },
+    {
+      "vinheta": "Consumidor por equiparação - Vítima de acidente de consumo (Bystander)",
+      "enunciado": "Juliana caminhava tranquilamente pela calçada em frente a um estabelecimento comercial quando foi atingida por uma estrutura metálica decorativa que despencou da fachada da loja de eletrodomésticos EletroLar S.A., causando-lhe graves lesões corporais. Embora Juliana nunca tenha adquirido nenhum produto da referida empresa e estivesse apenas de passagem pelo local, ela pretende responsabilizar civilmente o estabelecimento comercial pelos danos sofridos. Para tanto, busca orientação jurídica sobre a sua posição perante as normas de proteção ao consumidor. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A equiparação legal de Juliana como consumidora depende de prévio cadastro em programas de fidelidade ou de relação contratual anterior com o fornecedor do serviço urbano instalado.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Juliana é considerada consumidora por equiparação, pois o Código de Defesa do Consumidor equipara a consumidor todas as vítimas de acidentes de consumo decorrentes de fato do produto ou do serviço.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Juliana não possui legitimidade para invocar as normas consumeristas, devendo a reparação civil ser pleiteada exclusivamente com fundamento na responsabilidade subjetiva do Código Civil, sem aplicação da inversão do ônus da prova.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A proteção do Código de Defesa do Consumidor alcança apenas os pedestres que comprovem ter ingressado no estabelecimento comercial ao menos uma vez nos doze meses anteriores ao acidente.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Relação de Consumo, Consumidor Equiparado, Fornecedor e Direitos Básicos"
+      ],
+      "comentario": "Gabarito: Letra B. Nos termos do Artigo 17 da Lei nº 8.078/1990, para os efeitos da seção de responsabilidade pelo fato do produto e do serviço, equiparam-se aos consumidores todas as vítimas do evento (o chamado bystander). Assim, Juliana, mesmo não tendo mantido relação contratual direta com a loja, atrai a incidência do regime consumerista de responsabilidade civil objetiva. As demais alternativas incorrem em erro ao afastar a aplicação do CDC ou exigir vínculos contratuais prévios inexistentes na legislação de regência.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor (Lei nº 8.078/1990)",
+          "autores": "Artigo 17"
+        }
+      ]
+    },
+    {
+      "vinheta": "Direito básico à modificação de cláusulas contratuais desproporcionais",
+      "enunciado": "Determinado consumidor celebrou contrato de mútuo bancário de longo prazo com uma instituição financeira, contendo cláusulas de indexação e juros remuneratórios que, ao longo dos anos, tornaram-se excessivamente onerosas em virtude de circunstâncias supervenientes e imprevisíveis na economia. Preocupado com o comprometimento de sua subsistência familiar, o mutuário procurou auxílio profissional para saber se é juridicamente viável pleitear a revisão judicial do contrato diretamente com base nas normas protetivas do consumidor. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada à luz do Código de Defesa do Consumidor.",
+      "nivel": "dificil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O direito básico de modificação contratual aplica-se unicamente às hipóteses de erro material de cálculo, sendo inaplicável a alterações decorrentes de desequilíbrio econômico superveniente, que deve ser resolvido apenas por via administrativa.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Constitui direito básico do consumidor a modificação de cláusulas contratuais que estabeleçam prestações desproporcionais ou sua revisão em razão de fatos supervenientes que as tornem excessivamente onerosas.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A modificação de cláusulas contratuais por onerosidade excessiva é restrita aos contratos civis paritários, sendo vedada a revisão judicial em relações de consumo reguladas pelo CDC, que exige a manutenção integral do pacta sunt servanda.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A revisão de contratos bancários pelo CDC exige obrigatoriamente a comprovação de dolo ou fraude na celebração do negócio jurídico pelo gerente da instituição financeira, não bastando a onerosidade superveniente.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Relação de Consumo, Consumidor Equiparado, Fornecedor e Direitos Básicos"
+      ],
+      "comentario": "Gabarito: Letra B. O Artigo 6º, inciso V, do Código de Defesa do Consumidor estabelece expressamente como direito básico do consumidor a modificação de cláusulas contratuais que estabeleçam prestações desproporcionais ou sua revisão em razão de fatos supervenientes que as tornem excessivamente onerosas. Trata-se de previsão da teoria da imprevisão no microssistema consumerista, dispensando-se a demonstração de dolo ou fraude contratual originária. As alternativas incorretas negam a aplicação do direito básico ou impõem requisitos inexistentes.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor (Lei nº 8.078/1990)",
+          "autores": "Artigo 6º, inciso V"
+        }
+      ]
+    },
+    {
+      "vinheta": "Conceito de Fornecedor e Atividade Habitual",
+      "enunciado": "Roberto, médico renomado, adquiriu um automóvel zero quilômetro de luxo em uma concessionária autorizada. Após poucos meses de uso, o veículo apresentou reiterados defeitos no sistema de transmissão, impossibilitando sua utilização segura. Frustrado com a situação e pretendendo a substituição do bem ou a restituição imediata dos valores pagos, Roberto ajuizou ação sob a égide do Código de Defesa do Consumidor, figurando a concessionária e o fabricante como réus na demanda. Assinale a opção que apresenta, à luz do CDC, a justificativa jurídica correta para a inclusão da concessionária e do fabricante no polo passivo como fornecedores.",
+      "nivel": "dificil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O conceito de fornecedor restringe-se exclusivamente às pessoas jurídicas de direito público que prestem serviços essenciais, excluindo as sociedades empresárias privadas que atuam no setor automotivo.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Apenas o fabricante pode ser considerado fornecedor em bens duráveis, respondendo a concessionária apenas de forma subsidiária, caso o fabricante se torne insolvente.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A concessionária e o fabricante enquadram-se perfeitamente no conceito legal de fornecedor, pois desenvolvem de forma habitual atividade de comercialização e fabricação de produtos postos no mercado de consumo.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A concessionária perde a qualidade de fornecedora caso o veículo adquirido seja utilizado pelo consumidor no exercício esporádico de sua profissão liberal, descaracterizando a relação de consumo.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Relação de Consumo, Consumidor Equiparado, Fornecedor e Direitos Básicos"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme o Artigo 3º do Código de Defesa do Consumidor, fornecedor é toda pessoa física ou jurídica, pública ou privada, que desenvolve atividades de produção, montagem, criação, construção, transformação, importação, exportação, distribuição ou comercialização de produtos. Tanto a concessionária quanto o fabricante exercem atividade habitual no mercado de consumo, respondendo solidariamente pelos vícios do produto. As demais alternativas trazem restrições equivocadas e incompatíveis com a teoria da responsabilidade solidária da cadeia de fornecimento.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor (Lei nº 8.078/1990)",
+          "autores": "Artigo 3º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Consumidor por equiparação - Exposto a práticas comerciais (Art. 29 do CDC)",
+      "enunciado": "Uma grande rede de hipermercados veiculou campanha publicitária de grande circulação anunciando a venda promocional de televisores de última geração por preço irrisório, induzindo diversos potenciais compradores a se dirigirem ao estabelecimento comercial logo nas primeiras horas do dia. Carlos, que sequer chegou a efetivar a compra do produto anunciado por ter constatado que o estoque era ínfimo e que a oferta constituía prática comercial enganosa, sentiu-se lesado pela conduta abusiva da empresa e decidiu denunciá-la e exigir reparação. Assinale a opção que apresenta, corretamente, a fundamentação jurídica que legitima Carlos a invocar a proteção do Código de Defesa do Consumidor nesta situação.",
+      "nivel": "dificil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Carlos é equiparado a consumidor para os fins do capítulo sobre práticas comerciais, pois o artigo 29 do CDC estende a proteção legal a todas as pessoas expostas às práticas comerciais abusivas.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A aplicação do Código de Defesa do Consumidor a pessoas não contratantes exige prévia autorização administrativa do órgão de proteção e defesa do consumidor (PROCON) para a propositura de ação judicial.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A proteção do Código de Defesa do Consumidor restringe-se estritamente aos consumidores que efetivamente concluíram o contrato de compra e venda com a emissão da nota fiscal, não alcançando potenciais compradores.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Carlos somente possuiria legitimidade perante o CDC caso houvesse realizado pagamento antecipado do produto através de boleto bancário ou cartão de crédito, configurando a relação contratual.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Relação de Consumo, Consumidor Equiparado, Fornecedor e Direitos Básicos"
+      ],
+      "comentario": "Gabarito: Letra A. O Artigo 29 do Código de Defesa do Consumidor estabelece expressamente que, para os fins do Capítulo V (Práticas Comerciais) e do Capítulo VI (Proteção Contratual), equiparam-se aos consumidores todas as pessoas determináveis ou não, expostas às práticas nele previstas. Portanto, Carlos, ao ser exposto à publicidade enganosa e à oferta abusiva, possui plena legitimidade como consumidor equiparado, independentemente da conclusão da compra. As demais alternativas contrariam frontalmente o disposto no artigo 29 do CDC.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor (Lei nº 8.078/1990)",
+          "autores": "Artigo 29"
+        }
+      ]
+    },
+    {
+      "vinheta": "Interpretação e Amplitude do Conceito de Fornecedor por Equiparação e Plataformas Digitais de Intermediação",
+      "enunciado": "A sociedade empresária 'Hospedagens Rápidas Ltda.' opera uma plataforma digital de intermediação de reservas hoteleiras, cobrando comissão sobre cada transação realizada entre usuários e proprietários particulares de imóveis anunciados. O contrato de adesão da plataforma prevê expressamente que a empresa atua apenas como facilitadora de anúncios, sem ingerência sobre a qualidade dos imóveis. Bruno utilizou a referida plataforma para alugar um imóvel durante as férias de verão. No entanto, ao chegar ao local, constatou que o imóvel era imprestável para habitação, pois estava sem fornecimento de água potável e com graves infiltrações elétricas, frustrando totalmente sua viagem. Diante do prejuízo e da recusa da plataforma digital em restituir os valores sob o argumento de mera atuação como 'classificado eletrônico', Bruno procurou você para, na qualidade de advogado(a), prestar-lhe a devida orientação jurídica. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada à luz do Código de Defesa do Consumidor e da jurisprudência do Superior Tribunal de Justiça.",
+      "nivel": "dificil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A relação jurídica entre Bruno e a plataforma digital possui natureza estritamente cível, regida pelo Código Civil, afastando a incidência das regras protetivas consumeristas por se tratar de intermediação entre particulares.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A plataforma digital de intermediação integra a cadeia de fornecimento do serviço de hospedagem, respondendo solidariamente pelos vícios do negócio.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O provedor da aplicação de internet possui responsabilidade subsidiária, devendo o consumidor acionar primeiramente o proprietário particular do imóvel, esgotando-se as vias contra este antes de demandar a plataforma.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A empresa de tecnologia atua exclusivamente como mero anúncio publicitário, eximindo-se de qualquer responsabilidade civil perante o consumidor contratante, visto que o contrato de adesão exclui expressamente sua responsabilidade por vícios do imóvel.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Relação de Consumo, Consumidor Equiparado, Fornecedor e Direitos Básicos"
+      ],
+      "comentario": "Gabarito: Letra B. A tese jurídica correta fundamenta-se no entendimento consolidado do Superior Tribunal de Justiça de que as plataformas digitais de intermediação e reservas de imóveis integram a cadeia de fornecimento de serviços, auferindo lucro direto com a transação (cobrança de comissão). Por conseguinte, respondem solidariamente pelos vícios de qualidade ou quantidade do serviço prestado (art. 14 e 18 do CDC), não podendo ser consideradas meros classificados eletrônicos isentos de responsabilidade, sendo nula qualquer cláusula contratual que tente afastar essa responsabilidade. As demais teses são incorretas porque tentam validar cláusulas de irresponsabilidade contrárias ao CDC, atribuem caráter subsidiário inexistente no microssistema consumerista para essa hipótese ou descaracterizam a natureza de relação de consumo da atividade de intermediação digital remunerada.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor (Lei nº 8.078/1990)",
+          "autores": "Arts. 3º, 7º, parágrafo único, 14 e 51, I"
+        },
+        {
+          "titulo": "Jurisprudência do Superior Tribunal de Justiça (STJ)",
+          "autores": "Responsabilidade solidária de plataformas digitais de intermediação na cadeia de fornecimento"
         }
       ]
     },
@@ -845,6 +1625,246 @@
       ]
     },
     {
+      "vinheta": "Responsabilidade solidária por vício de qualidade em produto",
+      "enunciado": "Maria adquiriu um refrigerador de última geração em uma grande rede de varejo, fabricado pela indústria eletrodomésticos Alfa S.A., para uso em sua residência.\n\nApós duas semanas de uso regular, o eletrodoméstico apresentou um defeito insanável de funcionamento, consistente na perda total da capacidade de refrigeração. Diante do prejuízo, Maria procurou você, na qualidade de advogado(a), para orientá-la sobre a quem deve direcionar sua reclamação para substituição do produto.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada à luz do Código de Defesa do Consumidor.",
+      "nivel": "facil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A substituição do produto por vício de qualidade somente poderá ser exigida após o decurso do prazo de trinta dias concedido exclusivamente ao fabricante.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Maria deve ajuizar a reclamação obrigatoriamente perante o comerciante, sendo vedado o direcionamento direto da pretensão reparatória em face do fabricante.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A responsabilidade pelo vício do produto é exclusiva da indústria fabricante, devendo a rede varejista ser excluída de qualquer obrigação de troca.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Maria poderá exigir a substituição do refrigerador viciado tanto do fabricante quanto do comerciante, pois respondem solidariamente pelos vícios de qualidade do produto.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Responsabilidade pelo Fato e pelo Vício, Decadência, Prescrição e Desconsideração"
+      ],
+      "comentario": "Gabarito: Letra D. Nos termos do Código de Defesa do Consumidor, os fornecedores de produtos de consumo duráveis ou não duráveis respondem solidariamente pelos vícios de qualidade ou quantidade que os tornem impróprios ou inadequados ao consumo. Assim, o consumidor pode demandar indistintamente qualquer um dos integrantes da cadeia de fornecimento, seja o fabricante ou o comerciante. As demais opções estão incorretas porque afastam indevidamente a solidariedade legal expressa no artigo 18 do CDC, que protege o consumidor ao permitir a livre escolha do polo passivo da demanda por vício.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Artigo 18, caput, da Lei nº 8.078/1990"
+        }
+      ]
+    },
+    {
+      "vinheta": "Prazo decadencial para reclamação de vício aparente em produto durável",
+      "enunciado": "Carlos comprou um aparelho de televisão em uma loja especializada, recebendo o produto em perfeitas condições aparentes. No entanto, após exatos cinquenta dias da entrega, a tela do televisor apresentou um defeito de funcionamento estético e visível, comprometendo a imagem.\n\nInconformado com a situação, Carlos procurou orientação jurídica para saber se ainda pode reclamar perante o fornecedor a substituição do aparelho.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O direito de reclamar caducou, pois tratando-se de vício aparente em produto durável, o prazo decadencial é de trinta dias contados da entrega efetiva.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A pretensão de Carlos prescreve em cinco anos, não havendo que se falar em decadência para vícios aparentes em produtos duráveis de consumo.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O prazo decadencial para reclamar de vício aparente inicia-se apenas após decorridos cento e oitenta dias da aquisição do bem durável.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O direito de reclamar decai em noventa dias, contados da entrega efetiva do produto, razão pela qual a pretensão de Carlos ainda está tempestiva.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Responsabilidade pelo Fato e pelo Vício, Decadência, Prescrição e Desconsideração"
+      ],
+      "comentario": "Gabarito: Letra D. Conforme o artigo 26, inciso II, do Código de Defesa do Consumidor, o direito de reclamar pelos vícios aparentes ou de fácil constatação caduca em noventa dias, tratando-se de fornecimento de serviço e de produtos duráveis. Como o defeito surgiu e foi reclamado dentro do prazo de noventa dias contados da entrega, o direito de Carlos subsiste. As demais alternativas erram ao aplicar prazos incorretos ou confundir decadência com prescrição quinquenal.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Artigo 26, inciso II, da Lei nº 8.078/1990"
+        }
+      ]
+    },
+    {
+      "vinheta": "Prazo prescricional para reparação de danos por acidente de consumo",
+      "enunciado": "Juliana sofreu um grave acidente de consumo ao utilizar um liquidificador que explodiu em suas mãos, causando lesões corporais severas. O fato ocorreu no dia 10 de janeiro de 2023. Após longo período de recuperação e tratamentos médicos, Juliana decide ajuizar ação de reparação de danos materiais e morais contra o fabricante do produto.\n\nConsultando você sobre a viabilidade temporal da medida, assinale a opção que apresenta, corretamente, a orientação jurídica à luz do CDC.",
+      "nivel": "facil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A pretensão reparatória prescreve em três anos, aplicando-se subsidiariamente as regras gerais do Código Civil brasileiro.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A pretensão à reparação dos danos prescreve em cinco anos, contados a partir do conhecimento do dano e de sua autoria.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O prazo prescricional para reparação de acidentes de consumo é de noventa dias, contados da data da aquisição do produto.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O direito de ação prescreve obrigatoriamente no prazo decadencial de trinta dias, por se tratar de vício de fabricação do eletrodoméstico.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade pelo Fato e pelo Vício, Decadência, Prescrição e Desconsideração"
+      ],
+      "comentario": "Gabarito: Letra B. De acordo com o artigo 27 do Código de Defesa do Consumidor, prescreve em cinco anos a pretensão à reparação pelos danos causados por fato do produto ou do serviço (acidente de consumo), contada a partir do conhecimento do dano e de sua autoria. As alternativas que apontam prazos menores ou confundem com regras civilistas genéricas estão incorretas, pois o CDC possui regra própria para a prescrição de pretensões indenizatórias decorrentes de fato do produto.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Artigo 27 da Lei nº 8.078/1990"
+        }
+      ]
+    },
+    {
+      "vinheta": "Desconsideração da personalidade jurídica no âmbito do CDC (Teoria Menor)",
+      "enunciado": "Determinada sociedade empresária do ramo de vestuário foi condenada judicialmente a indenizar um grupo de consumidores por defeitos generalizados em suas coleções. Frustradas todas as tentativas de execução patrimonial em face da empresa, constatou-se que esta se encontra em completa insolvência e sem ativos disponíveis.\n\nDiante desse cenário, os consumidores procuram você para saber se é possível atingir o patrimônio pessoal dos sócios da empresa.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada à luz da Teoria Menor da desconsideração da personalidade jurídica adotada pelo CDC.",
+      "nivel": "facil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A desconsideração da personalidade jurídica no CDC exige sempre a prova cabal de desvio de finalidade ou confusão patrimonial dolosa.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O juiz poderá desconsiderar a personalidade jurídica da sociedade sempre que houver falência, estado de insolvência, encerramento ou inatividade provocados por má administração.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A personalidade jurídica poderá ser desconsiderada se sua forma constituir obstáculo ao ressarcimento de prejuízos causados aos consumidores, bastando para isso a mera insolvência da empresa.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "É vedada a desconsideração da personalidade jurídica no microssistema consumerista, devendo os consumidores suportar exclusivamente o prejuízo.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade pelo Fato e pelo Vício, Decadência, Prescrição e Desconsideração"
+      ],
+      "comentario": "Gabarito: Letra C. O artigo 28, § 5º, do Código de Defesa do Consumidor consagra a chamada Teoria Menor da desconsideração da personalidade jurídica, segundo a qual a personalidade jurídica poderá ser desconsiderada quando sua atuação for obstáculo ao ressarcimento de prejuízos causados aos consumidores, sendo dispensada a prova de dolo, fraude, desvio de finalidade ou confusão patrimonial, bastando a constatação de prejuízo e insolvência da pessoa jurídica. As demais alternativas contrariam o texto expresso do dispositivo legal e a jurisprudência pacificada sobre o tema.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Artigo 28, § 5º, da Lei nº 8.078/1990"
+        }
+      ]
+    },
+    {
+      "vinheta": "Responsabilidade civil objetiva pelo fato do serviço (Acidente de consumo)",
+      "enunciado": "Roberto contratou os serviços de uma empresa especializada em instalação de redes de proteção em sua residência. Durante a execução do serviço, devido à falha grosseira na fixação dos ganchos por parte do profissional preposto da empresa, a estrutura cedeu, provocando graves ferimentos físicos em Roberto.\n\nPreocupado com seus direitos, Roberto procura orientação jurídica para responsabilizar a empresa prestadora de serviços.\n\nAssinale a opção que apresenta, à luz do CDC, a natureza da responsabilidade civil aplicável ao caso narrado.",
+      "nivel": "facil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A empresa prestadora de serviços responderá civilmente apenas se Roberto comprovar que a diretoria agiu com dolo ou culpa grave.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A responsabilidade civil por defeito na prestação de serviços é excluída de pleno direito, respondendo apenas o profissional autônomo individualmente.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A responsabilidade da empresa prestadora de serviços é objetiva, independentemente da existência de culpa, por se tratar de acidente de consumo decorrente de defeito na prestação.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Tratando-se de responsabilidade subjetiva pura, caberá ao consumidor demonstrar a negligência específica do técnico executor no momento da instalação.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade pelo Fato e pelo Vício, Decadência, Prescrição e Desconsideração"
+      ],
+      "comentario": "Gabarito: Letra C. Nos termos do artigo 14 do Código de Defesa do Consumidor, o fornecedor de serviços responde independentemente da existência de culpa, pela reparação dos danos causados aos consumidores por defeitos relativos à prestação dos serviços, bem como por informações insuficientes ou inadequadas sobre sua fruição e riscos. Trata-se de responsabilidade civil objetiva por acidente de consumo. As alternativas que exigem comprovação de culpa contrariam a norma protetiva consumerista.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Artigo 14, caput, da Lei nº 8.078/1990"
+        }
+      ]
+    },
+    {
+      "vinheta": "Responsabilidade do fornecedor por vícios de quantidade",
+      "enunciado": "Júlia adquiriu um pacote de suplementos alimentares da marca 'Saúde Vital' em uma rede de farmácias. Ao chegar em casa, constatou que o peso líquido do produto era inferior ao indicado na embalagem, configurando uma disparidade quantitativa que tornava o produto em desacordo com a especificação técnica. O produto encontra-se lacrado e o vício foi constatado imediatamente após a compra. Diante da frustração com a compra, Júlia procurou você, na qualidade de advogado(a), questionando se poderia exigir, alternativamente, o abatimento proporcional do preço ou a complementação do peso, visto que o produto estava lacrado e o vício era evidente. Assinale a afirmativa correta, à luz do Código de Defesa do Consumidor.",
+      "nivel": "facil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A responsabilidade por vício de quantidade é subjetiva, exigindo-se a comprovação de dolo ou culpa do fabricante na pesagem do produto para que o consumidor possa exercer qualquer das pretensões previstas no Código de Defesa do Consumidor.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O fornecedor possui um prazo decadencial de trinta dias para sanar o vício de quantidade, período durante o qual o consumidor é obrigado a aguardar o reparo antes de exigir a restituição da quantia paga ou o abatimento do preço.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O consumidor não possui direito ao abatimento proporcional do preço em casos de vício de quantidade, sendo o dever do fornecedor restrito apenas à substituição do produto por outro de marca superior, independentemente de anuência do consumidor.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Júlia poderá exigir, alternativamente e à sua escolha, o abatimento proporcional do preço, a complementação do peso, a substituição do produto por outro da mesma espécie ou a restituição imediata da quantia paga, monetariamente atualizada.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Responsabilidade pelo Fato e pelo Vício, Decadência, Prescrição e Desconsideração"
+      ],
+      "comentario": "Gabarito: Letra D. Nos termos do Art. 19 do Código de Defesa do Consumidor, os fornecedores respondem solidariamente pelos vícios de quantidade do produto sempre que o conteúdo líquido for inferior às indicações constantes do recipiente ou da embalagem. O consumidor possui o direito potestativo de exigir, à sua escolha, o abatimento proporcional do preço, a complementação do peso, a substituição do produto ou a restituição da quantia paga, monetariamente atualizada. A responsabilidade do fornecedor é objetiva, prescindindo de comprovação de culpa. Ademais, o vício de quantidade não se submete ao prazo de 30 dias para reparo previsto para vícios de qualidade (Art. 18, § 1º), sendo o direito do consumidor imediato.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Artigo 19"
+        }
+      ]
+    },
+    {
       "vinheta": "Responsabilidade pelo vício do serviço e prazo de reclamação",
       "enunciado": "Ricardo contratou a empresa 'Conserto Rápido Ltda.' para realizar a reforma completa da parte elétrica de seu apartamento. O serviço foi concluído e entregue em 10 de janeiro de 2026. Em 25 de abril de 2026, Ricardo constatou falhas graves na fiação que causaram a queima de diversos eletrodomésticos, vício que não era aparente no momento da entrega. O contrato não previa prazos de garantia contratual. Diante da recusa da empresa em realizar o reparo gratuito ou restituir o valor pago, Ricardo procurou você, na qualidade de advogado, para saber se ainda pode reclamar formalmente pelos vícios do serviço prestado. Sobre o caso narrado, à luz do Código de Defesa do Consumidor, assinale a afirmativa correta.",
       "nivel": "medio",
@@ -1041,6 +2061,246 @@
         {
           "titulo": "Código de Defesa do Consumidor",
           "autores": "Art. 12"
+        }
+      ]
+    },
+    {
+      "vinheta": "Responsabilidade pelo vício de quantidade e abatimento proporcional",
+      "enunciado": "Mariana adquiriu uma barra de chocolate de 250 gramas fabricada pela empresa Doce Mel Ltda., comercializada em um supermercado local. Ao pesar o produto em uma balança de precisão em sua residência antes do consumo, constatou que a embalagem continha efetivamente apenas 200 gramas do produto, em divergência direta com a informação ostensiva da rotulagem, sem que houvesse qualquer previsão contratual de margem de tolerância.\n\nDiante da frustração da expectativa de quantidade informada na rotulagem, Mariana procurou você, na qualidade de advogado(a), para orientá-la sobre quais alternativas pode exigir diretamente do fornecedor com base no Código de Defesa do Consumidor.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "medio",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A tutela legal restringe-se exclusivamente à substituição da barra de chocolate por outra idêntica, sendo vedada a restituição de valores ou abatimento proporcional.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Mariana poderá exigir, alternativamente e à sua escolha, o abatimento proporcional do preço, a complementação do peso ou a restituição imediata da quantia paga.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Mariana deverá obrigatoriamente aguardar o prazo decadencial de trinta dias para que o fornecedor sane o vício de quantidade antes de pleitear qualquer abatimento ou restituição.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Por se tratar de vício de quantidade em produto industrializado, a única opção legalmente conferida ao consumidor é o imediato desfazimento do contrato com perdas e danos.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade pelo Fato e pelo Vício, Decadência, Prescrição e Desconsideração"
+      ],
+      "comentario": "Gabarito: Letra B. A questão aborda a disciplina legal dos vícios de quantidade nos produtos de consumo, regulada pelo Artigo 19 do Código de Defesa do Consumidor. Quando a quantidade de um produto divergir daquela indicada na embalagem, rotulagem ou mensagem publicitária, o consumidor tem o direito potestativo de exigir, à sua livre escolha: a) o abatimento proporcional do preço; b) a complementação do peso ou medida; c) a restituição imediata da quantia paga, monetariamente atualizada, sem prejuízo de eventuais perdas e danos. O fornecedor imediato responde de forma direta, não havendo necessidade de aguardar prazo de cura de trinta dias para o saneamento, pois a própria natureza do vício de quantidade em bens de consumo imediato frequentemente inviabiliza tal correção. As demais opções trazem restrições indevidas que contrariam o texto expresso da legislação consumerista.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Art. 19, caput e incisos, da Lei nº 8.078/1990"
+        }
+      ]
+    },
+    {
+      "vinheta": "Decadência para reclamação de vício oculto em produto durável",
+      "enunciado": "Carlos comprou uma geladeira nova de alto padrão em uma loja de eletrodomésticos, a qual apresentou uma falha grave e oculta no sistema de refrigeração interna após dezoito meses de uso contínuo, devidamente comprovado por nota fiscal. Ao constatar o problema pela primeira vez, Carlos encaminhou imediatamente o bem para a assistência técnica autorizada, mas o conserto não foi realizado a contento.\n\nDiante da inércia do fornecedor em solucionar o vício oculto, Carlos procurou orientação jurídica para saber em quanto tempo decai o seu direito de reclamar.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "medio",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O direito de reclamar decai em noventa dias, contados a partir da efetiva constatação do vício oculto em produto durável.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O prazo decadencial para reclamar de vício oculto em eletrodomésticos é de um ano, contado a partir do término da garantia contratual concedida.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Tratando-se de vício oculto em bem durável, o prazo decadencial para reclamação é de trinta dias, contados da data da aquisição do produto.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A decadência para vícios ocultos em produtos duráveis extingue-se em cinco anos, aplicando-se subsidiariamente o prazo geral das ações de consumo.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade pelo Fato e pelo Vício, Decadência, Prescrição e Desconsideração"
+      ],
+      "comentario": "Gabarito: Letra A. Nos termos do Artigo 26, inciso II, alínea 'b', do Código de Defesa do Consumidor, o direito de reclamar pelos vícios aparentes ou de fácil constatação caduca em trinta dias para produtos não duráveis e em noventa dias para produtos duráveis. Tratando-se de vício oculto, o § 3º do mesmo dispositivo legal estabelece que a contagem do prazo decadencial inicia-se no momento em que o vício é evidenciado. Portanto, o consumidor tem o prazo de noventa dias, a contar da constatação da falha oculta, para exercer seu direito de reclamação. As alternativas que sugerem prazos de trinta dias, um ano ou cinco anos divergem frontalmente da literalidade do comando legal específico da legislação consumerista.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Art. 26, II e § 3º, da Lei nº 8.078/1990"
+        }
+      ]
+    },
+    {
+      "vinheta": "Prescrição da pretensão reparatória por acidente de consumo",
+      "enunciado": "Determinada fabricante de equipamentos de ginástica colocou no mercado uma esteira ergométrica que apresentava um grave defeito de projeto em seu painel elétrico. Em virtude desse defeito, a consumidora Juliana sofreu um acidente de consumo no dia 10 de janeiro de 2021, resultando em lesões corporais e danos materiais consideráveis, tendo tomado inequívoca ciência do dano e de sua autoria na mesma data.\n\nApós tentativas infrutíferas de negociação administrativa com a empresa, Juliana decide ajuizar ação de reparação de danos em 15 de janeiro de 2026, sem que tenha havido qualquer causa interruptiva ou suspensiva da prescrição. A empresa ré sustenta preliminar de prescrição.\n\nAssinale a opção que apresenta, corretamente, a solução jurídica para o caso narrado.",
+      "nivel": "medio",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O prazo prescricional aplicável é de três anos, por se tratar de pretensão de reparação civil extracontratual fundada em responsabilidade civil comum.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A pretensão indenizatória está prescrita, pois a ação de reparação de danos por fato do produto prescreve em cinco anos, contados do evento danoso.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A ação não está prescrita, pois o prazo para reparação de danos por fato do produto submete-se ao prazo vintenário do Código Civil anterior.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A pretensão de Juliana é imprescritível, visto que os direitos decorrentes da integridade física do consumidor gozam de proteção constitucional absoluta.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade pelo Fato e pelo Vício, Decadência, Prescrição e Desconsideração"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme preceitua o Artigo 27 do Código de Defesa do Consumidor, prescreve em cinco anos a pretensão à reparação pelos danos causados por fato do produto ou do serviço (acidente de consumo), iniciando-se a contagem a partir do conhecimento do dano e de sua autoria. No caso narrado, o dano ocorreu em 10 de janeiro de 2021 e a ação foi ajuizada em 15 de janeiro de 2026, ou seja, após o transcurso do lapso quinquenal. Logo, a pretensão encontra-se fulminada pela prescrição. A tese de prazo trienal (fundada no Código Civil) não se aplica devido à especialidade do CDC, e a imprescritibilidade ou o prazo vintenário não encontram amparo na ordem jurídica vigente para a hipótese.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Art. 27 da Lei nº 8.078/1990"
+        }
+      ]
+    },
+    {
+      "vinheta": "Desconsideração da personalidade jurídica no CDC e Teoria Menor",
+      "enunciado": "A sociedade empresária Alfa Comércio de Eletrônicos Ltda., de pequeno porte, causou prejuízos expressivos a diversos consumidores em virtude de falhas sistêmicas na entrega de mercadorias. Diante da insolvência da empresa e da ausência de bens penhoráveis em nome da pessoa jurídica para satisfazer os créditos dos consumidores lesados, os advogados dos autores pretendem atingir o patrimônio dos sócios, sem invocar fraude ou dolo.\n\nDiante desse cenário processual, os patronos buscam esclarecer os requisitos legais exigidos para a decretação da medida no âmbito consumerista.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada à luz do Código de Defesa do Consumidor.",
+      "nivel": "medio",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A desconsideração da personalidade jurídica no CDC é vedada em hipóteses de insolvência, aplicando-se unicamente quando houver falência decretada judicialmente.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A personalidade jurídica poderá ser desconsiderada sempre que sua existência for, de qualquer forma, obstáculo ao ressarcimento dos prejuízos causados aos consumidores.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O patrimônio pessoal dos sócios somente poderá ser alcançado após a demonstração de fraude à execução e esgotamento de todos os bens da sociedade matriz.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A decretação da desconsideração exige impreterivelmente a comprovação cabal de desvio de finalidade ou confusão patrimonial dolosa perpetrada pelos sócios.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade pelo Fato e pelo Vício, Decadência, Prescrição e Desconsideração"
+      ],
+      "comentario": "Gabarito: Letra B. O Código de Defesa do Consumidor adotou expressamente a denominada 'Teoria Menor' da desconsideração da personalidade jurídica em seu Artigo 28, § 5º. Por essa regra, a personalidade jurídica da empresa poderá ser desconsiderada se a sua existência for, de qualquer forma, obstáculo ao ressarcimento dos prejuízos causados aos consumidores, dispensando-se a prova de desvio de finalidade ou de confusão patrimonial (exigências da Teoria Maior do Código Civil). As alternativas que exigem fraude, dolo, confusão patrimonial ou desvio de finalidade aplicam o regime geral do Código Civil ou do CPC, ignorando a especialidade protetiva do CDC.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Art. 28, § 5º, da Lei nº 8.078/1990"
+        }
+      ]
+    },
+    {
+      "vinheta": "Responsabilidade solidária por vício de qualidade e encadeamento da cadeia de fornecimento",
+      "enunciado": "Gabriel adquiriu um smartphone de última geração em uma loja de varejo pertencente à rede comercial Mega Eletro S/A, fabricado pela multinacional Tech Corp. Poucos dias após a compra, o aparelho apresentou um vício grave de qualidade não sanado no prazo legal, tornando-se totalmente imprestável para o uso.\n\nGabriel pretende ajuizar demanda judicial buscando a substituição do produto por outro da mesma espécie, em perfeitas condições de uso, acionando diretamente o comerciante, sem compor o polo passivo com o fabricante.\n\nAssinale a opção que apresenta, corretamente, a responsabilidade jurídica aplicável ao caso narrado.",
+      "nivel": "medio",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O comerciante responde solidariamente pelos vícios de qualidade do produto, podendo Gabriel exigir a substituição do bem diretamente da rede varejista.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O comerciante possui responsabilidade subsidiária, devendo o consumidor acionar primeiramente e com exclusividade o fabricante estrangeiro do produto.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O comerciante só responderá pelo vício de qualidade caso fique comprovado que o defeito ocorreu por culpa exclusiva de seus prepostos no momento da venda.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A responsabilidade pelo vício de qualidade recai exclusivamente sobre o fabricante, sendo o comerciante isento de qualquer dever de reparação perante o consumidor.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade pelo Fato e pelo Vício, Decadência, Prescrição e Desconsideração"
+      ],
+      "comentario": "Gabarito: Letra A. A responsabilidade civil pelos vícios de qualidade ou quantidade que tornem os produtos impróprios ou inadequados ao consumo é solidária entre todos os fornecedores da cadeia de consumo, o que abrange tanto o fabricante quanto o comerciante, nos termos do Artigo 18 do Código de Defesa do Consumidor. Assim, o consumidor pode optar por demandar contra qualquer um deles indistintamente. A tese de responsabilidade subsidiária ou a exclusão do comerciante contraria frontalmente o sistema protetivo e solidário estabelecido pelo CDC. Ademais, a responsabilidade por vício de produto é objetiva e legal, prescindindo de comprovação de culpa.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Art. 18, caput, da Lei nº 8.078/1990"
+        }
+      ]
+    },
+    {
+      "vinheta": "Responsabilidade pelo fato do serviço e inversão do ônus da prova",
+      "enunciado": "Juliana contratou os serviços de um renomado salão de beleza para a realização de um procedimento capilar de alisamento químico. Durante a execução do serviço, Juliana sofreu queimaduras graves no couro cabeludo e queda acentuada de fios devido à falha na formulação do produto utilizado pelos profissionais do estabelecimento.\n\nDiante do grave acidente de consumo suportado, Juliana ajuizou ação de indenização por danos morais e materiais em face do salão de beleza, pleiteando a inversão ope judicis do ônus da prova sob a alegação de sua hipossuficiência técnica, sendo o contrato omisso quanto a regras modificativas de responsabilidade.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica adequada ao caso em tela à luz do Código de Defesa do Consumidor.",
+      "nivel": "medio",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A responsabilidade civil do prestador de serviços por acidentes de consumo é subjetiva, exigindo-se a comprovação de culpa específica do profissional para o deferimento da reparação e da inversão probatória.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A ocorrência de danos decorrentes de serviços de embelezamento afasta a incidência do Código de Defesa do Consumidor, devendo a controvérsia ser solucionada exclusivamente pelas regras gerais de responsabilidade civil subjetiva do Código Civil.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O direito à inversão do ônus da prova no CDC opera-se de pleno direito com o ajuizamento da ação, independentemente de ato do juiz acerca da verossimilhança das alegações ou da hipossuficiência técnica da vítima.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O salão de beleza responde objetivamente pelos danos causados por defeitos relativos à prestação dos serviços, sendo cabível a inversão judicial do ônus da prova quando verossímil a alegação ou hipossuficiente o consumidor.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Responsabilidade pelo Fato e pelo Vício, Decadência, Prescrição e Desconsideração"
+      ],
+      "comentario": "Gabarito: Letra D. A questão aborda a responsabilidade civil objetiva do prestador de serviços por acidente de consumo, conforme o Artigo 14 do Código de Defesa do Consumidor, bem como a regra de facilitação da defesa dos direitos do consumidor por meio da inversão judicial do ônus da prova (Artigo 6º, inciso VIII, do CDC). O fornecedor de serviços responde independentemente da existência de culpa pela reparação dos danos causados aos consumidores devidos aos defeitos relativos à prestação dos serviços. A inversão do ônus da prova não ocorre de forma automática com o mero ajuizamento da ação, mas depende de critério do juiz quando for verossímil a alegação ou quando for o consumidor hipossuficiente. A tese que defende responsabilidade subjetiva é incorreta para as relações de consumo regidas pelo CDC. A tese que afasta a aplicação do Código de Defesa do Consumidor para serviços de estética e embelezamento também é frontalmente contrária à jurisprudência pacificada, visto que tais atividades integram plenamente a cadeia de consumo.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Arts. 6º, VIII, e 14 da Lei nº 8.078/1990"
         }
       ]
     },
@@ -1245,6 +2505,246 @@
       ]
     },
     {
+      "vinheta": "Decadência e Vício Oculto em Serviços",
+      "enunciado": "Juliano contratou os serviços de reforma geral da cobertura de sua residência com a sociedade empresária Construservice Ltda., obra que foi concluída e entregue em 10 de janeiro de 2024.\n\nEm 15 de novembro de 2025, Juliano constatou o surgimento de graves infiltrações e descolamento de revestimentos decorrentes de falhas técnicas na execução do serviço de impermeabilização, procurando imediatamente a construtora para exigir a reparação.\n\nDiante da recusa da empresa sob o argumento de decaimento do direito, Juliano procurou você para, na qualidade de advogado(a), prestar-lhe a devida orientação jurídica acerca da contagem do prazo decadencial.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada à luz do Código de Defesa do Consumidor.",
+      "nivel": "dificil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O direito de reclamar pelos vícios ocultos de execução de serviço durável decai em noventa dias, contados a partir da efetiva constatação do defeito.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A decadência para os vícios ocultos em serviços de longa duração inicia-se obrigatoriamente a partir da data em que o contrato de prestação foi assinado.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O prazo decadencial aplicável ao caso é quinquenal, contado da entrega da obra, aplicando-se subsidiariamente as regras gerais do Código Civil sobre perecimento.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Tratando-se de serviço de construção civil, o prazo decadencial para reclamação de vícios aparentes ou ocultos extingue-se impreterivelmente em trinta dias da entrega.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade pelo Fato e pelo Vício, Decadência, Prescrição e Desconsideração"
+      ],
+      "comentario": "Gabarito: Letra A. Conforme o Artigo 26, inciso II, combinado com o § 3º do Código de Defesa do Consumidor, tratando-se de fornecimento de serviço e de produtos duráveis, o direito de reclamar pelos vícios aparentes ou de fácil constatação extingue-se em noventa dias. Tratando-se de vício oculto, o prazo decadencial inicia-se no momento em que ficar evidenciado o defeito. Portanto, o prazo para Juliano reclamar iniciou-se em 15 de novembro de 2025, data em que constatou o problema, sendo incorreto afirmar que o prazo se inicia na assinatura ou que se extingue em trinta dias, bem como afastar o microssistema consumerista para aplicar prazo quinquenal de natureza cível genérica.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Artigo 26, inciso II e § 3º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Prescrição e Acidente de Consumo por Fato do Serviço",
+      "enunciado": "Mariana sofreu grave acidente de consumo em 12 de maio de 2023, nas dependências de um parque de diversões operado pela sociedade empresária Divertindo Mais S.A., em virtude de falha mecânica em um dos brinquedos, que provocou lesões corporais severas e despesas médicas imediatas.\n\nApós o ocorrido, Mariana passou por longo tratamento de reabilitação e, somente em 20 de outubro de 2026, após a consolidação das lesões e a emissão do laudo pericial definitivo, decidiu ajuizar ação de reparação de danos materiais e morais.\n\nA empresa ré alegou preliminar de prescrição, sustentando o transcurso do lapso temporal quinquenal ou trienal aplicável.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A pretensão de reparação por acidente de consumo prescreve em cinco anos, contados a partir do conhecimento do dano e de sua autoria.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A pretensão à reparação pelos danos causados por acidente do consumo prescreve em três anos, contados a partir da consolidação do dano.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O prazo prescricional aplicável à pretensão reparatória por fato do serviço é decenal, por falta de previsão expressa de prazo menor no CDC.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A pretensão à reparação pelos danos causados por acidente do consumo prescreve em cinco anos, contados a partir da data do evento danoso.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade pelo Fato e pelo Vício, Decadência, Prescrição e Desconsideração"
+      ],
+      "comentario": "Gabarito: Letra A. Nos termos do Artigo 27 do Código de Defesa do Consumidor, prescreve em cinco anos a pretensão à reparação pelos danos causados por fato do produto ou do serviço (acidente de consumo), iniciando-se a contagem a partir do conhecimento do dano e de sua autoria. Os distratores falham ao tentar encurtar o prazo para três anos, alterar o marco inicial de forma genérica para a data estrita do evento sem ponderar a jurisprudência de cúpula ou aplicar a regra residual decenal do Código Civil.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Artigo 27"
+        }
+      ]
+    },
+    {
+      "vinheta": "Desconsideração da Personalidade Jurídica e Teoria Menor",
+      "enunciado": "A sociedade empresária Beta Eletrodomésticos Ltda. encerrou suas atividades de forma irregular, deixando centenas de consumidores com créditos insatisfeitos decorrentes de vícios insanáveis em produtos comercializados que causaram danos materiais expressivos.\n\nDiante da ausência de bens passíveis de penhora em nome da pessoa jurídica, o grupo de consumidores postulou a desconsideração da personalidade jurídica da empresa para atingir o patrimônio particular dos sócios minoritários, que sequer possuíam poderes de administração.\n\nOs sócios contestaram o pedido, afirmando inexistir prova de desvio de finalidade ou de confusão patrimonial.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica aplicável à hipótese, à luz do CDC.",
+      "nivel": "dificil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Os sócios minoritários sem poderes de gestão estão integralmente imunes a qualquer modalidade de desconsideração da personalidade jurídica no microssistema de consumo.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A aplicação da teoria maior da desconsideração da personalidade jurídica exige a comprovação exaustiva de fraude e confusão patrimonial perpetrada exclusivamente pelos administradores.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A insolvência da pessoa jurídica, por si só, não autoriza a superação da personalidade jurídica, sendo imprescindível a demonstração de abuso de direito.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A desconsideração da personalidade jurídica no âmbito do CDC adota a teoria menor, bastando o mero obstáculo ao ressarcimento do prejuízo, independentemente de dolo ou confusão patrimonial.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Responsabilidade pelo Fato e pelo Vício, Decadência, Prescrição e Desconsideração"
+      ],
+      "comentario": "Gabarito: Letra D. O artigo 28, § 5º, do Código de Defesa do Consumidor consagra a chamada 'teoria menor' da desconsideração da personalidade jurídica. Por essa norma, sempre que a personalidade jurídica for obstáculo ao ressarcimento dos prejuízos causados aos consumidores, a desconsideração será decretada, dispensando-se a prova de desvio de finalidade ou confusão patrimonial (requisitos da teoria maior do Código Civil). As demais alternativas erram ao tentar impor requisitos da teoria maior ou blindar sócios minoritários contra a regra protetiva especial do CDC.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Artigo 28, § 5º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Responsabilidade Solidária por Vício de Qualidade",
+      "enunciado": "Carlos adquiriu um refrigerador de última geração fabricado pela indústria fria FrostMaster S.A. e comercializado exclusivamente pela rede varejista EletroLar Comércio Ltda.\n\nTrês meses após a aquisição, o eletrodoméstico apresentou grave vício oculto de funcionamento que comprometeu totalmente a conservação de alimentos, tornando-o imprestável ao uso a que se destina.\n\nCarlos procurou diretamente a rede varejista (comerciante) exigindo a substituição imediata do produto por outro da mesma espécie, em perfeitas condições de uso.\n\nA EletroLar recusou o atendimento sob o argumento de que a responsabilidade exclusiva pelo vício de fabricação seria da indústria fabricante.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica sobre o caso.",
+      "nivel": "dificil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Todos os fornecedores que integram a cadeia de consumo respondem solidariamente pelos vícios de qualidade do produto, podendo o consumidor acionar o comerciante diretamente.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O comerciante responde apenas subsidiariamente, tendo o direito de exigir que o consumidor busque o ressarcimento administrativo prévio junto à fábrica.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A recusa da rede varejista é lícita, pois o comerciante apenas responde por vícios de quantidade, recaindo os vícios de qualidade exclusivamente sobre o fabricante.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O consumidor deve acionar obrigatoriamente primeiro o fabricante, e apenas se este for insolvente é que poderá redirecionar a cobrança ao comerciante varejista.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade pelo Fato e pelo Vício, Decadência, Prescrição e Desconsideração"
+      ],
+      "comentario": "Gabarito: Letra A. Conforme o artigo 18 do Código de Defesa do Consumidor, os fornecedores de produtos de consumo duráveis ou não duráveis respondem solidariamente pelos vícios de qualidade ou quantidade que os tornem impróprios ou inadequados ao consumo. O consumidor pode exercitar suas opções contra qualquer um dos integrantes da cadeia de fornecimento, sem necessidade de exaurimento ou priorização do fabricante. As assertivas que afirmam a subsidiariedade ou dividem a responsabilidade entre qualidade e quantidade estão juridicamente incorretas.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Artigo 18"
+        }
+      ]
+    },
+    {
+      "vinheta": "Responsabilidade pelo Fato do Produto e Excludentes",
+      "enunciado": "Renato adquiriu uma panela de pressão de alta tecnologia fabricada pela Indústria Metallica S.A. e, ao utilizá-la seguindo estritamente as orientações do manual de instruções, sofreu grave acidente devido à explosão decorrente de um defeito grave de fundição na peça.\n\nEm razão das queimaduras severas, Renato ajuizou ação indenizatória em face da fabricante, pleiteando reparação por danos materiais e morais.\n\nEm sua defesa, a empresa alegou que o produto foi rigorosamente inspecionado por amostragem na linha de montagem e que o defeito decorreu de fadiga imprevisível do material, pugnando pela exclusão de sua responsabilidade.\n\nAssinale a afirmativa correta sobre a responsabilidade civil no caso narrado.",
+      "nivel": "dificil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A responsabilidade do fabricante pelo fato do produto é objetiva, não se eximindo por defeitos de fabricação sob a alegação de controle por amostragem.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O fabricante responde independentemente de culpa, mas a indenização por danos morais em acidentes de consumo exige a comprovação de dolo na fabricação.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A fadiga imprevisível do material constitui excludente legal expressa de responsabilidade civil por fato do produto, equiparando-se ao caso fortuito externo.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O controle de qualidade por amostragem afasta a responsabilidade objetiva do fabricante, convertendo-a em subjetiva mediante comprovação de culpa leve.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade pelo Fato e pelo Vício, Decadência, Prescrição e Desconsideração"
+      ],
+      "comentario": "Gabarito: Letra A. Nos termos do Artigo 12 do Código de Defesa do Consumidor, o fabricante responde, independentemente da existência de culpa, pela reparação dos danos causados aos consumidores por defeitos decorrentes de projeto, fabricação, construção, montagem ou fórmulas. O fortuito interno (defeito de fabricação inerente à atividade empresarial, como falha estrutural ou de fundição) não rompe o nexo causal e não afasta a responsabilidade objetiva. O controle por amostragem é risco da atividade e não exime o fornecedor. As demais alternativas criam excludentes inexistentes ou condicionam o dano moral a requisitos não exigidos por lei.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Artigo 12"
+        }
+      ]
+    },
+    {
+      "vinheta": "Responsabilidade solidária por vício de qualidade e transcurso do prazo de garantia contratual",
+      "enunciado": "A sociedade empresária Lumière Eletrodomésticos Ltda. comercializou um refrigerador de última geração para Bruno, o qual apresentou um defeito interno de fabricação consistente na queima precoce e recorrente da placa controladora após o término da garantia legal, mas ainda dentro do prazo de garantia contratual estendida fornecida pelo fabricante, a sociedade Zenith Indústria de Eletrodomésticos S.A., a qual consta expressamente de termo escrito aditivo entregue no ato da compra.\n\nDiante da recusa injustificada de ambas as empresas em realizar o conserto gratuito sob a alegação de decurso do prazo legal do CDC, Bruno procurou você, na qualidade de advogado(a), para buscar a reparação do vício e a responsabilização solidária dos fornecedores integrantes da cadeia de consumo.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada à luz do Código de Defesa do Consumidor.",
+      "nivel": "dificil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A garantia contratual de fornecimento é complementar à legal e sua vigência suspende automaticamente a contagem dos prazos decadenciais previstos no Código de Defesa do Consumidor.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O vício de qualidade apresentado confere responsabilidade solidária a toda a cadeia de fornecimento, sendo a garantia contratual conferida mediante termo escrito aditivo à garantia legal.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O transcurso do prazo decadencial para reclamação de vícios aparentes extingue também a pretensão de reparação por perdas e danos decorrentes do mau funcionamento contratual.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A responsabilidade solidária pelo vício do produto restringe-se exclusivamente ao comerciante direto, cabendo ao fabricante responder apenas de forma subsidiária e caso o comerciante venha a falir.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade pelo Fato e pelo Vício, Decadência, Prescrição e Desconsideração"
+      ],
+      "comentario": "Gabarito: Letra B. A questão aborda a responsabilidade solidária por vício de qualidade no âmbito das relações de consumo e a natureza da garantia contratual. Conforme o Artigo 18 do Código de Defesa do Consumidor, os fornecedores de produtos de consumo duráveis ou não duráveis respondem solidariamente pelos vícios de qualidade ou quantidade que os tornem impróprios ou inadequados ao consumo a que se destinam ou lhes diminuam o valor. Ademais, o Artigo 50 do mesmo diploma legal estabelece que a garantia contratual é complementar à legal e será conferida mediante termo escrito. A alternativa correta aponta a responsabilidade solidária de toda a cadeia e a exigência de termo escrito para a garantia contratual.\n\nAs demais alternativas são incorretas por divergirem do texto expresso do CDC: a garantia contratual não suspende os prazos decadenciais legais de forma automática (a decadência rege-se pelos prazos próprios do art. 26); a responsabilidade por vícios de qualidade abrange solidariamente tanto o fabricante quanto o comerciante, sem qualquer relação de subsidiriedade; e o perecimento do direito de reclamar o vício por decadência não se confunde com os prazos de prescrição para reparação civil de danos decorrentes do evento.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Arts. 18 e 50 da Lei nº 8.078/1990"
+        }
+      ]
+    },
+    {
       "vinheta": "Direito de Arrependimento",
       "enunciado": "Juliana adquiriu um aspirador de pó robô por meio de um site de compras, recebendo o produto em sua residência cinco dias após a concretização da transação virtual. Ao testar o aparelho, constatou que ele não atendia às suas necessidades domésticas. Diante da frustração com a compra, Juliana procurou você, na qualidade de advogado, para saber se poderia desistir do negócio e reaver integralmente o valor pago, mesmo o produto estando em perfeitas condições de uso. Considerando que a compra foi realizada exclusivamente fora do estabelecimento comercial, assinale a afirmativa correta.",
       "nivel": "facil",
@@ -1445,6 +2945,246 @@
       ]
     },
     {
+      "vinheta": "Práticas Comerciais - Venda casada em serviços financeiros",
+      "enunciado": "A sociedade empresária Dinâmico Crédito S/A concedeu um empréstimo pessoal a Roberto, exigindo, como condição indispensável para a liberação imediata do montante solicitado, a contratação cumulativa de um seguro prestamista específico comercializado por empresa do mesmo grupo econômico.\n\nRoberto tentou obter o crédito de forma isolada, mas foi informado pelo gerente de que o sistema bloqueava a operação caso o seguro não fosse integrado ao contrato principal.\n\nDiante dessa situação hipotética, Roberto procurou você, na qualidade de advogado(a), para prestar-lhe a devida orientação jurídica acerca da conduta da instituição financeira.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "facil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O consumidor poderá recusar a contratação do seguro apenas se demonstrar que já possui apólice vigente junto a outra seguradora concorrente do mercado.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A prática configura venda casada vedada pelo Código de Defesa do Consumidor, sendo abusiva a exigência de contratação de seguro como condição para o empréstimo.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A exigência é válida desde que o custo do seguro seja inferior a dez por cento do valor total da linha de crédito concedida.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A conduta da instituição financeira é lícita, pois a exigência de seguro prestamista em operações de crédito constitui mera liberalidade empresarial.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Práticas Comerciais, Proteção Contratual, Bancos de Dados e Superendividamento"
+      ],
+      "comentario": "Gabarito: Letra B. A conduta descrita configura prática abusiva clássica conhecida como 'venda casada', expressamente proibida pelo Artigo 39, inciso I, do Código de Defesa do Consumidor. A norma consumerista veda ao fornecedor subordinar a venda de mercadoria ou a utilização do serviço à aquisição de outro produto ou serviço, bem como sem justa causa, a limites quantitativos. As demais assertivas são incorretas porque a legislação não admite essa vinculação sob nenhuma hipótese de limite percentual ou liberalidade econômica.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Artigo 39, inciso I"
+        }
+      ]
+    },
+    {
+      "vinheta": "Proteção Contratual - Modificação de cláusulas contratuais",
+      "enunciado": "A sociedade empresária Comercial Sol Nascente Ltda. celebrou contrato de fornecimento de insumos com Cláudia, consumidora final, estipulando expressamente no instrumento contratual de adesão a possibilidade de alteração unilateral de encargos financeiros e reajustes por ato exclusivo da fornecedora.\n\nPassados seis meses da celebração, a empresa aplicou um reajuste extraordinário amparado unicamente na referida cláusula constante do contrato padrão.\n\nInconformada com a elevação abrupta do encargo, Cláudia procurou você, na qualidade de advogado(a), para obter a devida orientação jurídica acerca da validade da referida alteração contratual.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "facil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A consumidora poderá pleitear a revisão judicial do contrato apenas se comprovar erro substancial no momento da assinatura do pacto.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O reajuste unilateral somente será considerado abusivo se ultrapassar o índice oficial da inflação acumulada no período de doze meses.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A cláusula que autoriza a modificação unilateral do contrato pelo fornecedor é nula de pleno direito por colocar o consumidor em desvantagem exagerada.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A alteração unilateral é perfeitamente válida, pois o contrato foi assinado livremente e faz lei entre as partes contratantes.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Práticas Comerciais, Proteção Contratual, Bancos de Dados e Superendividamento"
+      ],
+      "comentario": "Gabarito: Letra C. Nos termos do Artigo 51, inciso X, do Código de Defesa do Consumidor, são nulas de pleno direito, entre outras, as cláusulas contratuais relativas ao fornecimento de produtos e serviços que permitam ao fornecedor, direta ou indiretamente, variação unilateral do preço. A legislação protege o consumidor contra cláusulas que estabeleçam obrigações iníquas, abusivas ou que o coloquem em desvantagem exagerada, tornando a referida estipulação nula. As demais alternativas contrariam o microssistema consumerista.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Artigo 51, inciso X"
+        }
+      ]
+    },
+    {
+      "vinheta": "Bancos de Dados - Cadastro de Inadimplentes e Prazo Máximo",
+      "enunciado": "Juliano manteve débito inadimplido com determinada instituição financeira decorrente de contrato de cartão de crédito não pago no vencimento ocorrido em 10 de janeiro de 2018.\n\nA instituição financeira promoveu a inscrição regular do nome de Juliano em cadastro de proteção ao crédito em 15 de fevereiro de 2018.\n\nPassados mais de seis anos da referida inscrição, Juliano constatou que seu registro de inadimplência ainda permanecia ativo no banco de dados, prejudicando sua obtenção de crédito.\n\nAssinale a opção que apresenta, à luz do Código de Defesa do Consumidor, a orientação jurídica correta aplicável ao caso narrado.",
+      "nivel": "facil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A manutenção do registro é legítima enquanto o débito principal não for integralmente quitado pelo consumidor devedor.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O banco de dados pode manter o cadastro negativo por tempo indeterminado, desde que notifique o consumidor anualmente por escrito.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A permanência do registro é permitida pelo prazo decadencial de dez anos, alinhando-se às regras gerais de prescrição civil.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O prazo máximo de manutenção de anotação negativa em bancos de dados é de cinco anos, contados da data em que ocorreu o vencimento da obrigação.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Práticas Comerciais, Proteção Contratual, Bancos de Dados e Superendividamento"
+      ],
+      "comentario": "Gabarito: Letra D. Conforme o Artigo 43, parágrafo 1º, do Código de Defesa do Consumidor, os cadastros e dados de consumidores não poderão conter negativas superiores a cinco anos, contados da data do vencimento da obrigação. Portanto, ultrapassado o quinquênio legal, a manutenção da inscrição torna-se irregular e abusiva. As demais alternativas contrariam diretamente o dispositivo legal expresso.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Artigo 43, parágrafo 1º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Superendividamento - Conceito e Âmbito de Aplicação da Lei",
+      "enunciado": "Marcos acumulou diversas dívidas de consumo de boa-fé junto a múltiplos fornecedores de crédito, cartões de crédito e credores do varejo, comprometendo integralmente sua renda mensal na tentativa de solver o montante principal e os juros acumulados.\n\nDiante da impossibilidade manifesta de arcar com o pagamento de todas as obrigações sem comprometer seu mínimo existencial, Marcos buscou auxílio jurídico para reorganizar sua vida financeira.\n\nAssinale a opção que apresenta, à luz do Código de Defesa do Consumidor com a redação dada pela Lei nº 14.181/2021, o conceito legal aplicável à situação de Marcos.",
+      "nivel": "facil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Superendividamento como a impossibilidade manifesta de o consumidor pessoa física, de boa-fé, pagar a totalidade de suas dívidas exigíveis sem comprometer seu mínimo existencial.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Estado de insolvência civil provisória que exige decretação judicial prévia por meio de procedimento falimentar específico para pessoas físicas.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Inadimplência culposa generalizada decorrente exclusivamente de gastos excessivos com supérfluos, excluída da tutela legal de proteção.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Incapacidade financeira temporária restrita a financiamentos imobiliários e obrigações garantidas por alienação fiduciária de veículos.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Práticas Comerciais, Proteção Contratual, Bancos de Dados e Superendividamento"
+      ],
+      "comentario": "Gabarito: Letra A. Nos termos do Artigo 54-A do Código de Defesa do Consumidor, introduzido pela Lei nº 14.181/2021, entende-se por superendividamento a impossibilidade manifesta de o consumidor pessoa física, de boa-fé, pagar a totalidade de suas dívidas exigíveis sem comprometer seu mínimo existencial. As demais opções trazem conceitos incorretos e incompatíveis com a sistemática legal de prevenção e tratamento do superendividamento.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Artigo 54-A"
+        }
+      ]
+    },
+    {
+      "vinheta": "Práticas Comerciais - Cobrança vexatória e constrangedora de dívidas",
+      "enunciado": "A sociedade empresária Cobrança Eficaz Ltda. foi contratada para recuperar valores em atraso devidos por Beatriz.\n\nPara pressionar o adimplemento da obrigação, a empresa de cobrança passou a efetuar ligações diárias para o local de trabalho de Beatriz durante o expediente, informando detalhadamente a natureza e o valor da dívida aos seus colegas de trabalho e superiores hierárquicos.\n\nDiante da exposição vexatória perante seus pares, Beatriz procurou você, na qualidade de advogado(a), para prestar-lhe a devida orientação jurídica.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica aplicável à conduta narrada.",
+      "nivel": "facil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A prática é abusiva, pois na cobrança de débitos o consumidor não deve ser exposto a ridículo, nem submetido a constrangimento ou ameaça.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O contato com o local de trabalho é lícito desde que realizado fora do horário de almoço e limitado a uma ligação por semana.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A conduta da empresa de cobrança é regular, pois o credor possui o direito legítimo de utilizar quaisquer meios para recuperar créditos inadimplidos.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A exposição da dívida no local de trabalho só constitui ilícito civil se causar perda efetiva do emprego da consumidora.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Práticas Comerciais, Proteção Contratual, Bancos de Dados e Superendividamento"
+      ],
+      "comentario": "Gabarito: Letra A. Conforme estabelece expressamente o Artigo 42 do Código de Defesa do Consumidor, na cobrança de débitos, o consumidor inadimplente não será exposto a ridículo, nem será submetido a qualquer tipo de constrangimento ou ameaça. A exposição da dívida a terceiros no local de trabalho viola frontalmente este dispositivo legal. As demais alternativas justificam práticas abusivas vedadas pelo ordenamento jurídico.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Artigo 42"
+        }
+      ]
+    },
+    {
+      "vinheta": "Práticas Comerciais - Identificação de Chamadas e Cobrança",
+      "enunciado": "Juliana adquiriu um eletrodoméstico financiado em doze parcelas mensais junto a uma instituição financeira, cujo contrato prevê expressamente a possibilidade de cobrança por empresas terceirizadas. Por um imprevisto financeiro, Juliana atrasou o pagamento da prestação vencida no dia dez do mês em curso.\n\nA partir do primeiro dia útil seguinte ao vencimento, Juliana passou a receber diariamente dezenas de ligações automatizadas de robôs de telemarketing, disparadas por empresa terceirizada contratada pelo banco, ocultando o número de origem nas chamadas telefônicas e gerando intenso constrangimento em seu ambiente de trabalho.\n\nIncomodada com a situação vexatória e com a impossibilidade de identificar a origem das chamadas pelo visor de seu aparelho telefônico, Juliana procurou você, na qualidade de advogado(a), para prestar-lhe a devida orientação jurídica.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "facil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O banco credor atua no exercício regular de direito ao utilizar robôs de telemarketing, sendo vedada apenas a cobrança presencial no local de trabalho do devedor, permitindo-se qualquer meio telefônico anônimo.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A ocultação do número de origem constitui mera liberalidade tecnológica da empresa de cobrança amparada pela autonomia privada, não havendo previsão legal expressa que proíba tal conduta no CDC.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A utilização de ligações automatizadas com ocultação de número é lícita pelo fato de o contrato prever a terceirização da cobrança, desde que o débito seja real e ocorra em horário comercial.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A prática é abusiva, pois a legislação consumerista veda o uso de artifícios que ocultem a identidade da origem das chamadas, bem como a exposição do consumidor ao ridículo.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Práticas Comerciais, Proteção Contratual, Bancos de Dados e Superendividamento"
+      ],
+      "comentario": "Gabarito: Letra D. A situação narrada evidencia violação direta ao Código de Defesa do Consumidor, especificamente no tocante às práticas abusivas de cobrança. Nos termos do Artigo 42 do CDC, na cobrança de débitos, o consumidor inadimplente não será exposto a ridículo, nem será submetido a qualquer tipo de constrangimento ou ameaça, preceito que prevalece sobre eventuais previsões contratuais genéricas de terceirização. A ocultação deliberada do número de origem da chamada telefônica associada ao volume excessivo e importunação no ambiente laboral consubstancia método comercial coercitivo e abusivo. As demais alternativas são incorretas porque a existência de previsão contratual de cobrança ou o exercício regular do direito de cobrar não legitimam o uso de métodos vexatórios, constrangedores ou que utilizem artifícios tecnológicos para ocultar a autoria e dificultar a defesa do consumidor.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Artigo 42 da Lei nº 8.078/1990"
+        }
+      ]
+    },
+    {
       "vinheta": "Práticas abusivas: envio de produto sem solicitação",
       "enunciado": "Joana recebeu em sua residência, sem ter solicitado, um kit de cosméticos enviado pela empresa Beleza Pura S.A., acompanhado de um boleto bancário para pagamento. A empresa informou que, caso Joana não devolvesse o produto no prazo de sete dias, o contrato seria considerado aceito e o débito exigível. Joana não realizou qualquer compra junto à referida sociedade empresária. À luz das disposições do Código de Defesa do Consumidor, assinale a afirmativa correta.",
       "nivel": "medio",
@@ -1641,6 +3381,246 @@
         {
           "titulo": "Código de Defesa do Consumidor e Súmula 359 do STJ",
           "autores": "Art. 43, § 2º do CDC; Súmula 359 do STJ"
+        }
+      ]
+    },
+    {
+      "vinheta": "Publicidade abusiva direcionada ao público infantil",
+      "enunciado": "A sociedade empresária Brinquedos Divertidos Ltda. lançou uma campanha publicitária em rede nacional de televisão, exibida durante o horário de desenho animado, utilizando a figura de um famoso personagem de desenho animado para incentivar crianças a consumirem um novo lanche altamente calórico acompanhado de um pequeno boneco colecionável. A publicidade utilizou linguagem imperativa e apelativa, induzindo o público infantil a crer que a aquisição do produto era indispensável para fazer parte de um grupo social de amigos. Diante da conduta da empresa, um coletivo de pais e responsáveis procurou você, na qualidade de advogado(a), para prestar a devida orientação jurídica acerca da regularidade da prática comercial adotada. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "medio",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A publicidade é abusiva e expressamente vedada pelo Código de Defesa do Consumidor, por se valer da deficiência de julgamento e da inexperiência inerentes ao público infantil.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A campanha publicitária é lícita, pois o uso de personagens infantis em embalagens e comerciais de alimentos constitui exercício regular de direito, desde que o produto seja aprovado pela ANVISA.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O anúncio é considerado regular, desde que a empresa fornecedora garanta a venda separada do boneco colecionável em relação ao produto alimentício principal, afastando a abusividade.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A conduta viola a legislação apenas se houver comprovação inequívoca de efetivos danos à saúde de crianças que consumiram o produto anunciado na televisão, conforme a teoria do dano efetivo.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Práticas Comerciais, Proteção Contratual, Bancos de Dados e Superendividamento"
+      ],
+      "comentario": "Gabarito: Letra A. A publicidade infantil que se aproveita da vulnerabilidade, inexperiência e deficiência de julgamento da criança é considerada abusiva pelo Art. 37, § 2º, do CDC. A abusividade é intrínseca à mensagem que utiliza apelo imperativo ou explora a fragilidade do público infantil, sendo irrelevante a comprovação de dano à saúde ou a venda separada de brindes para a configuração da ilicitude. O exercício da atividade econômica não autoriza o desrespeito às normas protetivas que visam resguardar o desenvolvimento saudável da criança.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Art. 37, § 2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Cobrança de dívidas e exposição ao ridículo",
+      "enunciado": "Marcos contraiu um empréstimo pessoal junto ao Banco Dinâmico S.A. e, após enfrentar graves dificuldades financeiras, tornou-se inadimplente por mais de noventa dias. Com o intuito de pressionar o devedor, a instituição financeira enviou uma correspondência externa para o endereço residencial de Marcos, colocando no verso do envelope, em letras garrafais e visíveis a qualquer carteiro ou vizinho, a expressão: 'AVISO DE COBRANÇA DE DÍVIDA VENCIDA - EVITE O PROTESTO JUDICIAL E A VERGONHA PÚBLICA'. Sentindo-se profundamente humilhado perante sua família e vizinhança, Marcos procurou você, na qualidade de advogado(a), para buscar a reparação cabível. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "medio",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A instituição financeira comete crime de injúria qualificada, mas não há previsão de responsabilidade civil no âmbito das relações de consumo para esta modalidade específica de cobrança.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A prática configura cobrança abusiva e vexatória, expondo o consumidor ao ridículo e violando expressamente as normas de proteção ao consumidor dispostas no Código de Defesa do Consumidor.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O envio de correspondência com menção à dívida no exterior do envelope apenas constitui ato ilícito se gerar prejuízo financeiro comprovado e mensurável ao consumidor, conforme a teoria da responsabilidade subjetiva.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A conduta do banco é lícita, pois o credor possui o direito legítimo de utilizar os meios necessários para compelir o devedor inadimplente ao pagamento do débito, inclusive via correspondência.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Práticas Comerciais, Proteção Contratual, Bancos de Dados e Superendividamento"
+      ],
+      "comentario": "Gabarito: Letra B. O Art. 42 do CDC veda expressamente que o consumidor inadimplente seja exposto a ridículo ou submetido a qualquer tipo de constrangimento ou ameaça. A exposição da dívida na parte externa de envelopes é prática vexatória consolidada na jurisprudência como ilícita, gerando dano moral in re ipsa. A responsabilidade civil do fornecedor é objetiva, prescindindo da comprovação de prejuízo financeiro ou da tipificação penal da conduta para a reparação civil.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Art. 42"
+        }
+      ]
+    },
+    {
+      "vinheta": "Contratos de adesão e nulidade de cláusulas limitativas",
+      "enunciado": "Juliana celebrou um contrato de prestação de serviços educacionais com uma instituição de ensino privada, mediante a assinatura de um instrumento particular de adesão pré-formulado. Durante o semestre letivo, Juliana precisou trancar a matrícula por motivo de saúde devidamente comprovado, mas foi surpreendida por uma cláusula contratual específica que previa a retenção integral de todas as mensalidades já pagas e o pagamento de multa rescisória equivalente a cem por cento do valor vincendo. Diante da abusividade da exigência, Juliana procurou você, na qualidade de advogado(a), para obter orientação sobre a validade da referida cláusula. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "medio",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A cláusula é perfeitamente válida e vinculante, pois o princípio da força obrigatória dos contratos (pacta sunt servanda) prevalece integralmente sobre as normas consumeristas em contratos de ensino.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A estipulação contratual possui eficácia parcial, cabendo ao Poder Judiciário apenas reduzir o percentual da multa para o patamar fixo de cinquenta por cento, mantendo a retenção integral.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O contrato de adesão anula-se integralmente a partir da declaração judicial de nulidade de qualquer uma de suas cláusulas acessórias de natureza financeira, conforme o princípio da indivisibilidade.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A cláusula é nula de pleno direito, por estabelecer obrigações iníquas, abusivas, que colocam o consumidor em desvantagem exagerada, sendo incompatíveis com a boa-fé e a equidade.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Práticas Comerciais, Proteção Contratual, Bancos de Dados e Superendividamento"
+      ],
+      "comentario": "Gabarito: Letra D. Nos termos do Art. 51, IV, do CDC, são nulas de pleno direito as cláusulas que estabelecem desvantagem exagerada ao consumidor. A retenção integral de valores pagos e a imposição de multa de 100% sobre o saldo vincendo violam a boa-fé objetiva e o equilíbrio contratual. A nulidade de uma cláusula abusiva não contamina todo o contrato, sendo possível a manutenção das demais disposições, e o princípio do pacta sunt servanda é mitigado pela função social do contrato e pela proteção do consumidor.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Art. 51, inciso IV"
+        }
+      ]
+    },
+    {
+      "vinheta": "Bancos de dados e cancelamento de registro de inadimplentes",
+      "enunciado": "Lucas teve seu nome inserido em um cadastro de proteção ao crédito por iniciativa de uma loja de departamentos em decorrência de uma dívida comercial vencida e não paga. Após exaustivas negociações, Lucas efetuou o pagamento integral do débito vencido no dia 10 de janeiro. Contudo, decorridos vinte e cinco dias da quitação, o nome de Lucas permaneceu negativado nos registros do órgão de proteção ao crédito, impedindo-o de obter financiamento imobiliário. Inconformado com a demora, Lucas procurou você, na qualidade de advogado(a), para averiguar a responsabilidade pela manutenção do registro e a providência cabível. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "medio",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Cabe exclusivamente ao consumidor a obrigação de protocolar o comprovante de pagamento perante o órgão mantenedor do cadastro para obter a imediata exclusão da negativação.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A manutenção do registro por até trinta dias após o pagamento é considerada conduta regular, não gerando direito à indenização por danos morais por parte do consumidor, conforme o prazo de compensação bancária.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O prazo máximo para o cancelamento do registro de inadimplentes, após a comprovação da quitação da dívida, é de cinco dias corridos, sendo exclusiva do banco de dados a responsabilidade civil.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Incumbe ao credor que efetuou a cobrança comunicar o pagamento ao banco de dados no prazo máximo de cinco dias úteis, respondendo solidariamente pelos danos da inércia.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Práticas Comerciais, Proteção Contratual, Bancos de Dados e Superendividamento"
+      ],
+      "comentario": "Gabarito: Letra D. Conforme a Súmula 548 do STJ e o Art. 43, § 3º, do CDC, é dever do credor solicitar o cancelamento do registro de inadimplentes no prazo de cinco dias úteis após a quitação da dívida. A inércia do credor em realizar essa comunicação configura falha na prestação do serviço, ensejando responsabilidade civil. O consumidor não possui o ônus de realizar a baixa perante o órgão de proteção ao crédito, sendo esta uma obrigação do fornecedor que deu causa à negativação.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor e Súmula 548 do STJ",
+          "autores": "Art. 43, § 3º do CDC e Súmula 548/STJ"
+        }
+      ]
+    },
+    {
+      "vinheta": "Prevenção e tratamento do superendividamento",
+      "enunciado": "Cláudia acumulou dívidas significativas de consumo com múltiplos cartões de crédito e empréstimos bancários contratados com diferentes instituições financeiras, comprometendo integralmente a sua subsistência básica e a de sua família. Buscando reestruturar sua vida financeira, Cláudia ajuizou a competente demanda judicial de repactuação de dívidas, com fundamento nas normas de prevenção e tratamento do superendividamento introduzidas no Código de Defesa do Consumidor. No curso da audiência global de conciliação presidida pelo juiz, uma das instituições credoras regularmente convocadas simplesmente deixou de comparecer sem justificativa válida. Diante dessa ausência injustificada, você, atuando como advogado(a) de Cláudia, deve orientá-la sobre os reflexos processuais desse ato. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "medio",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O credor faltoso perde integralmente o direito ao crédito principal e aos acessórios, operando-se a remissão automática da dívida não submetida à conciliação por culpa exclusiva do credor.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A ausência injustificada do credor convocado acarreta a suspensão da exigibilidade do débito, a interrupção dos encargos da mora e a inclusão de seu crédito no plano pelo valor devido, mas com o pagamento subordinado à quitação dos créditos concorrentes.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O não comparecimento injustificado acarreta a suspensão definitiva da exigibilidade do débito daquele credor, com perdão automático de juros e multa, independentemente de decisão judicial.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A ausência injustificada do credor implica a extinção imediata do processo de repactuação de dívidas, restando ao consumidor buscar acordos individuais extrajudiciais com cada instituição.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Práticas Comerciais, Proteção Contratual, Bancos de Dados e Superendividamento"
+      ],
+      "comentario": "Gabarito: Letra B. O Art. 104-A, § 4º, do CDC estabelece as consequências para o credor que, regularmente convocado, não comparece à audiência de conciliação no processo de superendividamento: suspensão da exigibilidade do débito, interrupção dos encargos moratórios e postergação do pagamento em relação aos demais credores presentes. Não há previsão de remissão (perdão) da dívida ou extinção do processo, mas sim sanções processuais que visam incentivar a participação do credor na repactuação.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor (Lei 14.181/2021)",
+          "autores": "Art. 104-A, § 4º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Proteção Contratual e Práticas Comerciais - Fornecimento de Amostra Grátis",
+      "enunciado": "A sociedade empresária Cosméticos Bela Vida Ltda., com o objetivo de lançar uma nova linha de sabonetes esfoliantes, enviou à residência de dezenas de consumidores cadastrados em seu banco de dados amostras grátis do produto, acompanhadas de um folheto explicativo informando que o silêncio quanto ao uso implicaria na aceitação de uma assinatura mensal do produto. Helena, consumidora que recebeu o pacote em sua residência, utilizou o sabonete enviado por curiosidade, mas não realizou qualquer manifestação de vontade, nem preencheu cadastro de compra, tampouco forneceu dados de cartão de crédito para cobrança recorrente. Três semanas depois, Helena constatou o lançamento de uma fatura de cobrança em seu nome e o envio automático de novas unidades do produto. Incomodada com a situação, Helena procurou você, na qualidade de advogado(a), para obter a devida orientação jurídica acerca da conduta praticada pela fornecedora, considerando que não houve solicitação prévia do serviço de assinatura. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada à luz do Código de Defesa do Consumidor.",
+      "nivel": "medio",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O envio de produto sem solicitação prévia, acompanhado de proposta de adesão vinculada ao silêncio, configura prática abusiva, sendo o item enviado considerado amostra grátis, sem qualquer obrigação de pagamento ou devolução pelo consumidor.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A utilização do produto pela consumidora supre a ausência de manifestação de vontade, configurando aceitação tácita da proposta comercial e tornando exigível o pagamento da assinatura mensal pelos produtos enviados.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O uso do produto recebido obriga a consumidora a efetuar a devolução imediata do item utilizado ou o pagamento do valor de mercado, sob pena de caracterizar enriquecimento sem causa e violação ao princípio da boa-fé objetiva.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A conduta da fornecedora é lícita, uma vez que o envio de produtos a consumidores cadastrados em banco de dados autoriza a presunção de interesse na contratação, desde que o preço da assinatura seja claramente informado no folheto.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Práticas Comerciais, Proteção Contratual, Bancos de Dados e Superendividamento"
+      ],
+      "comentario": "Gabarito: Letra A. A conduta descrita configura prática abusiva expressamente vedada pelo Código de Defesa do Consumidor. De acordo com o art. 39, inciso III e parágrafo único, do CDC, o envio de produto ou fornecimento de serviço sem solicitação prévia equipara-se às amostras grátis, inexistindo obrigação de pagamento. O uso do produto enviado por iniciativa unilateral do fornecedor não convalida a contratação, pois o silêncio do consumidor não pode ser interpretado como aceitação em práticas de venda por catálogo ou remessa não solicitada. A lei protege o consumidor contra a imposição de fornecimento não solicitado, tornando nula qualquer cobrança decorrente dessa prática. As teses que sugerem a validade da aceitação tácita, a licitude baseada em cadastro prévio ou a obrigação de devolução/pagamento por enriquecimento sem causa são juridicamente insustentáveis, pois ignoram a proteção legal específica que desonera o consumidor de qualquer dever decorrente de remessas não solicitadas.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor",
+          "autores": "Artigo 39, inciso III e parágrafo único, da Lei nº 8.078/1990"
         }
       ]
     },
@@ -1849,6 +3829,246 @@
         {
           "titulo": "Jurisprudência do STJ",
           "autores": "Tema 714"
+        }
+      ]
+    },
+    {
+      "vinheta": "Práticas Comerciais - Prática abusiva de entrega sem solicitação",
+      "enunciado": "A sociedade empresária Brilho Certo Ltda., atuante no ramo de produtos de limpeza, realizou uma ampla campanha de marketing e enviou por via postal, sem prévia solicitação ou consentimento, amostras de um novo sabão em pó concentrado para milhares de residências no Município de São Paulo, acompanhadas de um boleto bancário com vencimento para trinta dias. Helena, uma das moradoras que recebeu o pacote em sua residência, utilizou o produto por engano, acreditando tratar-se de brinde promocional, e agora foi cobrada pelo valor integral constante no título de pagamento enviado pela empresa. Diante dessa situação fática, Helena procurou você, na qualidade de advogado(a), para obter orientação sobre a exigibilidade da cobrança e a natureza jurídica do ato praticado pela fornecedora. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "dificil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O envio de produto sem prévia solicitação equipara-se a amostra grátis, sendo lícita a cobrança caso o consumidor efetivamente utilize o bem disponibilizado em sua residência, configurando aceitação tácita.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O envio não solicitado configura oferta vinculante, obrigando a fornecedora a manter o preço ofertado, mas permitindo a cobrança proporcional ao proveito econômico obtido pelo consumidor após a abertura da embalagem.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O envio de produto sem prévia solicitação constitui prática abusiva expressamente vedada, equiparando-se a amostra grátis, de modo que o uso desavisado não gera obrigação de pagamento.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A utilização do produto recebido sem solicitação obriga o consumidor ao pagamento do preço de mercado, sendo vedada apenas a cobrança de multa moratória ou juros, conforme o princípio da vedação ao enriquecimento sem causa.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Práticas Comerciais, Proteção Contratual, Bancos de Dados e Superendividamento"
+      ],
+      "comentario": "Gabarito: Letra C. A questão aborda a vedação às práticas abusivas no âmbito do Código de Defesa do Consumidor, especificamente o envio de produtos ou fornecimento de serviços sem prévia solicitação. O art. 39, parágrafo único, do CDC estabelece expressamente que os serviços prestados ou produtos remetidos ou entregues ao consumidor, sem prévia solicitação, equiparam-se às amostras grátis, inexistindo obrigação de pagamento. Portanto, o uso do produto por engano não gera dever de indenizar ou pagar pelo item recebido de forma irregular pela fornecedora. Os demais distratores erram ao tentar condicionar a exigibilidade ao uso do bem ou ao proveito econômico, ignorando a proteção legal estrita conferida ao consumidor contra práticas comerciais coercitivas.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor (Lei nº 8.078/1990)",
+          "autores": "Artigo 39, parágrafo único"
+        }
+      ]
+    },
+    {
+      "vinheta": "Proteção Contratual - Modificação judicial e onerosidade excessiva",
+      "enunciado": "Juliano celebrou contrato de prestação de serviços educacionais de longa duração com uma instituição privada de ensino superior, pactuando reajustes semestrais vinculados a um índice de inflação setorial. Ocorre que, no terceiro ano de vigência contratual, uma crise econômica sistêmica provocou a desvalorização drástica da renda familiar de Juliano, tornando o adimplemento das prestações excessivamente oneroso. Diante da recusa da instituição de ensino em renegociar os termos da avença de forma amigável, Juliano ajuizou ação revisional fundamentada no Código de Defesa do Consumidor, pleiteando a modificação judicial das cláusulas de pagamento. Assinale a opção que apresenta, à luz do CDC, o fundamento jurídico adequado para o pleito de modificação contratual formulado por Juliano.",
+      "nivel": "dificil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A revisão contratual no CDC é admitida exclusivamente para anular o pacto de adesão em sua integralidade, sendo vedada a modificação parcial judicialmente imposta pelo magistrado.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O direito potestativo do consumidor de alterar o contrato independe de qualquer evento superveniente, bastando a demonstração de desequilíbrio subjetivo na sua capacidade financeira individual.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A legislação consumerista autoriza a modificação de cláusulas que estabeleçam prestações desproporcionais ou sua revisão em razão de fatos supervenientes que as tornem excessivamente onerosas.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A modificação das cláusulas contratuais exige a demonstração de imprevisibilidade absoluta da crise econômica, equiparando-se aos requisitos estritos da teoria da imprevisibilidade prevista no Código Civil.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Práticas Comerciais, Proteção Contratual, Bancos de Dados e Superendividamento"
+      ],
+      "comentario": "Gabarito: Letra C. A proteção contratual no CDC consagra o direito básico de modificação das cláusulas contratuais que estabeleçam prestações desproporcionais ou a sua revisão em razão de fatos supervenientes que as tornem excessivamente onerosas, conforme o art. 6º, inciso V, da Lei nº 8.078/1990. Diferente da teoria da imprevisão clássica do direito civil, o CDC abranda os requisitos de imprevisibilidade absoluta, bastando a constatação objetiva da onerosidade excessiva para o consumidor. As demais alternativas apresentam requisitos incorretos ou restrições inexistentes no microssistema consumerista.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor (Lei nº 8.078/1990)",
+          "autores": "Artigo 6º, inciso V"
+        }
+      ]
+    },
+    {
+      "vinheta": "Bancos de Dados e Cadastros - Prazo máximo de permanência e prescrição",
+      "enunciado": "Em janeiro de 2021, a instituição financeira Crédito Ágil S.A. inscreveu o nome de Cláudio nos cadastros de inadimplentes de âmbito nacional em decorrência do inadimplemento de cédula de crédito bancário vencida no final de 2020. Decorridos mais de cinco anos da data de vencimento da dívida principal, Cláudio constatou que o registro negativo continuava ativo e impedindo a obtenção de crédito no mercado. Inconformado com a manutenção da restrição creditícia após o transcurso do quinquênio, Cláudio procurou auxílio jurídico para exigir a baixa imediata do registro e reparação por danos morais. Assinale a opção que apresenta, corretamente, a orientação jurídica aplicável ao caso de Cláudio perante a jurisprudência vinculante dos Tribunais Superiores.",
+      "nivel": "dificil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O prazo máximo de permanência vincula-se ao ajuizamento da ação de cobrança, extinguindo-se a restrição apenas com o trânsito em julgado da sentença condenatória que reconheça a quitação da dívida.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A manutenção do registro negativo é lícita enquanto houver interesse comercial do credor, mesmo após o decurso do prazo quinquenal, desde que haja notificação prévia anual ao devedor sobre a persistência do débito.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A inscrição do nome do consumidor em cadastros restritivos de crédito não pode perdurar por prazo superior a cinco anos, contados do vencimento da obrigação inadimplida, consoante orientação consolidada.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O prazo máximo de permanência de anotação negativa em banco de dados é de cinco anos, contado da data do fato gerador da dívida, independentemente da prescrição da pretensão de cobrança judicial.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Práticas Comerciais, Proteção Contratual, Bancos de Dados e Superendividamento"
+      ],
+      "comentario": "Gabarito: Letra C. Nos termos da jurisprudência consolidada do Superior Tribunal de Justiça (Súmula 323 do STJ e art. 43, § 1º, do CDC), o prazo máximo de permanência de qualquer anotação negativa em bancos de dados de proteção ao crédito é de cinco anos, contados a partir da data de vencimento da obrigação inadimplida, quando se torna inexigível a pretensão de cobrança judicial. Manter o registro além desse prazo configura ato ilícito passível de reparação civil por danos morais. As demais assertivas divergem da jurisprudência pacificada sobre a matéria.",
+      "referencias": [
+        {
+          "titulo": "Súmula 323 do STJ e Código de Defesa do Consumidor",
+          "autores": "Artigo 43, § 1º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Superendividamento - Âmbito de aplicação e exclusões legais",
+      "enunciado": "Renato, servidor público municipal, acumulou diversas dívidas de consumo com múltiplos credores no comércio local e em instituições financeiras, totalizando um montante superior aos seus rendimentos líquidos mensais. Diante da iminência de comprometer o seu mínimo existencial, Renato buscou instaurar o procedimento de conciliação global de superendividamento, conforme as diretrizes da Lei nº 14.181/2021. Contudo, entre as dívidas contraídas por Renato, encontram-se obrigações alimentares decorrentes de acordo judicial, débitos fiscais de IPTU em atraso e contratos de financiamento imobiliário com garantia de alienação fiduciária. Diante desse quadro fático, Renato consulta você sobre a abrangência do plano de pagamento administrativo para resolver sua insolvência consumerista. Assinale a opção que indica, corretamente, quais débitos estão excluídos do âmbito de aplicação das normas de prevenção e tratamento do superendividamento.",
+      "nivel": "dificil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "As normas de superendividamento aplicam-se apenas aos débitos bancários quirografários, excluindo-se contratos imobiliários, dívidas fiscais e obrigações alimentares de qualquer natureza, por força de norma regulamentar.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Apenas as obrigações alimentares e fiscais são excluídas do plano de pagamento compulsório, sendo obrigatória a inclusão dos contratos garantidos por alienação fiduciária de imóveis no plano de repactuação.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Todas as dívidas de Renato, incluindo as fiscais e alimentares, integram obrigatoriamente o plano de renegociação, dada a universalidade do juízo de conciliação do superendividamento instituído pelo CDC.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O procedimento de repactuação de dívidas exclui expressamente os contratos de crédito com garantia real, financiamentos imobiliários e créditos rurais, além de obrigações fiscais e alimentares.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Práticas Comerciais, Proteção Contratual, Bancos de Dados e Superendividamento"
+      ],
+      "comentario": "Gabarito: Letra D. A Lei nº 14.181/2021, que introduziu o instituto do superendividamento no Código de Defesa do Consumidor, estabelece expressamente em seu art. 54-A, § 2º, que o disposto sobre o processo de repactuação de dívidas não se aplica aos contratos de crédito com garantia real, aos financiamentos imobiliários e aos créditos rurais, bem como aos débitos fiscais e às obrigações de natureza alimentar. Assim, tais rubricas permanecem fora do escopo da conciliação global de consumo. As demais alternativas contrariam o texto expresso da legislação especial.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 14.181/2021 (Código de Defesa do Consumidor)",
+          "autores": "Artigo 54-A, § 2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Cláusulas Abusivas - Nulidade de pleno direito em contratos de consumo",
+      "enunciado": "A sociedade empresária Lazer e Viagens Ltda. inseriu em seus contratos de adesão para prestação de serviços turísticos uma cláusula estipulando que, em caso de cancelamento por iniciativa do consumidor, independentemente do motivo ou da antecedência da comunicação, haveria a retenção integral de todos os valores já pagos a título de multa compensatória. Larissa adquiriu um pacote de viagens da referida empresa, mas, em razão de motivo de força maior devidamente comprovado, necessitou cancelar a viagem com quatro meses de antecedência da data prevista para o início dos serviços. A empresa recusou qualquer restituição de valores, amparando-se estritamente na literalidade da cláusula penal inserida no instrumento contratual padrão. Assinale a opção que apresenta, à luz do Código de Defesa do Consumidor, a solução jurídica correta aplicável ao caso narrado.",
+      "nivel": "dificil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A retenção integral é permitida exclusivamente nos contratos turísticos de adesão, constituindo exceção legal expressa à regra geral de vedação de cláusulas abusivas no CDC.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A abusividade da cláusula contratual depende da comprovação de dolo ou má-fé por parte do fornecedor no momento da formalização do instrumento negocial, o que não ocorreu no caso.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A cláusula que estabelece a perda total das prestações pagas em contratos de consumo é nula de pleno direito, por colocar o consumidor em vantagem exagerada.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A cláusula de retenção integral é válida e o pacto de adesão obriga os contratantes, desde que redigido com destaque e assinado de forma inequívoca pelo consumidor, prevalecendo a autonomia da vontade.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Práticas Comerciais, Proteção Contratual, Bancos de Dados e Superendividamento"
+      ],
+      "comentario": "Gabarito: Letra C. O Código de Defesa do Consumidor, em seu art. 51, inciso IV, combinando com o inciso II, estabelece que são nulas de pleno direito, entre outras, as cláusulas contratuais relativas ao fornecimento de produtos e serviços que estabeleçam obrigações consideradas iníquas, abusivas, que coloquem o consumidor em vantagem exagerada, ou sejam incompatíveis com a boa-fé ou a equidade, bem como as que subtraiam a opção de reembolso da quantia já paga. A retenção integral de valores pagos em cancelamentos contratuais sem justificativa proporcional configura vantagem exagerada. As demais alternativas sustentam teses contrárias à ordem pública de proteção ao consumidor.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor (Lei nº 8.078/1990)",
+          "autores": "Artigo 51, incisos II e IV"
+        }
+      ]
+    },
+    {
+      "vinheta": "Proteção Contratual e Práticas Comerciais - Alteração Unilateral de Plano de Saúde Coletivo",
+      "enunciado": "A sociedade empresária Horizonte Ltda. contratou plano de saúde coletivo empresarial junto à operadora Saúde Vida S.A., beneficiando seus cem empregados e respectivos dependentes, contendo cláusula expressa que prevê a possibilidade de reajuste por faixa etária cumulado com sinistralidade. No curso da execução contratual, a operadora impôs o reajuste anual por ambas as modalidades, alterando de forma substancial o custeio, sem apresentar os critérios e memórias de cálculo detalhados que justificassem o índice aplicado.\n\nDiante da inviabilidade econômica de manutenção do contrato nas novas bases e da recusa da operadora em fornecer a transparência atuarial solicitada, o departamento jurídico da Horizonte Ltda. buscou orientação sobre a legalidade da medida e os instrumentos de proteção aplicáveis.\n\nAssinale a opção que apresenta, à luz do Código de Defesa do Consumidor e da jurisprudência vinculante do Superior Tribunal de Justiça, a orientação jurídica correta.",
+      "nivel": "dificil",
+      "area": "Direito do Consumidor",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Os contratos coletivos empresariais estão integralmente submetidos aos limites percentuais de reajuste definidos anualmente pela ANS para planos individuais, sendo vedada qualquer pactuação livre de oscilação de sinistralidade.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A aplicação cumulativa de reajuste por faixa etária e por sinistralidade em plano coletivo é nula se a operadora se recusar a apresentar os memoriais de cálculo e a comprovar atuarialmente o índice aplicado, configurando prática abusiva.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A autonomia privada coletiva garante a validade irrestrita de qualquer reajuste por sinistralidade pactuado, sendo ônus exclusivo da empresa contratante demonstrar a abusividade financeira da cobrança perante o Poder Judiciário.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O reajuste por faixa etária em planos coletivos empresariais com mais de trinta beneficiários dispensa a comprovação atuarial prévia, visto que a estipulação contratual decorre de livre negociação entre pessoas jurídicas.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Práticas Comerciais, Proteção Contratual, Bancos de Dados e Superendividamento"
+      ],
+      "comentario": "Gabarito: Letra B. A jurisprudência pacificada do Superior Tribunal de Justiça estabelece que, embora seja lícita a previsão de reajustes por faixa etária e sinistralidade em contratos coletivos, a operadora de saúde tem o dever intransigível de transparência e boa-fé objetiva, devendo apresentar de forma clara e detalhada a memória de cálculo atuarial que fundamenta o índice cobrado. A recusa injustificada em fornecer esses dados torna o aumento abusivo e ilegal. A tese de que planos coletivos seguem os limites da ANS destinados aos individuais é falsa, pois a regulação de preços difere para os coletivos. A autonomia privada não afasta o controle judicial de abusividades contratuais e a vedação à exigência de vantagem manifestamente excessiva. Por fim, o número de beneficiários ou o porte da empresa contratante não eximem a operadora de demonstrar a base atuarial do reajuste quando questionada.",
+      "referencias": [
+        {
+          "titulo": "Código de Defesa do Consumidor e Jurisprudência do STJ",
+          "autores": "Art. 39, inciso V, e Art. 51, inciso IV, da Lei nº 8.078/1990; Informativos de Jurisprudência do STJ"
         }
       ]
     }

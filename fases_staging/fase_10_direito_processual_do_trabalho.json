@@ -4,58 +4,84 @@
   "peso_prova_1_fase": 5,
   "status": "concluida",
   "gerado_em": "2026-12-17T19:42:21.762707Z",
-  "atualizado_em": "2026-12-17T19:50:26.090705Z",
-  "meta_questoes": 75,
-  "total_questoes": 75,
+  "atualizado_em": "2026-12-21T03:50:32.071286Z",
+  "meta_questoes": 100,
+  "meta_disciplina": 100,
+  "total_questoes": 100,
   "topicos_concluidos": 5,
   "total_topicos": 5,
   "progresso_topicos": {
     "Competência da Justiça do Trabalho, Partes, Jus Postulandi, Gratuidade e Honorários": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 6,
+      "medio": 7,
+      "dificil": 7,
+      "total": 20,
+      "meta": 20,
+      "meta_por_nivel": {
+        "facil": 6,
+        "medio": 7,
+        "dificil": 7
+      }
     },
     "Procedimentos Trabalhistas, Petição Inicial, Defesa e Audiência": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 6,
+      "medio": 7,
+      "dificil": 7,
+      "total": 20,
+      "meta": 20,
+      "meta_por_nivel": {
+        "facil": 6,
+        "medio": 7,
+        "dificil": 7
+      }
     },
     "Provas no Processo do Trabalho, Ônus da Prova, Perícia e Sentença": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 6,
+      "medio": 7,
+      "dificil": 7,
+      "total": 20,
+      "meta": 20,
+      "meta_por_nivel": {
+        "facil": 6,
+        "medio": 7,
+        "dificil": 7
+      }
     },
     "Recursos Trabalhistas, Prazos e Depósito Recursal / Garantia do Juízo": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 6,
+      "medio": 7,
+      "dificil": 7,
+      "total": 20,
+      "meta": 20,
+      "meta_por_nivel": {
+        "facil": 6,
+        "medio": 7,
+        "dificil": 7
+      }
     },
     "Execução Trabalhista, IDPJ e Procedimentos Especiais Trabalhistas": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 6,
+      "medio": 7,
+      "dificil": 7,
+      "total": 20,
+      "meta": 20,
+      "meta_por_nivel": {
+        "facil": 6,
+        "medio": 7,
+        "dificil": 7
+      }
     }
   },
   "distribuicao_niveis": {
-    "facil": 25,
-    "medio": 25,
-    "dificil": 25
+    "facil": 30,
+    "medio": 35,
+    "dificil": 35
   },
   "distribuicao_gabaritos": {
-    "C": 17,
-    "B": 15,
-    "D": 19,
-    "A": 24
+    "C": 28,
+    "B": 21,
+    "D": 23,
+    "A": 28
   },
   "questoes": [
     {
@@ -259,6 +285,50 @@
       ]
     },
     {
+      "vinheta": "Honorários periciais e responsabilidade pelo pagamento",
+      "enunciado": "Juliano ajuizou reclamação trabalhista em face de sua antiga empregadora, formulando diversos pedidos de natureza patrimonial e requerendo a concessão dos benefícios da justiça gratuita, que foram integralmente deferidos pelo juízo na primeira oportunidade.\n\nDurante a instrução processual, houve a necessidade de realização de perícia técnica para apuração de insalubridade, cuja prova foi requerida exclusivamente pelo reclamante, sendo o laudo desfavorável à sua pretensão e ao final o magistrado julgou todos os pedidos improcedentes, restando certificado que o reclamante não obteve créditos em nenhum outro processo, nem mesmo em juízo diverso, capazes de suportar a despesa.\n\nDiante dessa situação hipotética, Juliano procurou você, na qualidade de advogado, para saber quem deverá arcar com o pagamento dos honorários periciais fixados pelo juiz.\n\nSobre o caso narrado, à luz da CLT e do entendimento jurisprudencial aplicável, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Processual do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Juliano deverá arcar integralmente com os honorários periciais por ter sido o único requerente da prova técnica, independentemente de sua condição econômica ou da concessão prévia da gratuidade de justiça.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Os honorários periciais serão rateados obrigatoriamente em partes iguais entre o reclamante e a reclamada, haja vista a sucumbência parcial recíproca decorrente da improcedência do pedido principal.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Juliano, por ser beneficiário da justiça gratuita e sucumbente na pretensão objeto da perícia, não responderá pelo pagamento dos honorários periciais, cuja despesa será suportada pela União, visto que não obteve créditos em outro processo.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A reclamada será integralmente condenada ao pagamento dos honorários periciais em razão do princípio da sucumbência global aplicável ao processo do trabalho, mesmo tendo sido julgados improcedentes todos os pedidos.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Competência da Justiça do Trabalho, Partes, Jus Postulandi, Gratuidade e Honorários"
+      ],
+      "comentario": "Gabarito: Letra C. A questão aborda a responsabilidade pelo pagamento dos honorários periciais quando o sucumbente na pretensão objeto da perícia for beneficiário da justiça gratuita. Conforme o art. 790-B, § 4º, da CLT (com a redação dada pela Lei nº 13.467/2017 e declarada constitucional pelo STF na ADI 5766), somente será responsável pelo pagamento dos honorários periciais o beneficiário da justiça gratuita caso tenha obtido em outro processo, créditos capazes de suportar a despesa; caso contrário, a União responderá pelo encargo. Portanto, a tese que aponta a responsabilidade da União está correta. A tese que atribui o pagamento ao reclamante desconsidera a proteção legal conferida ao beneficiário da justiça gratuita e a condicionante jurisprudencial. As demais teses contrariam o texto expresso da legislação trabalhista ao imputar o encargo indevidamente à reclamada em demanda julgada totalmente improcedente ou ao determinar rateios sem amparo legal.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho",
+          "autores": "Artigo 790-B, § 4º, da CLT"
+        },
+        {
+          "titulo": "Supremo Tribunal Federal",
+          "autores": "ADI 5766"
+        }
+      ]
+    },
+    {
       "vinheta": "Competência territorial e o empregador itinerante",
       "enunciado": "A sociedade empresária Caminhos do Sul Ltda., com sede na cidade de Curitiba/PR, atua no setor de construção civil pesada. Durante a execução de um contrato de pavimentação rodoviária celebrado por prazo indeterminado, o empregado Rogério foi contratado no município de Florianópolis/SC para prestar serviços de forma itinerante, circulando por diversos canteiros de obras situados nos estados de Santa Catarina e Rio Grande do Sul, sem que houvesse fixação contratual de uma base definitiva de lotação.\n\nApós ser dispensado sem justa causa, Rogério pretende ajuizar reclamação trabalhista pleiteando o pagamento de horas extras e diferenças salariais. Considerando que ele possui domicílio atual na cidade de Joinville/SC e que a empresa mantém representação e presta serviços em várias localidades onde atuou, Rogério procura você para definir o foro competente para o ajuizamento da ação.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
       "nivel": "medio",
@@ -455,6 +525,86 @@
         {
           "titulo": "Consolidação das Leis do Trabalho",
           "autores": "Artigos 793-A, 793-B e 793-C da CLT"
+        }
+      ]
+    },
+    {
+      "vinheta": "Competência material da Justiça do Trabalho e entes públicos",
+      "enunciado": "O Município de Sol Nascente abriu um processo seletivo simplificado para contratação de agentes comunitários de saúde por tempo determinado, sob o regime jurídico administrativo, conforme lei local que prevê tal modalidade. Júlio, um dos candidatos contratados, ajuizou reclamação trabalhista em face do ente público pleiteando o pagamento de verbas rescisórias e depósitos do FGTS, alegando a nulidade da contratação por desvirtuamento das normas do regime administrativo.\n\nO Município apresentou defesa arguindo a incompetência absoluta da Justiça do Trabalho para processar e julgar o feito, sustentando que o vínculo possui natureza jurídico-administrativa, atraindo a competência da Justiça Comum.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Processual do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Compete à Justiça Comum processar e julgar todas as causas instauradas entre o Poder Público e seus servidores submetidos a regime estatutário ou administrativo.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O STF firmou tese de que a competência da Justiça do Trabalho para causas envolvendo entes públicos limita-se exclusivamente aos servidores que ingressaram por concurso público de provas e títulos.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A Justiça do Trabalho é competente para processar e julgar demandas em que se discute a existência de vínculo de natureza celetista ou a nulidade de contratação administrativa quando a lide envolver alegação de desvirtuamento do regime jurídico administrativo.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A competência para o julgamento da causa é da Justiça Comum Estadual, visto que a contratação de agentes comunitários de saúde por processo seletivo simplificado atrai exclusivamente a jurisdição administrativa local.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Competência da Justiça do Trabalho, Partes, Jus Postulandi, Gratuidade e Honorários"
+      ],
+      "comentario": "Gabarito: Letra C. A tese jurídica correta é a de que a Justiça do Trabalho detém competência para processar e julgar demandas onde se discute a natureza da relação jurídica mantida com a Administração Pública quando há alegação de desvirtuamento ou nulidade da contratação administrativa. As teses concorrentes são falsas porque ignoram a jurisprudência do STF no sentido de que, havendo controvérsia sobre a existência de relação de emprego ou sobre a própria validade do contrato administrativo por fraude, compete à Justiça Laboral apreciar a matéria, diferenciando-se da mera aplicação de regime estatutário regular.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal e Jurisprudência STF",
+          "autores": "Art. 114, I, da CF/88 e RE 660.101/MG"
+        }
+      ]
+    },
+    {
+      "vinheta": "Honorários advocatícios sucumbenciais e beneficiário da justiça gratuita",
+      "enunciado": "Lucas ajuizou reclamação trabalhista contra a empresa Beta Ltda., pleiteando verbas rescisórias e horas extras. O autor, que percebia salário inferior a 40% do teto do RGPS, teve o benefício da justiça gratuita deferido na sentença. O juízo julgou o pedido parcialmente procedente, condenando a empresa ao pagamento de verbas rescisórias, mas indeferindo o pedido de horas extras formulado na petição inicial.\n\nO magistrado condenou o reclamante ao pagamento de honorários sucumbenciais sobre os pedidos julgados improcedentes, determinando, contudo, a suspensão da exigibilidade da verba, nos termos do Art. 791-A, § 4º, da CLT.\n\nSobre a decisão, à luz do entendimento atual do STF na ADI 5766, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Processual do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A condenação em honorários sucumbenciais para o beneficiário da justiça gratuita é válida, autorizando-se o abatimento automático e imediato diretamente sobre os créditos obtidos pelo autor na mesma ou em outra ação judicial.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "É constitucional a condenação do beneficiário da justiça gratuita ao pagamento de honorários de sucumbência, desde que a respectiva obrigação fique sob condição suspensiva de exigibilidade e somente possa ser executada se o credor demonstrar, no prazo legal, que deixou de existir a situação de insuficiência de recursos.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A condenação do beneficiário da justiça gratuita ao pagamento de honorários sucumbenciais é integralmente inconstitucional, sendo vedada qualquer imposição de verba honorária contra a parte hipossuficiente.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O beneficiário da justiça gratuita, quando sucumbente, não pode ser condenado ao pagamento de honorários advocatícios, devendo o juiz extinguir a obrigação sem possibilidade de suspensão.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Competência da Justiça do Trabalho, Partes, Jus Postulandi, Gratuidade e Honorários"
+      ],
+      "comentario": "Gabarito: Letra B. O Supremo Tribunal Federal, ao julgar a ADI 5766, declarou a inconstitucionalidade do trecho que permitia a utilização de créditos obtidos em juízo para o pagamento de honorários advocatícios por beneficiários da justiça gratuita, bem como da regra que exigia o pagamento independentemente de alteração na situação de hipossuficiência, mas manteve hígida a condenação em si sob a condição suspensiva de exigibilidade. As demais opções erram ao afirmar que a condenação é totalmente proibida ou ao validar o desconto direto nos créditos trabalhistas sem observar os parâmetros fixados pela Corte Suprema.",
+      "referencias": [
+        {
+          "titulo": "CLT e ADI 5766/STF",
+          "autores": "Art. 791-A, § 4º, da CLT e Informativo STF"
         }
       ]
     },
@@ -671,6 +821,86 @@
       ]
     },
     {
+      "vinheta": "Competência territorial, empregador público e o foro competente para o servidor celetista",
+      "enunciado": "A sociedade de economia mista federal Alfa, atuando na exploração de atividade econômica com sede central na cidade do Rio de Janeiro - RJ, contratou um engenheiro civil para prestar serviços de forma permanente e exclusiva no canteiro de obras situado na cidade de Palmas - TO. Após a rescisão contratual imotivada ocorrida em Palmas, o ex-empregado mudou-se para a cidade de Goiânia - GO, onde pretende ajuizar a reclamação trabalhista postulando verbas rescisórias e horas extraordinárias. O contrato de trabalho não possui cláusula de eleição de foro. Diante da pretensão de ajuizar a ação fora do local da prestação dos serviços e da sede da empresa, o trabalhador procurou você, na qualidade de advogado(a), para obter orientação sobre qual o foro competente para processar e julgar o litígio trabalhista.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Processual do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A competência territorial será fixada no foro do local da prestação dos serviços, sendo vedada a propositura da ação no foro do atual domicílio do trabalhador ou na sede da empresa.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Tratando-se de sociedade de economia mista federal, a competência territorial é absoluta e originária do Tribunal Regional do Trabalho da respectiva circunscrição da sede da União.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O trabalhador poderá optar por ajuizar a demanda no foro da localidade onde prestou os serviços ou no foro da sede da empresa estatal, sendo vedada a escolha do domicílio do autor.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A ação poderá ser ajuizada, à escolha do empregado, tanto no foro da sede da sociedade de economia mista quanto no foro do domicílio atual do trabalhador, em razão da hipossuficiência.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Competência da Justiça do Trabalho, Partes, Jus Postulandi, Gratuidade e Honorários"
+      ],
+      "comentario": "Gabarito: Letra A. A competência territorial no Processo do Trabalho rege-se, em regra, pelo local da prestação dos serviços ao empregador, nos termos do artigo 651, caput, da CLT. O foro do domicílio do trabalhador não constitui critério válido de competência territorial trabalhista, sendo inviável a sua fixação em Goiânia. A possibilidade de ajuizamento no local da contratação ou da sede da empresa (art. 651, § 3º, CLT) exige que o empregador promova atividades fora do lugar do contrato, o que não autoriza a escolha aleatória pelo domicílio do autor. Por fim, a competência territorial trabalhista é relativa e as demandas contra sociedades de economia mista tramitam perante as Varas do Trabalho, não havendo foro privilegiado ou competência originária de Tribunal.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho (CLT)",
+          "autores": "Artigo 651, caput e parágrafos"
+        }
+      ]
+    },
+    {
+      "vinheta": "Litigância de má-fé e aplicação de penalidades em execução trabalhista",
+      "enunciado": "Durante a fase de execução de uma reclamação trabalhista ajuizada em face de uma sociedade empresária de comércio, o executado, devidamente ciente da existência de bens líquidos penhorados em sua conta bancária, interpôs embargos à execução manifestamente protelatórios, alegando falsamente a ocorrência de bloqueio integral de sua linha de crédito bancário e cerceamento de defesa por ausência de citação, fatos que ele sabia serem inverídicos e documentalmente refutados nos autos. O magistrado trabalhista constatou a alteração da verdade dos fatos e o intuito meramente procrastinatório da medida, pretendendo condenar o executado e aplicar as sanções cabíveis por litigância de má-fé. Considere que não houve pedido da parte contrária para a aplicação da penalidade.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Processual do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A condenação por litigância de má-fé no processo do trabalho exige requerimento expresso da parte contrária, sob pena de nulidade da decisão por violação ao princípio da inércia.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "As penalidades por litigância de má-fé aplicam-se exclusivamente à fase de conhecimento, sendo vedada a sua aplicação após o trânsito em julgado da sentença de mérito.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O magistrado poderá condenar o executado ao pagamento de multa entre um e dez por cento do valor corrigido da causa, além de indenização pelos prejuízos sofridos, podendo a penalidade ser aplicada de ofício.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O juiz poderá condenar o litigante de má-fé ao pagamento de multa de vinte por cento do valor da causa, cumulada com indenização pelos prejuízos causados à parte contrária.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Competência da Justiça do Trabalho, Partes, Jus Postulandi, Gratuidade e Honorários"
+      ],
+      "comentario": "Gabarito: Letra C. Nos termos do artigo 793-C da CLT, ao litigante de má-fé, o juiz condenará a pagar multa entre um e dez por cento sobre o valor corrigido da causa, além de indenizar os prejuízos que a parte contrária sofreu. A norma permite expressamente que a penalidade seja aplicada de ofício pelo magistrado, não dependendo de requerimento da parte adversa. Ademais, a litigância de má-fé pode ser reconhecida em qualquer fase processual, inclusive na execução, não se limitando à fase de conhecimento, o que invalida as teses que restringem a aplicação da sanção ou exigem provocação da parte.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho (CLT)",
+          "autores": "Artigos 793-A e 793-C"
+        }
+      ]
+    },
+    {
       "vinheta": "Exceção de Incompetência Territorial",
       "enunciado": "A sociedade empresária Metalúrgica Aço Forte Ltda. foi acionada judicialmente por seu ex-empregado João em uma reclamação trabalhista distribuída perante a Vara do Trabalho de Campinas/SP, local onde o autor nunca prestou serviços e tampouco possui residência, tendo o labor ocorrido integralmente na matriz localizada em Jundiaí/SP, sem nenhuma estipulação contratual em sentido diverso.\n\nDiante da incorreção do foro ajuizado, a empresa deseja saber qual é o ato processual adequado e o prazo legal oportuno para suscitar a incompetência territorial antes de apresentar sua defesa de mérito.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada ao empregador.",
       "nivel": "facil",
@@ -871,6 +1101,46 @@
         {
           "titulo": "Consolidação das Leis do Trabalho - CLT",
           "autores": "Artigo 844"
+        }
+      ]
+    },
+    {
+      "vinheta": "Ato, termo e prazo processual - Suspensão dos prazos",
+      "enunciado": "A sociedade empresária Metalúrgica Aço Forte Ltda. foi regularmente notificada em uma reclamação trabalhista em trâmite perante uma Vara do Trabalho da Capital. O prazo de 8 (oito) dias úteis para a apresentação da contestação teve início em uma terça-feira, sendo tal dia um expediente forense normal, sem nenhuma causa de interrupção ou suspensão anterior.\n\nContudo, o advogado constituído pela empresa constatou que, exatamente no quinto dia do referido prazo processual, ocorreu a suspensão oficial dos expedientes e dos prazos processuais em todo o Tribunal Regional do Trabalho por motivo de força maior devidamente certificado, determinando o retorno das atividades apenas dias depois.\n\nDiante desse cenário fático, o advogado procurou você para esclarecer de que forma se dá a contagem e a retomada do prazo processual trabalhista após o término da causa de suspensão, considerando as regras vigentes na CLT e no CPC subsidiário.\n\nAssinale a opção que apresenta a orientação jurídica correta sobre a contagem do prazo processual no caso narrado.",
+      "nivel": "facil",
+      "area": "Direito Processual do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O prazo processual trabalhista, que já estava em andamento, não é reiniciado por completo, devendo ser retomado pelo restante que faltava para o seu esgotamento a partir do primeiro dia útil seguinte ao término da causa de suspensão.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A ocorrência de suspensão dos prazos processuais acarreta a prorrogação automática do prazo por mais 8 (oito) dias úteis contados integralmente a partir da data em que o expediente do tribunal for normalizado.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O prazo processual deve ser integralmente reiniciado a contar do primeiro dia útil subsequente ao fim da suspensão, desprezando-se totalmente os dias que já haviam decorrido antes da paralisação dos serviços forenses.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O prazo processual passa a ser contado em dias corridos após a suspensão, computando-se inclusive os sábados, domingos e feriados até o seu esgotamento definitivo, por força do princípio da celeridade processual.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Procedimentos Trabalhistas, Petição Inicial, Defesa e Audiência"
+      ],
+      "comentario": "Gabarito: Letra A. Nos termos da legislação processual aplicável ao Processo do Trabalho, os prazos processuais são contados em dias úteis e, quando sobrevém a suspensão do expediente forense, o prazo que estava em curso não se perde nem se reinicia do zero; ele apenas se suspende e, cessada a causa suspensiva, retoma-se a contagem pelo tempo restante que faltava para o seu esgotamento. Estão incorretas as assertivas que defendem o reinício integral do prazo, que estabelecem prorrogação fixa arbitrária ou que determinam a alteração da forma de contagem para dias corridos, pois a norma processual civil subsidiária e a jurisprudência consolidada garantem o aproveitamento do lapso temporal já transcorido anteriormente à paralisação.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho e Código de Processo Civil",
+          "autores": "Art. 769 da CLT e Art. 221 e seguintes do CPC"
         }
       ]
     },
@@ -1079,6 +1349,86 @@
       ]
     },
     {
+      "vinheta": "Procedimento Ordinário e Aditamento da Petição Inicial",
+      "enunciado": "A sociedade empresária Delta Construções Ltda. foi acionada judicialmente por Cláudio, ex-empregado que pleiteou o pagamento de horas extras e o reconhecimento de acúmulo de funções na petição inicial distribuída pelo rito ordinário. Após a notificação válida da empresa e a citação ter sido efetivada, mas antes da realização da audiência inaugural, Cláudio apresentou petição requerendo o aditamento da petição inicial para incluir um novo pedido de indenização por danos morais decorrentes de revista íntima. A empresa, em sua defesa, manifestou expressamente que não concorda com a inclusão de novos pedidos. Diante da situação jurídica processual apresentada, Cláudio procurou o seu escritório de advocacia para confirmar se o aditamento por ele realizado produzirá validade jurídica integral no processo. Assinale a opção que apresenta a orientação jurídica correta sobre o aditamento da petição inicial no Processo do Trabalho.",
+      "nivel": "medio",
+      "area": "Direito Processual do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O aditamento é plenamente lícito, uma vez que o reclamante pode alterar o pedido ou a causa de pedir até a prolação da sentença, desde que o faça antes da apresentação da contestação escrita.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O aditamento da petição inicial é inválido e não será admitido, pois, após a citação válida da reclamada, a inclusão de novos pedidos exige obrigatoriamente a concordância expressa da parte contrária.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O aditamento da petição inicial é vedado no âmbito do processo do trabalho em qualquer hipótese após a distribuição da peça vestibular, sendo necessária a propositura de uma nova ação autônoma.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O aditamento da petição inicial é perfeitamente válido, pois o autor possui o direito potestativo de alterar o pedido até o momento da abertura da audiência, independentemente da concordância da empresa reclamada.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Procedimentos Trabalhistas, Petição Inicial, Defesa e Audiência"
+      ],
+      "comentario": "Gabarito: Letra B. No processo do trabalho, a alteração do pedido ou da causa de pedir após a citação válida da parte contrária submete-se à aplicação subsidiária do Código de Processo Civil. Uma vez efetivada a citação, o aditamento da petição inicial para inclusão de novos pedidos depende da concordância da parte adversa, não podendo ser imposto unilateralmente pelo autor. A tese de liberdade irrestrita do autor até a audiência ou até a sentença é juridicamente incorreta, assim como a tese de vedação absoluta, visto que o aditamento é possível mediante o consentimento do réu.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho e Código de Processo Civil",
+          "autores": "Art. 769 da CLT c/c Art. 329, II, do CPC e Jurisprudência do TST"
+        }
+      ]
+    },
+    {
+      "vinheta": "Audiência Trabalhista, Ausência das Partes e Arquivamento",
+      "enunciado": "Determinada sociedade empresária do ramo varejista figurou como reclamada em reclamação trabalhista ajuizada por seu ex-empregado Marcos. A audiência inaugural foi designada pelo juízo competente sob a modalidade presencial. No dia e hora marcados para a realização do ato processual, Marcos, devidamente intimado pessoalmente, não compareceu à sala de audiências. O advogado de Marcos esteve presente ao ato portando instrumento de mandato com poderes específicos para transigir, mas não apresentou qualquer justificativa documental para a ausência do cliente. Diante da ausência injustificada do reclamante à audiência, o juiz aplicou o regramento pertinente à falta da parte e proferiu a extinção do feito. Sobre a hipótese narrada e o ato processual da audiência trabalhista, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Processual do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A reclamação trabalhista não poderia ter sido arquivada, uma vez que a presença do advogado constituído com poderes especiais supre a ausência do reclamante, tornando desnecessário o comparecimento pessoal da parte.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O juiz agiu corretamente ao determinar o arquivamento da reclamação trabalhista, pois o comparecimento pessoal da parte reclamante à audiência é obrigatório e a presença exclusiva do advogado munido de procuração não afasta a sanção.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A ausência do reclamante importa em confissão ficta quanto à matéria de fato, resultando no julgamento imediato de improcedência de todos os pedidos formulados na exordial, sem possibilidade de arquivamento.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O arquivamento do processo é cabível apenas se a ausência ocorrer na audiência de instrução, sendo obrigatória a designação de nova data para a tentativa de acordo quando a falta se der na audiência inaugural.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Procedimentos Trabalhistas, Petição Inicial, Defesa e Audiência"
+      ],
+      "comentario": "Gabarito: Letra B. Nos termos do artigo 844 da CLT, o não comparecimento do reclamante à audiência importa o arquivamento da reclamação. A jurisprudência consolidada do TST (Súmula 9) firmou o entendimento de que a presença do advogado, ainda que munido de procuração com poderes especiais para transigir, não supre a ausência injustificada da parte reclamante, sendo indispensável o comparecimento pessoal do autor para a tentativa de conciliação e depoimento pessoal. Assim, o arquivamento do feito é a medida legalmente imposta. As demais alternativas divergem do texto consolidado e da jurisprudência vinculante trabalhista ao sugerir a validade da representação por advogado ou a aplicação de confissão ficta em vez do arquivamento.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho e Súmulas do TST",
+          "autores": "Art. 844 da CLT e Súmula nº 9 do TST"
+        }
+      ]
+    },
+    {
       "vinheta": "Juntada de documentos após a petição inicial",
       "enunciado": "A sociedade empresária Metalúrgica Aço Forte Ltda. foi acionada em reclamação trabalhista pelo ex-empregado Jorge. Na audiência inaugural, a empresa apresentou defesa escrita acompanhada de documentos que comprovavam o pagamento de horas extras, os quais não haviam sido juntados anteriormente por um erro administrativo do departamento de RH.\n\nO advogado de Jorge impugnou a juntada extemporânea dos documentos, alegando que a preclusão consumativa impedía a produção da prova documental naquele momento processual, pugnando pelo seu desentranhamento. O magistrado, contudo, indeferiu o pedido de desentranhamento.\n\nDiante da situação hipotética, assinale a afirmativa correta.",
       "nivel": "dificil",
@@ -1275,6 +1625,94 @@
         {
           "titulo": "Código de Processo Civil e CLT",
           "autores": "Art. 343 do CPC e Art. 769 da CLT"
+        }
+      ]
+    },
+    {
+      "vinheta": "Procedimento Sumário (Alçada) e Recurso",
+      "enunciado": "A sociedade empresária Logística Veloz Ltda. foi condenada em sentença proferida pelo juízo da 1ª Vara do Trabalho de Manaus ao pagamento de verbas rescisórias em favor de seu ex-empregado, no valor total de R$ 3.500,00, transitada a decisão sem outras pendências fáticas. O processo tramitou sob o rito de alçada exclusiva, dado que o valor da causa não excedia o dobro do salário mínimo vigente à época do ajuizamento da ação, sem conter nenhuma alegação de ofensa direta à Constituição Federal.\n\nInconformada com a condenação, a empresa pretende interpor recurso ordinário, visando a reforma da decisão, sob o argumento de que houve erro na análise das provas documentais colacionadas aos autos. O departamento jurídico da empresa solicita sua orientação sobre a viabilidade e o cabimento de recurso contra essa sentença.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "dificil",
+      "area": "Direito Processual do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Não cabe recurso da sentença proferida em causas de alçada, salvo se a decisão versar sobre matéria constitucional, hipótese em que seria cabível recurso extraordinário.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "É cabível a interposição de recurso ordinário no prazo de oito dias, desde que a empresa comprove o recolhimento integral das custas processuais e do depósito recursal.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Cabe agravo de petição, no prazo de cinco dias, por se tratar de decisão definitiva que encerra a fase de conhecimento em rito especial de alçada.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A sentença proferida em rito de alçada admite a interposição de recurso inominado, seguindo o procedimento previsto na Lei nº 9.099/95, aplicado subsidiariamente ao processo do trabalho.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Procedimentos Trabalhistas, Petição Inicial, Defesa e Audiência"
+      ],
+      "comentario": "Gabarito: Letra A. Nos termos do Art. 2º, §§ 3º e 4º, da Lei nº 5.584/70, nas causas sujeitas ao procedimento sumaríssimo de alçada (valor até dois salários mínimos), não cabe recurso da sentença, salvo se versar sobre matéria constitucional. A Súmula 356 do STF reforça que, contra a sentença de juiz singular em causa de alçada, não cabe recurso ordinário, sendo admissível apenas recurso extraordinário para o STF em caso de afronta direta à Constituição. As demais opções estão incorretas por sugerirem recursos ordinários, inominados ou agravos de petição inexistentes ou inaplicáveis ao rito de alçada trabalhista.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 5.584/1970",
+          "autores": "Artigo 2º, §§ 3º e 4º"
+        },
+        {
+          "titulo": "Súmula 356 do STF",
+          "autores": "Supremo Tribunal Federal"
+        }
+      ]
+    },
+    {
+      "vinheta": "Audiência Trabalhista e o Não Comparecimento",
+      "enunciado": "Ricardo ajuizou reclamação trabalhista em face da empresa TecnoInovação S.A., pleiteando horas extras. No dia designado para a audiência inaugural, o advogado de Ricardo compareceu munido de substabelecimento, mas sem a presença do reclamante, justificando sua ausência por motivos de saúde, contudo, sem apresentar atestado médico idôneo ou documento equivalente naquele momento processual.\n\nO preposto da empresa TecnoInovação S.A. compareceu regularmente à audiência, apresentou defesa escrita acompanhada de documentos e requereu expressamente a aplicação da confissão ficta ao reclamante pelo seu não comparecimento injustificado, pugnando pelo prosseguimento do feito para análise das provas já produzidas.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Processual do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A ausência injustificada do reclamante implica a decretação de sua revelia imediata, gerando a presunção absoluta de veracidade de todos os fatos narrados na petição inicial.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O não comparecimento do reclamante importa o arquivamento imediato da reclamação trabalhista, extinguindo o feito sem resolução do mérito, independentemente da presença do preposto ou da apresentação de defesa pela reclamada.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O juiz deve aplicar a pena de confissão quanto à matéria de fato ao reclamante ausente, prosseguindo o feito com a análise das provas produzidas pela empresa, uma vez que houve comparecimento da reclamada com apresentação de defesa.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A audiência deverá ser obrigatoriamente adiada pelo magistrado para uma nova data, visto que a presença do advogado devidamente constituído supre integralmente a necessidade de comparecimento pessoal da parte reclamante.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Procedimentos Trabalhistas, Petição Inicial, Defesa e Audiência"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme o Art. 844, caput e § 1º, da CLT, o não comparecimento do reclamante à audiência importa o arquivamento da reclamação, MAS, se houver o comparecimento da reclamada (preposto) e a consequente apresentação de defesa, o arquivamento não ocorre. Nesse cenário específico, aplica-se a pena de confissão ficta (Súmula 74 do TST) quanto à matéria de fato ao reclamante ausente, devendo o processo prosseguir para regular instrução e julgamento. O arquivamento puro só acontece se o reclamante não comparecer e a reclamada tampouco comparecer ou não apresentar defesa. A mera presença do advogado, sem a parte, não justifica a ausência para fins de elidir a confissão.",
+      "referencias": [
+        {
+          "titulo": "CLT",
+          "autores": "Artigo 844, caput e § 1º"
+        },
+        {
+          "titulo": "Súmula 74 do TST",
+          "autores": "Tribunal Superior do Trabalho"
         }
       ]
     },
@@ -1479,6 +1917,46 @@
       ]
     },
     {
+      "vinheta": "Depoimento pessoal e confissão no processo do trabalho",
+      "enunciado": "A sociedade empresária Metalúrgica Alvorada Ltda. figurou como reclamada em reclamação trabalhista ajuizada por seu ex-empregado João. Aberta a audiência de instrução, o magistrado determinou a colheita do depoimento pessoal do preposto da empresa, que compareceu devidamente acompanhado de advogado, restando expressamente consignado nos autos que o contrato de trabalho perdurou por todo o período alegado na exordial.\n\nDurante o interrogatório, o preposto confessou desconhecer totalmente os fatos discutidos na lide, afirmando que nunca trabalhou no mesmo setor que o reclamante e que não acompanhava a rotina de trabalho daquele departamento.\n\nDiante desse cenário processual, o advogado de João consultou você sobre qual é a consequência jurídica imediata decorrente do desconhecimento dos fatos por parte do preposto da reclamada.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Processual do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A imposição exclusiva de multa por litigância de má-fé à empresa reclamada, sem que haja repercussão na valoração da prova oral ou sobre os fatos da causa.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A aplicação da pena de confissão ficta quanto aos fatos articulados na petição inicial, pois o preposto deve ter conhecimento dos fatos da causa.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O encerramento imediato da instrução processual com julgamento de improcedência liminar do pedido, visto que a parte autora não comprovou o alegado documentalmente.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A conversão obrigatória do julgamento em diligência para a intimação pessoal do sócio-gerente da empresa, a fim de que preste esclarecimentos em nova audiência.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Provas no Processo do Trabalho, Ônus da Prova, Perícia e Sentença"
+      ],
+      "comentario": "Gabarito: Letra B. Nos termos do artigo 843, § 1º, da CLT, é facultado ao empregador fazer-se substituir pelo gerente, ou qualquer outro preposto que tenha conhecimento dos fatos, e cujas declarações obrigarão o proponente. A jurisprudência consolidada do Tribunal Superior do Trabalho pacificou o entendimento de que o desconhecimento dos fatos pelo preposto importa a confissão ficta da empresa reclamada, gerando a presunção relativa de veracidade dos fatos narrados pelo reclamante na petição inicial. As demais alternativas estão incorretas porque o desconhecimento dos fatos atrai a confissão ficta, não cabendo aplicação de multa por litigância de má-fé sem previsão legal específica para o caso, tampouco encerramento sumário por improcedência ou conversão obrigatória do julgamento para oitiva do sócio.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho (CLT)",
+          "autores": "Artigo 843, § 1º"
+        }
+      ]
+    },
+    {
       "vinheta": "Apresentação e impugnação de documento em fase de cognição trabalhista",
       "enunciado": "A sociedade empresária Metalúrgica Aço Forte Ltda. foi acionada em reclamação trabalhista ajuizada por seu ex-empregado Cláudio. Na audiência inaugural, após a recusa da proposta conciliatória, a reclamada apresentou com a defesa diversos controles de ponto e recibos de pagamento digitalizados, sem assunção de autenticidade por advogado com poderes específicos para tanto.\n\nDiante da juntada dos referidos documentos eletrônicos sem a chancela física ou certificação digital expressa em nome da empresa, o patrono de Cláudio formulou impugnação imediata e arguiu a falsidade material dos registros, sustentando a inadmissibilidade e imprestabilidade dos arquivos para fins de prova na instrução processual.\n\nInconformada com o trâmite e buscando esclarecer a controvérsia sobre a validade da prova documental apresentada, a direção da empresa procura você, na qualidade de advogado(a), para prestar a devida orientação jurídica, considerando que a impugnação ocorreu tempestivamente em audiência.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
       "nivel": "medio",
@@ -1520,7 +1998,7 @@
     },
     {
       "vinheta": "Ônus da prova e inversão dinâmica em caso de doença profissional",
-      "enunciado": "Juliana trabalhou durante cinco anos na linha de montagem da empresa Tecidos Alfa Ltda., desenvolvendo atividades repetitivas. Após ser diagnosticada com tendinite crônica nos membros superiores, ajuizou ação postulando indenização por danos morais e materiais decorrentes de doença profissional, alegando ausência de adaptação ergonômica nos postos de trabalho.\n\nEm contestação, a empresa sustentou que fornecia todos os equipamentos de proteção individual adequados, cumpria rigorosamente as normas de segurança e que a enfermidade de Juliana decorria exclusivamente de fatores degenerativos inerentes à idade e à genética da ex-empregada, sem qualquer nexo causal com o labor prestado.\n\nDurante a instrução processual, o magistrado constatou a extrema dificuldade técnica de Juliana em demonstrar cabalmente a precariedade ergonômica do maquinário antigo que já havia sido substituído pela empresa, decidindo aplicar a teoria da distribuição dinâmica do ônus da prova, decisão esta proferida antes da abertura da instrução.\n\nDiante disso, as partes procuraram o corpo jurídico para compreender as repercussões processuais da decisão judicial proferida, razão pela qual você deve esclarecer a controvérsia à luz da legislação aplicável.",
+      "enunciado": "Juliana trabalhou durante cinco anos na linha de montagem da empresa Tecidos Alfa Ltda., desenvolvendo atividades repetitivas. Após ser diagnosticada com tendinite crônica nos membros superiores, ajuizou ação postulando indenização por danos morais e materiais decorrentes de doença profissional, alegando ausência de adaptação ergonômica nos postos de trabalho.\n\nEm contestação, a empresa sustentou que fornecia todos os equipamentos de proteção individual adequados, cumpria rigorosamente as normas de segurança e que a enfermidade de Juliana decorria exclusivamente de fatores degenerativos inerentes à idade e à genética da ex-empregada, sem qualquer nexo causal com o labor prestado.\n\nDurante a instrução processual, o magistrado constatou a extrema dificuldade técnica de Juliana em demonstrar cabalmente a precariedade ergonômica do maquinário antigo que já havia sido substituído pela empresa, decidindo aplicar a teoria da distribuição dinâmica do ônus da prova, decisão esta proferida antes da abertura da instrução.\n\nDiante disso, as partes procuraram o corpo jurídico para compreender as repercussões processuais da decisão judicial proferida, razão pela qual você deve esclarecer a controvérsia à luz da legislação aplicável.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
       "nivel": "medio",
       "area": "Direito Processual do Trabalho",
       "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
@@ -1675,6 +2153,86 @@
         {
           "titulo": "Consolidação das Leis do Trabalho (CLT)",
           "autores": "Artigos 794 e 795"
+        }
+      ]
+    },
+    {
+      "vinheta": "Limitação e indicação de testemunhas em audiência",
+      "enunciado": "A sociedade empresária Metalúrgica Aço Forte Ltda. foi acionada em reclamação trabalhista ajuizada por seu ex-empregado João, sob o rito ordinário, sem envolver inquérito judicial. Durante a instrução processual, a controvérsia girou em torno de fatos complexos que exigiram a oitiva de diversas pessoas para esclarecer a verdade real.\n\nPretendendo demonstrar suas alegações fáticas robustas perante o juízo do trabalho, o advogado de João apresentou, tempestivamente e sem protesto anterior, um rol contendo cinco testemunhas, enquanto a empresa ré indicou outras quatro testemunhas para depor sobre os mesmos fatos controvertidos.\n\nDiante da quantidade de testemunhas indicadas pelas partes em audiência de instrução sob o rito ordinário, João procurou você, na qualidade de advogado(a), para esclarecer sobre a regularidade desse procedimento.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Processual do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O limite de testemunhas no processo do trabalho é livre, cabendo ao juiz fixar a quantidade de acordo com a relevância da prova pericial.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O limite máximo de testemunhas para o rito ordinário é de três para cada parte, sendo nulo o depoimento excedente, independentemente de protesto prévio.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "No rito ordinário, cada parte poderá arrolar até três testemunhas, salvo quando se tratar de inquérito judicial, hipótese em que o limite será de seis.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O juiz poderá deferir a oitiva de até cinco testemunhas para cada parte no rito ordinário, caso haja complexidade na matéria fática discutida.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Provas no Processo do Trabalho, Ônus da Prova, Perícia e Sentença"
+      ],
+      "comentario": "Gabarito: Letra C. Nos termos do artigo 821 da Consolidação das Leis do Trabalho (CLT), nas reclamações sujeitas ao procedimento ordinário, cada parte poderá arrolar até três testemunhas, número que pode ser elevado para até seis testemunhas apenas em se tratando de inquérito judicial. Portanto, a indicação de cinco e quatro testemunhas pelas partes ultrapassou o limite legal estabelecido para o rito ordinário trabalhista. As demais opções trazem regras fictícias ou contrárias ao texto expresso da CLT.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho (CLT)",
+          "autores": "Artigo 821"
+        }
+      ]
+    },
+    {
+      "vinheta": "Laudo pericial e entrega de quesitos por perito",
+      "enunciado": "A sociedade empresária Construtora Alfa S.A. figurou como reclamada em ação trabalhista tramitando sob o rito ordinário, na qual se discutia a insalubridade e a periculosidade nas frentes de trabalho de um canteiro de obras. O juiz determinou a realização de perícia técnica para apuração das condições ambientais do labor do autor da ação.\n\nNomeado o perito do juízo, este elaborou e entregue o laudo pericial técnico com antecedência exígua em relação à data designada para a audiência de instrução, sem conceder prazo prévio para a manifestação das partes assistidas por seus respectivos assistentes técnicos.\n\nInconformada com a falta de prazo para a apresentação de pareceres e impugnação prévia antes do encerramento da instrução, a empresa procurou você, como advogado(a), para saber se tal ato processual gerou prejuízo defensivo.\n\nSobre o caso narrado, à luz do disposto na legislação processual aplicada subsidiariamente ao processo do trabalho, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Processual do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A CLT fixa prazo comum de cinco dias para que as partes se manifestem sobre o laudo pericial, contado a partir da juntada aos autos.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O juiz é obrigado a nomear assistentes técnicos para cada parte se houver discordância imediata quanto ao valor provisório dos honorários periciais.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A apresentação do laudo pericial deve ocorrer obrigatoriamente na própria audiência una, precluindo a oportunidade de manifestação posterior das partes assistidas.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O perito do juízo deve entregar o laudo até vinte dias antes da audiência de instrução e julgamento, assegurando prazo às partes para impugnação.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Provas no Processo do Trabalho, Ônus da Prova, Perícia e Sentença"
+      ],
+      "comentario": "Gabarito: Letra D. Conforme o artigo 477, § 1º, do CPC, aplicado subsidiariamente ao processo do trabalho, os peritos entregarão o laudo pericial até 20 (vinte) dias antes da audiência de instrução e julgamento, permitindo que as partes tenham ciência e possam requerer esclarecimentos ou apresentar pareceres de seus assistentes técnicos a tempo. As demais alternativas apresentam prazos equivocados ou regras incompatíveis com o microssistema processual trabalhista e subsidiário.",
+      "referencias": [
+        {
+          "titulo": "Código de Processo Civil (CPC) c/c CLT",
+          "autores": "Artigo 477, § 1º, do CPC"
         }
       ]
     },
@@ -1879,6 +2437,86 @@
       ]
     },
     {
+      "vinheta": "Inspeção judicial e preclusão da prova no processo do trabalho",
+      "enunciado": "A sociedade empresária Metalúrgica Alvorada Ltda. figurou como reclamada em reclamação trabalhista ajuizada por ex-empregado que pleiteava o pagamento de adicional de insalubridade em grau máximo. Durante a instrução processual, o juiz de primeiro grau deferiu a realização de perícia técnica no local de trabalho, cujo laudo foi conclusivo pela ausência de agentes insalubres diante da eficácia dos equipamentos de proteção individual fornecidos. Inconformado com a conclusão pericial e pretendendo demonstrar que os EPIs eram armazenados inadequadamente, o reclamante requereu, em razões finais escritas, a realização de inspeção judicial no estabelecimento da empresa, diligência esta que não havia sido postulada na petição inicial nem requerida na audiência de instrução, estando o feito com a instrução declarada encerrada pelo magistrado. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Processual do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A inspeção judicial é considerada prova documental atípica, sendo admissível sua produção em qualquer fase do processo, inclusive após as razões finais, desde que antes da sentença.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O juiz é obrigado a deferir a inspeção judicial postulada, haja vista que o princípio da verdade material autoriza a reabertura da instrução a qualquer tempo, independentemente de preclusão.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O magistrado deve indeferir o requerimento de inspeção judicial formulado em razões finais, pois operou-se a preclusão temporal para a produção de nova prova técnica ou diligencial nesta fase processual.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O reclamante possui direito potestativo à inspeção judicial, cabendo ao magistrado deferi-la sempre que houver divergência entre o laudo pericial e a alegação da parte, sob pena de cerceamento de defesa.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Provas no Processo do Trabalho, Ônus da Prova, Perícia e Sentença"
+      ],
+      "comentario": "Gabarito: Letra C. A instrução processual trabalhista possui momentos próprios e preclusivos para a produção de provas, fixados na petição inicial, na defesa e, sobretudo, na audiência de instrução. As razões finais constituem oportunidade para a remissão às provas já produzidas e para a argumentação jurídica final sobre o acervo probatório colhido, sendo inviável a postulação de diligências probatórias inéditas, como a inspeção judicial, após encerrada a instrução. O princípio da verdade material não afasta os institutos da preclusão processual e do contraditório, não sendo lícito à parte inovar probatoriamente nessa altura do procedimento. Portanto, o pedido deve ser indeferido por preclusão.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho (CLT)",
+          "autores": "Arts. 794, 795 e 845 da CLT"
+        }
+      ]
+    },
+    {
+      "vinheta": "Ônus da prova e inversão dinâmica em acúmulo de função",
+      "enunciado": "Juliano ajuizou reclamação trabalhista em face de seu empregador, o Banco Mercantil S.A., postulando o pagamento de diferenças salariais decorrentes de suposto acúmulo de funções exercidas ao longo do contrato de trabalho. Na defesa, a instituição financeira negou veementemente a atribuição de tarefas estranhas ao cargo para o qual Juliano foi contratado, sustentando que todas as atividades desenvolvidas inseriam-se no escopo ordinário de suas atribuições bancárias. Instruído o feito, verificou-se ausência de prova documental específica sobre a amplitude diária das tarefas e o magistrado aplicou a distribuição dinâmica do ônus da prova, imputando exclusivamente ao empregador o encargo de comprovar a inexistência do acúmulo de função alegado pelo autor, sob o fundamento de que a empresa possuía maior facilidade de acesso aos meios de prova corporativos. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Processual do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O ônus de provar o acúmulo de função é sempre da empresa, pois trata-se de fato impeditivo, modificativo ou extintivo do direito do autor, conforme regra de distribuição estática.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A distribuição dinâmica do ônus da prova é absoluta no processo do trabalho, prevalecendo sobre as regras de distribuição estática previstas no artigo 818 da CLT.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O magistrado procedeu incorretamente ao aplicar a inversão dinâmica do ônus da prova para atribuir ao empregador o encargo de provar fato constitutivo do direito do reclamante.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A decisão do juiz está plenamente respaldada pela CLT, que autoriza a inversão automática do ônus probatório em favor do empregado em toda e qualquer demanda que envolva acúmulo de função.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Provas no Processo do Trabalho, Ônus da Prova, Perícia e Sentença"
+      ],
+      "comentario": "Gabarito: Letra C. Nos termos do artigo 818, I, da CLT, o ônus da prova incumbe ao reclamante quanto ao fato constitutivo de seu direito. O acúmulo de função constitui fato constitutivo do direito do empregado de postular o acréscimo salarial, de modo que compete ao trabalhador demonstrar o exercício habitual de atividades diversas e estranhas àquelas para as quais foi contratado. A distribuição dinâmica do ônus da prova (art. 818, § 1º, da CLT) não pode ser utilizada para transferir ao réu o encargo de provar o fato constitutivo do autor quando este era perfeitamente acessível à produção probatória pelo próprio reclamante, tampouco operar em prejuízo das regras ordinárias de encargo probatório sem observância dos requisitos legais.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho (CLT)",
+          "autores": "Art. 818, caput e incisos, da CLT"
+        }
+      ]
+    },
+    {
       "vinheta": "Princípio da Irrecorribilidade Imediata das Decisões Interlocutórias",
       "enunciado": "A sociedade empresária Metalúrgica Aço Forte Ltda. foi acionada em reclamação trabalhista ajuizada por ex-empregado. Durante a audiência inaugural, o magistrado rejeitou a preliminar de incompetência territorial arguida pela defesa e determinou a prossecução da instrução processual.\n\nInconformada com o teor da decisão interlocutória proferida pelo juízo de primeiro grau, a diretoria da empresa buscou o departamento jurídico para saber qual o recurso cabível de imediato para reformar tal decisão, considerando que a CLT adota o princípio da irrecorribilidade imediata das decisões interlocutórias.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
       "nivel": "facil",
@@ -2079,6 +2717,46 @@
       ]
     },
     {
+      "vinheta": "Custas Processuais no Processo do Trabalho",
+      "enunciado": "A sociedade empresária Metalúrgica Aço Forte Ltda. teve sua reclamação trabalhista julgada parcialmente procedente, sendo condenada ao pagamento de verbas rescisórias e ao recolhimento de custas processuais fixadas na sentença em R$ 400,00, calculadas sobre o valor arbitrado à condenação de R$ 20.000,00.\n\nPretendendo interpor Recurso Ordinário, o departamento jurídico da empresa realizou o recolhimento das custas processuais mediante o Documento de Arrecadação de Receitas Federais (DARF) comum, em vez de utilizar a Guia de Recolhimento da União (GRU Judicial), conforme exigido pelas normas regulamentares vigentes na Justiça do Trabalho, inexistindo comprovante de erro intransponível na emissão da guia correta.\n\nDiante dessa situação hipotética, considerando expressamente a incidência subsidiária das normas do Código de Processo Civil e o entendimento sumulado do Tribunal Superior do Trabalho acerca da regularização do preparo, assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "facil",
+      "area": "Direito Processual do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O recolhimento das custas processuais mediante guia inadequada, como o DARF, caracteriza deserção imediata e insuperável do recurso, vedada a concessão de prazo para regularização.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O recurso será conhecido de imediato pelo Tribunal Regional do Trabalho, pois a utilização de guia incorreta para o pagamento de custas processuais constitui mera irregularidade formal que dispensa qualquer comprovação posterior.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A empresa poderá sanar o vício do preparo diretamente na tribuna, no momento do julgamento oral do Recurso Ordinário pelo Tribunal Regional do Trabalho.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O relator deve conceder o prazo de 5 dias para que a recorrente comprove o recolhimento das custas utilizando a Guia de Recolhimento da União (GRU Judicial) correta.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Recursos Trabalhistas, Prazos e Depósito Recursal / Garantia do Juízo"
+      ],
+      "comentario": "Gabarito: Letra D. Nos termos da jurisprudência consolidada do Tribunal Superior do Trabalho, em harmonia com a regra do CPC aplicada subsidiariamente, a utilização de guia inadequada para o recolhimento das custas processuais não enseja o imediato não conhecimento do recurso por deserção. Impõe-se ao relator a obrigação de conceder o prazo de 5 dias para que o recorrente realize a comprovação do recolhimento utilizando a Guia de Recolhimento da União correta. Desse modo, está incorreta a assertiva que aponta a deserção imediata e insuperável sem oportunidade de saneamento, bem como a que considera o ato irrelevante a ponto de dispensar a substituição da guia ou a que transfere a regularização para o momento do julgamento oral.",
+      "referencias": [
+        {
+          "titulo": "Código de Processo Civil e Instrução Normativa nº 20/2002 do TST",
+          "autores": "Artigo 1.007, § 2º, do CPC e jurisprudência do TST"
+        }
+      ]
+    },
+    {
       "vinheta": "Cabimento e Efeito Suspensivo de Agravo de Instrumento",
       "enunciado": "A sociedade empresária Metalúrgica Sidera Ltda. teve seu Recurso Ordinário julgado deserto por uma Vara do Trabalho da comarca de Betim, em virtude de um equívoco na comprovação do recolhimento do depósito recursal. Inconformada com a decisão interlocutória que negou seguimento ao apelo ordinário na origem, a empresa pretende interpor imediatamente o recurso cabível para destrancar o processo. Considerando que não houve concessão de tutela de urgência na origem e que a execução provisória é possível, os diretores procuraram você, na condição de advogado(a), para obter orientações sobre o meio impugnativo adequado e sua eficácia suspensiva. Assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
       "nivel": "medio",
@@ -2275,6 +2953,86 @@
         {
           "titulo": "Consolidação das Leis do Trabalho - CLT",
           "autores": "Artigo 899, § 11"
+        }
+      ]
+    },
+    {
+      "vinheta": "Cabimento e prazo do Recurso Ordinário em procedimento sumaríssimo",
+      "enunciado": "A sociedade empresária Alfa Comércio Ltda. foi condenada ao pagamento de verbas trabalhistas em reclamação submetida ao rito sumaríssimo perante a Vara do Trabalho, com sentença devidamente publicada e intimada às partes em expediente de sexta-feira, sem qualquer omissão de cláusula contratual ou controvérsia sobre o termo inicial do prazo processual.\n\nInconformada com a condenação, a empresa pretende interpor Recurso Ordinário visando à reforma integral do julgado de piso, questionando o prazo aplicável e a necessidade de transcrição das razões de recorrer.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Processual do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A interposição do Recurso Ordinário contra sentença proferida em rito sumaríssimo dispensa o recolhimento do depósito recursal, mas o prazo processual permanece fixado em quinze dias.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O prazo recursal aplicável ao procedimento sumaríssimo é de oito dias, mas o recurso somente será admitido se houver arguição prévia e expressa de divergência jurisprudencial.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O Recurso Ordinário no procedimento sumaríssimo deve ser interposto no prazo fatal de oito dias, cabendo fundamentação resumida, sem exigência de arguição preliminar de nulidade por cerceamento de defesa.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O prazo para a interposição do Recurso Ordinário em rito sumaríssimo é reduzido para cinco dias, exigindo-se motivação vinculada restrita a violação direta de preceito constitucional.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Recursos Trabalhistas, Prazos e Depósito Recursal / Garantia do Juízo"
+      ],
+      "comentario": "Gabarito: Letra C. O processo do trabalho adota o prazo recursal uniforme de oito dias para todos os recursos de competência das Varas do Trabalho e Tribunais Regionais do Trabalho, inclusive no procedimento sumaríssimo, conforme o artigo 895, inciso I, da CLT. O recurso ordinário em rito sumaríssimo exige fundamentação em contrariedade a súmula de jurisprudência vinculante do TST, súmula vinculante do STF ou violação direta de dispositivo da Constituição Federal, sendo admitida fundamentação resumida, sem as exigências rigorosas de divergência jurisprudencial analítica próprias do recurso de revista. As demais opções trazem prazos equivocados e exigências legais inexistentes para a espécie.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho (CLT)",
+          "autores": "Artigo 895, inciso I e § 1º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Cabimento de Agravo de Instrumento e Súmula 214 do TST",
+      "enunciado": "Em reclamação trabalhista ajuizada por Mário em face da sociedade empresária Delta Serviços S/A, o juiz do trabalho proferiu decisão interlocutória expressa rejeitando a exceção de incompetência territorial arguida pela reclamada, sem decretar a extinção do processo sem resolução do mérito nem determinar a remessa dos autos a outro juízo, ordenando o prosseguimento regular do feito perante a mesma vara.\n\nO advogado da empresa, pretendendo paralisar imediatamente os efeitos da decisão desfavorável e evitar a instrução processual no juízo considerado incompetente, consulta as regras procedimentais sobre a recorribilidade imediata de tais pronunciamentos no processo do trabalho.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Processual do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O provimento judicial que rejeita exceção de incompetência configura decisão definitiva de primeiro grau, autorizando a impetração direta de mandado de segurança como sucedâneo recursal.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Cabe a interposição imediata de Agravo de Instrumento no prazo de oito dias para o Tribunal Regional do Trabalho contra a decisão interlocutória que afasta a exceção de incompetência.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A decisão interlocutória que rejeita exceção de incompetência territorial é irrecorrível de imediato, devendo a questão ser suscitada em recurso próprio após a prolação da sentença definitiva.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A empresa poderá interpor Recurso Ordinário imediato, com pedido de efeito suspensivo, por se tratar de decisão terminativa do feito que causa prejuízo irreparável ao exercício da defesa.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Recursos Trabalhistas, Prazos e Depósito Recursal / Garantia do Juízo"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme o princípio da irrecorribilidade imediata das decisões interlocutórias no processo do trabalho, consolidado na Súmula nº 214 do TST, as decisões interlocutórias não ensejam recurso imediato, salvo nas exceções expressamente previstas, dentre as quais não se inclui a rejeição de exceção de incompetência territorial (haja vista que apenas o acolhimento com remessa dos autos autoriza impugnação imediata). Como a exceção de incompetência territorial foi rejeitada, o ato processual é irrecorrível de plano, não cabendo agravo de instrumento ou recurso ordinário imediato, devendo a matéria ser alegada em preliminar de recurso contra a decisão definitiva. O agravo de instrumento trabalhista destina-se estritamente a destrancar recursos que tiveram seguimento denegado, conforme o artigo 897, alínea 'b', da CLT.",
+      "referencias": [
+        {
+          "titulo": "Súmula nº 214 do TST",
+          "autores": "Tribunal Superior do Trabalho"
         }
       ]
     },
@@ -2491,6 +3249,94 @@
       ]
     },
     {
+      "vinheta": "Deserção em Recurso Ordinário e Recolhimento Insuficiente",
+      "enunciado": "A sociedade empresária Metalúrgica Aço Forte Ltda. teve contra si julgada totalmente procedente a reclamação trabalhista ajuizada por seu ex-empregado. Inconformada com a condenação imposta na sentença líquida, a empresa interpôs tempestivamente Recurso Ordinário, efetuando o recolhimento das custas processuais e do depósito recursal dentro do limite legal do teto vigente, mas deixou de comprovar o pagamento correto das custas por um equívoco de cálculo de seu setor financeiro que gerou uma defasagem de R$ 50,00 no valor recolhido. O relator do recurso no Tribunal Regional do Trabalho respectivo, ao constatar a insuficiência no recolhimento das custas processuais, negou seguimento de imediato ao Recurso Ordinário por deserção, sem conceder prazo prévio para a complementação do valor faltante, entendendo que a negligência da parte afasta a aplicação do benefício de regularização. Considere que não houve má-fé ou erro grosseiro na guia de recolhimento. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Processual do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A concessão de prazo para saneamento do preparo recursal deficiente é restrita exclusivamente ao depósito recursal, permanecendo irremediável a insuficiência no recolhimento das custas processuais fixadas na sentença.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A decisão do relator foi integralmente correta, pois a complementação de custas e depósito recursal é ato discricionário do magistrado, não havendo direito subjetivo da parte à concessão de prazo para sanar vício de preparo.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O relator deveria ter concedido o prazo de 5 dias para que a empresa sanasse a insuficiência do preparo, por se tratar de exigência legal aplicável às custas e ao depósito recursal.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O recolhimento insuficiente das custas processuais gera a preclusão consumativa imediata e a deserção inapelável do apelo, sendo vedada a concessão de prazo para regularização em fase recursal trabalhista por ausência de previsão legal específica.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Recursos Trabalhistas, Prazos e Depósito Recursal / Garantia do Juízo"
+      ],
+      "comentario": "Gabarito: Letra C. A jurisprudência consolidada do Tribunal Superior do Trabalho, consubstanciada no artigo 1.007, parágrafo 2º, do CPC, aplicado subsidiariamente ao processo do trabalho, e na Orientação Jurisprudencial nº 140 da SDI-1 do TST, estabelece que, em caso de recolhimento insuficiente das custas processuais ou do depósito recursal, o relator deve conceder o prazo de 5 (cinco) dias para que o recorrente comprove o complemento do valor, sob pena de deserção. A decisão que nega seguimento de imediato contraria a norma processual que visa assegurar o princípio da primazia do julgamento de mérito. As demais teses são incorretas por negarem a existência do direito subjetivo à regularização ou por tentarem restringir a aplicação do benefício apenas a uma das parcelas do preparo, o que não encontra respaldo na legislação vigente.",
+      "referencias": [
+        {
+          "titulo": "TST, Orientação Jurisprudencial nº 140 da SDI-1",
+          "autores": "Tribunal Superior do Trabalho"
+        },
+        {
+          "titulo": "Código de Processo Civil, Artigo 1.007, § 2º",
+          "autores": "Presidência da República"
+        }
+      ]
+    },
+    {
+      "vinheta": "Sustentação Oral em Agravo de Instrumento Trabalhista",
+      "enunciado": "A sociedade empresária Alpha Tecnologia Ltda. interpôs Recurso de Revista em face de acórdão proferido pelo Tribunal Regional do Trabalho, o qual teve o seu seguimento denegado pela Presidência da Corte Regional por ausência de transcendência. Inconformada com a decisão denegatória, a empresa interpôs tempestivamente Agravo de Instrumento em Recurso de Revista, almejando destrancar o seu apelo principal. O advogado constituído pela empresa, ao acompanhar a inclusão do referido Agravo de Instrumento em pauta de julgamento do órgão colegiado competente do Tribunal Superior do Trabalho, pretendeu realizar sustentação oral por ocasião da sessão presencial para convencer os Ministros da Turma sobre a viabilidade do apelo. Diante dessa situação hipotética, assinale a afirmativa correta sobre a possibilidade de sustentação oral.",
+      "nivel": "dificil",
+      "area": "Direito Processual do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O advogado somente poderá sustentar oralmente no julgamento do agravo de instrumento se a matéria ventilada envolver preliminar de nulidade processual por negativa de prestação jurisdicional, sendo vedado em casos de transcendência.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A sustentação oral é vedada em qualquer agravo no âmbito trabalhista, restringindo-se o direito de palavra apenas aos recursos ordinários e aos recursos de revista que já tenham sido admitidos.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "É cabível sustentação oral no julgamento de agravo de instrumento interposto contra decisão denegatória de recurso de revista, observadas as normas regimentais do Tribunal Superior do Trabalho.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Não é cabível sustentação oral no julgamento de agravo de instrumento em recurso de revista, visto que o referido recurso possui natureza meramente administrativa de destrancamento, sem caráter de mérito recursal.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Recursos Trabalhistas, Prazos e Depósito Recursal / Garantia do Juízo"
+      ],
+      "comentario": "Gabarito: Letra C. Nos termos do artigo 937, inciso VIII, do Código de Processo Civil, aplicado subsidiariamente ao processo do trabalho, é cabível sustentação oral no julgamento de agravo de instrumento interposto contra decisão que denega seguimento a recurso de revista. A previsão legal visa garantir a ampla defesa e o contraditório na análise do destrancamento do apelo de natureza extraordinária. As demais alternativas apresentam restrições infundadas ou proibições genéricas que contrariam o entendimento normativo e a jurisprudência atualizada do TST sobre a matéria, que reconhece a natureza de recurso do agravo de instrumento no processo do trabalho.",
+      "referencias": [
+        {
+          "titulo": "Código de Processo Civil, Artigo 937, inciso VIII",
+          "autores": "Presidência da República"
+        },
+        {
+          "titulo": "Regimento Interno do Tribunal Superior do Trabalho",
+          "autores": "TST"
+        }
+      ]
+    },
+    {
       "vinheta": "Homologação de acordo extrajudicial na Justiça do Trabalho",
       "enunciado": "A sociedade empresária Alfa e seu ex-empregado Lucas firmaram um acordo extrajudicial para quitação de verbas rescisórias, no valor total de dez mil reais, definindo em cláusula expressa o pagamento de quitação geral do contrato de trabalho e uma cláusula penal de cinquenta por cento para o caso de inadimplemento, celebrado após a vigência da Lei nº 13.467/2017.\n\nAmbas as partes peticionaram conjuntamente a homologação do negócio jurídico, sendo que a petição foi subscrita por um único advogado, que representava juridicamente tanto a empresa quanto o trabalhador no ato da celebração.\n\nDiante disso, Lucas procurou você, na qualidade de advogado, para obter esclarecimentos sobre os requisitos legais e a representação processual exigida para a validade do procedimento de jurisdição voluntária.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
       "nivel": "facil",
@@ -2687,6 +3533,50 @@
         {
           "titulo": "Consolidação das Leis do Trabalho",
           "autores": "Artigo 853 da CLT"
+        }
+      ]
+    },
+    {
+      "vinheta": "Garantia da execução e penhora",
+      "enunciado": "A sociedade empresária Metalúrgica Aço Forte Ltda. foi condenada em processo trabalhista ao pagamento de verbas rescisórias devidas a seu ex-empregado, Carlos. Após o trânsito em julgado e o início da fase de execução, a empresa foi regularmente citada para pagar o valor líquido e certo da condenação no prazo legal de 48 horas, mas quedou-se inerte, não efetuando o pagamento nem nomeando bens à penhora.\n\nDiante da ausência de manifestação voluntária da executada no prazo legal, o juiz do trabalho determinou a penhora de numerário existente em conta bancária da empresa, via sistema conveniado, para garantir a satisfação do crédito exequendo. A empresa, inconformada, busca o seu escritório alegando que a penhora de dinheiro é medida extrema que viola o princípio da menor onerosidade ao devedor.\n\nSobre o caso narrado, à luz da Consolidação das Leis do Trabalho (CLT) e da jurisprudência consolidada, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Processual do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A penhora de numerário é vedada na fase de execução trabalhista, devendo o magistrado restringir a constrição exclusivamente a bens móveis da empresa, respeitando estritamente a ordem de preferência civil.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A penhora de dinheiro em espécie ou em depósito bancário tem prioridade na gradação legal dos bens penhoráveis, sendo legítima a medida diante da inércia da executada em pagar ou garantir a execução no prazo legal.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A penhora de dinheiro só é permitida após a comprovação da exaustão total de todas as tentativas de localização de bens imóveis da executada, sob pena de violação ao devido processo legal.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O princípio da menor onerosidade ao devedor impede absolutamente que o juiz determine a penhora de numerário bancário, sendo obrigatório que a execução se processe garantindo a preservação integral do capital de giro da empresa.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Execução Trabalhista, IDPJ e Procedimentos Especiais Trabalhistas"
+      ],
+      "comentario": "Gabarito: Letra B. Nos termos do Art. 882 da CLT, combinado com o Art. 835, inciso I, do CPC (aplicado subsidiariamente ao processo do trabalho), o dinheiro, em espécie ou em depósito ou aplicação em instituição financeira, ocupa o primeiro lugar na ordem de preferência dos bens penhoráveis. A inércia do devedor após a citação autoriza a adoção imediata de medidas constritivas sobre ativos financeiros, não havendo que se falar em violação ao princípio da menor onerosidade, uma vez que a execução se dá no interesse do credor e visa à efetividade da tutela jurisdicional, além de o dinheiro equivaler ao próprio dinheiro. As demais opções ignoram a ordem legal de preferência e a natureza prioritária da constrição em dinheiro na execução trabalhista.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho (CLT)",
+          "autores": "Art. 882"
+        },
+        {
+          "titulo": "Código de Processo Civil (CPC)",
+          "autores": "Art. 835, I"
         }
       ]
     },
@@ -2891,6 +3781,86 @@
       ]
     },
     {
+      "vinheta": "Citação e Garantia da Execução Trabalhista",
+      "enunciado": "A sociedade empresária Metalúrgica Aço Nobre Ltda. foi condenada definitivamente ao pagamento de créditos trabalhistas em reclamação ajuizada por ex-empregado. Iniciada a fase de execução, o juiz determinou a expedição de mandado de citação, penhora e avaliação, com fulcro no art. 880 da CLT.\n\nIntimada da decisão de liquidação e devidamente citada para pagar a dívida em 48 horas ou garantir a execução, a empresa permaneceu inerte, sem realizar o pagamento e sem indicar bens à penhora no prazo legal.\n\nDiante da inércia da executada, o magistrado determinou de ofício a realização de pesquisa patrimonial por meio dos sistemas eletrônicos integrados disponíveis ao Poder Judiciário, logrando êxito em bloquear valores em contas correntes da devedora, sem que houvesse requerimento prévio do exequente nesse sentido.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Processual do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A atuação ex officio do magistrado na fase de execução viola o princípio dispositivo e a inércia da jurisdição, dependendo sempre de prévio requerimento do credor exequente.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O juiz agiu em estrita conformidade com a legislação trabalhista vigente ao determinar de ofício o impulso oficial na execução após o decurso do prazo para pagamento.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A penhora online realizada de ofício é nula, pois a CLT exige que a indicação de bens penhoráveis recaia primariamente sobre veículos automotores pertencentes à executada.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A ausência de pagamento em 48 horas obriga o magistrado a conceder novo prazo improrrogável de dez dias antes de qualquer constrição patrimonial forçada na esfera judicial.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Execução Trabalhista, IDPJ e Procedimentos Especiais Trabalhistas"
+      ],
+      "comentario": "Gabarito: Letra B. A execução trabalhista rege-se pelo princípio do impulso oficial, expressamente consagrado no artigo 878 da CLT, com a redação dada pela Lei nº 13.467/2017, que faculta ao juiz a adoção de medidas executórias de ofício. Portanto, escoado o prazo de 48 horas da citação sem pagamento ou garantia, o magistrado pode determinar diligências para localização de bens. As demais alternativas incorrem em erro ao afirmar a necessidade de impulso exclusivo da parte, a exigência de gradação legal voltada primariamente a veículos automotores ou a concessão de prazo inexistente na lei.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho",
+          "autores": "Artigo 878 e Artigo 880"
+        }
+      ]
+    },
+    {
+      "vinheta": "Embargos à Execução e Impugnação na Execução Trabalhista",
+      "enunciado": "Após a garantia integral da execução por meio de depósito judicial realizado pela sociedade empresária Delta Comércio de Alimentos Ltda., o juiz do trabalho abriu prazo legal para a manifestação da executada acerca dos atos expropriatórios e cálculos homologados.\n\nA empresa apresentou tempestivamente peça processual intitulada 'Impugnação à Execução', alegando excesso de execução decorrente de erro material no cômputo das horas extras e dos reflexos deferidos na sentença transitada em julgado.\n\nO exequente requereu o não conhecimento da medida, sustentando que a via processual adequada para discutir excesso de execução seria obrigatoriamente a oposição de Embargos à Execução, sob pena de preclusão.\n\nConsiderando que a CLT prevê expressamente o prazo de cinco dias para o executado apresentar sua defesa após garantida a execução, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Processual do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O magistrado deve extinguir o feito sem resolução do mérito, visto que a CLT não admite o instituto da impugnação, sendo exigida a prévia oposição de embargos de terceiro.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O recebimento da impugnação como substituta dos embargos configura nulidade processual absoluta, pois a garantia do juízo impede qualquer discussão sobre os cálculos de liquidação.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A arguição de excesso de execução é privativa de embargos à execução formalizados com a observância rigorosa do procedimento executivo comum aplicável exclusivamente às fazendas públicas.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A impugnação apresentada pela empresa é cabível e tempestiva, pois no processo do trabalho a divergência de cálculos e o excesso de execução podem ser arguidos no prazo legal após garantida a execução, aplicando-se o princípio da fungibilidade e da instrumentalidade das formas.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Execução Trabalhista, IDPJ e Procedimentos Especiais Trabalhistas"
+      ],
+      "comentario": "Gabarito: Letra D. No processo do trabalho, garantida a execução, abre-se prazo para que o executado apresente sua defesa em relação à conta ou aos atos constritivos, nos termos do art. 884 da CLT. A jurisprudência trabalhista admite a impugnação aos cálculos ou a alegação de excesso de execução, prevalecendo a instrumentalidade das formas. As demais assertivas erram ao restringir o meio de defesa de forma rígida exigindo embargos de terceiro, submeter o rito às fazendas públicas ou vedar a discussão após a garantia.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho",
+          "autores": "Artigo 884 da CLT"
+        }
+      ]
+    },
+    {
       "vinheta": "Ação Rescisória no Processo do Trabalho e termo inicial do prazo decadencial",
       "enunciado": "A sociedade empresária Metalúrgica Aço Forte S/A teve contra si transitada em julgado, em 10 de maio de 2024, uma sentença condenatória em reclamação trabalhista ajuizada por ex-empregado. Ocorre que, em 15 de março de 2026, a referida empresa logrou obter documento novo, cuja existência ignorava ao tempo do processo originário, capaz por si só de lhe assegurar pronunciamento jurisdicional favorável. Sabe-se que não houve alteração fraudulenta do fato e que a ação rescisória foi ajuizada com base no inciso VII do art. 966 do CPC.\n\nDiante da descoberta e do preenchimento de todos os pressupostos processuais, a diretoria da empresa procura o seu escritório de advocacia para saber se ainda é cabível o ajuizamento de ação rescisória e qual o marco temporal limite para a propositura da referida medida processual.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
       "nivel": "dificil",
@@ -3087,6 +4057,90 @@
         {
           "titulo": "Consolidação das Leis do Trabalho (CLT), Art. 853 e Súmula 379 do TST",
           "autores": "Presidência da República e TST"
+        }
+      ]
+    },
+    {
+      "vinheta": "Ação Rescisória no Processo do Trabalho e o Depósito Prévio",
+      "enunciado": "A sociedade empresária Metalúrgica Aço Nobre S/A teve contra si julgada procedente uma reclamação trabalhista, tornando-se definitiva a decisão de mérito com o trânsito em julgado ocorrido em 12 de março de 2025. Inconformada com a condenação imposta, que considerou violar manifestamente norma jurídica, a empresa decide ajuizar ação rescisória perante o Tribunal Regional do Trabalho competente, visando desconstituir a coisa julgada.\n\nPara o regular processamento da ação rescisória trabalhista, a direção da empresa indaga a sua assessoria jurídica sobre a exigência de recolhimento de depósito prévio, os percentuais aplicáveis e eventuais hipóteses de dispensa legal.\n\nDiante dessa situação hipotética, considerando o trânsito em julgado e a ausência de concessão de justiça gratuita à empresa, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Processual do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A exigência do depósito prévio é restrita aos empregados autores da ação rescisória, ficando os empregadores automaticamente isentos da caução em qualquer hipótese de litígio trabalhista.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O depósito prévio será de 50% sobre o valor da causa, exigível de todas as empresas independentemente de sua saúde financeira ou da eventual concessão de gratuidade de justiça.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A ação rescisória trabalhista prescinde de qualquer depósito prévio, por ser garantia fundamental de acesso à justiça, aplicando-se subsidiariamente o Código de Processo Civil de forma plena sem exigências pecuniárias.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A empresa deverá efetuar o depósito prévio no valor de 20% sobre o valor da causa, sendo dispensada da referida exigência apenas caso seja beneficiária da justiça gratuita.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Execução Trabalhista, IDPJ e Procedimentos Especiais Trabalhistas"
+      ],
+      "comentario": "Gabarito: Letra D. Conforme o artigo 836 da CLT, a ação rescisória de decisões de órgãos da Justiça do Trabalho sujeita-se ao depósito prévio de 20% do valor da causa, salvo prova de miserabilidade jurídica do autor, situação em que se concederá o benefício da justiça gratuita (o qual dispensa o recolhimento). As demais alternativas trazem preceitos equivocados: o CPC subsidiário não afasta a regra específica da CLT sobre o depósito; o percentual legal não é de 50%; e a exigência recai sobre o autor da ação rescisória, que no caso é a empresa empregadora, não havendo isenção automática para empregadores.",
+      "referencias": [
+        {
+          "titulo": "Consolidação das Leis do Trabalho",
+          "autores": "Artigo 836 da CLT"
+        }
+      ]
+    },
+    {
+      "vinheta": "Mandado de Segurança Trabalhista e Terceiro Prejudicado",
+      "enunciado": "Em execução trabalhista definitiva movida por ex-empregado em face da sociedade empresária Alfa Construções Ltda., o juízo da execução determinou expressamente a penhora de imóvel comercial pertencente à empresa Beta Empreendimentos Imobiliários S/A. A empresa Beta, que não é parte na relação processual principal e alega ser legítima proprietária do bem por meio de compra e venda anterior e de boa-fé, busca medida urgente para suspender a constrição judicial, sem que tenha interposto qualquer outra medida processual prévia.\n\nO advogado da empresa Beta consulta a legislação processual aplicável para definir se a via do mandado de segurança é adequada para impugnar o ato judicial de penhora antes de esgotados os meios ordinários ou se há óbice jurisprudencial vinculante.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Processual do Trabalho",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A Súmula nº 414, item II, do TST estabelece que, no caso de tutela provisória ou medida cautelar, cabe mandado de segurança, mas, tratando-se de penhora, o terceiro detém os embargos de terceiro como via processual própria, atraindo a incidência da Súmula nº 267 do STF.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Não cabe mandado de segurança contra ato judicial passível de reforma mediante recurso próprio, ressalvada unicamente a hipótese de terceiro prejudicado, que pode impetrá-lo independentemente de embargos.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "É cabível o mandado de segurança impetrado por terceiro contra ato judicial de penhora, desde que haja demonstração inequívoca de direito líquido e certo, sem exigência prévia de embargos de terceiro.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O terceiro estranho à execução, cujo bem foi constrito, pode valer-se diretamente do mandado de segurança, sendo totalmente dispensada a interposição de embargos de terceiro para tornar cabível a impetração.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Execução Trabalhista, IDPJ e Procedimentos Especiais Trabalhistas"
+      ],
+      "comentario": "Gabarito: Letra A. A jurisprudência pacificada do Tribunal Superior do Trabalho, consubstanciada na diretriz de que dispõe a Súmula nº 414, II, do TST, em harmonia com a Súmula nº 267 do STF, orienta que não cabe mandado de segurança contra ato judicial passível de recurso ou outro meio processual próprio. Tratando-se de penhora de bem de terceiro, a via adequada para a defesa da posse e da propriedade é a oposição de embargos de terceiro, o que afasta o cabimento do mandado de segurança, tornando falsas as afirmativas que dispensam os embargos ou autorizam a impetração ampla.",
+      "referencias": [
+        {
+          "titulo": "Súmula nº 414, item II, do Tribunal Superior do Trabalho",
+          "autores": "TST"
+        },
+        {
+          "titulo": "Súmula nº 267 do Supremo Tribunal Federal",
+          "autores": "STF"
         }
       ]
     }

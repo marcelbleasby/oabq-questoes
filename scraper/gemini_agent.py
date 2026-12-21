@@ -153,6 +153,13 @@ class GeminiAgent:
             comentario,
             flags=_re.IGNORECASE,
         ).strip()
+        # Remove referências a letras no corpo, ex: "(alternativa B)": viram falsas após o embaralhamento
+        comentario = _re.sub(
+            r"\s*\((?:alternativa|letra|op[çc][ãa]o)\s+[A-D]\)",
+            "",
+            comentario,
+            flags=_re.IGNORECASE,
+        )
         if comentario:
             comentario = f"Gabarito: Letra {letra_final_correta}. " + comentario[0].upper() + comentario[1:]
 
@@ -221,7 +228,7 @@ QUESTÕES PARA AUDITAR E RETORNAR CORRIGIDAS (retorne APENAS o array JSON válid
         bloco_ementa = f"\nEMENTA OFICIAL DO EDITAL PARA ESTE TÓPICO:\n{ementa_resolvida}\n" if ementa_resolvida else ""
         bloco_evitar = ""
         if evitar_subtemas:
-            lista_evitar = "\n".join(f"  - {s}" for s in evitar_subtemas[-20:])
+            lista_evitar = "\n".join(f"  - {s}" for s in evitar_subtemas[-60:])
             bloco_evitar = (
                 "\nSUBTEMAS E CASOS JÁ GERADOS NESTE TÓPICO (PROIBIDO REPETIR OS MESMOS ARTIGOS/SITUAÇÕES — "
                 f"EXPLORE OUTROS PONTOS DA EMENTA):\n{lista_evitar}\n"

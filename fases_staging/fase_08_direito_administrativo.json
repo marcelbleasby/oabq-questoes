@@ -4,65 +4,96 @@
   "peso_prova_1_fase": 5,
   "status": "concluida",
   "gerado_em": "2026-12-17T19:42:21.307161Z",
-  "atualizado_em": "2026-12-17T19:45:48.594090Z",
-  "meta_questoes": 90,
-  "total_questoes": 90,
+  "atualizado_em": "2026-12-21T03:47:20.116493Z",
+  "meta_questoes": 100,
+  "meta_disciplina": 100,
+  "total_questoes": 100,
   "topicos_concluidos": 6,
   "total_topicos": 6,
   "progresso_topicos": {
     "Princípios, LINDB e Organização Administrativa (Direta, Indireta e Estatais)": {
       "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "medio": 6,
+      "dificil": 6,
+      "total": 17,
+      "meta": 17,
+      "meta_por_nivel": {
+        "facil": 5,
+        "medio": 6,
+        "dificil": 6
+      }
     },
     "Poderes Administrativos e Atos Administrativos": {
       "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "medio": 6,
+      "dificil": 6,
+      "total": 17,
+      "meta": 17,
+      "meta_por_nivel": {
+        "facil": 5,
+        "medio": 6,
+        "dificil": 6
+      }
     },
     "Licitações e Contratos Administrativos (Lei nº 14.133/2021)": {
       "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "medio": 6,
+      "dificil": 6,
+      "total": 17,
+      "meta": 17,
+      "meta_por_nivel": {
+        "facil": 5,
+        "medio": 6,
+        "dificil": 6
+      }
     },
     "Serviços Públicos, Concessões, Permissões, PPPs e Agências Reguladoras": {
       "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "medio": 6,
+      "dificil": 6,
+      "total": 17,
+      "meta": 17,
+      "meta_por_nivel": {
+        "facil": 5,
+        "medio": 6,
+        "dificil": 6
+      }
     },
     "Agentes Públicos, Improbidade Administrativa e Controle": {
       "facil": 5,
-      "medio": 5,
+      "medio": 6,
       "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "total": 16,
+      "meta": 16,
+      "meta_por_nivel": {
+        "facil": 5,
+        "medio": 6,
+        "dificil": 5
+      }
     },
     "Responsabilidade Civil do Estado, Bens Públicos e Intervenção na Propriedade": {
       "facil": 5,
-      "medio": 5,
+      "medio": 6,
       "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "total": 16,
+      "meta": 16,
+      "meta_por_nivel": {
+        "facil": 5,
+        "medio": 6,
+        "dificil": 5
+      }
     }
   },
   "distribuicao_niveis": {
     "facil": 30,
-    "medio": 30,
-    "dificil": 30
+    "medio": 36,
+    "dificil": 34
   },
   "distribuicao_gabaritos": {
-    "A": 24,
-    "B": 23,
-    "D": 26,
-    "C": 17
+    "A": 26,
+    "B": 26,
+    "D": 29,
+    "C": 19
   },
   "questoes": [
     {
@@ -466,6 +497,46 @@
       ]
     },
     {
+      "vinheta": "Desconcentração e Descentralização Administrativa",
+      "enunciado": "O Estado Delta decidiu reestruturar a prestação de seus serviços de saúde. Para tanto, extinguiu uma antiga autarquia estadual e transferiu a execução direta da atividade para uma recém-criada Secretaria de Estado de Saúde, subordinada diretamente ao Governador. Paralelamente, o mesmo Estado transferiu a execução de serviços de saneamento básico para uma sociedade de economia mista sob seu controle acionário, outorgando-lhe a execução por meio de lei específica. Considerando que a autarquia possuía personalidade jurídica própria e que a Secretaria de Estado é um órgão público sem personalidade jurídica, assinale a opção que apresenta, corretamente, a orientação jurídica prestada sobre a reestruturação realizada.",
+      "nivel": "medio",
+      "area": "Direito Administrativo",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O repasse da execução dos serviços de saneamento básico para a sociedade de economia mista configura descentralização por delegação, a qual prescinde de lei específica para a criação da entidade, bastando um contrato administrativo de concessão.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A extinção da autarquia e a assunção das atribuições pela Secretaria de Estado configuram um típico processo de desconcentração administrativa, caracterizado pela criação de órgãos por meio da distribuição interna de competências.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A criação da Secretaria de Estado de Saúde para absorver as funções da autarquia extinta representa um ato de descentralização administrativa, visto que transfere a execução da atividade para uma nova entidade com personalidade jurídica própria.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A transferência da execução dos serviços de saneamento básico para a sociedade de economia mista configura desconcentração, pois ocorre a criação de uma nova pessoa jurídica integrante da administração direta.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Princípios, LINDB e Organização Administrativa (Direta, Indireta e Estatais)"
+      ],
+      "comentario": "Gabarito: Letra B. A desconcentração administrativa consiste na distribuição de competências dentro de uma mesma pessoa jurídica, criando-se órgãos públicos, o que ocorre quando atribuições são alocadas em uma Secretaria de Estado. A descentralização ocorre quando a administração transfere a execução de um serviço para outra pessoa jurídica, o que ocorre na criação ou utilização de entidades da administração indireta, como a sociedade de economia mista. A alternativa que aponta a desconcentração na criação de órgãos internos está correta. As demais alternativas falham ao confundir os institutos: a descentralização exige pessoa jurídica distinta, a sociedade de economia mista integra a administração indireta e não a direta, e a descentralização por outorga (ou técnica) exige lei específica para a criação da entidade, não se confundindo com a descentralização por delegação (ou colaboração) que ocorre por contrato ou ato administrativo.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal de 1988 e Direito Administrativo",
+          "autores": "Teoria Geral da Organização Administrativa"
+        }
+      ]
+    },
+    {
       "vinheta": "Responsabilidade do agente público e LINDB",
       "enunciado": "O Município Gama implementou um complexo programa de revitalização urbana coordenado pelo Secretário Municipal de Obras, Frederico. Durante a execução, constatou-se que a adoção de uma solução técnica inovadora, embora perfeitamente lícita e amparada em pareceres técnicos preliminares, resultou em sobrecusto financeiro de pequena monta em virtude de imprevistos geológicos imprevisíveis na fase de planejamento.\n\nDiante da instauração de tomada de contas para apurar suposto erro grosseiro na conduta do gestor, Frederico procurou você, na qualidade de advogado(a), para obter orientação jurídica precisa acerca dos parâmetros de responsabilização delineados na Lei de Introdução às Normas do Direito Brasileiro (LINDB).\n\nÀ luz da Lei nº 4.657/1942 (LINDB) e considerando que não houve dolo por parte do agente, assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
       "nivel": "dificil",
@@ -662,6 +733,46 @@
         {
           "titulo": "Decreto-Lei nº 200/1967",
           "autores": "Arts. 4º e 5º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Empresas Estatais, Subsidiárias e Lei nº 13.303/16",
+      "enunciado": "A sociedade de economia mista federal Delta, exploradora de atividade econômica em regime concorrencial, pretende constituir uma subsidiária para atuar em setor diverso daquele previsto em sua lei autorizativa originária, buscando expandir seus negócios no mercado internacional.\n\nPara viabilizar a operação com celeridade e evitar o trâmite legislativo prolongado, a diretoria executiva de Delta consulta o departamento jurídico sobre a possibilidade de criar a referida empresa dependente diretamente por deliberação do Conselho de Administração, sem nova autorização legal específica.\n\nConsiderando a sistemática da Lei nº 13.303/2016 e o entendimento vinculante do Supremo Tribunal Federal sobre o tema na ADI 5.624, assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "dificil",
+      "area": "Direito Administrativo",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A exigência de autorização legislativa restringe-se exclusivamente à criação da empresa matriz, sendo lícita a criação de subsidiárias e controladas por ato interno da diretoria executiva e aprovação do Tribunal de Contas competente.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A empresa estatal pode constituir livremente subsidiárias por meio de deliberação exclusiva do Conselho de Administração, desde que a nova entidade atue estritamente no mesmo setor econômico original previsto na lei da matriz.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Sendo a sociedade de economia mista exploradora de atividade econômica em regime concorrencial, dispensa-se autorização legal específica para a criação de subsidiárias, bastando a previsão genérica no estatuto social originário e registro na Junta Comercial.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A criação de subsidiárias por empresas estatais exige autorização legislativa prévia, conforme jurisprudência vinculante do Supremo Tribunal Federal, independentemente da atuação em atividade-fim ou meio.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Princípios, LINDB e Organização Administrativa (Direta, Indireta e Estatais)"
+      ],
+      "comentario": "Gabarito: Letra D. A questão aborda o regime jurídico aplicável à criação de subsidiárias de empresas estatais à luz da jurisprudência vinculante do Supremo Tribunal Federal e da Lei nº 13.303/2016. O STF firmou entendimento no julgamento da ADI 5.624 no sentido de que a criação de subsidiárias por empresas públicas e sociedades de economia mista exige sempre autorização legislativa prévia, conforme interpretação sistemática do art. 37, inciso XX, da Constituição Federal. As demais opções são falsas porque contrariam frontalmente o entendimento do STF ao admitirem a criação de subsidiárias por atos internos, deliberações de conselhos de administração ou meras previsões estatutárias genéricas, sem a indispensável autorização por lei específica.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal de 1988 e Lei nº 13.303/2016",
+          "autores": "Art. 37, XX, da CF/88 e jurisprudência vinculante do STF (ADI 5.624)"
         }
       ]
     },
@@ -987,7 +1098,7 @@
     },
     {
       "vinheta": "Extinção de atos administrativos: cassação",
-      "enunciado": "O Município Ômega concedeu licença para o funcionamento de um estabelecimento comercial de entretenimento, preenchendo o particular todos os requisitos legais exigidos à época da emissão do ato.\n\nSeis meses após o início das atividades, o proprietário do estabelecimento descumpriu reiteradamente as normas municipais de zoneamento e perturbação do sossego público fixadas na legislação local, sem que houvesse alteração legislativa superveniente.\n\nDiante da alteração fática decorrente da conduta irregular do particular, a autoridade competente determinou formalmente a extinção da licença anteriormente concedida.\n\nIncomodado com a medida, o empresário procura você para saber qual foi a forma de extinção do ato administrativo aplicada ao caso.",
+      "enunciado": "O Município Ômega concedeu licença para o funcionamento de um estabelecimento comercial de entretenimento, preenchendo o particular todos os requisitos legais exigidos à época da emissão do ato.\n\nSeis meses após o início das atividades, o proprietário do estabelecimento descumpriu reiteradamente as normas municipais de zoneamento e perturbação do sossego público fixadas na legislação local, sem que houvesse alteração legislativa superveniente.\n\nDiante da alteração fática decorrente da conduta irregular do particular, a autoridade competente determinou formalmente a extinção da licença anteriormente concedida.\n\nIncomodado com a medida, o empresário procura você para saber qual foi a forma de extinção do ato administrativo aplicada ao caso.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
       "nivel": "medio",
       "area": "Direito Administrativo",
       "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
@@ -1062,6 +1173,46 @@
         {
           "titulo": "Lei nº 8.112/1990",
           "autores": "Regime Jurídico dos Servidores Públicos da União"
+        }
+      ]
+    },
+    {
+      "vinheta": "Classificação e autoexecutoriedade dos atos administrativos",
+      "enunciado": "O Município Beta, por intermédio de seu órgão de fiscalização de posturas municipais, constatou que um estabelecimento comercial de entretenimento estava operando em flagrante desacordo com as normas de segurança contra incêndio e sem a devida renovação do alvará de funcionamento anual, conforme expressamente exigido pela legislação local aplicável.\n\nDiante da situação de risco iminente à integridade física de dezenas de frequentadores, os fiscais determinaram a imediata interdição parcial do local, sem prévia oitiva do proprietário ou autorização judicial prévia, amparados na autoexecutoriedade inerente ao ato administrativo praticado.\n\nInconformado com a medida sumária, o proprietário do estabelecimento procurou você, na qualidade de advogado(a), para prestar-lhe a devida orientação jurídica acerca da validade da atuação estatal.\n\nConsiderando os atributos e as espécies de atos administrativos, assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "medio",
+      "area": "Direito Administrativo",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A interdição é plenamente válida e decorre da autoexecutoriedade, atributo que dispensa prévia autorização judicial para atos restritivos praticados em situação de urgência e risco iminente.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A atuação do Fisco municipal consubstancia ato administrativo negocial, cuja execução forçada depende obrigatoriamente de chancela judicial prévia, dada a presunção de veracidade absoluta que milita em favor do administrado.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O ato administrativo de interdição carece de eficácia imediata por violar a ampla defesa, sendo imprescindível o prévio ajuizamento de ação cautelar pelo Município para cessar as atividades comerciais irregulares.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A medida de interdição é nula de pleno direito por ter sido praticada sem o contraditório prévio, elemento essencial e indissociável de toda e qualquer manifestação de império da Administração Pública, sem exceções.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Poderes Administrativos e Atos Administrativos"
+      ],
+      "comentario": "Gabarito: Letra A. A atuação da Administração Pública que restringe ou condiciona o exercício de atividades particulares em prol do interesse público pauta-se nos atributos do ato administrativo, com destaque para a autoexecutoriedade. Este atributo permite que o poder público execute suas próprias decisões e medidas por meios diretos de coação, sem a necessidade de prévia autorização judicial, especialmente em situações de urgência ou risco iminente, como no caso de estabelecimentos operando sem segurança contra incêndio. O contraditório e a ampla defesa, nos atos de polícia praticados em caráter urgente, podem ser exercidos de forma diferida ou posterior, não invalidando a medida sumária. As demais opções são incorretas por exigirem indevidamente chancela judicial prévia, afirmarem falsamente que a presunção de veracidade milita em favor do administrado ou condicionarem a validade do ato à observância prévia do contraditório em cenário de risco imediato à coletividade.",
+      "referencias": [
+        {
+          "titulo": "Jurisprudência consolidada do STF e Doutrina de Direito Administrativo",
+          "autores": "Atributos do ato administrativo (Imperatividade, Presunção de Legitimidade e Autoexecutoriedade)"
         }
       ]
     },
@@ -1262,6 +1413,50 @@
         {
           "titulo": "Lei nº 9.873/1999",
           "autores": "Artigo 1º, § 1º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Teoria das nulidades nos atos administrativos e inexistência de convalidação em vícios de finalidade",
+      "enunciado": "O Município Gama editou um decreto autônomo de desapropriação por utilidade pública de um vasto terreno urbano para a implantação de um parque ecológico municipal. O ato foi formalmente assinado pelo Prefeito, respeitando todos os requisitos de competência e a forma legal exigida para espécies normativas da mesma natureza. Contudo, o relatório técnico interno e o laudo de vistoria anexados ao processo administrativo demonstraram de forma inequívoca que a verdadeira intenção do chefe do Executivo municipal era afastar um desafeto político da disputa eleitoral iminente, inviabilizando o projeto imobiliário privado que ali seria construído. Desejando sanar o vício, a Procuradoria Jurídica sugeriu a emissão de um despacho ratificador para escoimar a ilegalidade apontada. O ato administrativo não foi objeto de qualquer processo judicial prévio. Diante de tal conjuntura, o proprietário do imóvel atingido procurou você, na qualidade de advogado(a), para prestar a devida orientação jurídica acerca da viabilidade de saneamento do ato. Sobre o caso narrado, à luz da teoria geral dos atos administrativos, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Administrativo",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A motivação falsa constante no processo administrativo gera apenas irregularidade formal passível de convalidação retroativa, pois o motivo é elemento discricionário do ato, não afetando a validade do decreto.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O ato comporta convalidação integral por meio de despacho ratificador emitido pelo próprio Prefeito, uma vez que o vício de finalidade é considerado sanável por ato administrativo discricionário.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O ato administrativo em questão é absolutamente insanável, por ostentar vício insanável relativo ao elemento finalidade, consubstanciado no desvio de poder.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Tratando-se de ato praticado com desvio de finalidade, o vício é considerado de natureza meramente formal, permitindo a sua conversão em ato de restrição menor por decisão da autoridade hierarquicamente superior.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Poderes Administrativos e Atos Administrativos"
+      ],
+      "comentario": "Gabarito: Letra C. O ato administrativo praticado com desvio de finalidade ocorre quando a autoridade pratica o ato visando a fim diverso daquele previsto na lei ou exigido pelo interesse público. Conforme a doutrina majoritária e a interpretação do artigo 55 da Lei nº 9.784/99, a convalidação só é admitida quando os vícios forem sanáveis, o que exclui expressamente os atos que apresentam defeitos nos elementos finalidade e motivo (quando este for inexistente ou falso). O desvio de finalidade corrompe o elemento finalidade do ato administrativo de forma absoluta, tornando-o nulo e incapaz de saneamento por meio de ratificação. As demais proposições estão incorretas pois sugerem erroneamente a possibilidade de saneamento de um vício de finalidade, classificam indevidamente o desvio de finalidade como vício formal ou ignoram que a finalidade é um elemento sempre vinculado em toda a atuação da Administração Pública, não sendo passível de convalidação.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.784/1999",
+          "autores": "Artigo 55"
+        },
+        {
+          "titulo": "Jurisprudência do Superior Tribunal de Justiça (STJ)",
+          "autores": "Teoria dos Atos Administrativos e Nulidades"
         }
       ]
     },
@@ -1666,6 +1861,46 @@
       ]
     },
     {
+      "vinheta": "Bens públicos, afetação e desafetação na Lei nº 14.133/2021",
+      "enunciado": "O Município Gama pretendia alienar um imóvel de sua propriedade que se encontrava classificado legalmente como bem público dominical, adquirido por meio de dação em pagamento, sem destinação pública específica conferida pela administração. O imóvel está devidamente avaliado e o procedimento de alienação será conduzido pela administração direta. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Administrativo",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Município Gama poderá realizar a alienação do bem imóvel dominical por meio de concorrência ou leilão, sendo prescindível a realização de avaliação prévia e autorização legislativa específica, visto que o bem não possui afetação pública.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A modalidade licitatória exigida para a alienação de bens imóveis é obrigatoriamente a concorrência, sendo vedada a utilização de leilão, ainda que o bem tenha sido adquirido por dação em pagamento.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Tratando-se de bem público dominical, a sua alienação dispensa a licitação, bastando o decreto do Chefe do Executivo Municipal para a transferência dominial, desde que haja autorização legislativa prévia.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A alienação de bens imóveis da Administração Pública direta exige autorização legislativa e avaliação prévia, sendo o leilão a modalidade licitatória adequada para bens imóveis adquiridos por dação em pagamento.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Licitações e Contratos Administrativos (Lei nº 14.133/2021)"
+      ],
+      "comentario": "Gabarito: Letra D. A alienação de bens imóveis da Administração Pública direta, autárquica e fundacional exige, nos termos do art. 76, inciso I, da Lei nº 14.133/2021, autorização legislativa e avaliação prévia. A modalidade licitatória regra para imóveis é a concorrência, contudo, o leilão é expressamente admitido para a alienação de bens imóveis adquiridos por procedimentos judiciais ou dação em pagamento. As teses que dispensam a avaliação prévia ou a autorização legislativa violam o princípio da legalidade e o rito estrito da Lei nº 14.133/2021. A tese que dispensa a licitação para bens dominicais é juridicamente insustentável, pois a natureza dominical não exime o ente público do dever de licitar, salvo nas hipóteses específicas de dispensa ou inexigibilidade previstas em lei. Por fim, a vedação ao leilão para imóveis adquiridos por dação em pagamento contraria a literalidade do art. 76, § 1º, inciso II, da referida norma.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 14.133/2021",
+          "autores": "Art. 76, inciso I, alínea 'b' e § 1º, inciso II"
+        }
+      ]
+    },
+    {
       "vinheta": "Diálogo Competitivo",
       "enunciado": "O Município Alfa decidiu implementar uma inovadora plataforma tecnológica integrada de gestão urbana e mobilidade, cuja complexidade técnica e inovação exigiam o desenvolvimento de soluções alternativas que não estavam disponíveis no mercado de forma padronizada.\n\nPara definir a melhor solução e alcançar a contratação mais vantajosa, a comissão de contratação instaurou o procedimento de diálogo competitivo, estabelecendo fases sucessivas de debates com as licitantes pré-qualificadas até a identificação da alternativa adequada.\n\nDiante da necessidade de assegurar a lisura do procedimento, os licitantes consultaram você, como advogado especialista, sobre a divulgação das propostas apresentadas por concorrentes durante os debates.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada sobre o sigilo das propostas no diálogo competitivo.",
       "nivel": "dificil",
@@ -1862,6 +2097,46 @@
         {
           "titulo": "Lei nº 14.133/2021",
           "autores": "Artigos 138 e 140"
+        }
+      ]
+    },
+    {
+      "vinheta": "Reequilíbrio econômico-financeiro e álea extraordinária na Lei nº 14.133/2021",
+      "enunciado": "A sociedade empresária Omega Engenharia celebrou contrato administrativo com o Departamento de Estradas de Rodagem do Estado Beta, sob o regime da Lei nº 14.133/2021, para a execução de obra rodoviária de grande vulto, precedida de matriz de alocação de riscos estipulada em edital, na qual constava expressamente a alocação dos riscos geológicos ordinários à contratada, sem prever, todavia, bolsões de rocha duríssima em profundidades atípicas.\n\nDurante a execução da fundação estrutural, sobreveio situação geológica totalmente atípica e imprevisível, consistente em bolsões de rocha duríssima não detectados nas sondagens preliminares fornecidas pela administração, elevando substancialmente o custo e o prazo original pactuados. A construtora requereu formalmente o restabelecimento do equilíbrio econômico-financeiro por álea econômica extraordinária, o qual foi indeferido pela autoridade competente sob o argumento de que a matriz de riscos atribuía à contratada o risco genérico de imprevistos na fase de fundação.\n\nInconformada com o óbice administrativo ao reequilíbrio, a diretoria da Omega Engenharia procurou você, na qualidade de advogado(a) especialista, para obter a devida orientação jurídica acerca da viabilidade do pleito.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Administrativo",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O reequilíbrio econômico-financeiro por álea extraordinária exige necessariamente a prévia rescisão consensual do ajuste por mútuo acordo, sendo vedada a repactuação de contratos vigentes de obras públicas de engenharia.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A matriz de alocação de riscos possui caráter absoluto na nova lei de licitações, impedindo qualquer revisão contratual por fatos supervenientes, ainda que de natureza imprevisível e exterior à vontade das partes.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O risco geológico inerente a obras subterrâneas pertence sempre à álea ordinária do negócio, cabendo exclusivamente à empresa contratada suportar todo e qualquer prejuízo decorrente de falhas nas sondagens iniciais.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A álea geológica extraordinária não alocada expressamente na matriz de riscos à contratada confere direito ao reequilíbrio econômico-financeiro, sendo nula cláusula genérica que transfira riscos imprevisíveis ao contratado.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Licitações e Contratos Administrativos (Lei nº 14.133/2021)"
+      ],
+      "comentario": "Gabarito: Letra D. Nos termos da Lei nº 14.133/2021, o contrato administrativo que rege a execução de obras e serviços deve observar a matriz de alocação de riscos, a qual deve repartir objetivamente os riscos entre as partes. Contudo, eventos imprevisíveis ou de consequências incalculáveis, como intercorrências geológicas extraordinárias não previstas e não alocadas expressamente como responsabilidade do contratado na matriz de riscos, caracterizam álea econômica extraordinária, legitimando o direito ao reequilíbrio econômico-financeiro do contrato. Cláusulas genéricas de transferência integral de riscos incomensuráveis ou de álea extraordinária são consideradas nulas por violarem a comutatividade e o equilíbrio da avença administrativa.\n\nA assertiva que defende o caráter absoluto da matriz de riscos está incorreta porque a lei admite a revisão quando o evento superveniente ultrapassar a álea alocada. A opção que atribui o risco geológico integralmente à contratada erra ao ignorar que falhas graves em dados preliminares fornecidos pela própria Administração que gerem surpresa geológica configuram fato extraordinário. Por fim, a alternativa que condiciona o reequilíbrio à rescisão contratual é flagrantemente falsa, visto que a repactuação e a revisão visam justamente à manutenção e continuidade do contrato vigente, e não à sua extinção.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 14.133/2021",
+          "autores": "Artigos 103 e 124, inciso II, alínea 'd'"
         }
       ]
     },
@@ -2266,6 +2541,46 @@
       ]
     },
     {
+      "vinheta": "Extinção da concessão e rescisão contratual",
+      "enunciado": "O Município Gama celebrou contrato de concessão de serviço público com a sociedade empresária Delta. Após cinco anos de execução regular, a concessionária acumulou reiterados prejuízos financeiros operacionais e restou formalmente caracterizada a inexecução parcial e injustificada de obrigações contratuais essenciais estipuladas no edital e no ajuste.\n\nDiante da gravidade da situação fática e da recalcitrância da concessionária em sanar as falhas apontadas em processo administrativo regular, a municipalidade pretende adotar o meio adequado para o desfazimento do vínculo negocial.\n\nIncomodada com a iminência da perda da delegação sem recebimento imediato de indenização por investimentos não amortizados, a diretoria da empresa procura você, na qualidade de advogado(a), para consulta.\n\nConsiderando as disposições da Lei nº 8.987/1995 acerca das formas de extinção da concessão, assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "medio",
+      "area": "Direito Administrativo",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A extinção contratual decorrente de culpa da concessionária configura a rescisão amigável, modalidade que prescinde de processo administrativo e gera direito automático à indenização integral de lucros cessantes futuros.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A retomada do serviço pelo poder concedente em virtude de descumprimento contratual caracteriza a encampação, instituto que decorre exclusivamente de razões de interesse público e exige prévia autorização legislativa e indenização.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A extinção do contrato por inadimplemento culposo da concessionária configura o instituto da caducidade, a qual deve ser declarada por decreto do Poder Executivo municipal, após apuração em processo administrativo assegurado o contraditório e a ampla defesa.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O desfazimento da avença por falta imputável à concessionária exige obrigatoriamente prévia autorização judicial por meio de ação civil pública, sendo vedada a decretação unilateral de caducidade pela Administração Pública.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Serviços Públicos, Concessões, Permissões, PPPs e Agências Reguladoras"
+      ],
+      "comentario": "Gabarito: Letra C. A caducidade é a forma de extinção da concessão decorrente de inadimplemento culposo da concessionária (inexecução total ou parcial das obrigações), devendo ser declarada por decreto do Poder Executivo, após processo administrativo em que fique assegurado o direito de ampla defesa, conforme expressamente prevê o Art. 38 da Lei nº 8.987/1995. A encampação, por sua vez, ocorre exclusivamente por razões de interesse público, mediante lei autorizativa específica e prévia indenização, não se confundindo com o inadimplemento contratual. A decretação de caducidade é ato administrativo formal que prescinde de prévia autorização judicial, sendo exercida no âmbito da autotutela. Por fim, a rescisão decorre de descumprimento das normas contratuais por parte do poder concedente, e não da concessionária.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.987/1995",
+          "autores": "Art. 37, 38 e 39"
+        }
+      ]
+    },
+    {
       "vinheta": "Extinção da concessão e caducidade por inadimplemento",
       "enunciado": "O Estado Beta celebrou contrato de concessão comum de serviço público rodoviário com a sociedade empresária Via Expressa S/A, com prazo determinado de 20 anos. Após três anos de execução, fiscais da agência reguladora estadual constataram reiteradas falhas na manutenção da malha viária e descumprimento injustificado de metas de investimentos previstas no edital.\n\nDiante da gravidade da situação, o órgão regulador instaurou processo administrativo para apurar a inexecução total ou parcial do contrato, assegurando à concessionária o direito de ampla defesa. No relatório final, a comissão processante recomendou a decretação da caducidade da concessão.\n\nInconformada com a possibilidade de perda da delegação, a direção da empresa procurou você para, na qualidade de advogado(a), prestar-lhe a devida orientação jurídica.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada à luz da Lei nº 8.987/1995.",
       "nivel": "dificil",
@@ -2462,6 +2777,46 @@
         {
           "titulo": "Direito Administrativo Doutrinário",
           "autores": "Classificação dos Serviços Públicos - Uti universi vs Uti singuli"
+        }
+      ]
+    },
+    {
+      "vinheta": "Extinção da concessão e revertibilidade de bens",
+      "enunciado": "O Município Delta celebrou contrato de concessão comum de serviço público com a sociedade empresária Omega S/A, com prazo de vigência de trinta anos. Constou expressamente do edital e do contrato que todos os bens reversíveis, adquiridos pela concessionária para a execução do serviço, retornarão ao poder concedente ao término da avença.\n\nDurante a execução contratual, a concessionária adquiriu diversos bens móveis essenciais e autônomos para a prestação adequada do serviço, e pretendeu oferecer tais bens em garantia real de financiamento bancário contraído para expandir suas atividades privadas, sem a prévia e expressa autorização do poder concedente.\n\nDiante da recusa da instituição financeira em liberar o crédito sem a garantia, o diretor da sociedade empresária procurou você para, na qualidade de advogado(a), prestar-lhe a devida orientação jurídica acerca da validade e dos limites legais sobre os bens vinculados à concessão.\n\nConsiderando o regime jurídico das concessões de serviços públicos previsto na Lei nº 8.987/1995, assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "dificil",
+      "area": "Direito Administrativo",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A vinculação dos bens reversíveis ao serviço público impede a sua alienação ou oneração livre, sendo imprescindível a prévia e expressa autorização do poder concedente para que possam ser dados em garantia de financiamento.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A Lei nº 8.987/1995 proíbe absolutamente e sob qualquer condição que bens reversíveis vinculados a concessões de serviços públicos sejam dados em garantia a empréstimos bancários contraídos pela concessionária, mesmo havendo concordância prévia do poder concedente.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Os bens reversíveis adquiridos pela concessionária integram o seu patrimônio particular com plena autonomia dominial, sendo lícita a livre constituição de garantia real e alienação fiduciária sobre eles, independentemente de anuência do poder concedente.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A prerrogativa de oneração de bens reversíveis é exclusiva e privativa do poder concedente, vedando-se por completo à concessionária a celebração de contratos de financiamento lastreados no acervo material utilizado na execução do serviço público delegado.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Serviços Públicos, Concessões, Permissões, PPPs e Agências Reguladoras"
+      ],
+      "comentario": "Gabarito: Letra A. A tese jurídica correta fundamenta-se no Art. 28 da Lei nº 8.987/1995, que estabelece que as concessionárias poderão dar em garantia dos financiamentos obtidos para a execução de obras e serviços os direitos decorrentes da concessão, bem como os bens vinculados ao serviço, desde que haja prévia e expressa autorização do poder concedente. Os bens reversíveis não perdem sua destinação pública essencial, o que justifica a restrição à sua livre oneração. As demais teses são incorretas porque a lei não proíbe absolutamente a garantia caso haja anuência, tampouco confere total liberdade à concessionária para onerá-los sem a referida autorização estatal ou atribui tal oneração com exclusividade ao poder concedente, visto que a titularidade da execução e dos bens afetados envolve a atuação da concessionária autorizada.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 8.987/1995",
+          "autores": "Artigo 28"
         }
       ]
     },
@@ -2737,7 +3092,7 @@
       "topicos": [
         "Agentes Públicos, Improbidade Administrativa e Controle"
       ],
-      "comentario": "Gabarito: Letra D. Nos termos do art. 174 da Lei nº 8.112/90, o processo disciplinar poderá ser revisto a qualquer tempo, a pedido ou de ofício, quando se formarem cabais fatos novos ou circunstâncias suscetíveis de justificar a inocência do punido ou a inadequação da penalidade aplicada. A legislação estatutária também consagra expressamente o princípio da proibição da reformatio in pejus no âmbito revisional, vedando o agravamento da pena. O prazo decadencial não se aplica para a revisão (afastando a alternativa B), o interessado tem legitimidade para deflagrar o pedido (afastando a C) e é vedada a agravação da penalidade (afastando a D).",
+      "comentario": "Gabarito: Letra D. Nos termos do art. 174 da Lei nº 8.112/90, o processo disciplinar poderá ser revisto a qualquer tempo, a pedido ou de ofício, quando se formarem cabais fatos novos ou circunstâncias suscetíveis de justificar a inocência do punido ou a inadequação da penalidade aplicada. A legislação estatutária também consagra expressamente o princípio da proibição da reformatio in pejus no âmbito revisional, vedando o agravamento da pena. A tese de que a revisão constitui faculdade exclusiva da autoridade instauradora é falsa. A tese de que o pedido está sujeito ao prazo decadencial de cinco anos é falsa. A tese de que a comissão poderá agravar a penalidade é falsa.",
       "referencias": [
         {
           "titulo": "Lei nº 8.112/1990",
@@ -2817,7 +3172,7 @@
       "topicos": [
         "Agentes Públicos, Improbidade Administrativa e Controle"
       ],
-      "comentario": "Gabarito: Letra A. Nos termos da Lei nº 12.846/2013 (Lei Anticorrupção), o acordo de leniência celebrado com a pessoa jurídica que colabora com as investigações pode resultar na isenção de determinadas sanções (como a publicação extraordinária e a proibição de receber incentivos/financiamentos públicos) e na atenuação da multa, mas jamais afasta a obrigação de integral reparação do dano causado (o que torna a alternativa A falsa). A competência para o acordo na esfera federal inclui os órgãos do Poder Executivo, como a CGU (tornando a C falsa). O acordo não estende automaticamente efeitos civis ou penais de imunidade às pessoas físicas dirigentes sem observância dos requisitos próprios (tornando a D falsa).",
+      "comentario": "Gabarito: Letra A. Nos termos da Lei nº 12.846/2013 (Lei Anticorrupção), o acordo de leniência celebrado com a pessoa jurídica que colabora com as investigações pode resultar na isenção de determinadas sanções (como a publicação extraordinária e a proibição de receber incentivos/financiamentos públicos) e na atenuação da multa, mas jamais afasta a obrigação de integral reparação do dano causado. A tese de que a competência exclusiva é do Ministério Público Federal é falsa. A tese de que a celebração isenta de todas as sanções e da reparação do dano é falsa. A tese de que impede a propositura de ação de improbidade estendendo imunidade a pessoas físicas é falsa.",
       "referencias": [
         {
           "titulo": "Lei nº 12.846/2013",
@@ -2862,6 +3217,50 @@
         {
           "titulo": "Constituição da Federal de 1988 e Jurisprudência do STF",
           "autores": "Art. 5º, XIII, e Súmula Vinculante nº 49 do STF"
+        }
+      ]
+    },
+    {
+      "vinheta": "Controle Administrativo e Prescrição - Lei 9.784/99",
+      "enunciado": "No âmbito do Estado Alfa, a Secretaria de Estado da Saúde concedeu licença para tratamento de saúde a um servidor público estadual com base em laudo pericial que, posteriormente, constatou-se conter vício insanável de falsidade material e ideológica, arquitetada pelo próprio beneficiário com o intuito de burlar o regime de frequência, conforme expressamente certificado no procedimento de apuração interna. Após cinco anos e meio da concessão do ato eivado de ilegalidade, a autoridade competente instaurou processo administrativo para anular a concessão da licença e determinar a reposição ao erário dos valores percebidos indevidamente pelo agente, que já se encontra plenamente integrado ao serviço. Inconformado com a investida da administração, o servidor procurou você, na qualidade de advogado(a), para obter orientação jurídica a respeito da pretensão estatal de desfazimento do ato e da cobrança retroativa. Diante dessa situação hipotética, à luz da Lei nº 9.784/1999 e da jurisprudência consolidada do Supremo Tribunal Federal, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Administrativo",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A administração pública estadual decaiu do direito de anular o ato concessivo, porquanto já transcorrido o prazo quinquenal previsto na legislação de regência, regra que subsiste de forma absoluta ainda que comprovada a má-fé do beneficiário.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O prazo decadencial para a anulação de atos administrativos de que decorram efeitos favoráveis não se opera quando comprovada a má-fé do administrado, permitindo o desfazimento do ato a qualquer tempo pela Administração.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O Estado Alfa poderá anular o ato viciado no prazo decadencial de até dez anos, aplicando-se obrigatoriamente o prazo prescricional geral do direito civil por analogia, mesmo diante da comprovada má-fé do servidor público.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A anulação do ato administrativo dependerá necessariamente de prévia autorização judicial, pois, ultrapassado o interregno de cinco anos, a autotutela administrativa extingue-se de forma absoluta e irremediável, impedindo qualquer ato revisional na esfera interna.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Agentes Públicos, Improbidade Administrativa e Controle"
+      ],
+      "comentario": "Gabarito: Letra B. A questão aborda o poder de autotutela da Administração Pública e o prazo decadencial para anulação de atos administrativos favoráveis previstos na Lei nº 9.784/1999. Conforme o art. 54 da referida lei, o direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em 5 anos, contados da data em que foram tomados, salvo comprovada má-fé. A jurisprudência dos Tribunais Superiores sedimentou o entendimento de que, estando presente a má-fé do beneficiário — como no caso da falsificação documental arquitetada pelo próprio servidor —, o prazo decadencial quinquenal não é aplicável, podendo a Administração anular o ato ilegal a qualquer tempo. São incorretas as assertivas que afirmam a incidência da decadência mesmo com má-fé, que aplicam o prazo decenal civilista ou que condicionam a anulação à prévia tutela judicial.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.784/1999",
+          "autores": "Artigo 54"
+        },
+        {
+          "titulo": "Supremo Tribunal Federal",
+          "autores": "Jurisprudência pacificada sobre autotutela e má-fé"
         }
       ]
     },
@@ -3482,6 +3881,46 @@
         {
           "titulo": "Jurisprudência do STJ",
           "autores": "Indenizabilidade em servidão administrativa de passagem de energia"
+        }
+      ]
+    },
+    {
+      "vinheta": "Afetação de bem público e desafetação",
+      "enunciado": "O Município Ômega construiu, na década de 1980, um amplo mercado municipal em terreno de sua propriedade, o qual passou a ser utilizado diariamente por dezenas de comerciantes locais e pela população em geral para o abastecimento público. Com o passar dos anos e a descentralização comercial, o prédio entrou em desuso gradual, restando totalmente abandonado e sem nenhuma atividade mercantil há mais de cinco anos, inexistindo no ordenamento local lei específica anterior autorizando a mudança de destinação.\n\nPretendendo conferir utilidade econômica à área central e arrecadar recursos, o Chefe do Poder Executivo municipal editou decreto declarando a desafetação do bem e, em seguida, encaminhou projeto de lei à Câmara Municipal para autorizar a sua alienação onerosa. Um grupo de antigos permissionários ajuizou questionamento administrativo argumentando que o imóvel continuaria afetado pelo uso público originário.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Administrativo",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Os bens públicos de uso especial ou dominicais podem ser desafetados por simples decreto do Chefe do Poder Executivo, prescindindo de lei autorizativa específica para a posterior alienação onerosa pelo município.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A desativação fática e o abandono prolongado de um bem público não bastam para consumar a sua desafetação, exigindo-se manifestação formal do Poder Público e observância do devido processo legal administrativo.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O mercado municipal, por integrar a categoria dos bens de uso comum do povo originariamente, ostenta caráter perpétuo e inalienável em qualquer hipótese, sendo juridicamente impossível a sua desafetação por ato administrativo.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A mera paralisação das atividades mercantis e o desuso prolongado do mercado municipal operam a desafetação tácita do bem público, tornando-o imediatamente passível de alienação por ato exclusivo do Executivo.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Responsabilidade Civil do Estado, Bens Públicos e Intervenção na Propriedade"
+      ],
+      "comentario": "Gabarito: Letra B. A afetação e a desafetação de bens públicos constituem institutos de direito administrativo regidos pelo princípio da solenidade das formas. Segundo a jurisprudência pacificada do Superior Tribunal de Justiça (STJ) e a doutrina dominante, o mero desuso, a paralisação das atividades ou o abandono fático de um bem público não operam a sua desafetação tácita, sendo inadmitida essa forma no ordenamento jurídico brasileiro. Os bens públicos possuem destinação vinculada, de modo que a modificação do regime jurídico para bem dominical exige ato formal idôneo da Administração Pública. A tese correta aponta que a simples paralisação fática não supre a exigência de manifestação formal e regularidade procedimental. As alternativas concorrentes estão incorretas porque: admitem a inconstitucional tese de desafetação tácita por mero desuso; ignoram a exigência cumulativa de lei autorizativa específica e licitação (salvo exceções legais) para a alienação de bens públicos imóveis; e sustentam uma inalienabilidade absoluta infundada, visto que, uma vez desafetados formalmente, os bens públicos passam à categoria de dominicais e podem ser alienados desde que atendidos os requisitos legais.",
+      "referencias": [
+        {
+          "titulo": "Código Civil e Lei nº 14.133/2021",
+          "autores": "Jurisprudência consolidada do STJ sobre afetação e desafetação de bens públicos"
         }
       ]
     },

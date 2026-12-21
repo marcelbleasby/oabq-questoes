@@ -4,65 +4,96 @@
   "peso_prova_1_fase": 6,
   "status": "concluida",
   "gerado_em": "2026-12-17T19:32:39.689710Z",
-  "atualizado_em": "2026-12-17T19:35:41.569492Z",
-  "meta_questoes": 90,
-  "total_questoes": 90,
+  "atualizado_em": "2026-12-21T03:45:14.409943Z",
+  "meta_questoes": 100,
+  "meta_disciplina": 100,
+  "total_questoes": 100,
   "topicos_concluidos": 6,
   "total_topicos": 6,
   "progresso_topicos": {
     "Inquérito Policial, Acordo de Não Persecução Penal e Ação Penal": {
       "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "medio": 6,
+      "dificil": 6,
+      "total": 17,
+      "meta": 17,
+      "meta_por_nivel": {
+        "facil": 5,
+        "medio": 6,
+        "dificil": 6
+      }
     },
     "Jurisdição e Competência Processual Penal": {
       "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "medio": 6,
+      "dificil": 6,
+      "total": 17,
+      "meta": 17,
+      "meta_por_nivel": {
+        "facil": 5,
+        "medio": 6,
+        "dificil": 6
+      }
     },
     "Teoria Geral da Prova, Cadeia de Custódia, Provas Ilícitas e Provas em Espécie": {
       "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "medio": 6,
+      "dificil": 6,
+      "total": 17,
+      "meta": 17,
+      "meta_por_nivel": {
+        "facil": 5,
+        "medio": 6,
+        "dificil": 6
+      }
     },
     "Prisão em Flagrante, Audiência de Custódia, Preventiva, Temporária e Cautelares": {
       "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "medio": 6,
+      "dificil": 6,
+      "total": 17,
+      "meta": 17,
+      "meta_por_nivel": {
+        "facil": 5,
+        "medio": 6,
+        "dificil": 6
+      }
     },
     "Procedimentos Comuns, JECRIM, Tribunal do Júri e Nulidades Processuais Penais": {
       "facil": 5,
-      "medio": 5,
+      "medio": 6,
       "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "total": 16,
+      "meta": 16,
+      "meta_por_nivel": {
+        "facil": 5,
+        "medio": 6,
+        "dificil": 5
+      }
     },
     "Recursos Penais, Habeas Corpus, Revisão Criminal e Execução Penal Processual": {
       "facil": 5,
-      "medio": 5,
+      "medio": 6,
       "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "total": 16,
+      "meta": 16,
+      "meta_por_nivel": {
+        "facil": 5,
+        "medio": 6,
+        "dificil": 5
+      }
     }
   },
   "distribuicao_niveis": {
     "facil": 30,
-    "medio": 30,
-    "dificil": 30
+    "medio": 36,
+    "dificil": 34
   },
   "distribuicao_gabaritos": {
-    "B": 20,
-    "C": 26,
-    "A": 22,
-    "D": 22
+    "B": 22,
+    "C": 29,
+    "A": 26,
+    "D": 23
   },
   "questoes": [
     {
@@ -466,6 +497,50 @@
       ]
     },
     {
+      "vinheta": "Ação Penal Privada Subsidiária da Pública e Prazo Decadencial",
+      "enunciado": "Mariana foi vítima do crime de lesão corporal culposa decorrente de acidente de trânsito causado por Carlos, no dia 10 de janeiro de 2024, tendo oferecido representação tempestiva e válida. O Ministério Público, titular da ação penal, recebeu os autos do inquérito policial devidamente relatado no dia 15 de março de 2024, mas permaneceu inerte, deixando escoar integralmente e sem justificativa o prazo legal de 30 dias para o oferecimento da denúncia, sem requerer o arquivamento ou novas diligências.\n\nDiante da inércia ministerial e visando resguardar seus interesses, Mariana procurou você, na qualidade de advogado(a), para esclarecer se poderá ingressar com a ação penal subsidiária da pública.\n\nConsiderando a situação hipotética e as regras do Código de Processo Penal, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Processual Penal",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Mariana poderá ajuizar a ação penal privada subsidiária da pública, observando o prazo decadencial de seis meses contados da data em que se esgotou o prazo legal para o Ministério Público oferecer a denúncia.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Mariana poderá ajuizar a ação penal privada subsidiária da pública, respeitando o prazo decadencial de seis meses contado a partir do dia em que o crime se consumou, sem que a inércia do Ministério Público reabra ou prorrogue tal prazo.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Mariana não poderá ajuizar a ação penal privada subsidiária da pública, pois o crime de lesão corporal culposa de trânsito exige representação e esta torna a ação exclusivamente pública condicionada, sendo vedada a substituição pelo ofendido.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Mariana não poderá propor a ação penal subsidiária, pois a inércia do Ministério Público obrigatoriamente enseja o arquivamento automático do inquérito policial por ato da autoridade policial.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Inquérito Policial, Acordo de Não Persecução Penal e Ação Penal"
+      ],
+      "comentario": "Gabarito: Letra B. A questão aborda a ação penal privada subsidiária da pública prevista no art. 5º, inciso LIX, da CF/88 e no art. 29 do CPP, conjugada com a contagem do prazo decadencial do art. 38 do CPP. A tese jurídica correta estabelece que o direito de queixa, inclusive na modalidade subsidiária, submete-se ao prazo decadencial de seis meses contados da data do fato (consumação), não havendo prorrogação ou reabertura de prazo em virtude da demora ou inércia do Ministério Público durante a fase pré-processual. As demais afirmativas são falsas porque: a primeira erra ao afirmar que a exigência de representação impede a ação subsidiária, ignorando que o próprio sistema processual autoriza a substituição do polo ativo em caso de desídia ministerial, desde que preenchida a condição de procedibilidade; a segunda distorce a jurisprudência dominante ao tentar fazer o prazo decadencial fluir do esgotamento do prazo do Parquet; e a última invoca uma premissa inexistente no ordenamento, visto que o arquivamento de inquérito depende de manifestação do titular da ação ou de controle jurisdicional específico, jamais ocorrendo de forma automática pela autoridade policial.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil de 1988",
+          "autores": "Art. 5º, inciso LIX"
+        },
+        {
+          "titulo": "Código de Processo Penal",
+          "autores": "Art. 29 e Art. 38"
+        }
+      ]
+    },
+    {
       "vinheta": "Ação Penal Privada Subsidiária da Pública",
       "enunciado": "A autoridade policial concluiu o inquérito policial instaurado para apurar crime de estelionato cometido por Bernardo em face da vítima Clara, encaminhando os autos ao Ministério Público. O promotor de justiça titular da comissão, contudo, manteve-se inerte por prazo superior ao legal estabelecido para o oferecimento da denúncia, estando os autos conclusos na promotoria sem requerimento de arquivamento ou de diligências complementares.\n\nDiante da inércia ministerial e do esgotamento do prazo legal de 30 dias para oferecimento da denúncia com réu solto, Clara procurou você, como advogado(a), para analisar a viabilidade de ajuizamento de ação penal privada subsidiária da pública, questionando se a medida seria cabível de imediato e os reflexos processuais decorrentes.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada à cliente.",
       "nivel": "dificil",
@@ -662,6 +737,46 @@
         {
           "titulo": "Código de Processo Penal e Lei 11.340/2006",
           "autores": "Artigo 25 do CPP e Artigo 16 da Lei Maria da Penha"
+        }
+      ]
+    },
+    {
+      "vinheta": "Ação penal privada subsidiária da pública e inércia do Ministério Público",
+      "enunciado": "Juliano foi vítima do crime de lesão corporal leve praticado por Marcelo. O Ministério Público, após receber os autos do inquérito policial relatado pela autoridade policial dentro do prazo legal, deixou de oferecer a denúncia, permaneceu inerte e não promoveu o arquivamento nem requisitou novas diligências imprescindíveis, operando-se o esgotamento do prazo legal sem manifestação.\n\nDiante da inércia ministerial no decurso do prazo legal para o oferecimento da denúncia, o advogado de Juliano ajuizou ação penal privada subsidiária da pública perante o juízo competente, observando todas as condições da ação. Aberta vista ao Ministério Público, este requereu o aditamento da queixa-crime oferecida, pugnando pela inclusão de nova qualificadora e discordando da capitulação jurídica atribuída pelo querelante.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Processual Penal",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O parquet somente poderá intervir na fase recursal mediante provocação expressa do querelante, sendo-lhe defeso repudiar a queixa-crime para oferecer denúncia própria.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O Ministério Público não possui legitimidade para intervir de forma ativa na ação penal privada subsidiária da pública, sendo-lhe vedado o oferecimento de aditamento à queixa-crime.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A atuação do Ministério Público na ação penal subsidiária é restrita à emissão de parecer fiscal prévio antes do recebimento da exordial acusatória, sem poder de interferência na narrativa fática.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O Ministério Público pode aditar a queixa-crime, repudiá-la e oferecer denúncia substitutiva, interpor recursos e assinar ou intervir em todos os atos do processo.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Inquérito Policial, Acordo de Não Persecução Penal e Ação Penal"
+      ],
+      "comentario": "Gabarito: Letra D. A questão aborda os poderes do Ministério Público na ação penal privada subsidiária da pública, expressamente previstos no Artigo 29 do Código de Processo Penal. De acordo com o referido dispositivo, o órgão Ministerial poderá aditar a queixa, repudiá-la e oferecer denúncia substitutiva, interpor recursos e intervir em todos os atos do processo. Portanto, as teses que restringem a atuação ministerial, proíbem o aditamento ou condicionam a intervenção a posterior provocação são juridicamente incorretas, uma vez que o parquet detém prerrogativas legais amplas de atuação fiscalizadora e intervenção ativa no feito.",
+      "referencias": [
+        {
+          "titulo": "Código de Processo Penal",
+          "autores": "Artigo 29"
         }
       ]
     },
@@ -985,7 +1100,7 @@
       "topicos": [
         "Jurisdição e Competência Processual Penal"
       ],
-      "comentario": "Gabarito: Letra A. Nos termos do art. 78, inciso I, do Código de Processo Penal, no concurso entre a jurisdição comum e a do Tribunal do Júri, prevalecerá a competência deste último. Trata-se de vis atractiva do Tribunal do Júri em casos de conexão ou continência com crimes dolosos contra a vida, de modo que o juízo comum deve declinar a competência para o Tribunal Popular julgar tanto o crime contra a vida quanto o crime conexo (receptação). A assertiva A está correta, enquanto as demais trazem regras inexistentes ou invertem a vis atractiva estabelecida no ordenamento processual penal pátrio.",
+      "comentario": "Gabarito: Letra A. A tese de que a competência do Tribunal do Júri prevalece sobre a do juízo comum está correta, pois, nos termos do art. 78, inciso I, do Código de Processo Penal, no concurso entre a jurisdição comum e a do Tribunal do Júri, prevalecerá a competência deste último, atraindo o julgamento de ambos os delitos conexos. A tese de que o juízo comum da 1ª Vara Criminal seria competente por continência é falsa. A tese de que haveria desmembramento obrigatório contraria a vis atractiva do Tribunal Popular. Por fim, a tese de que o juízo comum atrairia a competência do Tribunal do Júri por prevenção inverte a regra estabelecida no ordenamento processual penal pátrio.",
       "referencias": [
         {
           "titulo": "Código de Processo Penal",
@@ -1051,7 +1166,7 @@
       "alternativas": [
         {
           "letra": "A",
-          "texto": "O foro por prerrogativa de função cessa com a saída do cargo, salvo se a renúncia ou exoneração ocorrer após a conclusão da instrução criminal, com despacho para alegações finais.",
+          "texto": "A competência originária do Tribunal de Justiça subsiste, pois a prerrogativa de foro para crimes praticados no cargo e em razão das funções permanece mesmo após o afastamento, ainda que a ação penal seja iniciada depois de cessado o exercício.",
           "is_correta": true
         },
         {
@@ -1066,22 +1181,62 @@
         },
         {
           "letra": "D",
-          "texto": "O foro por prerrogativa de função prorroga-se ad eternum uma vez iniciada a investigação criminal com o agente ainda no exercício do cargo.",
+          "texto": "O foro por prerrogativa de função cessa com a exoneração, salvo se a instrução processual já tiver sido encerrada, com abertura de prazo para alegações finais, hipótese em que a competência do Tribunal se perpetua.",
           "is_correta": false
         }
       ],
       "topicos": [
         "Jurisdição e Competência Processual Penal"
       ],
-      "comentario": "Gabarito: Letra A. Conforme a tese fixada pelo Supremo Tribunal Federal no julgamento da AP 937 QO e consolidada na jurisprudência atual, a competência por prerrogativa de função cessa com a cessação das funções públicas, salvo se a cessação ocorrer após o advento da instrução criminal, entendendo-se como tal o momento em que aberto prazo para apresentação de alegações finais. Como no caso narrado a exoneração ocorreu antes mesmo do oferecimento da denúncia (fase investigativa), cessa o foro por prerrogativa de função, devendo o processo tramitar perante o primeiro grau de jurisdição. A alternativa B descreve com exatidão o marco temporal fixado pelo STF.",
+      "comentario": "Gabarito: Letra A. Em março de 2025, no julgamento do HC 232.627, o Supremo Tribunal Federal revisou o entendimento firmado na AP 937 QO e fixou a tese de que a prerrogativa de foro para julgamento de crimes praticados no cargo e em razão das funções subsiste mesmo após o afastamento do cargo, ainda que o inquérito ou a ação penal sejam iniciados depois de cessado seu exercício. Como Rogério teria praticado crimes contra a administração pública no exercício das funções de Secretário de Estado, a competência originária do Tribunal de Justiça se mantém, apesar da exoneração anterior ao oferecimento da denúncia. A tese de que a cessação da função extingue imediatamente o foro, com remessa dos autos ao primeiro grau, é falsa, pois foi superada pelo novo entendimento do STF. A tese de que o foro cessa com a saída do cargo, salvo se encerrada a instrução com abertura de prazo para alegações finais, reproduz o critério da AP 937 QO, que não mais prevalece. A tese de que a competência se mantém em razão da gravidade dos fatos é falsa, pois o critério é a prática do crime no cargo e em razão das funções, e não a gravidade da conduta.",
       "referencias": [
         {
-          "titulo": "Informativo do Supremo Tribunal Federal",
-          "autores": "AP 937 QO (Tese do Foro por Prerrogativa de Função)"
+          "titulo": "HC 232.627 (Plenário, 2025)",
+          "autores": "Supremo Tribunal Federal"
         },
         {
-          "titulo": "Constituição Federal",
-          "autores": "Artigo 102 e Jurisprudência Vinculante do STF"
+          "titulo": "AP 937 QO (entendimento superado em 2025)",
+          "autores": "Supremo Tribunal Federal"
+        }
+      ]
+    },
+    {
+      "vinheta": "Competência por conexão instrumental ou probatória e a regra de prorrogação",
+      "enunciado": "A sociedade empresária Delta Serviços Médicos Ltda., sediada em Salvador (BA), é investigada por suposta fraude em licitação promovida por autarquia federal. No curso da investigação criminal conduzida pela Polícia Federal, apurou-se que o sócio-gerente Roberto, para ocultar os valores ilícitos obtidos com os contratos públicos, teria cometido, em tese, o crime de lavagem de dinheiro, transferindo parte dos recursos para contas de laranjas localizados na cidade de Aracaju (SE).\n\nDiante da tramitação simultânea das apurações em juízos distintos, a defesa de Roberto constatou que a prova de uma infração influenciava diretamente na demonstração da outra, havendo evidente vínculo probatório entre o delito antecedente de licitação e a lavagem de capitais. Sabendo que não há decisão definitiva anterior proferida em nenhum dos juízos, o Ministério Público Federal ofereceu denúncia conjunta perante a Seção Judiciária da Justiça Federal com sede em Salvador.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Processual Penal",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A competência territorial firmada no local da consumação do delito de licitação afasta a possibilidade de julgamento conjunto da lavagem de dinheiro, aplicando-se obrigatoriamente a regra da separação obrigatória dos feitos previstos no Código de Processo Penal.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O crime de lavagem de dinheiro possui competência absoluta e inderrogável pelo foro da prevenção ou conexão, impedindo qualquer reunião de processos com o delito antecedente processado na Justiça Federal.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A competência da Justiça Federal para processar e julgar o crime de lavagem de dinheiro atrai-se por conexão probatória com o delito antecedente contra bens de autarquia federal, ainda que praticado em outra comarca, visando evitar decisões contraditórias.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A conexão instrumental obriga necessariamente a separação dos processos para que o crime de lavagem de capitais seja julgado com exclusividade pelo juízo do local onde ocorreu a ocultação dos ativos, afastando a reunião de feitos.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Jurisdição e Competência Processual Penal"
+      ],
+      "comentario": "Gabarito: Letra C. A competência por conexão ou continência atrai o processo para o mesmo juízo, visando à unidade de julgamento e evitando decisões contraditórias. Nos termos do Código de Processo Penal, verifica-se a conexão instrumental ou probatória quando a prova de uma infração ou de qualquer de suas circunstâncias elementares influir na prova de outra. Como o crime de lavagem de dinheiro está umbilicalmente ligado ao delito antecedente contra interesse da autarquia federal, cuja competência é da Justiça Federal, a conexão atrai o julgamento unificado para o juízo competente, prorrogando-se a jurisdição. As demais assertivas estão incorretas pois defendem a separação obrigatória ou a impossibilidade de prorrogação decorrente da conexão instrumental, contrariando expressamente as regras processuais penais de unificação de processos.",
+      "referencias": [
+        {
+          "titulo": "Código de Processo Penal",
+          "autores": "Artigos 76, inciso III, e 78, inciso IV"
         }
       ]
     },
@@ -1225,23 +1380,27 @@
         },
         {
           "letra": "C",
-          "texto": "A cessação do cargo público de Secretário de Estado não altera a competência originária do Tribunal de Justiça, que se perpetua até o trânsito em julgado da sentença penal condenatória.",
-          "is_correta": false
+          "texto": "A cessação do cargo de Secretário de Estado não altera a competência originária do Tribunal de Justiça para processar e julgar os crimes funcionais praticados no exercício do cargo, prerrogativa que subsiste mesmo após o afastamento.",
+          "is_correta": true
         },
         {
           "letra": "D",
           "texto": "A competência por prerrogativa de função cessa com a saída do cargo, devendo os autos serem remetidos ao primeiro grau de jurisdição, uma vez que a denúncia ainda não foi oferecida.",
-          "is_correta": true
+          "is_correta": false
         }
       ],
       "topicos": [
         "Jurisdição e Competência Processual Penal"
       ],
-      "comentario": "Gabarito: Letra D. Segundo a jurisprudência atual do Supremo Tribunal Federal, cessada a função pública antes do oferecimento da denúncia, cessa a competência por prerrogativa de foro, devendo o processo tramitar perante o primeiro grau de jurisdição. A perpetuação da competência do tribunal só ocorre em hipóteses restritas de encerramento da instrução criminal, o que não se aplica ao caso de denúncia ainda não oferecida.",
+      "comentario": "Gabarito: Letra C. No julgamento do HC 232.627, em março de 2025, o Supremo Tribunal Federal revisou o entendimento firmado na AP 937 QO e fixou a tese de que a prerrogativa de foro para julgamento de crimes praticados no cargo e em razão das funções subsiste mesmo após o afastamento do cargo, ainda que o inquérito ou a ação penal sejam iniciados depois de cessado seu exercício. Como os crimes imputados a Márcio são funcionais, praticados no exercício do cargo de Secretário de Estado, a denúncia deve ser oferecida perante o Tribunal de Justiça, apesar da exoneração anterior. A tese de que a competência cessa com a saída do cargo, com remessa ao primeiro grau por ainda não ter sido oferecida a denúncia, reproduz o entendimento superado. A tese de que o ex-ocupante mantém o foro de forma vitalícia para quaisquer crimes praticados durante a gestão é falsa, pois a prerrogativa subsiste apenas para crimes praticados no cargo e em razão das funções. A tese de prorrogação automática da competência para o Superior Tribunal de Justiça é falsa, pois não há fundamento constitucional para esse deslocamento sem a investidura em cargo com foro naquela Corte.",
       "referencias": [
         {
-          "titulo": "Jurisprudência do Supremo Tribunal Federal",
-          "autores": "STF - Tema 279 da Repercussão Geral / Questão de Ordem na Ação Penal 937"
+          "titulo": "HC 232.627 (Plenário, 2025)",
+          "autores": "Supremo Tribunal Federal"
+        },
+        {
+          "titulo": "AP 937 QO (entendimento superado em 2025)",
+          "autores": "Supremo Tribunal Federal"
         }
       ]
     },
@@ -1282,6 +1441,46 @@
         {
           "titulo": "Código de Processo Penal",
           "autores": "Art. 70, § 4º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Competência por prevenção no concurso de infrações de jurisdições da mesma categoria",
+      "enunciado": "Juliano e Marcelo decidiram praticar condutas delituosas autônomas, mas conexas por instrumentalidade em razão da prova, consistentes em crimes de roubo circunstanciados cometidos em datas distintas, mas investigados no âmbito da mesma comarca. Juliano subtraiu mediante grave ameaça o veículo de uma vítima na região central da Comarca de Beta, enquanto Marcelo, duas semanas depois, utilizou parte do armamento compartilhado pela dupla para roubar um estabelecimento comercial localizado na região periférica da mesma comarca. Consta expressamente que as denúncias foram distribuídas para duas varas criminais gerais e de mesma hierarquia, sem que haja previsão legal de vara especializada na referida comarca, e que ambos os juízos praticaram atos decisórios iniciais em momentos distintos.\n\nDiante da pluralidade de juízos criminais competentes de idêntica hierarquia na referida comarca, o Ministério Público ofereceu as denúncias separadamente, gerando distribuição para duas varas criminais distintas, cujos magistrados suscitaram conflito positivo de competência acerca da dependência probatória entre os fatos investigados.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Processual Penal",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A competência firmar-se-á por prevenção no juízo que primeiro houver tomado conhecimento do fato, operando-se a concentração dos processos para julgamento conjunto perante o mesmo magistrado.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A competência territorial será fixada exclusivamente pelo critério da gravidade abstrata da pena cominada, atraindo o julgamento integral para o juízo onde ocorreu o crime de pena máxima mais elevada.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Os processos devem tramitar obrigatoriamente separados e em juízos diversos, visto que a regra da perpetuatio jurisdictionis impede a reunião de infrações cometidas em datas e locais totalmente distintos, ainda que haja conexão probatória.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A conexão instrumental impõe obrigatoriamente a remessa dos autos ao juízo da vara especializada em crimes patrimoniais de maior entrância, independentemente de qual magistrado tenha despachado primeiro.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Jurisdição e Competência Processual Penal"
+      ],
+      "comentario": "Gabarito: Letra A. A questão aborda a regra de fixação de competência por conexão e prevenção quando há pluralidade de juízos competentes da mesma categoria (mesma comarca e mesma hierarquia). Nos termos do art. 78, inciso II, alínea 'b', do Código de Processo Penal, no concurso de jurisdições da mesma categoria, competirá o processo ao juízo prevento. A prevenção, por sua vez, é determinada nos moldes do art. 83 do CPP, fixando-se pela prática do primeiro ato judicial que importe em conhecimento da causa antes do outro. A conexão probatória (ou instrumental) autoriza a reunião dos processos, e a definição do juízo competente entre aqueles de igual jurisdição dá-se pela regra da prevenção. As demais teses concorrentes são falsas porque: a fixação não se dá por vara especializada de maior entrância quando o enunciado delimita expressamente a inexistência de tal órgão e a igualdade de jurisdição; a conexão probatória existe justamente para unificar os julgamentos e afastar a separação obrigatória para evitar decisões contraditórias; e a gravidade da pena abstrata não é critério para definir a competência entre juízos de mesma jurisdição territorial e hierárquica.",
+      "referencias": [
+        {
+          "titulo": "Código de Processo Penal",
+          "autores": "Arts. 78, II, 'b', e 83"
         }
       ]
     },
@@ -1694,6 +1893,46 @@
       ]
     },
     {
+      "vinheta": "Interrogatório e direito ao silêncio",
+      "enunciado": "Durante a instrução criminal de uma ação penal em que Cláudio é acusado pela prática de crime de estelionato, o magistrado encarregado do feito determinou a realização do interrogatório do réu por meio de videoconferência, visto que o acusado encontrava-se preso em estabelecimento prisional situado em comarca diversa, constando expressamente no mandado de citação a ausência de restrição legal ao ato na modalidade virtual.\n\nDurante o ato, ao ser indagado sobre os fatos imputados na denúncia, Cláudio manifestou expressamente o desejo de exercer o seu direito constitucional ao silêncio. O juiz, contudo, insistiu para que o réu respondesse a indagações formuladas exclusivamente pelo Ministério Público, sob o argumento de que a prerrogativa recaía apenas sobre as perguntas da acusação, proferindo advertência verbal gravada nos autos.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Processual Penal",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A conduta judicial é plenamente válida, pois o direito ao silêncio no processo penal brasileiro é parcial e restrito aos fatos que possam incriminar terceiros, não alcançando a própria conduta imputada.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A realização do interrogatório por videoconferência restringe o direito ao silêncio do réu preso, tornando obrigatória a resposta imediata às perguntas da acusação e da defesa técnica.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O procedimento adotado pelo magistrado violou o direito ao silêncio, garantia que abrange a prerrogativa de não responder a qualquer indagação formulada pelo juiz ou pelo Ministério Público.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O juiz possui a prerrogativa legal de exigir respostas às perguntas ministeriais durante o interrogatório, visto que o ato possui natureza exclusivamente probatória para o acusado preso.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Teoria Geral da Prova, Cadeia de Custódia, Provas Ilícitas e Provas em Espécie"
+      ],
+      "comentario": "Gabarito: Letra C. O interrogatório judicial é meio de defesa e de prova, sendo consagrado o direito ao silêncio (nemo tenetur se detegere) de forma ampla. O silêncio do acusado é total, abrangendo tanto as perguntas formuladas pelo juiz quanto as do Ministério Público ou do querelante, não podendo importar em presunção de culpa ou acarretar qualquer consequência desfavorável. A tentativa de forçar o réu a responder parcial ou totalmente viola preceitos constitucionais e processuais penais expressos. As demais opções são incorretas pois estabelecem mitigações inconstitucionais ao direito ao silêncio, criam restrições inexistentes para réus presos auditados por videoconferência ou afirmam falsamente que o silêncio seria parcial.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal de 1988 e Código de Processo Penal",
+          "autores": "Art. 5º, inciso LXIII, da CF/88 e Art. 186 do CPP"
+        }
+      ]
+    },
+    {
       "vinheta": "Teoria da Descoberta Inevitável",
       "enunciado": "Durante uma investigação criminal conduzida pela Polícia Civil do Estado Delta para apurar crime de extorsão mediante sequestro, os agentes públicos abordaram na via pública um suspeito de ser o operador financeiro do grupo criminoso. Sem autorização judicial e sem qualquer situação de flagrante delito, os policiais apreenderam o aparelho celular do indivíduo e realizaram a extração integral de todas as conversas mantidas no aplicativo de mensagens instantâneas.\n\nPor meio dessa prova ilícita, a autoridade policial descobriu a localização exata do cativeiro, onde a vítima foi libertada com vida horas depois e os demais corréus foram presos em flagrante. A defesa técnica dos acusados pleiteou o reconhecimento da imprestabilidade de todo o material probatório produzido a partir da apreensão irregular do aparelho telefônico, invocando a teoria dos frutos da árvore envenenada.\n\nDiante dessa situação hipotética, considerando que o Ministério Público demonstrou de forma inequívoca nos autos, por meio de dados prévios e independentes que já tramitavam em outro inquérito legal, que a localização do cativeiro seria alcançada em poucas horas por diligências ordinárias, assinale a afirmativa correta.",
       "nivel": "dificil",
@@ -1902,6 +2141,46 @@
         {
           "titulo": "Código de Processo Penal",
           "autores": "Artigos 158-A a 158-F"
+        }
+      ]
+    },
+    {
+      "vinheta": "Ofendido e Acareação no Processo Penal",
+      "enunciado": "Durante a instrução criminal de uma ação penal por crime de extorsão mediante sequestro, a defesa requereu ao juiz a realização de acareação entre a vítima, que prestou depoimento em juízo na condição de ofendida, e uma testemunha arrolada pela acusação. A defesa alegou divergência frontal e inconciliável entre os depoimentos prestados por ambos a respeito do local exato onde o cativeiro teria funcionado e sobre a fisionomia do agente que realizou a abordagem inicial.\n\nO magistrado, contudo, indeferiu fundamentadamente o pedido de acareação, sustentando que a diligência era desnecessária para o deslinde do feito, porquanto o conjunto probatório já contava com outras provas periciais e documentais robustas que atestavam a materialidade e a autoria delitiva, tornando o ato meramente protelatório, em decisão proferida dentro do prazo legal.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Processual Penal",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O juiz agiu dentro de sua discricionariedade regrada, podendo indeferir a acareação se a considerar desnecessária, pois a diligência não é obrigatória e submete-se ao prudente arbítrio do magistrado.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O indeferimento da acareação pleiteada pela defesa configura cerceamento de defesa e nulidade absoluta do processo, por se tratar de diligência imprescindível cuja recusa viola o contraditório pleno.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O magistrado estava obrigado a realizar a acareação, visto que o princípio da verdade real impõe ao juiz o dever irrestrito de produzir todas as provas requeridas pelas partes, sem margem de recusa.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A vítima, na qualidade de ofendida, possui o dever legal de prestar compromisso de dizer a verdade sob pena de incorrer no crime de falso testemunho, tornando obrigatória a acareação sempre que houver divergência.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Teoria Geral da Prova, Cadeia de Custódia, Provas Ilícitas e Provas em Espécie"
+      ],
+      "comentario": "Gabarito: Letra A. O magistrado possui ampla discricionariedade regrada para indeferir a realização de diligências, como a acareação, quando as julgar protelatórias, irrelevantes ou desnecessárias para a formação de sua convicção, conforme o princípio do livre convencimento motivado e o artigo 184 do Código de Processo Penal. A acareação não é ato obrigatório e sua realização submete-se ao prudente arbítrio do juiz, não havendo que se falar em cerceamento de defesa quando o julgador fundamenta idoneamente a recusa com base no acervo probatório já existente. A vítima (ofendido) não presta compromisso legal de dizer a verdade e não está sujeita às penas do crime de falso testemunho, diferentemente das testemunhas. Além disso, o princípio da verdade real não é absoluto e não retira do magistrado o poder de controle sobre a pertinência, a relevância e a utilidade das provas requeridas pelas partes.",
+      "referencias": [
+        {
+          "titulo": "Código de Processo Penal",
+          "autores": "Arts. 184, 201 e 229"
         }
       ]
     },
@@ -2306,6 +2585,46 @@
       ]
     },
     {
+      "vinheta": "Prisão Preventiva - Descabimento por Infração de Menor Potencial Ofensivo",
+      "enunciado": "Rogério foi autuado em flagrante delito pela prática, em tese, do crime de lesão corporal leve praticada em contexto de violência doméstica e familiar contra a mulher (Art. 129, § 9º, do Código Penal). Após a lavratura do auto de prisão em flagrante, o Delegado de Polícia representou imediatamente pela conversão da prisão em flagrante em prisão preventiva, fundamentando o pedido na necessidade de garantia da ordem pública devido à gravidade abstrata do delito e ao temor da vítima, sem que houvesse prévio descumprimento de medida protetiva de urgência fixada judicialmente.\n\nO magistrado competente recebeu os autos e, acolhendo integralmente a representação policial, decretou a prisão preventiva de Rogério sem realizar audiência de custódia, destacando que a pena máxima cominada ao delito é inferior a 4 anos e que a medida extrema era imperativa para resguardar a integridade física da ofendida. Diante dessa decisão, a defesa técnica de Rogério constatou flagrante ilegalidade na constrição cautelar.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Processual Penal",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O magistrado agiu corretamente ao decretar a custódia cautelar de ofício logo após a comunicação do flagrante, visando assegurar a integridade física da vítima sem necessidade de oitiva prévia ou representação policial.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A ausência de realização da audiência de custódia anula apenas a prisão em flagrante, mas convalida automaticamente a segregação cautelar subsequente caso presentes os requisitos gerais da ordem pública.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A conversão do flagrante em prisão preventiva foi plenamente válida, uma vez que a exigência de pena máxima superior a quatro anos não se aplica aos crimes cometidos no âmbito da violência doméstica, independentemente do descumprimento de medidas protetivas.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A prisão preventiva é ilegal e descabida, pois o crime imputado possui pena máxima em abstrato inferior a quatro anos, além de ter sido decretada com base na gravidade abstrata do delito e sem prévio descumprimento de medida protetiva.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Prisão em Flagrante, Audiência de Custódia, Preventiva, Temporária e Cautelares"
+      ],
+      "comentario": "Gabarito: Letra D. A prisão preventiva decretada é ilegal por múltiplos fundamentos basilares previstos no Código de Processo Penal. Primeiramente, nos termos do Art. 313, inciso I, do CPP, a prisão preventiva somente é admitida para crimes dolosos punidos com pena privativa de liberdade máxima superior a 4 anos, requisito não preenchido pela lesão corporal leve (Art. 129, § 9º, do CP, cuja pena máxima é de 3 anos). Ademais, embora haja exceção no caso de violência doméstica para garantir a execução de medidas protetivas, o enunciado expressamente afastou o descumprimento prévio de tais medidas. A jurisprudência do Supremo Tribunal Federal e do Superior Tribunal de Justiça é pacífica no sentido de que a gravidade abstrata do delito ou o mero clamor público não constituem fundamentação idônea para a decretação de medidas cautelares extremas. A assertiva que aponta a ilegalidade da prisão por não atingir o patamar mínimo de pena, somada à ausência de descumprimento de medida protetiva e ao uso de fundamentação baseada na gravidade abstrata, é a correta. As demais alternativas são falsas porque: a exceção à regra de pena superior a 4 anos em violência doméstica exige o descumprimento de medida protetiva de urgência; o juiz não pode decretar prisão preventiva de ofício na fase investigativa (Art. 311 do CPP), dependendo de representação ou requerimento; e a ausência de audiência de custódia acarreta a ilegalidade da prisão e a necessidade de relaxamento imediato, não se convalidando automaticamente.",
+      "referencias": [
+        {
+          "titulo": "Código de Processo Penal",
+          "autores": "Arts. 311, 312 e 313, inciso I e § 2º"
+        }
+      ]
+    },
+    {
       "vinheta": "Prisão Preventiva - Vedação de Conversão de Ofício",
       "enunciado": "Durante a audiência de custódia de Roberto, preso em flagrante pela suposta prática de crime de roubo, o Ministério Público manifestou-se pela concessão da liberdade provisória com a imposição de medidas cautelares diversas da prisão, considerando a primariedade e os bons antecedentes do custodiado. O magistrado, contudo, ignorando a manifestação ministerial e a ausência de requerimento da autoridade policial ou de representação do Ministério Público, converteu a prisão em flagrante em preventiva, fundamentando sua decisão na garantia da ordem pública e na gravidade abstrata do delito narrado no auto de prisão. Diante dessa situação hipotética, à luz do Código de Processo Penal e da jurisprudência dos Tribunais Superiores, assinale a afirmativa correta.",
       "nivel": "dificil",
@@ -2502,6 +2821,50 @@
         {
           "titulo": "Código de Processo Penal",
           "autores": "Artigo 318, inciso I"
+        }
+      ]
+    },
+    {
+      "vinheta": "Prisão Preventiva - Vedação de Decreto por Imprensa ou Requerimento da Vítima",
+      "enunciado": "Durante as investigações de um crime de extorsão mediante sequestro, a autoridade policial concluiu o inquérito e remeteu os autos ao juízo competente, sem contudo representar pela prisão preventiva de Caio, apontado como um dos executores do delito. A vítima, que não se habilitou como assistente de acusação, inconformada com a liberdade do investigado e impulsionada pela ampla repercussão midiática, peticionou diretamente ao juízo criminal postulando a decretação da prisão preventiva de Caio, instruindo o pedido exclusivamente com reportagens jornalísticas.\n\nO magistrado da causa, sensibilizado pela comoção social e pelo clamor público retratados na imprensa, proferiu decisão interlocutória decretando a prisão preventiva de Caio, fundamentando-a no clamor público como forma de garantir a ordem pública e dar resposta à sociedade.\n\nDiante dessa situação hipotética e consoante a legislação processual penal e a jurisprudência sumulada dos Tribunais Superiores, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Processual Penal",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A prisão preventiva decretada é nula, tendo em vista a impossibilidade de decretação de ofício pelo juiz, a ilegitimidade da vítima não habilitada como assistente e a vedação ao clamor público como fundamento cautelar.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O decreto prisional é legal, haja vista que a repercussão midiática e a comoção social integram o conceito legal de garantia da ordem pública previsto no Código de Processo Penal.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A atuação ex officio do magistrado na decretação de prisão preventiva é admitida pela legislação processual penal quando se tratar de crimes hediondos ou equiparados.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A decisão judicial é plenamente válida, pois o ofendido possui legitimidade autônoma para requerer medidas cautelares pessoais na fase inquisitorial, independentemente de habilitação como assistente de acusação.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Prisão em Flagrante, Audiência de Custódia, Preventiva, Temporária e Cautelares"
+      ],
+      "comentario": "Gabarito: Letra A. A prisão preventiva decretada é ilegal e nula por triplo fundamento. Em primeiro lugar, com as alterações introduzidas pelo Pacote Anticrime (Lei nº 13.964/2019) no Art. 311 do Código de Processo Penal, foi vedada a decretação da prisão preventiva de ofício pelo magistrado em qualquer fase (investigatória ou processual), consagrando-se o sistema acusatório (Art. 3º-A do CPP). Em segundo lugar, a vítima desprovida de habilitação como assistente de acusação não possui legitimidade para requerer a decretação de prisão preventiva, prerrogativa restrita ao Ministério Público, ao querelante, ao assistente de acusação ou mediante representação da autoridade policial. Em terceiro lugar, a jurisprudência pacífica do STF e do STJ estabelece que o clamor público, a repercussão midiática e a comoção social não constituem fundamentação idônea para a decretação da custódia cautelar, que exige a demonstração concreta do perigo gerado pelo estado de liberdade do imputado e o preenchimento dos requisitos do Art. 312 do CPP.",
+      "referencias": [
+        {
+          "titulo": "Código de Processo Penal",
+          "autores": "Artigo 311 e Artigo 312"
+        },
+        {
+          "titulo": "Jurisprudência Vinculante e Pacífica do STF e STJ",
+          "autores": "HC 126.815/STF e HC 533.626/STJ"
         }
       ]
     },
@@ -2902,6 +3265,46 @@
         {
           "titulo": "Código de Processo Penal",
           "autores": "Artigo 564, inciso III, alínea 'c', e Jurisprudência STJ"
+        }
+      ]
+    },
+    {
+      "vinheta": "Recurso cabível contra a rejeição da denúncia no âmbito do JECRIM",
+      "enunciado": "Carlos ofereceu representação contra seu vizinho Bernardo em virtude da suposta prática do crime de ameaça (Art. 147 do Código Penal), delito enquadrado como infração de menor potencial ofensivo. Com base nos elementos apurados no Termo Circunstanciado de Ocorrência, o Ministério Público apresentou denúncia perante o Juizado Especial Criminal da Comarca X.\n\nEntretanto, o Juiz de Direito prolator da decisão rejeitou liminarmente a exordial acusatória por entender ausente a justa causa para o exercício da ação penal, sem que houvesse qualquer estipulação ou renúncia prévia a prazos ou regras procedimentais. Intimado da decisão, o promotor de justiça responsável pelo caso procurou orientação sobre a correta impugnação recursal a ser manejada na hipótese fática.\n\nConsiderando a situação hipotética descrita e a disciplina do procedimento sumaríssimo na Lei nº 9.099/95, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Processual Penal",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Deverá ser interposto o recurso de apelação, no prazo de 10 (dez) dias, acompanhado das razões recursais, a ser julgado pela Turma Recursal do Juizado Especial.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Deverá ser impetrado habeas corpus substitutivo, no prazo de 10 (dez) dias, haja vista a natureza terminativa da decisão de rejeição da exordial acusatória no rito sumaríssimo.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Deverá ser interposto recurso em sentido estrito, no prazo de 5 (cinco) dias, ante a incidência subsidiária das regras gerais do Código de Processo Penal à rejeição de denúncia.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Deverá ser interposta apelação, no prazo de 5 (cinco) dias, aplicando-se por analogia o prazo geral de interposição previsto no Código de Processo Penal para o recurso cabível.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Procedimentos Comuns, JECRIM, Tribunal do Júri e Nulidades Processuais Penais"
+      ],
+      "comentario": "Gabarito: Letra A. No âmbito dos Juizados Especiais Criminais (Lei nº 9.099/95), o recurso cabível contra a decisão que rejeita a denúncia ou a queixa-crime é expressamente a apelação, consoante dispõe o Art. 82, caput, da referida norma legal. Diversamente do procedimento comum do Código de Processo Penal — no qual a rejeição da peça acusatória enseja a interposição de Recurso em Sentido Estrito (Art. 581, inciso I, do CPP) —, no rito sumaríssimo adota-se a apelação, a qual deve ser interposta no prazo de 10 (dez) dias, já acompanhada das devidas razões recursais (Art. 82, § 1º, da Lei nº 9.099/95), dirigida e julgada pela Turma Recursal. São incorretas as teses que apontam o cabimento do Recurso em Sentido Estrito, a adoção do prazo quinquenal ou o cabimento de habeas corpus substitutivo, visto haver regramento próprio e específico na Lei nº 9.099/95.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.099/1995",
+          "autores": "Artigo 82, caput e § 1º"
         }
       ]
     },
@@ -3506,6 +3909,50 @@
         {
           "titulo": "Superior Tribunal de Justiça",
           "autores": "Jurisprudência pacificada sobre Reformatio in Pejus Indireta"
+        }
+      ]
+    },
+    {
+      "vinheta": "Efeito extensivo do recurso no concurso de agentes (Art. 580 do CPP)",
+      "enunciado": "Fernando e Lucas foram denunciados e condenados em primeira instância como coautores da prática do crime de furto qualificado pelo concurso de pessoas (Art. 155, § 4º, inciso IV, do Código Penal), por sentença devidamente publicada e sem qualquer interposição de recurso por parte de Fernando, ocorrendo o trânsito em julgado desta condenação especificamente para ele.\n\nEm sede de recurso de apelação interposto exclusivamente pela defesa de Lucas, o Tribunal de Justiça acolheu a tese recursal defensiva de ausência de prova do vínculo subjetivo entre os agentes, afastando a qualificadora do concurso de pessoas, desclassificando a conduta para furto simples e reduzindo a pena de Lucas. Diante desse resultado, Fernando procurou você, como advogado(a), para saber se a decisão proferida na apelação de Lucas produzirá efeitos na sua situação processual.\n\nDiante dessa situação hipotética, assinale a afirmativa que apresenta a correta orientação jurídica prestada a Fernando.",
+      "nivel": "medio",
+      "area": "Direito Processual Penal",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A decisão proferida no recurso interposto por Lucas só poderia aproveitar a Fernando caso este tivesse manifestado concordância expressa com o recurso daquele no prazo legal, subsistindo a condenação pelo furto qualificado em razão da preclusão consumativa.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A decisão proferida no recurso interposto por Lucas aproveita a Fernando, devendo ser estendida a ele a desclassificação para furto simples, por se tratar de fundamentação de caráter não exclusivamente pessoal, mesmo ocorrido o trânsito em julgado de sua condenação.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A decisão proferida no recurso interposto por Lucas não aproveita a Fernando, uma vez que o trânsito em julgado formal de sua sentença impede de forma absoluta a extensão de qualquer efeito benéfico decorrente de recurso exclusivamente aviado pelo corréu.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A decisão proferida no recurso interposto por Lucas aproveita a Fernando tão somente se for ajuizada nova ação de Revisão Criminal, sendo incabível o pleito de extensão dos efeitos da decisão recursal por simples petição no âmbito do processo originário ou da execução.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Recursos Penais, Habeas Corpus, Revisão Criminal e Execução Penal Processual"
+      ],
+      "comentario": "Gabarito: Letra B. A orientação correta a ser dada a Fernando é que a decisão proferida no recurso de Lucas lhe aproveita, com base no Art. 580 do Código de Processo Penal, segundo o qual, no caso de concurso de agentes, a decisão do recurso interposto por um dos réus, se fundada em motivos que não sejam de caráter exclusivamente pessoal, aproveitará aos outros. No caso narrado, a fundamentação que afastou a qualificadora do concurso de pessoas e desclassificou o fato para furto simples é de natureza objetiva, consistente na ausência de comprovação do vínculo subjetivo indispensável à qualificadora, não se tratando de condição pessoal do corréu. Ademais, conforme remansosa jurisprudência do Superior Tribunal de Justiça e do Supremo Tribunal Federal, o trânsito em julgado da condenação para o réu não recorrente não impede a extensão dos efeitos benéficos do recurso provido em favor do corréu, a qual pode ser requerida por simples petição. São incorretas as teses de que o trânsito em julgado impede de forma absoluta a comunicação dos efeitos, de que seria exigida concordância expressa ou de que seria obrigatoriamente exigida a propositura prévia de revisão criminal.",
+      "referencias": [
+        {
+          "titulo": "Código de Processo Penal",
+          "autores": "Artigo 580"
+        },
+        {
+          "titulo": "Jurisprudência do Superior Tribunal de Justiça (STJ)",
+          "autores": "HC 504.604/SP e AgRg no HC 693.308/SP"
         }
       ]
     },

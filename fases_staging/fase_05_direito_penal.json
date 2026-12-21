@@ -4,65 +4,96 @@
   "peso_prova_1_fase": 6,
   "status": "concluida",
   "gerado_em": "2026-12-17T18:52:57.291855Z",
-  "atualizado_em": "2026-12-17T18:56:34.190833Z",
-  "meta_questoes": 90,
-  "total_questoes": 90,
+  "atualizado_em": "2026-12-21T03:44:04.477026Z",
+  "meta_questoes": 100,
+  "meta_disciplina": 100,
+  "total_questoes": 100,
   "topicos_concluidos": 6,
   "total_topicos": 6,
   "progresso_topicos": {
     "Princípios Penais, Aplicação da Lei Penal no Tempo e no Espaço": {
       "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "medio": 6,
+      "dificil": 6,
+      "total": 17,
+      "meta": 17,
+      "meta_por_nivel": {
+        "facil": 5,
+        "medio": 6,
+        "dificil": 6
+      }
     },
     "Teoria Geral do Delito: Tipicidade, Erro, Ilicitude, Culpabilidade e Iter Criminis": {
       "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "medio": 6,
+      "dificil": 6,
+      "total": 17,
+      "meta": 17,
+      "meta_por_nivel": {
+        "facil": 5,
+        "medio": 6,
+        "dificil": 6
+      }
     },
     "Concurso de Pessoas, Teoria da Pena, Dosimetria e Extinção da Punibilidade": {
       "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "medio": 6,
+      "dificil": 6,
+      "total": 17,
+      "meta": 17,
+      "meta_por_nivel": {
+        "facil": 5,
+        "medio": 6,
+        "dificil": 6
+      }
     },
     "Crimes em Espécie I: Crimes contra a Pessoa, Dignidade Sexual e Família": {
       "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "medio": 6,
+      "dificil": 6,
+      "total": 17,
+      "meta": 17,
+      "meta_por_nivel": {
+        "facil": 5,
+        "medio": 6,
+        "dificil": 6
+      }
     },
     "Crimes em Espécie II: Crimes contra o Patrimônio, Fé Pública e Administração": {
       "facil": 5,
-      "medio": 5,
+      "medio": 6,
       "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "total": 16,
+      "meta": 16,
+      "meta_por_nivel": {
+        "facil": 5,
+        "medio": 6,
+        "dificil": 5
+      }
     },
     "Legislação Penal Extravagante e Execução Penal": {
       "facil": 5,
-      "medio": 5,
+      "medio": 6,
       "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "total": 16,
+      "meta": 16,
+      "meta_por_nivel": {
+        "facil": 5,
+        "medio": 6,
+        "dificil": 5
+      }
     }
   },
   "distribuicao_niveis": {
     "facil": 30,
-    "medio": 30,
-    "dificil": 30
+    "medio": 36,
+    "dificil": 34
   },
   "distribuicao_gabaritos": {
-    "B": 13,
+    "B": 16,
     "A": 27,
-    "D": 24,
-    "C": 26
+    "D": 26,
+    "C": 31
   },
   "questoes": [
     {
@@ -466,6 +497,46 @@
       ]
     },
     {
+      "vinheta": "Extraterritorialidade condicionada e requisitos de punibilidade",
+      "enunciado": "Marcus, cidadão brasileiro, viajou a turismo para um país estrangeiro e, durante sua estadia, desferiu golpes de faca contra um diplomata brasileiro que estava a serviço no consulado do Brasil naquele país, resultando na morte da vítima. Marcus conseguiu retornar ao território nacional dias depois, antes de ser localizado pelas autoridades estrangeiras. \n\nConsiderando que a legislação penal brasileira foi aplicada ao caso mediante denúncia oferecida pelo Ministério Público, assinale a afirmativa correta sobre os requisitos da persecução penal.",
+      "nivel": "medio",
+      "area": "Direito Penal",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A aplicação da lei brasileira depende exclusivamente da vontade do Estado estrangeiro, sendo dispensável a entrada do agente no território nacional.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Trata-se de hipótese de extraterritorialidade condicionada, exigindo-se, entre outros requisitos, a entrada do agente no território nacional e que o fato seja punível também no estrangeiro.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Como o crime foi praticado contra brasileiro no exterior, aplica-se a lei penal estrangeira com exclusividade, sendo vedada a jurisdição do Estado brasileiro por falta de previsão legal.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Marcus ficará sujeito à lei brasileira, por força da extraterritorialidade incondicionada, independentemente de sua entrada no território nacional ou de extradição.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Princípios Penais, Aplicação da Lei Penal no Tempo e no Espaço"
+      ],
+      "comentario": "Gabarito: Letra B. A situação descrita configura crime cometido por brasileiro contra funcionário público brasileiro a serviço no exterior, o que atrai a incidência do artigo 7º, inciso II, alínea 'b', do Código Penal, caracterizando a extraterritorialidade condicionada. Para que o agente seja punido no Brasil, exige-se o preenchimento cumulativo das condições estabelecidas no § 2º do mesmo artigo, destacando-se a entrada do agente no território nacional e a previsibilidade do fato como crime também na lei estrangeira. A tese de extraterritorialidade incondicionada está incorreta porque esta se aplica, por exemplo, aos crimes contra a vida ou a liberdade do Presidente da República ou contra o patrimônio da administração pública, e não ao caso em tela. Afastar a jurisdição brasileira ou condicioná-la exclusivamente à vontade estrangeira viola a expressa previsão da lei penal pátria.",
+      "referencias": [
+        {
+          "titulo": "Código Penal",
+          "autores": "Artigo 7º, inciso II, alínea 'b', e § 2º"
+        }
+      ]
+    },
+    {
       "vinheta": "Extraterritorialidade condicionada",
       "enunciado": "Marcus, cidadão brasileiro nato e residente em território nacional, viajou de férias para o principado de Mônaco. Durante a estada, Marcus desferiu golpes de faca contra um diplomata estrangeiro que gozava de imunidade diplomática, causando-lhe lesões corporais de natureza grave. O governo de Mônaco emitiu mandado de prisão, mas Marcus conseguiu embarcar de volta ao Brasil no mesmo dia, antes de ser detido pelas autoridades locais.\n\nDe volta ao solo pátrio, Marcus passou a responder a inquérito policial instaurado pelo Ministério Público Federal para apurar a conduta praticada no exterior. Não houve pedido de extradição por parte do governo estrangeiro e Marcus não foi julgado no país onde o crime ocorreu. Considere que Marcus ingressou efetivamente no território nacional, preenchendo as demais condições legais do Código Penal.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
       "nivel": "dificil",
@@ -666,6 +737,46 @@
         {
           "titulo": "Código Penal",
           "autores": "Art. 1º e princípios gerais de hermenêutica penal"
+        }
+      ]
+    },
+    {
+      "vinheta": "Extraterritorialidade incondicionada e condições de procedibilidade em crime praticado contra brasileiro no exterior",
+      "enunciado": "Durante uma viagem de férias a Paris, na França, o cidadão brasileiro Roberto foi brutalmente agredido por Thomas, cidadão estrangeiro sem domicílio no Brasil, em razão de disputas comerciais pretéritas ocorridas exclusivamente no território francês. A agressão resultou em lesões corporais graves em Roberto, que retornou ao Brasil logo após receber alta hospitalar, oferecendo imediatamente representação criminal perante a autoridade policial brasileira competente. O inquérito policial foi devidamente instaurado, restando apurado que Thomas permanece em solo francês e que não houve prévia solicitação ou negativa de extradição por parte do Estado estrangeiro.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Penal",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A jurisdição brasileira é absolutamente incompetente para julgar o caso, visto que o princípio da territorialidade impede de forma absoluta a aplicação extraterritorial da lei penal brasileira a delitos de lesão corporal.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A lei brasileira é aplicável ao fato por extraterritorialidade condicionada, exigindo-se, para a efetivação da persecução penal, a entrada do estrangeiro no território nacional, cumulada com a representação da vítima e a condição de não ter sido pedida ou ter sido negada a extradição.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A persecução penal em solo brasileiro é plenamente viável desde já, prescindindo da entrada do agente no país, bastando para tanto a representação formal da vítima e o preenchimento das condições gerais dos crimes cometidos por brasileiros.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O crime praticado por estrangeiro contra brasileiro no exterior submete-se à regra de extraterritorialidade incondicionada, dispensando qualquer condição de procedibilidade ou a exigência de ingresso do autor no país.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Princípios Penais, Aplicação da Lei Penal no Tempo e no Espaço"
+      ],
+      "comentario": "Gabarito: Letra B. O caso aborda as regras de aplicação da lei penal brasileira no espaço, especificamente a hipótese de extraterritorialidade condicionada prevista no Artigo 7º, inciso II, alínea 'b', e parágrafo 2º, do Código Penal. Nos termos da legislação repressiva, ficam sujeitos à lei brasileira, embora cometidos no estrangeiro, os crimes praticados por estrangeiro contra brasileiro, exigindo-se cumulativamente: a entrada do agente no território nacional, a ocorrência de alguma das hipóteses que autorizam a extradição, a existência de requisição do Ministro da Justiça ou representação da vítima, e não ter sido pedida a extradição ou ter sido ela negada. Portanto, a alternativa correta é a que aponta a exigência de extraterritorialidade condicionada com a necessidade de entrada do estrangeiro no país e a observância das demais condições legais. A tese que defende a extraterritorialidade incondicionada está incorreta, pois tal modalidade restringe-se a hipóteses específicas, como crimes contra a vida ou o patrimônio do Presidente da República, contra a administração pública ou genocídio. A afirmação sobre a incompetência absoluta decorrente do princípio da territorialidade ignora as ressalvas expressas da própria legislação penal. Por fim, a tese que afasta a exigência de entrada do agente no território nacional contraria o texto expresso do parágrafo 2º do dispositivo legal citado, que condiciona a aplicabilidade da lei brasileira à presença do estrangeiro em solo pátrio.",
+      "referencias": [
+        {
+          "titulo": "Código Penal Brasileiro",
+          "autores": "Artigo 7º, inciso II, alínea 'b', e parágrafo 2º"
         }
       ]
     },
@@ -1070,6 +1181,46 @@
       ]
     },
     {
+      "vinheta": "Crime Culposo e Elementos da Culpa",
+      "enunciado": "Mário, motorista experiente e habilitado, trafegava estritamente dentro do limite de velocidade permitido por uma via urbana, prestando total atenção ao trânsito e com o veículo em perfeitas condições mecânicas. Surpreendentemente, um pedestre chamado Carlos invadiu a pista de forma repentina, inevitável e imprevisível, saindo de trás de um caminhão estacionado de maneira irregular, a poucos metros do veículo de Mário. Embora tenha acionado os freios instantaneamente, Mário não conseguiu evitar o atropelamento, resultando em lesões corporais de natureza grave em Carlos.\n\nInstaurado o inquérito policial e realizada a perícia técnica oficial, restou expressamente consignado no laudo que o evento danoso era absolutamente imprevisível para qualquer motorista mediano colocado nas mesmas circunstâncias de fato, não havendo qualquer desvio, mínimo que fosse, do dever objetivo de cuidado por parte de Mário. Diante da situação, o Ministério Público ofereceu denúncia contra Mário pela prática do crime de lesão corporal culposa na direção de veículo automotor, prevista no artigo 303 da Lei nº 9.503/97.\n\nDiante dessa situação hipotética, considerando as premissas fáticas narradas e a inexistência de cláusulas ou acordos paralelos, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Penal",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Mário incidiu em erro de tipo escusável, o que exclui o dolo e a culpa, tornando a conduta penalmente irrelevante pela ausência de tipicidade conglobante.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O fato é atípico em virtude exclusiva da incidência do princípio da insignificância, pois o resultado lesivo decorreu do comportamento imprevisível da vítima, afastando o desvalor do resultado.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Mário responderá pelo crime culposo, tendo em vista que a previsibilidade objetiva é aferida em abstrato na atividade de condução de veículos automotores, tornando irrelevante a conduta da vítima.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Mário não deve ser responsabilizado penalmente, pois a ausência de violação ao dever objetivo de cuidado afasta a tipicidade da conduta culposa.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Teoria Geral do Delito: Tipicidade, Erro, Ilicitude, Culpabilidade e Iter Criminis"
+      ],
+      "comentario": "Gabarito: Letra D. A conduta culposa exige, para a sua configuração, a violação de um dever objetivo de cuidado (manifestado por imprudência, negligência ou imperícia), além da previsibilidade objetiva do resultado. No caso narrado, como a perícia comprovou expressamente que o evento era totalmente imprevisível e que Mário observava todas as normas de trânsito, não houve quebra do dever objetivo de cuidado, o que torna o fato atípico no âmbito do crime culposo, já que o Direito Penal brasileiro repudiou a responsabilidade penal objetiva. A tese que afirma a atipicidade por ausência de violação do dever de cuidado está correta. As teses concorrentes estão incorretas porque a previsibilidade objetiva exige análise do caso concreto e não se confunde com responsabilidade objetiva inerente à atividade de dirigir, o princípio da insignificância é inaplicável a crimes que resultam em lesão corporal de natureza grave independentemente do comportamento da vítima, e não se trata de erro de tipo, pois Mário tinha perfeita consciência da situação fática e dos elementos constitutivos do tipo penal no momento do fato.",
+      "referencias": [
+        {
+          "titulo": "Código Penal",
+          "autores": "Artigo 18, inciso II"
+        }
+      ]
+    },
+    {
       "vinheta": "Tipicidade conglobante e antinormatividade",
       "enunciado": "Rogério, prefeito municipal do Município Alfa, determinou a demolição de um muro particular construído de forma flagrantemente irregular sobre a faixa de domínio de uma rodovia municipal, invadindo a via pública e gerando iminente risco de acidentes fatais aos motoristas. A medida drástica foi adotada no estrito cumprimento de uma ordem legal expressa expedida pelo órgão de trânsito competente, sem que houvesse tempo hábil para o ajuizamento de ação demolitória autônoma.\n\nO proprietário do muro lesado, inconformado com a destruição de seu bem, procurou a delegacia de polícia e representou criminalmente contra Rogério pelo crime de dano qualificado. O delegado de polícia designou você como consultor jurídico para analisar a tipicidade formal e conglobante da conduta do agente público no caso concreto.\n\nConsiderando a teoria da tipicidade conglobante e o fato de a ordem jurídica ordenar a referida conduta, assinale a afirmativa correta.",
       "nivel": "dificil",
@@ -1266,6 +1417,46 @@
         {
           "titulo": "Código Penal Brasileiro",
           "autores": "Art. 15 do Código Penal"
+        }
+      ]
+    },
+    {
+      "vinheta": "Erro sobre elementos da causa de justificação (Descriminante Putativa por Erro de Tipo)",
+      "enunciado": "Cláudio, vigilante de uma boate, estava no exercício de sua função quando percebeu um indivíduo alterado, Carlos, sacando rapidamente um objeto brilhante da cintura e gesticulando de forma agressiva em sua direção, simulando claramente a execução de um disparo de arma de fogo. Acreditando firmemente estar na iminência de sofrer uma injusta agressão mortal, Cláudio efetuou um disparo de arma de fogo contra Carlos, atingindo-o fatalmente. Após a perícia técnica, constatou-se que o objeto brilhante manuseado por Carlos tratava-se, na verdade, de um isqueiro metálico cromado, não havendo qualquer arma de fogo com a vítima. O inquérito policial apurou que a reação de Cláudio decorreu de uma percepção equivocada, sendo o erro evitável (culposo) diante das circunstâncias do local. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Penal",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Cláudio agiu acobertado pela legítima defesa real, uma vez que a percepção de perigo iminente autoriza a reação letal, independentemente da natureza do objeto portado pela vítima.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Cláudio responderá por homicídio culposo, pois o erro sobre os pressupostos fáticos de uma causa de justificação, quando derivado de culpa, permite a punição pela modalidade culposa, se prevista em lei.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Cláudio responderá por homicídio doloso, pois o erro sobre os pressupostos fáticos da legítima defesa não possui o condão de afastar o dolo, tratando-se de erro inescusável.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Cláudio incide em erro de proibição, o que exclui a culpabilidade e resulta na absolvição sumária do agente por ausência de potencial consciência da ilicitude.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Teoria Geral do Delito: Tipicidade, Erro, Ilicitude, Culpabilidade e Iter Criminis"
+      ],
+      "comentario": "Gabarito: Letra B. A situação descreve as descriminantes putativas previstas no Art. 20, § 1º, do Código Penal. Quando o agente erra sobre os pressupostos fáticos de uma causa de justificação, trata-se de erro de tipo permissivo. Se o erro é evitável (culposo), o agente não é isento de pena, mas responde pelo crime na modalidade culposa, desde que prevista em lei, como ocorre no homicídio (Art. 121, § 3º, do CP). A tese que sustenta a punição por homicídio culposo é a única juridicamente correta. As demais alternativas falham ao classificar o erro como de proibição (que recai sobre a ilicitude do fato), ao confundir legítima defesa putativa com real (que exige agressão injusta atual ou iminente, inexistente no caso) ou ao sustentar a manutenção do dolo, ignorando a regra específica do Art. 20, § 1º, que exclui o dolo em caso de erro sobre elementos da causa de justificação.",
+      "referencias": [
+        {
+          "titulo": "Código Penal",
+          "autores": "Art. 20, § 1º, e Art. 121, § 3º"
         }
       ]
     },
@@ -1670,6 +1861,46 @@
       ]
     },
     {
+      "vinheta": "Medida de segurança e extinção da punibilidade",
+      "enunciado": "Roberto, inimputável em virtude de doença mental reconhecida por laudo pericial oficial, praticou fato descrito como crime apenado com reclusão, vindo a ser submetido a processo penal no qual restou aplicada medida de segurança de internação psiquiátrica por prazo indeterminável, limitada ao máximo da pena cominada em abstrato ao delito, com trânsito em julgado para a acusação e para a defesa.\n\nPassados quatro anos do início do cumprimento da medida de segurança, período em que Roberto permaneceu internado em estabelecimento adequado, o cálculo da prescrição da execução da medida de segurança gerou controvérsia entre a defesa e o Ministério Público quanto à contagem do prazo extintivo.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Penal",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A prescrição da medida de segurança submete-se sempre ao prazo fixo e inalterável de quatro anos, independentemente da pena máxima cominada em abstrato ao delito praticado pelo agente inimputável.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A medida de segurança é imprescritível enquanto perdurar a constatação da periculosidade do agente, por possuir caráter eminentemente terapêutico e assistencial, sendo inaplicável a extinção da punibilidade por lapso temporal.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A prescrição da execução da medida de segurança regula-se pelo prazo máximo da pena privativa de liberdade cominada ao crime, aplicando-se as mesmas regras de interrupção e redução de prazos previstas para as penas principais.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O prazo prescricional da execução da medida de segurança extingue-se obrigatoriamente pela metade do tempo da pena aplicada na sentença condenatória, considerando-se o limite máximo de internação.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Concurso de Pessoas, Teoria da Pena, Dosimetria e Extinção da Punibilidade"
+      ],
+      "comentario": "Gabarito: Letra C. A execução da medida de segurança prescreve no mesmo prazo estabelecido para a pena privativa de liberdade cominada ao crime, conforme o entendimento pacificado e a jurisprudência aplicável ao Código Penal, aplicando-se também as causas interruptivas da prescrição. As demais opções incorrem em erro jurídico ao afirmar a imprescritibilidade da medida terapêutica, ao fixar prazo genérico de quatro anos divorciado do tipo penal ou ao estabelecer cálculo fracionário inexistente na legislação penal para a prescrição executória.",
+      "referencias": [
+        {
+          "titulo": "Código Penal",
+          "autores": "Artigo 96 e Artigo 109 do CP"
+        }
+      ]
+    },
+    {
       "vinheta": "Crime continuado específico x Crime continuado genérico",
       "enunciado": "Henrique, dolosamente e mediante fraude eletrônica, obteve vantagem ilícita em prejuízo de cinco vítimas distintas, praticando os crimes em dias alternados no mês de março de 2026, utilizando-se do mesmo modus operandi.\n\nDenunciado pela prática de estelionato (Art. 171 do Código Penal) por cinco vezes em continuidade delitiva, o juiz aplicou a regra do crime continuado genérico (parágrafo único do art. 71 do CP), exasperando a pena do crime mais grave em 2/3 com base exclusivamente na quantidade de infrações penais.\n\nDiante dessa situação hipotética, considerando que o preenchimento dos requisitos legais foi rigorosamente observado durante a instrução criminal, assinale a afirmativa correta.",
       "nivel": "dificil",
@@ -1874,6 +2105,46 @@
         {
           "titulo": "Código Penal",
           "autores": "Artigo 29, § 1º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Efeitos da Condenação e Perda de Cargo Público",
+      "enunciado": "Rogério, servidor público ocupante de cargo efetivo na Administração Pública Federal, foi condenado definitivamente pela prática de crime contra a administração pública cometido com abuso de poder e violação de dever para com a administração, fixando-se a pena privativa de liberdade em 3 anos de reclusão, substituída por duas penas restritivas de direitos. Na r. sentença condenatória, o magistrado decretou motivadamente a perda do cargo público como efeito específico da condenação. Considerando que a sentença transitou em julgado para ambas as partes, Rogério procura você, na qualidade de advogado(a), alegando que a substituição da pena privativa de liberdade por restritivas de direitos impediria a decretação de qualquer efeito secundário da condenação, mormente a perda da função pública. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Penal",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A substituição da pena privativa de liberdade por restritivas de direitos afasta a possibilidade de decretação de efeitos secundários da condenação, tornando a perda do cargo público juridicamente impossível.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O efeito da condenação consistente na perda do cargo público restringe-se exclusivamente aos crimes hediondos ou equiparados, sendo vedada sua aplicação em crimes comuns contra a administração pública.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A perda do cargo público constitui efeito específico da condenação, exigindo fundamentação em ato motivado, independentemente da substituição da pena privativa de liberdade por restritivas de direitos.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A perda do cargo público operada em virtude de condenação criminal é efeito automático da sentença, dispensando fundamentação específica do magistrado, ainda que a pena aplicada seja inferior a quatro anos.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Concurso de Pessoas, Teoria da Pena, Dosimetria e Extinção da Punibilidade"
+      ],
+      "comentario": "Gabarito: Letra C. A perda do cargo público, nos termos do Art. 92, inciso I, alínea 'b', do Código Penal, é efeito específico da condenação que exige motivação expressa, sendo aplicável aos crimes praticados com abuso de poder ou violação de dever para com a administração pública, independentemente da pena aplicada e da eventual substituição da pena privativa de liberdade por restritivas de direitos. A tese de que a restritiva de direitos afasta o efeito da condenação é incorreta, pois a substituição atinge apenas a pena principal. A afirmação de que o efeito é automático contraria o texto expresso do parágrafo único do art. 92 do CP, que exige a motivação. Por fim, a restrição do efeito apenas a crimes hediondos carece de amparo legal, visto que o dispositivo abrange expressamente os delitos funcionais e contra a administração.",
+      "referencias": [
+        {
+          "titulo": "Código Penal",
+          "autores": "Artigo 92, inciso I, alínea 'b' e parágrafo único"
         }
       ]
     },
@@ -2278,6 +2549,46 @@
       ]
     },
     {
+      "vinheta": "Crime de Registro não Autorizado de Conteúdo com Cena de Nudez ou Sexo",
+      "enunciado": "Durante uma festa de aniversário em uma chácara alugada, Carla e Bruno mantiveram relações sexuais consentidas em um quarto reservado do imóvel, acreditando estarem totalmente privados da observação alheia. Mário, amigo do anfitrião, percebeu uma fresta na janela do cômodo, posicionou seu telefone celular e gravou toda a cena íntima sem o consentimento de ambos.\n\nNo dia seguinte, Mário enviou o vídeo por aplicativo de mensagens para um grupo fechado de colegas de faculdade, rindo da situação. Carla e Bruno tomam conhecimento do ocorrido dias depois através de terceiros e procuram você, na qualidade de advogado(a), para prestar a devida orientação jurídica acerca da tipicidade da conduta de Mário, considerando expressamente que não houve comercialização do material.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Penal",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Mário responderá pelo crime de importunação sexual, uma vez que a gravação ocorreu mediante contato visual direto e espionagem furtiva sem o consentimento dos envolvidos.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Mário cometeu exclusivamente o crime de violação de domicílio, pois o quarto era um espaço privado, absorvendo o registro das imagens por se tratar de ato preparatório impunível.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Mário responderá pelo crime de registro não autorizado de intimidade sexual, na forma qualificada pela divulgação posterior do material a terceiros, sem que se exija a finalidade de lucro.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A conduta de Mário é atípica no âmbito penal, constituindo apenas ilícito civil passível de reparação por danos morais, visto que as vítimas mantiveram relação sexual de forma voluntária.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Crimes em Espécie I: Crimes contra a Pessoa, Dignidade Sexual e Família"
+      ],
+      "comentario": "Gabarito: Letra C. A conduta de Mário amolda-se perfeitamente ao tipo penal previsto no Art. 216-B do Código Penal, que pune quem produz, fotografa, filma ou registra, por qualquer meio, cena de estupro ou de cena de estupro de vulnerável ou de ato sexual, orquestrado ou libidinoso de caráter íntimo sem autorização dos participantes. Como houve a posterior transmissão do material a terceiros, incide a causa de aumento de pena prevista no § 2º do mesmo artigo, sendo despicienda a finalidade de lucro. A tese que aponta o crime de violação de domicílio está incorreta, pois a proteção penal específica recai sobre a liberdade sexual e a intimidade da vítima, tratando-se de infrações autônomas. A assertiva que defende a atipicidade penal erra flagrantemente ao ignorar a criminalização específica da conduta introduzida no ordenamento jurídico. Por fim, a menção à importunação sexual está equivocada, pois a importuação (Art. 215-A do CP) exige ato libidinoso praticado contra alguém e sem o seu consentimento para satisfação de lascívia própria, o que difere da gravação clandestina de intimidade alheia tipificada no Art. 216-B.",
+      "referencias": [
+        {
+          "titulo": "Código Penal",
+          "autores": "Art. 216-B"
+        }
+      ]
+    },
+    {
       "vinheta": "Crime de Aborto Provocado por Terceiro sem Consentimento",
       "enunciado": "Claudio, motivado por um sentimento de profunda inimizade contra seu vizinho Roberto, descobre que a esposa deste, Beatriz, encontra-se grávida de sete meses. Sabendo da gestação avançada, Claudio elabora um plano para causar dor extrema ao casal. Em uma noite, aproveitando-se de uma falha de segurança na residência, ele ingressa no quarto de Beatriz e lhe administra, de forma violenta e sem o seu consentimento, substância abortiva altamente tóxica.\n\nO medicamento causa imediatamente a interrupção da gravidez e a morte do feto no interior do útero, embora Beatriz, após socorro médico de urgência prestado em hospital local, consiga sobreviver ao envenenamento e às graves complicações clínicas. Diante disso, o Ministério Público oferece denúncia em face de Claudio imputando-lhe a prática de homicídio qualificado tentado em concurso com aborto, gerando intensa discussão defensiva sobre a tipicidade da conduta.\n\nConsiderando que a intenção e a execução abrangeram exclusivamente a interrupção da gravidez e que a morte recaiu sobre o feto, assinale a afirmativa correta.",
       "nivel": "dificil",
@@ -2474,6 +2785,46 @@
         {
           "titulo": "Código Penal",
           "autores": "Artigo 146"
+        }
+      ]
+    },
+    {
+      "vinheta": "Crime de abandono de incapaz com resultado morte",
+      "enunciado": "Cláudia, mãe solteira e sem rede de apoio, deixou seu filho recém-nascido, de apenas 20 dias de vida, trancado sozinho no interior de sua residência para comparecer a uma entrevista de emprego em outra cidade, imaginando retornar em poucas horas. No entanto, o transporte público sofreu uma pane mecânica severa, o que atrasou o retorno de Cláudia por mais de vinte e quatro horas.\n\nQuando Cláudia finalmente conseguiu retornar à residência, encontrou o recém-nascido já sem vida, vítima de desidratação severa e falência múltipla de órgãos decorrentes da inanição prolongada. A perícia técnica atestou que a morte decorreu diretamente da ausência de alimentação e cuidados durante o período em que a criança permaneceu desamparada, e restou incontroverso que Cláudia não desejava nem assumiu o risco pelo evento letal.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Penal",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Cláudia deverá responder pelo crime de abandono de incapaz na forma simples, uma vez que o resultado morte decorreu exclusivamente de caso fortuito externo consubstanciado na pane mecânica imprevisível do transporte.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O fato amolda-se ao crime de homicídio doloso na modalidade de dolo eventual, visto que a agente, ao deixar um recém-nascido sozinho por horas, assumiu conscientemente o risco de causar a morte da criança.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Cláudia responderá pelo crime de abandono de incapaz qualificado pelo resultado morte, na modalidade preterdolosa, considerando que houve dolo na conduta de abandonar e culpa quanto ao resultado letal decorrente do desdobramento causal.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A conduta de Cláudia configura o crime de homicídio culposo exclusivo, pois a inércia em prestar assistência gerou a morte do infante por negligência manifesta, absorvendo integralmente a figura do abandono anterior.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Crimes em Espécie I: Crimes contra a Pessoa, Dignidade Sexual e Família"
+      ],
+      "comentario": "Gabarito: Letra C. A conduta de Cláudia subsume-se perfeitamente ao tipo penal do abandono de incapaz qualificado pelo resultado morte, previsto no Artigo 133, § 2º, do Código Penal, tratando-se de delito preterdoloso (dolo no antecedente, abandono, e culpa no consequente, morte). A tese de homicídio doloso por dolo eventual é incorreta porque o enunciado expressamente afasta a anuência com o resultado letal, elemento indispensável para configurar o dolo eventual. A tese de homicídio culposo puro e a de exclusão da qualificadora por caso fortuito não prosperam, pois o risco gerado pelo abandono inicial da criança recém-nascida atrai a incidência da norma específica de abandono de incapaz, cuja forma qualificada pune o desdobramento letal culposo, ainda que influenciado por fatores supervenientes previsíveis na esfera de vulnerabilidade da vítima.",
+      "referencias": [
+        {
+          "titulo": "Código Penal",
+          "autores": "Artigo 133, § 2º"
         }
       ]
     },
@@ -2882,6 +3233,50 @@
         {
           "titulo": "Código Penal",
           "autores": "Artigo 312, §§ 3º e 4º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Escusas absolutórias em crimes patrimoniais e ressalva em relação à pessoa idosa",
+      "enunciado": "Lucas, com 24 anos de idade, residia na mesma casa que seu pai, Roberto, que contava com 62 anos de idade. Aproveitando-se de um momento em que Roberto dormia em seu quarto, Lucas subtraiu da carteira do pai, sem o emprego de violência ou de grave ameaça, a quantia de R$ 3.000,00 em espécie, utilizando integralmente o valor para pagar dívidas pessoais, sem que haja qualquer cláusula contratual ou autorização prévia. \n\nAo perceber o sumiço do dinheiro e descobrir que o próprio filho havia sido o autor da subtração, Roberto procurou você, na condição de advogado(a), para obter esclarecimentos jurídicos sobre a responsabilidade penal de Lucas e a incidência de eventuais imunidades previstas na legislação penal.\n\nDiante da situação hipotética narrada, assinale a afirmativa que apresenta a orientação correta prestada a Roberto.",
+      "nivel": "medio",
+      "area": "Direito Penal",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Lucas somente poderá ser processado mediante representação do pai no prazo decadencial de seis meses, por se tratar de crime patrimonial praticado em prejuízo de ascendente sem emprego de violência.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Lucas responderá pelo crime de furto, mas haverá a extinção da punibilidade caso restitua integralmente o valor subtraído antes do recebimento da denúncia, em razão da consanguinidade entre os envolvidos.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Lucas é isento de pena por força da imunidade penal absoluta, visto que cometeu delito patrimonial sem violência ou grave ameaça em prejuízo de seu próprio ascendente, restando extinta a punibilidade.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Lucas não fará jus à isenção de pena, devendo responder regularmente pelo crime de furto simples, uma vez que as imunidades penais patrimoniais não se aplicam aos delitos praticados contra pessoa com idade igual ou superior a 60 anos.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Crimes em Espécie II: Crimes contra o Patrimônio, Fé Pública e Administração"
+      ],
+      "comentario": "Gabarito: Letra D. A tese correta fundamenta-se na exceção legal à incidência das escusas absolutórias. Embora o Art. 181, inciso II, do Código Penal preveja a isenção de pena para quem comete crime patrimonial contra ascendente, o Art. 183, inciso III, do Código Penal estabelece de forma peremptória que não se aplicam as imunidades se o crime é praticado contra pessoa com idade igual ou superior a 60 anos. Sendo a vítima sexagenária, afasta-se a escusa absolutória e a ação penal prossegue como pública incondicionada pelo crime de furto simples.\n\nAs teses que sustentam a isenção de pena ignoram a vedação expressa do Estatuto da Pessoa Idosa cumulada com o Código Penal. A tese de representação da vítima é incorreta porque o Art. 182 do Código Penal não se aplica a ascendente direto, sendo certo que o dispositivo específico sobre idosos afasta qualquer mitigação da persecução penal. Por fim, a restituição do bem antes do recebimento da denúncia não extingue a punibilidade, mas configura tão somente causa de diminuição de pena.",
+      "referencias": [
+        {
+          "titulo": "Código Penal (Decreto-Lei nº 2.848/1940)",
+          "autores": "Art. 155; Art. 181, II; Art. 183, III"
+        },
+        {
+          "titulo": "Estatuto da Pessoa Idosa (Lei nº 10.741/2003)",
+          "autores": "Art. 95"
         }
       ]
     },
@@ -3482,6 +3877,46 @@
         {
           "titulo": "Lei de Organizações Criminosas (Lei 12.850/13)",
           "autores": "Artigo 4º, § 2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Lei de Lavagem de Capitais - Ocultação e Dissimulação",
+      "enunciado": "Rogério, empresário do ramo de combustíveis, mantinha laços comerciais com uma organização criminosa voltada ao contrabando de mercadorias. Para dar aparência de licitude aos valores ilícitos obtidos com a atividade criminosa, Rogério adquiriu, em nome de sua empresa, diversos veículos de luxo e imóveis comerciais, registrando-os contabilmente como investimentos operacionais legítimos, embora soubesse perfeitamente da origem criminosa do capital. Após investigações da Polícia Federal, Rogério foi denunciado pelo crime antecedente de contrabando e pelo crime de lavagem de dinheiro. Considerando que o processo do crime antecedente ainda está em fase de instrução, à luz da Lei nº 9.613/98, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Penal",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A configuração da lavagem de capitais exige, cumulativamente, a ocultação dos bens e a efetiva remessa de valores para o exterior, sendo atípica a conduta de ocultação realizada exclusivamente em território nacional.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O crime de lavagem de capitais possui natureza acessória, sendo indispensável a existência de sentença condenatória transitada em julgado pelo crime antecedente para a deflagração da ação penal por lavagem.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Rogério responderá autonomamente pelo crime de lavagem de dinheiro, independentemente do trânsito em julgado da sentença condenatória referente ao crime antecedente de contrabando.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Rogério não pode ser condenado por lavagem de dinheiro, pois o ordenamento jurídico brasileiro veda a punição do agente pelo crime antecedente e pela lavagem, em razão do princípio da consunção.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Legislação Penal Extravagante e Execução Penal"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme o Art. 2º, § 1º, da Lei nº 9.613/98, o processo e o julgamento dos crimes de lavagem de dinheiro independem do processo e julgamento da infração penal antecedente. A autonomia do delito de lavagem é consagrada, não sendo necessária a condenação prévia ou o trânsito em julgado do crime antecedente. A tese da consunção é equivocada, pois o entendimento consolidado nos tribunais superiores admite a autolavagem quando o agente pratica atos de ocultação subsequentes que ultrapassam o exaurimento natural do crime antecedente, configurando nova lesão ao bem jurídico. Por fim, a tipicidade do crime de lavagem não exige a transnacionalidade ou remessa de valores ao exterior, podendo ser consumado mediante a aquisição de bens móveis e imóveis dentro do território nacional com o intuito de dissimular a origem ilícita.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.613/1998",
+          "autores": "Artigo 2º, § 1º"
         }
       ]
     },

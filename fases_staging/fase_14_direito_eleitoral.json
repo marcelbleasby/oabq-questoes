@@ -4,44 +4,60 @@
   "peso_prova_1_fase": 2,
   "status": "concluida",
   "gerado_em": "2026-12-17T21:55:57.246769Z",
-  "atualizado_em": "2026-12-17T21:59:52.081015Z",
-  "meta_questoes": 45,
-  "total_questoes": 45,
+  "atualizado_em": "2026-12-21T03:47:00.288904Z",
+  "meta_questoes": 100,
+  "meta_disciplina": 100,
+  "total_questoes": 100,
   "topicos_concluidos": 3,
   "total_topicos": 3,
   "progresso_topicos": {
     "Direitos Políticos, Elegibilidade e Inelegibilidades (Lei da Ficha Limpa)": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 11,
+      "medio": 12,
+      "dificil": 11,
+      "total": 34,
+      "meta": 34,
+      "meta_por_nivel": {
+        "facil": 11,
+        "medio": 12,
+        "dificil": 11
+      }
     },
     "Partidos Políticos, Federações, Registro e Financiamento de Campanha": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 11,
+      "medio": 11,
+      "dificil": 11,
+      "total": 33,
+      "meta": 33,
+      "meta_por_nivel": {
+        "facil": 11,
+        "medio": 11,
+        "dificil": 11
+      }
     },
     "Propaganda Eleitoral, Ações Eleitorais e Justiça Eleitoral": {
-      "facil": 5,
-      "medio": 5,
-      "dificil": 5,
-      "total": 15,
-      "meta": 15
+      "facil": 11,
+      "medio": 11,
+      "dificil": 11,
+      "total": 33,
+      "meta": 33,
+      "meta_por_nivel": {
+        "facil": 11,
+        "medio": 11,
+        "dificil": 11
+      }
     }
   },
   "distribuicao_niveis": {
-    "facil": 15,
-    "medio": 15,
-    "dificil": 15
+    "facil": 33,
+    "medio": 34,
+    "dificil": 33
   },
   "distribuicao_gabaritos": {
-    "C": 13,
-    "D": 10,
-    "A": 10,
-    "B": 12
+    "C": 31,
+    "D": 19,
+    "A": 27,
+    "B": 23
   },
   "questoes": [
     {
@@ -241,6 +257,254 @@
         {
           "titulo": "Constituição Federal de 1988",
           "autores": "Art. 14, § 4º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Militar alistável e inelegibilidade",
+      "enunciado": "Lucas é militar do Exército brasileiro, possuindo exatamente cinco anos de efetivo serviço prestado à corporação, encontrando-se em atividade e em pleno gozo de seus direitos políticos.\n\nPretendendo ingressar na vida pública municipal, Lucas procurou você, na qualidade de advogado(a), para esclarecer se possui condições de elegibilidade para concorrer ao cargo de Vereador nas próximas eleições municipais.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Lucas preenche a condição constitucional de elegibilidade e, por contar com menos de dez anos de serviço, deverá afastar-se de suas atividades castrenses caso venha a ser escolhido em convenção partidária.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Lucas encontra-se em situação de inelegibilidade absoluta, uma vez que nenhum militar em atividade, independentemente do tempo de serviço, pode candidatar-se a cargos eletivos.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Lucas é elegível, mas por possuir menos de dez anos de serviço, poderá acumular o mandato eletivo de Vereador com o exercício de suas funções militares habituais no quartel.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Lucas é inelegível, pois a Constituição Federal exige que o militar com menos de dez anos de serviço se afaste definitivamente da corporação, perdendo sua patente e posto.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direitos Políticos, Elegibilidade e Inelegibilidades (Lei da Ficha Limpa)"
+      ],
+      "comentario": "Gabarito: Letra A. De acordo com o Art. 14, § 8º, da Constituição Federal, o militar alistável é elegível, aplicando-se-lhe as seguintes regras: se contar menos de 10 anos de serviço, deverá afastar-se da atividade; se contar mais de 10 anos de serviço, será agregado pela autoridade superior e, se eleito, passará automaticamente para a inatividade no ato da diplomação. Como Lucas possui 5 anos de serviço (menos de 10 anos), ele deve afastar-se temporariamente da atividade. As demais alternativas trazem regras distorcidas quanto ao afastamento definitivo indevido, à suposta acumulação de cargos e à errônea alegação de inelegibilidade absoluta.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal de 1988",
+          "autores": "Artigo 14, § 8º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Alistamento eleitoral dos estrangeiros e conscritos",
+      "enunciado": "João é um jovem brasileiro, com dezoito anos de idade completos, que está cumprindo o serviço militar obrigatório inicial nos quadros da Aeronáutica, encontrando-se na condição estrita de conscrito.\n\nPretendendo participar ativamente do processo político de sua cidade, João tem dúvidas sobre a possibilidade de tirar seu título de eleitor e votar nas próximas eleições. Para tanto, formula consulta a um profissional do Direito.\n\nCom base no caso narrado e nos ditames constitucionais, assinale a opção que apresenta a orientação jurídica correta.",
+      "nivel": "facil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "João poderá alistar-se apenas se obtiver uma autorização prévia e expressa do comando da respectiva força armada a qual se encontra vinculado.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "João possui capacidade eleitoral ativa plena, mas o voto para os conscritos possui caráter facultativo, ficando a critério de seu superior hierárquico autorizá-lo.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "João é inalistável durante o período em que estiver prestando o serviço militar obrigatório na condição de conscrito, sendo-lhe vedado o alistamento e o voto.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "João pode realizar o alistamento eleitoral e exercer o voto normalmente, visto que já atingiu a maioridade civil e penal exigida pelo ordenamento jurídico brasileiro.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direitos Políticos, Elegibilidade e Inelegibilidades (Lei da Ficha Limpa)"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme o Art. 14, § 2º, da Constituição Federal, não podem alistar-se como eleitores os estrangeiros e, durante o período do serviço militar obrigatório, os conscritos. Como João está prestando o serviço militar obrigatório na condição de conscrito, ele é inalistável, o que impede tanto o alistamento quanto o exercício do sufrágio. As demais alternativas contrariam diretamente o texto constitucional expresso ao tentar abrandar a vedação por meio de maioridade, facultatividade ou autorização de superiores.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal de 1988",
+          "autores": "Artigo 14, § 2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Inelegibilidade por cassação de mandato",
+      "enunciado": "Cláudio exerceu o mandato de Prefeito no Município Delta e teve seu mandato eletivo cassado pela Justiça Eleitoral em razão da prática de abuso de poder econômico, com decisão judicial transitada em julgado.\n\nPassados alguns anos da decisão condenatória, Cláudio procura você, como advogado(a), pretendendo saber se já pode apresentar seu pedido de registro de candidatura para o pleito que se aproxima.\n\nConsiderando as disposições da Lei Complementar nº 64/1990 (Lei da Ficha Limpa), assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A inelegibilidade de Cláudio possui prazo perpétuo, vedando-lhe permanentemente o retorno à vida pública em qualquer cargo eletivo.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Cláudio recuperou sua elegibilidade imediatamente após o trânsito em julgado da decisão condenatória proferida pela Justiça Eleitoral.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Cláudio é inelegível pelo prazo de três anos, contados a partir da data da eleição na qual ocorreu a prática abusiva.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Cláudio é inelegível para as eleições que se realizarem durante os oito anos seguintes à eleição em que se verificou a conduta.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Direitos Políticos, Elegibilidade e Inelegibilidades (Lei da Ficha Limpa)"
+      ],
+      "comentario": "Gabarito: Letra D. Nos termos do art. 1º, inciso I, alínea 'd', da Lei Complementar nº 64/1990 (com redação dada pela Lei da Ficha Limpa), são inelegíveis para qualquer cargo os que tenham a sua candidatura a cargo eletivo cassada por decisão transitada em julgado ou proferida por órgão colegiado da Justiça Eleitoral, por corrupção eleitoral, captação ilícita de sufrágio, doação, captação ou gastos ilícitos de recursos de campanha ou por conduta análoga, para a eleição na qual concorrerem ou tenham sido diplomados, bem como para as que se realizarem nos 8 (oito) anos seguintes. As demais alternativas erram ao estipular prazos inferiores, perpétuos ou prever recuperação imediata da elegibilidade.",
+      "referencias": [
+        {
+          "titulo": "Lei Complementar nº 64/1990",
+          "autores": "Artigo 1º, inciso I, alínea 'd'"
+        }
+      ]
+    },
+    {
+      "vinheta": "Prazo de domicílio eleitoral para elegibilidade",
+      "enunciado": "Juliana transferiu seu domicílio eleitoral para o Município Ômega há exatamente quatro meses da data designada para a realização das eleições municipais, filiando-se a um partido político na mesma ocasião.\n\nJuliana deseja registrar sua candidatura ao cargo de Prefeita do referido município. Diante da dúvida sobre o preenchimento dos requisitos legais, ela busca orientação jurídica especializada.\n\nDiante dessa situação hipotética, assinale a opção que expressa a resposta correta.",
+      "nivel": "facil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Juliana poderá registrar sua candidatura normalmente, visto que a comprovação do domicílio eleitoral na circunscrição é exigida apenas no momento da posse.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Juliana preenche o requisito temporal exigido, haja vista que a legislação eleitoral reduziu o prazo de domicílio eleitoral para trinta dias antes da eleição.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Juliana atende plenamente à condição de elegibilidade relativa ao domicílio eleitoral, cujo prazo mínimo exigido pela legislação é de apenas três meses.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Juliana não preenche a condição de elegibilidade, pois a Constituição Federal exige domicílio eleitoral na circunscrição pelo prazo mínimo de seis meses antes do pleito.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Direitos Políticos, Elegibilidade e Inelegibilidades (Lei da Ficha Limpa)"
+      ],
+      "comentario": "Gabarito: Letra D. Conforme o art. 14, § 3º, inciso V, da Constituição Federal, são condições de elegibilidade, na forma da lei, o pleno exercício dos direitos políticos, a nacionalidade brasileira, a idade mínima, o alistamento eleitoral, a filiação partidária e o domicílio eleitoral na circunscrição, este último exigido pelo prazo mínimo de 6 (seis) meses antes da eleição. Como Juliana transferiu o domicílio há quatro meses, ela não atende ao prazo constitucional exigido. Os distratores falham ao apontar prazos de três meses, trinta dias ou postergar a comprovação para a posse.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal de 1988",
+          "autores": "Artigo 14, § 3º, inciso V"
+        }
+      ]
+    },
+    {
+      "vinheta": "Idade mínima para elegibilidade",
+      "enunciado": "Roberto completará exatamente dezoito anos de idade na exata data em que ocorrerá o primeiro turno das eleições municipais para a escolha de Vereadores e Prefeitos.\n\nSendo filiado a partido político e em pleno gozo de seus direitos políticos, Roberto deseja concorrer a uma cadeira na Câmara Municipal de seu município e consulta você sobre a sua elegibilidade etária.\n\nÀ luz do texto constitucional e da jurisprudência vinculante, assinale a afirmativa correta sobre a situação de Roberto.",
+      "nivel": "facil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Roberto é inelegível, pois a idade mínima para concorrer ao cargo de Vereador é de vinte e um anos, completados até a data da posse.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Roberto atende à condição de elegibilidade quanto à idade, fixada em dezoito anos para Vereador, aferida no momento da posse no cargo eletivo.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Roberto atende à condição constitucional de idade mínima, que é de dezoito anos para o cargo de Vereador, aferida na data do pleito eleitoral.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Roberto não poderá concorrer, pois a idade mínima deve ser comprovada impreterivelmente no momento do pedido de registro de candidatura.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direitos Políticos, Elegibilidade e Inelegibilidades (Lei da Ficha Limpa)"
+      ],
+      "comentario": "Gabarito: Letra B. De acordo com o art. 14, § 3º, VI, 'f', da Constituição Federal, a idade mínima constitucionalmente exigida para elegibilidade é de dezoito anos para o cargo de Vereador. Conforme a jurisprudência pacificada do Tribunal Superior Eleitoral (Súmula 43 do TSE), a idade mínima constitucionalmente exigida é verificada na data da posse, e não na data do pedido de registro, da convenção ou da própria eleição. As demais alternativas incorrem em erro ao confundir a idade com a de cargos superiores ou alterar o marco temporal de aferição.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal de 1988 e Súmula 43 do TSE",
+          "autores": "Artigo 14, § 3º, VI, 'f' / Súmula 43 do TSE"
+        }
+      ]
+    },
+    {
+      "vinheta": "Suspensão dos direitos políticos por condenação criminal e substituição da pena privativa de liberdade por restritiva de direitos",
+      "enunciado": "Roberto foi condenado criminalmente, por decisão transitada em julgado, à pena privativa de liberdade de 1 ano e 6 meses pela prática do crime de furto. Na própria sentença, o magistrado converteu a pena privativa de liberdade em duas penas restritivas de direitos, consistentes em prestação de serviços à comunidade e interdição temporária de direitos.\n\nRoberto almeja concorrer ao cargo de Vereador no pleito municipal que se aproxima, momento em que ainda estará em pleno cumprimento das aludidas penas restritivas de direitos. Diante disso, Roberto procurou você, como advogado(a), para prestar a devida orientação acerca da sua situação eleitoral.\n\nDiante dessa situação hipotética, com base no disposto na Constituição Federal e na jurisprudência consolidada do Supremo Tribunal Federal, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Roberto terá seus direitos políticos suspensos enquanto durarem os efeitos da condenação criminal, incidindo a suspensão de forma automática, ainda que a pena privativa de liberdade tenha sido substituída por restritiva de direitos.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Roberto sofrerá a perda definitiva de seus direitos políticos em decorrência da condenação por furto, exigindo-se o ajuizamento de ação de reabilitação judiciária e novo alistamento eleitoral após o cumprimento integral das penas restritivas aplicadas.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Roberto não terá seus direitos políticos suspensos, tendo em vista que a substituição da pena privativa de liberdade por restritiva de direitos possui natureza puramente alternativa e afasta por completo a sanção constitucional de suspensão dos direitos políticos.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Roberto apenas terá seus direitos políticos suspensos se houver pronunciamento expresso, motivado e específico do juiz prolator da sentença condenatória, por não se tratar de efeito automático decorrente do trânsito em julgado penal.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direitos Políticos, Elegibilidade e Inelegibilidades (Lei da Ficha Limpa)"
+      ],
+      "comentario": "Gabarito: Letra A. A Constituição Federal estabelece, no Art. 15, inciso III, que a condenação criminal transitada em julgado acarreta a suspensão dos direitos políticos enquanto durarem os seus efeitos. A jurisprudência do Supremo Tribunal Federal é pacífica ao fixar que a suspensão dos direitos políticos aplica-se também aos casos de substituição da pena privativa de liberdade por restritiva de direitos. Trata-se de efeito automático da condenação criminal transitada em julgado, independendo de declaração expressa na sentença. Por isso, a tese que reconhece a suspensão durante a execução da pena restritiva de direitos está correta. A tese que afirma que a substituição afasta a suspensão é incorreta perante o entendimento vinculante da Corte. A tese de perda definitiva está errada, pois o Art. 15 da Constituição Federal prevê a suspensão, que possui caráter temporário e cessa com a extinção da punibilidade, e não a perda perpétua. Por fim, a exigência de manifestação expressa na sentença é equivocada, visto que a suspensão opera de forma automática ipso facto com o trânsito em julgado.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal de 1988",
+          "autores": "Art. 15, inciso III"
+        },
+        {
+          "titulo": "Tema 370 da Repercussão Geral (RE 601.182)",
+          "autores": "Supremo Tribunal Federal"
+        },
+        {
+          "titulo": "Súmula nº 9",
+          "autores": "Tribunal Superior Eleitoral"
         }
       ]
     },
@@ -445,6 +709,298 @@
       ]
     },
     {
+      "vinheta": "Inelegibilidade por Demissão do Serviço Público decorrente de PAD",
+      "enunciado": "Marcelo, servidor público federal estável, respondeu a Processo Administrativo Disciplinar (PAD) pela prática de infração disciplinar grave. Respeitados o contraditório e a ampla defesa, a autoridade competente proferiu decisão final demitindo Marcelo do serviço público. A referida decisão administrativa transitou em julgado no âmbito da Administração Pública há 3 anos.\n\nSem que tenha obtido qualquer decisão judicial liminar ou definitiva de suspensão ou anulação do ato de demissão, Marcelo filiou-se a um partido político e pretende registrar sua candidatura ao cargo de Vereador nas próximas eleições regionais. Diante disso, Marcelo procurou você, como advogado(a), para prestar a devida orientação jurídica.\n\nCom base na disciplina da Lei Complementar nº 64/1990, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A demissão por processo administrativo disciplinar gera inelegibilidade apenas se houver condenação criminal subsequente transitada em julgado pelo mesmo fato.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Marcelo está inelegível para qualquer cargo pelo prazo de 8 anos contados da decisão de demissão, tendo em vista que o ato administrativo não foi suspenso ou anulado pelo Poder Judiciário.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O prazo de inelegibilidade decorrente de demissão do serviço público é de 4 anos contados do trânsito em julgado administrativo, estando Marcelo apto a candidatar-se ao final desse período.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Marcelo encontra-se elegível, pois atos de natureza estritamente administrativa não possuem o condão de restringir a capacidade eleitoral passiva de cidadãos no gozo dos direitos políticos.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direitos Políticos, Elegibilidade e Inelegibilidades (Lei da Ficha Limpa)"
+      ],
+      "comentario": "Gabarito: Letra B. Segundo o Art. 1º, inciso I, alínea 'o', da Lei Complementar nº 64/1990, são inelegíveis para qualquer cargo os que forem demitidos do serviço público em decorrência de processo administrativo ou judicial, pelo prazo de 8 (oito) anos, contados da decisão, salvo se o ato houver sido suspenso ou anulado pelo Poder Judiciário. Assim, a sanção disciplinar de demissão gera diretamente a causa de inelegibilidade, sendo desnecessária a existência de condenação criminal concomitante. Tampouco se aplica o prazo de 4 anos, visto que a LC 64/1990 fixa expressamente o prazo de 8 anos.",
+      "referencias": [
+        {
+          "titulo": "Lei Complementar nº 64/1990",
+          "autores": "Art. 1º, I, 'o'"
+        }
+      ]
+    },
+    {
+      "vinheta": "Inelegibilidade por Improbidade Administrativa com Enriquecimento Ilícito e Dano ao Erário",
+      "enunciado": "Helena, ex-Prefeita de determinado Município, foi condenada pelo Tribunal de Justiça em ação civil pública por ato de improbidade administrativa. A decisão proferida pelo órgão judicial colegiado reconheceu expressamente a presença de dolo, lesão ao patrimônio público e enriquecimento ilícito do agente. A condenação determinou a suspensão de seus direitos políticos, existindo recurso interposto sem efeito suspensivo concedido.\n\nCom o objetivo de concorrer ao cargo de Deputada Federal no pleito vindouro, Helena procurou você, na qualidade de advogado(a), para consultar sua situação perante a Justiça Eleitoral.\n\nDiante da situação fática apresentada, à luz da Lei Complementar nº 64/1990, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Helena somente estará inelegível se a condenação por improbidade administrativa tiver sido ratificada pelo Tribunal Superior Eleitoral no âmbito de representação específica.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Helena encontra-se inelegível, pois a condenação por improbidade que importa lesão ao patrimônio público e enriquecimento ilícito, proferida por órgão colegiado, atrai a inelegibilidade.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Helena é elegível, pois a restrição da capacidade eleitoral passiva por improbidade administrativa exige obrigatoriamente o trânsito em julgado da decisão judicial condenatória.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A inelegibilidade por improbidade administrativa configura-se apenas na hipótese de ato que cause prejuízo ao erário, sendo juridicamente irrelevante a constatação de enriquecimento ilícito.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direitos Políticos, Elegibilidade e Inelegibilidades (Lei da Ficha Limpa)"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme dispõe o Art. 1º, inciso I, alínea 'l', da LC 64/1990, são inelegíveis os que forem condenados à suspensão dos direitos políticos, em decisão transitada em julgado ou proferida por órgão judicial colegiado, por ato doloso de improbidade administrativa que importe imputação cumulativa de lesão ao patrimônio público e enriquecimento ilícito, desde a condenação até o transcurso do prazo de 8 anos após o cumprimento da pena. A hipótese legal prescinde do trânsito em julgado, bastando a decisão de órgão colegiado. Além disso, exige-se a presença concomitante de lesão ao erário e enriquecimento ilícito, não havendo necessidade de validação pelo Tribunal Superior Eleitoral.",
+      "referencias": [
+        {
+          "titulo": "Lei Complementar nº 64/1990",
+          "autores": "Art. 1º, I, 'l'"
+        }
+      ]
+    },
+    {
+      "vinheta": "Perda dos Direitos Políticos por Recusa de Obrigação a Todos Imposta e Prestação Alternativa",
+      "enunciado": "Lucas, ao completar a idade para o alistamento militar obrigatório, invocou motivo de crença religiosa para eximir-se das atividades militares. A autoridade competente deferiu a escusa de consciência e determinou o cumprimento de prestação alternativa fixada em lei. Contudo, Lucas recusou-se deliberadamente a cumprir a referida prestação alternativa.\n\nDiante desse cenário, inconformado com a notificação de que sua conduta acarretaria graves restrições jurídicas, Lucas procurou você, como advogado(a), para saber o impacto dessa recusa sobre seus direitos políticos.\n\nSobre a situação narrada, à luz da Constituição Federal de 1988, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A escusa de consciência constitui direito fundamental absoluto, impedindo a aplicação de qualquer medida sancionatória sobre os direitos políticos de Lucas.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A recusa de cumprir a obrigação a todos imposta, somada à recusa de prestar o serviço alternativo fixado em lei, acarreta a perda dos direitos políticos de Lucas.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A conduta de Lucas enseja tão somente o impedimento para o exercício de cargos de provimento em comissão, mantendo-se hígidos os direitos de votar e ser votado.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Lucas terá seus direitos políticos apenas suspensos pelo período equivalente à duração regular do serviço militar obrigatório, retomando-os automaticamente após esse prazo.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direitos Políticos, Elegibilidade e Inelegibilidades (Lei da Ficha Limpa)"
+      ],
+      "comentario": "Gabarito: Letra B. O Art. 15, inciso IV, da Constituição Federal de 1988 preconiza taxativamente que a recusa de cumprir obrigação a todos imposta ou prestação alternativa, nos termos do Art. 5º, VIII, acarretará a perda dos direitos políticos. A escusa de consciência é um direito fundamental assegurado pela CF/88, mas seu exercício condiciona o cidadão a cumprir a prestação alternativa fixada em lei. Caso o indivíduo se recuse a cumprir tanto a obrigação geral quanto a alternativa, incorre na hipótese constitucional de perda (e não mera suspensão temporária) dos direitos políticos.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal de 1988",
+          "autores": "Art. 5º, VIII; Art. 15, IV"
+        }
+      ]
+    },
+    {
+      "vinheta": "Desincompatibilização do Vice que assume a titularidade nos 6 meses anteriores ao pleito",
+      "enunciado": "Renato exercia o cargo de Vice-Governador do Estado Alfa. Faltando quatro meses para a realização das eleições gerais, o Governador titular faleceu, razão pela qual Renato assumiu em caráter definitivo a chefia do Poder Executivo estadual. Ocorre que Renato pretende concorrer, nas eleições que se avizinham no mesmo ano, ao cargo de Senador da República pelo Estado Alfa.\n\nPreocupado com as exigências da legislação eleitoral, Renato procurou a sua assessoria jurídica para orientá-lo sobre a possibilidade de registrar a candidatura pretendida.\n\nAssinale a opção que apresenta a orientação jurídica correta a ser dada ao caso.",
+      "nivel": "medio",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Renato é elegível para o Senado, pois a assunção da titularidade decorrente de falecimento constitui caso fortuito que afasta a exigência constitucional de desincompatibilização.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Renato está inelegível para o cargo de Senador, pois quem sucede o titular nos 6 meses anteriores ao pleito deveria ter se afastado definitivamente para concorrer a outro cargo.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Renato poderia concorrer ao cargo de Senador somente se tivesse renunciado ao mandato de Vice-Governador antes de ocorrida a vacância do cargo de Governador.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Renato é elegível para o cargo de Senador, desde que se licencie temporariamente do Governo do Estado durante o período reservado à propaganda eleitoral gratuita.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direitos Políticos, Elegibilidade e Inelegibilidades (Lei da Ficha Limpa)"
+      ],
+      "comentario": "Gabarito: Letra B. De acordo com o Art. 14, § 6º, da CF/88, para concorrerem a outros cargos, o Presidente da República, os Governadores de Estado e do DF e os Prefeitos devem renunciar aos respectivos mandatos até 6 (seis) meses antes do pleito. O Vice que sucede ou substitui o titular nos 6 meses anteriores à eleição pode concorrer à reeleição ao cargo de chefe do Executivo, contudo, para concorrer a OUTRO cargo (como o de Senador), fica inelegível caso tenha sucedido o titular dentro desse semestre pré-eleitoral, por não ter se afastado do cargo de titular no prazo exigido de 6 meses. O motivo do falecimento não afasta a inelegibilidade constitucional.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal de 1988",
+          "autores": "Art. 14, § 5º e § 6º"
+        },
+        {
+          "titulo": "Jurisprudência Consolidada do TSE",
+          "autores": "TSE - Resolução nº 23.609 e Precedentes sobre Sucessão nos 6 meses"
+        }
+      ]
+    },
+    {
+      "vinheta": "Inelegibilidade por Exclusão do Exercício da Profissão por Sanção Ético-Disciplinar",
+      "enunciado": "Patrícia, advogada, respondeu a processo ético-disciplinar perante o órgão competente da Ordem dos Advogados do Brasil (OAB) e sofreu a sanção definitiva de exclusão dos quadros da instituição em razão da prática de infração disciplinar grave. A decisão administrativa transitou em julgado há 2 anos e o ato punitivo não foi suspenso ou anulado pelo Poder Judiciário.\n\nPatrícia pretende agora filiar-se a uma agremiação partidária e disputar o cargo de Deputada Estadual nas próximas eleições. Diante disso, procurou você, como advogado(a), para avaliar a viabilidade de seu registro de candidatura.\n\nCom base nas normas da Lei Complementar nº 64/1990, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Patrícia é elegível, tendo em vista que sanções disciplinares impostas por órgãos de fiscalização profissional restringem apenas o exercício da profissão, sem reflexos eleitorais.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O prazo de inelegibilidade decorrente da exclusão profissional é limitado ao tempo de cumprimento da sanção disciplinar perante o respectivo conselho de classe.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A inelegibilidade por exclusão profissional aplica-se exclusivamente se a infração ético-disciplinar tiver sido praticada durante o exercício de cargo público comissionado.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Patrícia está inelegível para qualquer cargo pelo prazo de 8 anos contados da decisão de exclusão profissional, por não ter o ato sido anulado ou suspenso pelo Judiciário.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Direitos Políticos, Elegibilidade e Inelegibilidades (Lei da Ficha Limpa)"
+      ],
+      "comentario": "Gabarito: Letra D. Nos termos do Art. 1º, inciso I, alínea 'm', da Lei Complementar nº 64/1990, são inelegíveis para qualquer cargo os que forem excluídos do exercício da profissão, por decisão do órgão profissional competente, em decorrência de infração ético-disciplinar, pelo prazo de 8 (oito) anos, salvo se o ato houver sido suspenso ou anulado pelo Poder Judiciário. A hipótese legal abrange conselhos profissionais (como a OAB) e gera inelegibilidade pelo prazo autônomo de 8 anos contados da decisão, independentemente de a infração ter ocorrido em cargo público.",
+      "referencias": [
+        {
+          "titulo": "Lei Complementar nº 64/1990",
+          "autores": "Art. 1º, I, 'm'"
+        }
+      ]
+    },
+    {
+      "vinheta": "Inelegibilidade por rejeição de contas relativas ao exercício de cargo ou função pública",
+      "enunciado": "Rogério exerceu o cargo de Diretor-Presidente de uma autarquia municipal no Estado Alfa, tendo suas contas anuais relativas ao exercício financeiro de 2022 julgadas irregulares pelo Tribunal de Contas competente, com imputação de débito e decisão definitiva, por ato doloso de improbidade administrativa que causou lesão ao erário e enriquecimento ilícito.\n\nPrestes a registrar sua candidatura ao cargo de Prefeito nas próximas eleições, Rogério procura você, na qualidade de advogado(a), para esclarecer se a referida decisão do Tribunal de Contas o torna inelegível, considerando que ainda não houve o trânsito em julgado de ação judicial de improbidade administrativa sobre os mesmos fatos, mas o ato doloso e a irregularidade insanável constam expressamente do acórdão definitivo da Corte de Contas.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A inelegibilidade por rejeição de contas exige, obrigatoriamente, o trânsito em julgado de sentença condenatória proferida pelo Poder Judiciário em ação civil pública de improbidade administrativa, sendo inconstitucional qualquer atuação dos Tribunais de Contas nessa seara.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Rogério está plenamente elegível, visto que a imputação exclusiva de débito pecuniário, desacompanhada de pena privativa de liberdade, afasta por completo o caráter insanável da irregularidade de contas públicas para fins de restrição de direitos políticos.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O Tribunal de Contas possui competência exclusiva para declarar a inelegibilidade definitiva do cidadão, afastando a necessidade de qualquer análise posterior pela Justiça Eleitoral no momento do registro de candidatura.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Rogério está inelegível, pois a decisão do Tribunal de Contas que rejeita contas por irregularidade insanável configuradora de ato doloso de improbidade atrai a inelegibilidade, independentemente de prévia condenação judicial transitada em julgado.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Direitos Políticos, Elegibilidade e Inelegibilidades (Lei da Ficha Limpa)"
+      ],
+      "comentario": "Gabarito: Letra D. A tese correta baseia-se no Art. 1º, inciso I, alínea 'g', da Lei Complementar nº 64/1990 (com redação dada pela Lei Complementar nº 135/2010), que estabelece a inelegibilidade daqueles cujas contas relativas ao exercício de cargos ou funções públicas tenham sido rejeitadas por irregularidade insanável que configure ato doloso de improbidade administrativa, por decisão irrecorrível do órgão competente. A jurisprudência do Tribunal Superior Eleitoral (TSE) e do Supremo Tribunal Federal (STF) é pacífica no sentido de que a competência para julgar contas de gestores públicos e apontar irregularidades insanáveis é dos Tribunais de Contas, sendo desnecessária a prévia propositura ou trânsito em julgado de ação judicial de improbidade para a incidência da referida inelegibilidade. As demais opções são incorretas pois exigem equivocadamente chancela judicial prévia, atribuem competência jurisdicional exclusiva ao Tribunal de Contas ou condicionam o efeito restritivo a premissas equivocadas sobre débito pecuniário.",
+      "referencias": [
+        {
+          "titulo": "Lei Complementar nº 64/1990",
+          "autores": "Art. 1º, inciso I, alínea 'g'"
+        },
+        {
+          "titulo": "Jurisprudência do TSE",
+          "autores": "Súmula Vinculante nº 41 do STF e Súmula nº 1 do TSE"
+        }
+      ]
+    },
+    {
+      "vinheta": "Desincompatibilização de servidor público para fins de elegibilidade",
+      "enunciado": "Carla é servidora pública efetiva, estável e com vínculo de caráter permanente de um hospital municipal no Município Beta, exercendo suas atribuições de forma contínua sob o regime estatutário. Pretendendo concorrer ao cargo de Vereadora nas eleições municipais do corrente ano, Carla tem dúvidas quanto ao prazo necessário de afastamento de suas funções públicas para satisfazer a condição de elegibilidade.\n\nDiante da necessidade de cumprir rigorosamente os prazos fixados na legislação eleitoral para evitar o indeferimento de seu registro de candidatura, e considerando que o estatuto do servidor prevê o afastamento remunerado específico para essa finalidade, Carla consulta você, como advogado(a), sobre o marco temporal correto para a sua desincompatibilização.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "medio",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O afastamento de Carla deve ocorrer impreterivelmente até seis meses antes da realização das eleições, sob pena de inelegibilidade absoluta para qualquer cargo eletivo no município.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Por ser servidora pública vinculada à área da saúde municipal em caráter essencial, Carla está automaticamente dispensada da obrigação de desincompatibilização, podendo concorrer mantendo o exercício cumulativo de suas funções.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A desincompatibilização de Carla exigirá o afastamento definitivo de seu cargo efetivo mediante pedido irrevogável de exoneração protocolado até quatro meses antes do pleito eleitoral.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Carla deverá afastar-se do cargo público no prazo de até três meses anteriores ao pleito municipal, mantendo o direito à percepção dos seus vencimentos integrais durante o período de afastamento.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Direitos Políticos, Elegibilidade e Inelegibilidades (Lei da Ficha Limpa)"
+      ],
+      "comentario": "Gabarito: Letra D. A tese jurídica correta fundamenta-se no artigo 1º, inciso II, alínea 'l', c/c o inciso V, alínea 'b', da Lei Complementar nº 64/1990, que estabelece o prazo de três meses anteriores à eleição para a desincompatibilização do servidor público, estatutário ou não, dos órgãos ou entidades da administração pública direta ou indireta, para concorrer ao cargo de Vereador. Além disso, o servidor público afastado para concorrer a cargo eletivo mantém o direito à percepção dos seus vencimentos integrais, conforme prevê a legislação regente. As demais alternativas incorrem em erro ao estipular prazos inadequados (como seis ou quatro meses), prever a exigência descabida de exoneração definitiva (quando o afastamento é temporário com garantia de vencimentos) ou criar exceções infundadas de dispensa de afastamento para servidores da saúde.",
+      "referencias": [
+        {
+          "titulo": "Lei Complementar nº 64/1990",
+          "autores": "Art. 1º, inciso II, alínea 'l' e inciso V, alínea 'b'"
+        },
+        {
+          "titulo": "Constituição Federal de 1988",
+          "autores": "Art. 14, § 9º"
+        }
+      ]
+    },
+    {
       "vinheta": "Inelegibilidade por condenação por órgão colegiado (Lei da Ficha Limpa - LC 64/90)",
       "enunciado": "Júlio, gestor público no Município de Alfa, foi condenado em ação de improbidade administrativa, em decisão proferida por órgão colegiado do Tribunal de Justiça local, por ato que causou lesão ao erário e enriquecimento ilícito, com trânsito em julgado ainda pendente de recurso especial. Pretendendo lançar sua candidatura ao cargo de Prefeito nas próximas eleições, Júlio consulta você sobre a existência de óbice jurídico decorrente dessa condenação, considerando que a decisão colegiada confirmou a sentença de primeiro grau que impôs o ressarcimento do dano ao erário. À luz da Lei Complementar nº 64/1990 e da jurisprudência do Tribunal Superior Eleitoral, assinale a afirmativa correta.",
       "nivel": "dificil",
@@ -641,6 +1197,250 @@
         {
           "titulo": "Lei Complementar nº 64/1990",
           "autores": "Art. 1º, inciso II, alínea 'l'"
+        }
+      ]
+    },
+    {
+      "vinheta": "Inelegibilidade por condenação por órgão colegiado em crimes contra o patrimônio privado",
+      "enunciado": "Cláudio, empresário influente no Município Beta, foi condenado em segunda instância pelo Tribunal de Justiça local pela prática de crime de estelionato, tipificado no Código Penal. A decisão, proferida por órgão colegiado, transitou em julgado para a acusação, sendo que a pena aplicada foi de três anos de reclusão, já extinta pelo cumprimento integral da sanção.\n\nPretendendo lançar sua candidatura ao cargo de Vereador nas próximas eleições, Cláudio busca orientação jurídica sobre a possibilidade de deferimento do seu registro de candidatura, temendo que a condenação pretérita obste o exercício de sua capacidade passiva.\n\nDiante dessa situação hipotética, considerando a exata tipificação legal do crime cometido e o rol taxativo da legislação de regência, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Cláudio encontra-se inelegível, visto que qualquer condenação criminal transitada em julgado por crime doloso contra o patrimônio, proferida por órgão colegiado, atrai automaticamente a incidência da causa de inelegibilidade, independentemente do tipo específico.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A inelegibilidade subsiste, uma vez que a condenação por órgão colegiado em crime de estelionato gera o impedimento pelo prazo fatal de oito anos após a extinção da punibilidade.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A inelegibilidade prevista na LC nº 64/90 não se aplica ao caso, pois o crime de estelionato não figura no rol taxativo dos crimes contra o patrimônio privado que geram inelegibilidade após condenação em órgão colegiado.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O registro de candidatura deve ser indeferido, pois a condenação em segunda instância por crime doloso com pena superior a dois anos atrai a inelegibilidade genérica prevista na Lei da Ficha Limpa.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direitos Políticos, Elegibilidade e Inelegibilidades (Lei da Ficha Limpa)"
+      ],
+      "comentario": "Gabarito: Letra C. A Lei Complementar nº 64/1990, art. 1º, I, 'e', estabelece que são inelegíveis os condenados por órgão colegiado em crimes contra o patrimônio privado APENAS quando estes forem tipificados no Título II da Parte Especial do Código Penal, mas o estelionato (art. 171), embora contra o patrimônio, exige crimes específicos como os contra a economia popular, fé pública, administração pública ou patrimônio público sob certas condições, não atraindo a inelegibilidade genérica da alínea 'e' conforme a jurisprudência restritiva do TSE. As demais alternativas incorrem em erro ao generalizar o rol de crimes ou ignorar a taxatividade legal.",
+      "referencias": [
+        {
+          "titulo": "Lei Complementar nº 64/1990",
+          "autores": "Art. 1º, inciso I, alínea 'e'"
+        }
+      ]
+    },
+    {
+      "vinheta": "Inelegibilidade de cônjuge e parentes de Prefeito que renunciou ao cargo",
+      "enunciado": "O Prefeito do Município Gama renunciou ao cargo faltando dois meses para o término do seu primeiro mandato, visando viabilizar a candidatura de sua esposa, Helena, ao cargo de Prefeita na eleição subsequente. O Tribunal Regional Eleitoral questiona se a renúncia do titular desfaz o vínculo de inelegibilidade reflexa para a sucessão familiar.\n\nHelena pretende registrar sua candidatura, sustentando que, com a renúncia do cônjuge, desaparece a causa de inelegibilidade prevista no art. 14, § 7º, da Constituição Federal, não havendo mais o exercício do poder administrativo pelo marido.\n\nDiante da situação narrada, considerando que houve vacância por ato voluntário do chefe do executivo municipal próximo ao pleito, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A renúncia do Prefeito, ocorrida antes do pleito eleitoral, afasta integralmente a inelegibilidade reflexa, permitindo a candidatura de Helena, desde que o vice-prefeito tenha assumido o cargo permanentemente de forma definitiva.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Helena está apta a concorrer, visto que a inelegibilidade reflexa apenas se aplica quando o titular exerce o mandato até o último dia do mandato, não sendo estendida aos casos de vacância por renúncia.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Helena permanece inelegível, pois a renúncia do titular do cargo, dentro do período vedado, não afasta a inelegibilidade reflexa prevista no texto constitucional para o cargo de Prefeito.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A inelegibilidade de Helena é relativa e temporária, sendo permitida sua candidatura caso comprove a separação judicial de fato do Prefeito ocorrida antes do início do mandato em curso.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direitos Políticos, Elegibilidade e Inelegibilidades (Lei da Ficha Limpa)"
+      ],
+      "comentario": "Gabarito: Letra C. A jurisprudência do STF e do TSE é pacífica no sentido de que a renúncia do titular do cargo do Poder Executivo, dentro do período de seis meses anteriores ao pleito, não afasta a inelegibilidade reflexa do cônjuge ou parentes, nos termos do art. 14, § 7º, da CF/88. A inelegibilidade visa impedir a perpetuação de grupos familiares no poder, e a renúncia é ato voluntário que não purga o impedimento constitucional. As demais alternativas trazem preceitos falsos sobre a eficácia da renúncia para fins eleitorais.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil",
+          "autores": "Art. 14, § 7º; Súmula Vinculante nº 18 do STF"
+        }
+      ]
+    },
+    {
+      "vinheta": "Perda dos direitos políticos por condenação criminal com trânsito em julgado",
+      "enunciado": "Roberto, cidadão brasileiro em pleno gozo de seus direitos, foi condenado definitivamente em processo criminal pela prática de crime de tráfico de entorpecentes. Após o trânsito em julgado, a execução da pena foi iniciada, mas, por força de decisão judicial em sede de execução, houve a substituição da pena privativa de liberdade por restritiva de direitos.\n\nRoberto pretende se candidatar ao cargo de Deputado Estadual nas próximas eleições, alegando que a conversão da pena afasta a suspensão dos seus direitos políticos, uma vez que não está mais privado de sua liberdade de locomoção.\n\nDiante do caso narrado, considerando o status da execução penal e a constância da condenação com trânsito em julgado, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O crime de tráfico de entorpecentes, por ser equiparado a hediondo e inafiançável, gera a perda definitiva dos direitos políticos, de modo que a substituição da pena não tem o condão de restaurar a capacidade eleitoral.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A suspensão dos direitos políticos ocorre apenas durante o regime fechado ou semiaberto, não se aplicando de forma alguma quando o condenado cumpre pena mediante restritivas de direitos.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Roberto permanece com seus direitos políticos suspensos até o cumprimento integral da pena restritiva de direitos, nos termos do art. 15, III, da Constituição Federal.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A substituição da pena privativa de liberdade por restritiva de direitos faz cessar imediatamente a suspensão dos direitos políticos, permitindo o registro da candidatura de Roberto perante a Justiça Eleitoral.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direitos Políticos, Elegibilidade e Inelegibilidades (Lei da Ficha Limpa)"
+      ],
+      "comentario": "Gabarito: Letra C. O art. 15, III, da CF/88 determina a suspensão dos direitos políticos enquanto durarem os efeitos da condenação criminal transitada em julgado. O TSE firmou entendimento de que a substituição da pena privativa de liberdade por restritiva de direitos não afasta a suspensão, que persiste durante todo o período de cumprimento da pena imposta. As demais alternativas erram ao afirmar que a restritiva de direitos restaura os direitos políticos ou confundem suspensão com perda definitiva.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal / TSE",
+          "autores": "Art. 15, III, CF; Jurisprudência consolidada do TSE"
+        }
+      ]
+    },
+    {
+      "vinheta": "Elegibilidade e idade mínima para o cargo de Vereador",
+      "enunciado": "Júlia, cidadã brasileira, completou 18 anos de idade em 15 de agosto do ano da eleição. A data do primeiro turno do pleito foi fixada para o dia 04 de outubro. Júlia deseja registrar sua candidatura ao cargo de Vereadora, mas o partido político questiona se ela preenche o requisito etário necessário para a investidura no cargo.\n\nO estatuto do partido exige que o candidato tenha a idade mínima até a data da convenção partidária, enquanto o advogado de Júlia sustenta que o marco temporal deve ser outro, baseado nas normas eleitorais vigentes sobre o encerramento do prazo de registro.\n\nDiante da situação hipotética e observando estritamente a lei eleitoral, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Júlia não pode se candidatar, pois a idade mínima constitucional deve ser atingida estritamente até a data do primeiro turno do pleito eleitoral, não sendo suficiente o preenchimento no momento do registro.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Júlia preenche o requisito, pois a idade mínima de 18 anos deve ser aferida exclusivamente na data da posse no cargo eletivo, conforme entendimento do Tribunal Superior Eleitoral.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Júlia preenche o requisito de elegibilidade, pois a idade mínima para o cargo de Vereador deve ser alcançada até a data limite para o pedido de registro de candidatura.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A candidatura de Júlia é inviável, visto que a idade mínima constitucional deve estar obrigatoriamente consolidada até a data da convenção partidária que escolhe os candidatos.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direitos Políticos, Elegibilidade e Inelegibilidades (Lei da Ficha Limpa)"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme o art. 11, § 2º, da Lei nº 9.504/1997, a idade mínima constitucional (18 anos para Vereador) deve ser aferida até a data limite para o pedido de registro de candidatura. O marco legal não é a convenção partidária, nem a posse e nem o dia da eleição, mas sim o prazo final do registro. As outras opções divergem da norma expressa da Lei das Eleições.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.504/1997",
+          "autores": "Art. 11, § 2º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Desincompatibilização de servidor público em cargo de direção",
+      "enunciado": "Ricardo é servidor público ocupante de cargo em comissão de Direção e Assessoramento Superior (DAS) em um órgão da Administração Federal. Pretendendo candidatar-se ao cargo de Deputado Federal nas eleições proporcionais, Ricardo solicita afastamento de suas funções para concorrer ao pleito.\n\nO órgão de origem indeferiu o pedido sob o argumento de que a desincompatibilização de servidor público, para fins de elegibilidade, exige a exoneração definitiva do cargo comissionado, não bastando o simples afastamento temporal.\n\nDiante do caso narrado, considerando o cargo pretendido e a natureza do vínculo funcional, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Ricardo deve se afastar do cargo em comissão até três meses antes do pleito, sendo desnecessária a exoneração definitiva, bastando o afastamento temporário para garantir a elegibilidade.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A desincompatibilização para o cargo de Deputado Federal exige a exoneração definitiva do servidor público comissionado, sob pena de inelegibilidade absoluta durante todo o período eleitoral.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Servidores públicos comissionados possuem vedação constitucional absoluta de candidatura, sendo a desincompatibilização administrativa ineficaz para afastar a inelegibilidade enquanto durar o vínculo.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Por ocupar cargo em comissão de direção, Ricardo deve obrigatoriamente se desincompatibilizar mediante exoneração do cargo até seis meses antes da eleição, conforme a regra geral da LC nº 64/90.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direitos Políticos, Elegibilidade e Inelegibilidades (Lei da Ficha Limpa)"
+      ],
+      "comentario": "Gabarito: Letra A. Conforme a LC nº 64/90, art. 1º, II, 'l', o prazo de desincompatibilização para servidores públicos que desejam concorrer a cargos legislativos (como Deputado Federal) é de três meses antes do pleito. A lei não exige a exoneração definitiva do cargo em comissão, mas o afastamento do exercício das funções, permitindo a manutenção do vínculo funcional, desde que o servidor se desincompatibilize no prazo legal. As demais alternativas distorcem os prazos e as exigências da Lei de Inelegibilidades.",
+      "referencias": [
+        {
+          "titulo": "Lei Complementar nº 64/1990",
+          "autores": "Art. 1º, inciso II, alínea 'l'"
+        }
+      ]
+    },
+    {
+      "vinheta": "Inelegibilidade por rejeição de contas relativas ao exercício de cargos ou funções públicas e a caracterização de ato doloso de improbidade administrativa",
+      "enunciado": "Roberto exerceu o cargo de Secretário Municipal de Obras e Serviços Públicos do Município Ômega e teve suas contas anuais de gestão julgadas irregulares pelo Tribunal de Contas competente, devido a graves desvios na execução de convênios federais e ausência de comprovação de despesas, restando configurado dano ao erário e enriquecimento ilícito em decisão irrecorrível no âmbito administrativo, sem que haja suspensão ou anulação judicial dessa decisão por órgão colegiado.\n\nPretendendo concorrer ao cargo de Prefeito nas próximas eleições municipais, Roberto procurou você, na qualidade de advogado(a) especialista em Direito Eleitoral, para esclarecer se tal decisão proferida pela Corte de Contas é suficiente, por si só, para atrair a inelegibilidade prevista na legislação de regência.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Tribunal de Contas possui competência constitucional privativa para decretar diretamente a inelegibilidade de gestores públicos cujas contas tenham sido rejeitadas por irregularidade insanável que configure dano ao erário.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A inelegibilidade decorrente de rejeição de contas de gestão aplica-se exclusivamente aos ordenadores de despesa que tenham sofrido prévia condenação penal transitada em julgado por crime contra a administração pública.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A decisão do Tribunal de Contas gera inelegibilidade se o vício for insanável e caracterizar ato doloso de improbidade administrativa, cabendo exclusivamente à Justiça Eleitoral declarar a inelegibilidade com base na decisão irrecorrível da Corte de Contas, salvo se houver provimento suspensivo do Poder Judiciário.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A mera rejeição de contas pelo Tribunal de Contas, por ser órgão administrativo de controle externo, acarreta de forma automática e imediata a inelegibilidade do gestor público, independentemente de qualquer análise sobre dolo ou de pronunciamento da Justiça Eleitoral.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Direitos Políticos, Elegibilidade e Inelegibilidades (Lei da Ficha Limpa)"
+      ],
+      "comentario": "Gabarito: Letra C. A questão aborda a inelegibilidade decorrente da rejeição de contas relativas ao exercício de cargo ou função pública, conforme o art. 1º, inciso I, alínea 'g', da Lei Complementar nº 64/1990. Nos termos da jurisprudência consolidada do Supremo Tribunal Federal e do Tribunal Superior Eleitoral, a decretação de inelegibilidade por rejeição de contas exige cumulativamente: a) que o vício seja insanável; b) que configure ato doloso de improbidade administrativa; c) que a decisão seja irrecorrível no âmbito administrativo; e d) que não haja suspensão ou anulação dessa decisão pelo Poder Judiciário. Compete à Justiça Eleitoral aferir os requisitos legais para o reconhecimento da inelegibilidade por ocasião do registro de candidatura. A tese concorrente que afirma a ocorrência de inelegibilidade automática e imediata desconsidera a necessidade de subsunção aos requisitos legais e o monopólio da Justiça Eleitoral para declarar a restrição de direitos políticos. A tese que condiciona a inelegibilidade à condenação penal transitada em julgado está equivocada porque a rejeição de contas é causa autônoma distinta de crimes contra a administração pública. Por fim, a tese que atribui ao Tribunal de Contas competência para decretar diretamente a inelegibilidade contraria a jurisprudência, visto que a Corte de Contas emite o juízo de irregularidade das contas, mas a decretação da inelegibilidade é ato privativo da Justiça Eleitoral no processo de registro.",
+      "referencias": [
+        {
+          "titulo": "Lei Complementar nº 64/1990",
+          "autores": "Art. 1º, inciso I, alínea 'g'"
+        },
+        {
+          "titulo": "Súmula Vinculante nº 41 do STF",
+          "autores": "Supremo Tribunal Federal"
         }
       ]
     },
@@ -845,6 +1645,246 @@
       ]
     },
     {
+      "vinheta": "Desincompatibilização para Cargos de Direção em Entidades de Classe",
+      "enunciado": "Carlos, renomado engenheiro e atual presidente de uma associação de classe de âmbito estadual mantida com recursos públicos, decidiu disputar as próximas eleições municipais para o cargo de prefeito do Município Delta.\n\nPreocupado com as exigências da legislação eleitoral quanto aos prazos de afastamento de suas funções para fins de elegibilidade, Carlos procurou a assessoria jurídica do partido para esclarecer qual seria o prazo correto de desincompatibilização aplicável ao seu caso específico, considerando que a entidade recebe subvenções diretas do Poder Público.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada a Carlos.",
+      "nivel": "facil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O dirigente de entidade de classe mantida com recursos públicos deve afastar-se de suas funções no prazo de quatro meses anteriores ao pleito.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Por se tratar de entidade de classe privada, ainda que financiada parcialmente por recursos públicos, o afastamento de Carlos é totalmente dispensado pela lei.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A desincompatibilização de Carlos deve ocorrer obrigatoriamente seis meses antes das eleições, independentemente da origem dos recursos da associação que dirige.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O prazo aplicável ao dirigente de entidade de classe é de três meses antes da realização do pleito municipal, conforme regra geral da Lei Complementar nº 64/90.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Partidos Políticos, Federações, Registro e Financiamento de Campanha"
+      ],
+      "comentario": "Gabarito: Letra A. A questão aborda o prazo de desincompatibilização eleitoral para dirigentes de entidades de classe. Conforme o Art. 1º, inciso II, alínea 'g', c/c a alínea 'iv' da Lei Complementar nº 64/90, os dirigentes, presidentes ou representantes de entidades de classe ou sindicatos mantidos ou subvencionados pelo Poder Público devem afastar-se de suas funções até 4 (quatro) meses antes do pleito para concorrer ao cargo de prefeito ou vereador. As demais alternativas incorrem em erro ao apontar prazos divergentes de três ou seis meses, ou ao dispensar incorretamente o afastamento legal.",
+      "referencias": [
+        {
+          "titulo": "Lei Complementar nº 64/1990",
+          "autores": "Art. 1º, inciso II, alínea 'g'"
+        }
+      ]
+    },
+    {
+      "vinheta": "Suspensão de Repasses do Fundo Partidário por Falta de Prestação de Contas",
+      "enunciado": "O partido político regional 'Avante Brasil' teve suas contas anuais julgadas não prestadas pela Justiça Eleitoral, após regular processo administrativo em que foram esgotadas todas as oportunidades de defesa e regularização.\n\nDiante da sanção aplicada, o diretório estadual sofreu a interrupção imediata dos repasses das cotas do Fundo Partidário, além de outras penalidades previstas em lei para a irregularidade na gestão das finanças partidárias.\n\nO presidente do diretório consultou o corpo jurídico para saber quais são os efeitos específicos dessa sanção em relação aos recursos já recebidos e à responsabilidade financeira.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "facil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A perda das quotas do Fundo Partidário restringe-se apenas ao período correspondente ao ano seguinte ao julgamento, retornando os repasses de forma retroativa.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A suspensão dos repasses financeiros implica a destituição automática de todos os membros do diretório estadual por ato declaratório do Tribunal Superior Eleitoral.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A sanção de suspensão do repasse de quotas do Fundo Partidário importa na retenção e perda definitiva dos valores devidos enquanto perdurar a irregularidade.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O partido político punido com a suspensão do Fundo Partidário fica impedido de participar das próximas duas eleições municipais e gerais subsequentes.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Partidos Políticos, Federações, Registro e Financiamento de Campanha"
+      ],
+      "comentario": "Gabarito: Letra C. Nos termos da Lei nº 9.096/1995 (Lei dos Partidos Políticos), a decisão que julgar as contas não prestadas acarretará a sanção de suspensão do repasse de novas quotas do Fundo Partidário e o impedimento de utilização das já recebidas, implicando retenção e perda definitiva dos valores correspondentes enquanto durar a irregularidade. As demais alternativas trazem penalidades não previstas na legislação eleitoral para essa hipótese específica de desorganização financeira.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.096/1995",
+          "autores": "Art. 37"
+        }
+      ]
+    },
+    {
+      "vinheta": "Captação e Gastos Ilícitos de Recursos de Campanha",
+      "enunciado": "Durante a campanha eleitoral para o cargo de deputado estadual, o candidato Lucas utilizou recursos financeiros em sua propaganda na internet que não constavam na sua prestação de contas parcial e tampouco passaram pela conta bancária específica de campanha.\n\nO Ministério Público Eleitoral, ao tomar conhecimento da movimentação financeira paralela e não declarada, ajuizou a competente representação com base na legislação de regência para apurar a conduta de Lucas.\n\nO candidato, assustado com a possibilidade de cassação, procurou um advogado para entender qual é a consequência jurídica exata para esse tipo de irregularidade de arrecadação.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A arrecadação e os gastos de recursos de campanha em desacordo com a lei sujeitam o candidato à cassação do diploma ou do mandato, além da apuração de crime eleitoral.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A única penalidade cabível para a movimentação de recursos paralelos fora da conta bancária de campanha é a aplicação de multa pecuniária de caráter administrativo.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A sanção de cassação de mandato por gastos ilícitos de campanha exige comprovação prévia de abuso de poder econômico em grau máximo, sendo irrelevante a origem do recurso.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O uso de recursos não declarados acarreta apenas a desaprovação técnica das contas de campanha, sem qualquer reflexo sobre a validade do diploma ou do mandato obtido.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Partidos Políticos, Federações, Registro e Financiamento de Campanha"
+      ],
+      "comentario": "Gabarito: Letra A. Conforme o Art. 30-A da Lei nº 9.504/1997, a captação e os gastos ilícitos de recursos para fins de campanha eleitoral, praticados em desacordo com os limites e regras da lei, sujeitam o candidato à cassação do diploma ou do mandato, independentemente da prática autônoma de abuso de poder econômico, além de configurar crime eleitoral. As alternativas que afastam a cassação ou limitam a punição a multas contrariam o texto expresso da lei.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.504/1997",
+          "autores": "Art. 30-A"
+        }
+      ]
+    },
+    {
+      "vinheta": "Prazo de Duração e Regras das Federações Partidárias",
+      "enunciado": "Dois partidos políticos de médio porte decidiram unir forças para as próximas eleições gerais e formaram uma federação partidária, registrando o respectivo estatuto perante o Tribunal Superior Eleitoral.\n\nApós o registro e o início das atividades conjuntas, os dirigentes estaduais começaram a discutir internamente sobre a possibilidade de desfazimento da aliança antes do término da legislatura, pois surgiram divergências ideológicas locais profundas.\n\nDiante da celeuma, os dirigentes consultaram a assessoria jurídica para saber qual é o prazo mínimo de obrigação de permanência conjunta dos partidos em federação.\n\nSobre o caso narrado, à luz do disposto na Lei nº 9.096/1995, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O prazo mínimo de duração da federação partidária é de apenas um ano, podendo os partidos fundadores desvincular-se livremente após o pleito municipal.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A desfiliação de um partido da federação antes de completar quatro anos importa na perda automática dos mandatos de todos os parlamentares eleitos pela legenda.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A federação partidária possui natureza jurídica temporária e pode ser dissolvida a qualquer momento por deliberação da maioria absoluta dos órgãos executivos.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Os partidos políticos reunidos em federação deverão permanecer a ela associados por todo o prazo correspondente à respectiva legislatura.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Partidos Políticos, Federações, Registro e Financiamento de Campanha"
+      ],
+      "comentario": "Gabarito: Letra D. De acordo com o Art. 11º-A, § 1º, da Lei nº 9.096/1995, as federações partidárias devem funcionar como um único partido político e os partidos que as integram devem permanecer a elas associados por todo o prazo da legislatura. As demais alternativas trazem prazos inferiores ou regras incompatíveis com a estabilidade exigida pelo ordenamento jurídico para as federações.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.096/1995",
+          "autores": "Art. 11-A, § 1º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Prazo de Filiação Partidária para Registro de Candidatura",
+      "enunciado": "Juliana, cidadã em pleno gozo de seus direitos políticos e filiada a um partido político registrado no Tribunal Superior Eleitoral, decidiu lançar sua pré-candidatura ao cargo de vereadora no Município Gamma.\n\nDurante a análise dos documentos necessários para o pedido de registro de candidatura perante o juízo eleitoral, verificou-se que a filiação partidária de Juliana havia ocorrido exatamente seis meses antes da data fixada para a realização das eleições municipais, respeitando o estatuto partidário.\n\nInsegura sobre a validade da condição de elegibilidade relativa à filiação, Juliana procurou orientação jurídica profissional.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "facil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Para o cargo de vereador, a lei dispensa o requisito da filiação partidária prévia, bastando que o candidato se filie no momento da convenção municipal.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A filiação partidária de Juliana é intempestiva, visto que a Constituição Federal exige o prazo mínimo de um ano de filiação prévia para qualquer pleito.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A candidatura de Juliana é regular quanto ao prazo, pois a lei exige filiação partidária mínima de seis meses anteriores à data da eleição.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O registro de Juliana será indeferido sumariamente, pois o prazo de filiação exigido pela legislação eleitoral vigente é de dois anos antes do pleito.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Partidos Políticos, Federações, Registro e Financiamento de Campanha"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme o Art. 9º da Lei nº 9.504/1997, para concorrer a cargo eletivo, o eleitor deverá estar filiado ao respectivo partido pelo menos seis meses antes da data das eleições, salvo se o estatuto partidário estabelecer prazo superior. Como o caso aponta que Juliana se filiou exatamente seis meses antes, o requisito temporal legal foi atendido. As demais alternativas erram ao mencionar prazos maiores ou dispensar a exigência.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.504/1997",
+          "autores": "Art. 9º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Sobras de campanha e devolução ao Tesouro Nacional",
+      "enunciado": "Encerrado o período de campanha eleitoral para o cargo de Deputado Estadual no Estado Beta, o comitê financeiro do candidato Carlos identificou que houve uma sobra de recursos financeiros arrecadados por meio do Fundo Especial de Financiamento de Campanha (FEFC) que não foram utilizados na disputa.\n\nDiante da necessidade de regularizar a prestação de contas perante a Justiça Eleitoral, o partido político ao qual Carlos é filiado consultou você, na qualidade de advogado(a) especialista, sobre qual deve ser o destino correto dessa sobra financeira remanescente.\n\nSobre o caso narrado, à luz da Lei nº 9.504/1997, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Os saldos de recursos do Fundo Especial de Financiamento de Campanha não utilizados devem ser devolvidos ao Tesouro Nacional, por ocasião da prestação de contas da campanha.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "As sobras de recursos do Fundo Especial de Financiamento de Campanha devem ser integralmente transferidas para o partido político, que poderá utilizá-las livremente em campanhas futuras.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O montante remanescente do financiamento público de campanha pode ser retido pelo candidato para custear despesas de seu gabinete parlamentar caso venha a ser eleito.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "As sobras financeiras oriundas do fundo público de campanha devem ser doadas obrigatoriamente a instituições de caridade cadastradas na Justiça Eleitoral até o final do ano.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Partidos Políticos, Federações, Registro e Financiamento de Campanha"
+      ],
+      "comentario": "Gabarito: Letra A. A questão aborda a destinação dos recursos remanescentes do Fundo Especial de Financiamento de Campanha (FEFC). De acordo com o art. 16-C, § 11, da Lei nº 9.504/1997, os recursos do FEFC que não forem utilizados nas campanhas eleitorais deverão ser integralmente devolvidos ao Tesouro Nacional no momento da apresentação da prestação de contas. É incorreta a tese de que tais valores públicos possam ser transferidos ao partido para uso livre em campanhas futuras ou retidos pelo candidato para gastos de gabinete. Tampouco existe previsão legal para doação dessas sobras públicas a instituições de caridade, sendo imperativa a devolução ao Tesouro Nacional.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.504/1997",
+          "autores": "Artigo 16-C, § 11 e Artigo 31"
+        }
+      ]
+    },
+    {
       "vinheta": "Fusão e Incorporação de Partidos Políticos",
       "enunciado": "O partido político denominado 'Ação Cidadã' (AC), fundado há cinco anos e sem representação no Congresso Nacional, deliberou em sua convenção nacional extraordinária realizar sua incorporação por outro partido político já consolidado e com expressiva bancada federal, o 'Partido do Desenvolvimento Democrático' (PDD).\n\nA direção executiva nacional do partido incorporador (PDD) pretende formalizar a operação perante a Justiça Eleitoral, questionando se haverá sucessão integral de direitos, deveres e obrigações, bem como o aproveitamento do tempo de propaganda partidária gratuita e do Fundo Partidário.\n\nDiante dessa situação hipotética, e considerando a inexistência de cláusulas restritivas no estatuto do partido incorporador, assinale a afirmativa correta.",
       "nivel": "medio",
@@ -1041,6 +2081,246 @@
         {
           "titulo": "Constituição Federal de 1988 e Lei nº 9.096/1995",
           "autores": "Artigo 17, § 3º, da CF/88 e Artigo 57 da Lei nº 9.096/95"
+        }
+      ]
+    },
+    {
+      "vinheta": "Fundo Especial de Financiamento de Campanha (FEFC) e Destinação de Recursos",
+      "enunciado": "O partido político Beta recebeu, para a disputa das eleições gerais, a cota de recursos proveniente do Fundo Especial de Financiamento de Campanha (FEFC). Durante o período de campanha, a direção nacional do partido decidiu realocar parte desses recursos financeiros para apoiar candidatos a cargos proporcionais em outro estado da federação, de acordo com o planejamento estratégico da legenda, respeitando expressamente os critérios estatutários.\n\nUm dos candidatos prejudicados pela redução de sua cota original procurou o escritório jurídico do partido para questionar a regularidade da medida adotada pela direção partidária.\n\nConsiderando a legislação eleitoral de regência sobre o financiamento de campanha, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A transferência de verbas públicas de campanha entre candidatos de estados diferentes exige prévia e expressa autorização do Tribunal Superior Eleitoral, sob pena de irregularidade insanável nas contas.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O partido político não pode alterar a distribuição dos recursos do FEFC após a realização da convenção partidária que deliberou sobre as candidaturas, sob pena de nulidade do ato de remanejamento.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A realocação de recursos do FEFC entre candidatos é lícita, desde que realizada por decisão do órgão de direção nacional ou estadual do partido, conforme os critérios fixados no estatuto partidário.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Os recursos oriundos do Fundo Especial de Financiamento de Campanha são intransferíveis entre candidatos distintos, devendo ser integralmente aplicados na circunscrição originária para a qual foram inicialmente definidos.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Partidos Políticos, Federações, Registro e Financiamento de Campanha"
+      ],
+      "comentario": "Gabarito: Letra C. De acordo com a Lei nº 9.504/1997 e a jurisprudência do Tribunal Superior Eleitoral, os recursos do Fundo Especial de Financiamento de Campanha (FEFC) recebidos pelos partidos políticos podem ser distribuídos entre seus candidatos conforme os critérios definidos pelos órgãos de direção nacional ou pelas regras estatutárias da legenda, sendo cabível o remanejamento. As demais alternativas estão incorretas porque criam travas legais inexistentes na legislação de regência, como a intransferibilidade absoluta, a exigência de aval prévio do TSE para remanejamento interno ou a imutabilidade baseada exclusivamente na data da convenção.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.504/1997",
+          "autores": "Art. 16-C e disposições sobre o FEFC"
+        }
+      ]
+    },
+    {
+      "vinheta": "Extinção, Suspensão e Perda de Registro de Partido Político",
+      "enunciado": "O partido político Ômega teve seu registro definitivo deferido pelo Tribunal Superior Eleitoral anos atrás. No entanto, após seguidos pleitos eleitorais, a legenda passou a enfrentar grave crise interna e deixou de prestar contas à Justiça Eleitoral por vários exercícios consecutivos, além de não possuir mais representação no Congresso Nacional, sem que tenha ocorrido decisão judicial transitada em julgado de extinção.\n\nDiante desse cenário de inércia e descumprimento de obrigações legais, o Ministério Público Eleitoral ajuizou a medida cabível para buscar a consequência jurídica adequada prevista na Lei dos Partidos Políticos.\n\nAssinale a opção que apresenta, corretamente, a consequência jurídica aplicável à situação narrada.",
+      "nivel": "medio",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A falta de prestação de contas por vários anos e o descumprimento reiterado de exigências legais ensejam a suspensão do registro civil e do funcionamento do partido político, após decisão judicial transitada em julgado.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O partido político que não prestar contas à Justiça Eleitoral ou deixar de atender à cláusula de desempenho perderá o direito ao recebimento dos recursos do Fundo Partidário e do FEFC, além do acesso gratuito ao rádio e à televisão.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O Ministério Público Eleitoral possui legitimidade exclusiva para promover o cancelamento definitivo do registro do partido político na hipótese de fusão irregular, não se aplicando tal sanção à falta de prestação de contas.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A ausência de representação congressual cumulada com a inatividade financeira acarreta a decretação sumária da extinção da personalidade jurídica do partido, com a imediata liquidação de seu patrimônio pelo Poder Executivo.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Partidos Políticos, Federações, Registro e Financiamento de Campanha"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme a Lei nº 9.096/1995 (Lei dos Partidos Políticos), a sanção aplicável ao partido que descumpre normas relativas à prestação de contas ou que não atinge a cláusula de desempenho é a suspensão do direito ao recebimento do Fundo Partidário e dos recursos do FEFC, bem como o bloqueio do acesso ao tempo de rádio e TV, e não a extinção sumária da legenda ou a cassação automática do registro civil por mera via administrativa. As demais alternativas divergem do regime jurídico sancionatório estabelecido para os partidos políticos na legislação eleitoral brasileira.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.096/1995",
+          "autores": "Arts. 28 e 37 da Lei dos Partidos Políticos"
+        }
+      ]
+    },
+    {
+      "vinheta": "Doações de Pessoas Jurídicas e Vedação em Campanhas Eleitorais",
+      "enunciado": "A sociedade empresária Delta S/A, atuante no ramo da construção civil, celebrou diversos contratos administrativos com o poder público municipal do Município Gama. Durante o período de campanha eleitoral para a escolha de novos prefeitos e vereadores, os diretores da empresa decidiram realizar doações em dinheiro para impulsionar a candidatura de um dos postulantes à chefia do Executivo local.\n\nO setor de compliance da empresa alertou a diretoria sobre a ilicitude do ato, apontando que a conduta violaria frontalmente a legislação eleitoral vigente e o entendimento vinculante do Supremo Tribunal Federal.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A doação é admitida apenas para partidos políticos, sendo expressamente proibida a destinação direta de recursos financeiros por pessoas jurídicas para candidaturas majoritárias.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Por manter contratos com a administração pública, a empresa Delta S/A enquadra-se na vedação específica aplicável a concessionárias, sendo permitida a doação por outras empresas sem vínculos contratuais públicos.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A conduta da empresa é vedada pela legislação eleitoral, uma vez que a Constituição Federal e a Lei nº 9.504/1997 proíbem expressamente doações de pessoas jurídicas para campanhas eleitorais de candidatos e partidos.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A doação realizada por Delta S/A é plenamente válida, desde que o montante repassado não ultrapasse o limite legal de dez por cento do faturamento bruto da empresa no ano anterior à eleição.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Partidos Políticos, Federações, Registro e Financiamento de Campanha"
+      ],
+      "comentario": "Gabarito: Letra C. Desde a declaração de inconstitucionalidade pelo Supremo Tribunal Federal (ADI 4650) e a posterior alteração legislativa, é expressamente vedada a doação de recursos por pessoas jurídicas para campanhas eleitorais de partidos políticos e candidatos, regra consolidada na Lei nº 9.504/1997. Portanto, qualquer repasse financeiro originado de pessoa jurídica para essa finalidade constitui ato ilícito eleitoral. As demais alternativas erram ao sugerir a subsistência de doações empresariais sob condições ou limites percentuais.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal de 1988 e Lei nº 9.504/1997",
+          "autores": "Art. 24 da Lei nº 9.504/1997 e Entendimento do STF na ADI 4650"
+        }
+      ]
+    },
+    {
+      "vinheta": "Gastos Eleitorais com Impulsionamento de Conteúdo na Internet",
+      "enunciado": "Durante a campanha eleitoral para o cargo de deputado estadual, o candidato Carlos contratou uma agência de marketing digital para realizar impulsionamento de conteúdos na internet em sua página oficial nas redes sociais. A contratação ocorreu estritamente dentro do prazo legal e com observância aos limites de gastos, mas a equipe financeira do candidato deixou de declarar o gasto na primeira prestação de contas parcial exigida pela Justiça Eleitoral.\n\nO Ministério Público Eleitoral constatou a omissão e apontou irregularidade na arrecadação e nos gastos de campanha do candidato Carlos.\n\nDiante dessa situação, assinale a opção que expressa a resposta correta sobre a regularidade do gasto eleitoral.",
+      "nivel": "medio",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O gasto com impulsionamento de conteúdo é lícito desde que realizado por candidatos ou partidos, devendo ser expressamente declarado na prestação de contas, observando os limites legais e as vedações específicas.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O impulsionamento de conteúdo na internet é permitido apenas quando contratado diretamente por partidos políticos, sendo vedada a contratação individual por candidatos.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A contratação de serviços de marketing digital para impulsionamento em redes sociais é considerada gasto ilícito de campanha, sujeitando o infrator à pena de reclusão.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A omissão de gastos na prestação de contas parcial acarreta a imediata cassação do registro de candidatura, independentemente de oportunidade de retificação pelo candidato.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Partidos Políticos, Federações, Registro e Financiamento de Campanha"
+      ],
+      "comentario": "Gabarito: Letra A. A legislação eleitoral (Lei nº 9.504/1997) permite o impulsionamento de conteúdos na internet por candidatos, partidos e coligações, desde que obedecidos os requisitos legais, como a identificação clara de impulsionamento e a estrita declaração nas prestações de contas eleitorais. A omissão na prestação parcial, por si só, não acarreta cassação sumária sem a devida análise global das contas e oportunidade de saneamento. As demais opções trazem falsas vedações ou sanções penais inexistentes para a conduta descrita.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.504/1997",
+          "autores": "Art. 57-C e Art. 28 da Lei nº 9.504/1997"
+        }
+      ]
+    },
+    {
+      "vinheta": "Registro de Candidatura e Substituição de Candidatos",
+      "enunciado": "O partido político Alfa realizou sua convenção partidária regularmente e requereu o registro de candidatura de seu candidato ao cargo majoritário de prefeito no prazo fixado pela legislação eleitoral. Contudo, a duas semanas do pleito, o candidato titular veio a falecer de forma repentina, havendo pedido de substituição formulado dentro do prazo decadencial legal.\n\nA direção municipal do partido buscou orientação jurídica imediata para saber como proceder em relação à substituição do candidato e à continuidade da campanha eleitoral.\n\nConsiderando as regras sobre registro e substituição de candidaturas, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "É permitida a substituição do candidato que teve o registro indeferido por decisão definitiva, cancelado ou que vier a falecer após o prazo das convenções partidárias, observados os prazos e requisitos legais.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A morte do candidato implica a automática extinção da chapa majoritária, sendo proibida a indicação de substituto para concorrer ao cargo executivo.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A substituição de candidatos em caso de morte é vedada após o encerramento do prazo geral de registro de candidaturas junto à Justiça Eleitoral.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A substituição de candidato somente pode ocorrer se houver renúncia voluntária formalizada perante o juízo eleitoral até trinta dias antes da data da eleição.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Partidos Políticos, Federações, Registro e Financiamento de Campanha"
+      ],
+      "comentario": "Gabarito: Letra A. Nos termos da Lei das Eleições (Lei nº 9.504/1997, art. 13), é facultado ao partido político substituir candidato que teve seu registro indeferido, cancelado ou que vier a falecer após o termo final do prazo das convenções. O falecimento é hipótese clássica que autoriza a substituição, inclusive com repercussão na cédula eletrônica de votação, respeitados os prazos limites antes do pleito. As demais alternativas erram ao afirmar a impossibilidade de substituição ou a extinção automática da chapa.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.504/1997",
+          "autores": "Art. 13 da Lei nº 9.504/1997"
+        }
+      ]
+    },
+    {
+      "vinheta": "Aferição de Gastos Eleitorais e Contratação de Impulsionamento",
+      "enunciado": "Mariana e Roberto disputam o cargo de deputado federal no Estado Delta pelo partido político Beta. Durante o período de campanha eleitoral permitido em lei, a equipe de marketing de Mariana decide realizar o impulsionamento de conteúdos na internet, visando dar maior visibilidade às suas propostas legislativas voltadas para a educação.\n\nContudo, o comitê financeiro da campanha de Mariana contrata o impulsionamento sem observar a exigência legal de identificação explícita como propaganda eleitoral e sem comprovar o prévio conhecimento da candidata perante os órgãos de fiscalização, omitindo ainda a informação de gastos na prestação de contas parcial exigida pela Justiça Eleitoral.\n\nDiante dessa situação fática, o partido político Beta procura você, na qualidade de advogado(a) especialista em Direito Eleitoral, para esclarecer as consequências jurídicas aplicáveis à conduta.\n\nÀ luz da Lei nº 9.504/1997 (Lei das Eleições), assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "medio",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A falta de identificação explícita da propaganda impulsionada acarreta unicamente a suspensão da conta em rede social, sendo expressamente vedada a aplicação de sanção pecuniária aos envolvidos.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A inobservância das exigências legais para o impulsionamento de conteúdo sujeita o responsável e o beneficiário, quando comprovado o prévio conhecimento, à multa pecuniária, sem prejuízo da apuração por gasto ilícito de recursos.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O impulsionamento de conteúdos na internet é vedado em qualquer hipótese durante o período eleitoral, acarretando o cancelamento automático do registro de candidatura.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O impulsionamento de conteúdo digital dispensa a identificação como propaganda eleitoral desde que o valor gasto seja inferior a dez por cento do teto fixado para o cargo.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Partidos Políticos, Federações, Registro e Financiamento de Campanha"
+      ],
+      "comentario": "Gabarito: Letra B. Segundo o Artigo 57-C da Lei nº 9.504/1997, o impulsionamento de conteúdos na internet é permitido, desde que seja identificado de forma inequívoca como propaganda eleitoral e contratado diretamente com o provedor da aplicação. O § 2º do mesmo dispositivo estabelece que a violação dessas regras sujeita o responsável pela divulgação ou o beneficiário (quando comprovado seu prévio conhecimento) à aplicação de multa pecuniária. Além disso, irregularidades na arrecadação, gastos ou prestação de contas podem ensejar a apuração por captação ou gasto ilícito de recursos (Artigo 30-A da Lei nº 9.504/1997). É incorreta a tese de proibição absoluta do impulsionamento, pois ele é expressamente ressalvado como exceção à vedação de propaganda paga na internet. É igualmente incorreto afirmar que haveria apenas suspensão da conta com vedação de multa, já que a multa é a sanção expressamente prevista no texto legal. Por fim, a legislação não prevê qualquer dispensa de identificação com base no valor despendido pela campanha.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.504/1997 (Lei das Eleições)",
+          "autores": "Artigo 30-A e Artigo 57-C, caput e § 2º"
         }
       ]
     },
@@ -1245,6 +2525,246 @@
       ]
     },
     {
+      "vinheta": "Responsabilidade Solidária de Dirigentes Partidários na Devolução de Recursos",
+      "enunciado": "No diretório estadual do partido político Alfa, situado no Estado Delta, a prestação de contas relativa ao exercício financeiro anterior foi julgada desaprovada pela Justiça Eleitoral, com determinação de recolhimento de quantia expressiva ao Tesouro Nacional decorrente da aplicação irregular de verbas oriundas do Fundo Partidário. Diante da inércia da agremiação no adimplemento voluntário da obrigação e do exaurimento das contas bancárias partidárias, o Ministério Público Eleitoral requereu o redirecionamento da execução e a constrição patrimonial direta dos dirigentes partidários que estavam à frente da gestão no período auditado. Um dos ex-dirigentes, inconformado com a medida constritiva em seus bens particulares, procura você, como advogado(a), para obter parecer sobre a legalidade da responsabilização patrimonial pessoal no âmbito do direito eleitoral. Considere que não houve trânsito em julgado de ação de improbidade administrativa contra o dirigente. À luz da Lei dos Partidos Políticos e da jurisprudência do Tribunal Superior Eleitoral, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A constrição de bens particulares no âmbito eleitoral é permitida apenas se houver previsão expressa no estatuto partidário autorizando a responsabilidade subsidiária dos dirigentes por dívidas de qualquer natureza.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A responsabilização patrimonial dos dirigentes partidários por irregularidades na aplicação do Fundo Partidário é automática e solidária com a agremiação, decorrendo da simples desaprovação das contas pelo órgão técnico da Justiça Eleitoral.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O redirecionamento da execução para o patrimônio particular dos dirigentes partidários exige a comprovação efetiva de ato doloso ou apropriação indébita de recursos, não bastando a mera desaprovação contábil das contas pela Justiça Eleitoral.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Os dirigentes partidários possuem imunidade material absoluta por atos praticados durante a gestão financeira, sendo o patrimônio pessoal absolutamente impenhorável para dívidas contraídas pelo diretório estadual, independentemente da existência de dolo.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Partidos Políticos, Federações, Registro e Financiamento de Campanha"
+      ],
+      "comentario": "Gabarito: Letra C. A jurisprudência do Tribunal Superior Eleitoral é pacífica no sentido de que a desaprovação de contas partidárias e a imposição de obrigação de ressarcimento ao erário não geram, por si só, a responsabilidade patrimonial automática dos dirigentes partidários. Para que ocorra o redirecionamento da execução e a constrição de bens particulares, faz-se estritamente necessária a comprovação de dolo, má-fé ou desvio de finalidade na gestão dos recursos, respeitando-se os princípios do contraditório e da ampla defesa. As demais alternativas estão incorretas por sugerirem responsabilidade objetiva, imunidade absoluta inexistente ou dependência exclusiva de normas estatutárias privadas para a execução de verbas públicas.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.096/1995 (Lei dos Partidos Políticos)",
+          "autores": "Tribunal Superior Eleitoral"
+        }
+      ]
+    },
+    {
+      "vinheta": "Limites e Nulidade de Doações Eleitorais por Pessoa Física",
+      "enunciado": "Durante o período de campanha eleitoral para o pleito proporcional no Município Gama, o empresário Cláudio efetuou diversas doações financeiras para candidatos a vereador, totalizando quantia que superava o teto legal de dez por cento dos rendimentos brutos auferidos por ele no ano anterior ao da eleição. A irregularidade foi detectada pela Justiça Eleitoral, que instaurou procedimento para apuração de doação excedente, culminando na imposição de multa ao doador. Buscando orientação jurídica sobre a natureza da sanção e os limites impostos, Cláudio procura você para saber se a penalidade aplicada resiste a uma impugnação judicial fundamentada. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A legislação eleitoral veda qualquer modalidade de doação financeira por pessoa física em eleições proporcionais, sendo lícita apenas a cessão de bens estimáveis em dinheiro pertencentes ao próprio patrimônio do doador.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "As doações que ultrapassam o teto legal estipulado para pessoas físicas são consideradas nulas de pleno direito, gerando a imediata cassação do registro do candidato beneficiário, independentemente de sua ciência ou anuência.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A doação realizada por pessoa física acima do limite legal acarreta a aplicação de multa no valor fixo de dez mil reais, sendo vedada a incidência de sanções de natureza político-eleitoral.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O excesso na doação eleitoral por pessoa física sujeita o infrator ao pagamento de multa equivalente a cem por cento da quantia em excesso, além de implicar a apuração de eventual abuso do poder econômico caso demonstrada gravidade.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Partidos Políticos, Federações, Registro e Financiamento de Campanha"
+      ],
+      "comentario": "Gabarito: Letra D. Conforme o art. 23, § 3º, da Lei nº 9.504/1997, a doação realizada em desacordo com o limite legal sujeita o infrator ao pagamento de multa no valor de até 100% da quantia em excesso. Além disso, a gravidade da conduta pode configurar abuso de poder econômico, nos termos da LC nº 64/1990. A alternativa que menciona a cassação automática independentemente de ciência ou anuência do candidato contraria a jurisprudência, que exige prova de participação ou anuência para a perda do mandato ou registro. As demais opções estão incorretas por estabelecerem valores fixos inexistentes ou proibição total de doações financeiras.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.504/1997",
+          "autores": "Artigo 23, § 3º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Renúncia Coletiva e Subsistência de Federação Partidária",
+      "enunciado": "No âmbito do Estado Beta, três partidos políticos celebraram federação partidária devidamente registrada no Tribunal Superior Eleitoral, com prazo de vigência estipulado para todo o período da legislatura. No segundo ano de funcionamento, divergências internas profundas sobre a linha programática levaram os órgãos de direção nacional de dois dos partidos federados a deliberarem pela retirada da federação. A legenda remanescente, pretendendo manter a existência jurídica da federação e garantir o acesso aos recursos do Fundo Partidário e ao tempo de propaganda gratuita, consultou sua assessoria jurídica sobre a viabilidade de sobrevivência da entidade associativa. Diante da controvérsia instaurada sobre a continuidade da federação partidária, assinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "dificil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A federação partidária subsiste mesmo com a saída de partidos integrantes, desde que permaneçam ao menos dois partidos políticos unidos sob o mesmo estatuto e registro federativo original.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A manutenção da federação na hipótese de saída de membros exige a realização de nova convenção eleitoral extraordinária e a homologação unânime pelo Tribunal Superior Eleitoral no prazo de trinta dias.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A saída ou desfiliação de partido político de uma federação antes do prazo legal implica a perda automática do registro de todas as legendas remanescentes, dissolvendo-se o vínculo federativo por completo.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A federação partidária extingue-se de pleno direito sempre que houver a saída de qualquer dos partidos integrantes antes do término do prazo da legislatura.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Partidos Políticos, Federações, Registro e Financiamento de Campanha"
+      ],
+      "comentario": "Gabarito: Letra A. De acordo com a Lei nº 9.096/1995, as federações partidárias funcionam como um só partido em âmbito nacional e devem durar por todo o prazo da legislatura. Contudo, a saída voluntária de um dos partidos não acarreta a extinção automática da federação, desde que o quantitativo mínimo de partidos remanescentes assegure a continuidade da forma associativa (mínimo de dois partidos), preservando-se os direitos correlatos. As demais alternativas estão incorretas por imporem dissoluções automáticas ou requisitos procedimentais (como homologação unânime) que não encontram respaldo na legislação eleitoral vigente.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.096/1995",
+          "autores": "Artigo 11-A"
+        }
+      ]
+    },
+    {
+      "vinheta": "Arrecadação de Recursos Próprios para Campanha por Meio de Financiamento Coletivo",
+      "enunciado": "Mariana decidiu lançar sua candidatura ao cargo de deputada federal pelo Estado Delta. Visando viabilizar sua campanha eleitoral, contratou uma entidade de arrecadação de recursos por meio de financiamento coletivo (vaquinha virtual), modalidade devidamente autorizada pela legislação eleitoral. Antes mesmo do período oficial de propaganda eleitoral e de obtenção do CNPJ específico de campanha, a plataforma iniciou a captação de recursos e a divulgação pública da pré-candidatura de Mariana, arrecadando expressiva quantia financeira. O Ministério Público Eleitoral instaurou procedimento para apurar eventual irregularidade na arrecadação prévia. Sobre o caso narrado, à luz do disposto na Lei nº 9.504/1997, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A captação de recursos por financiamento coletivo é livre em qualquer época do ano civil, independentemente do início do ano eleitoral, desde que os valores fiquem retidos na plataforma até a diplomação.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A arrecadação de recursos por meio de financiamento coletivo é permitida a partir do dia 15 de maio do ano eleitoral, sendo vedada a realização de pedidos de voto durante a divulgação, sob pena de configurar propaganda antecipada.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O financiamento coletivo de campanha somente pode ser iniciado após a formalização do registro de candidatura e a emissão do respectivo CNPJ e conta bancária específica pela instituição financeira oficial.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Os pré-candidatos estão proibidos de utilizar plataformas de financiamento coletivo, sendo essa modalidade de arrecadação restrita exclusivamente aos diretórios nacionais dos partidos políticos.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Partidos Políticos, Federações, Registro e Financiamento de Campanha"
+      ],
+      "comentario": "Gabarito: Letra B. Conforme o art. 23-A da Lei nº 9.504/1997, os candidatos podem arrecadar recursos por meio de financiamento coletivo a partir do dia 15 de maio do ano eleitoral, independentemente da obtenção prévia do CNPJ ou de conta bancária de campanha, os quais serão exigidos para o repasse dos valores arrecadados após o registro. A norma veda expressamente o pedido de voto nas divulgações da vaquinha, configurando propaganda eleitoral extemporânea se houver tal pedido. As demais alternativas estão incorretas por restringirem indevidamente o início da arrecadação ou proibirem o uso por pré-candidatos.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.504/1997",
+          "autores": "Artigo 23-A"
+        }
+      ]
+    },
+    {
+      "vinheta": "Obrigatoriedade e Destinação de Recursos para Candidaturas Femininas",
+      "enunciado": "O partido político Ômega recebeu em sua conta do Fundo Especial de Financiamento de Campanha (FEFC) uma expressiva quantia de recursos públicos destinados ao financiamento das campanhas eleitorais de seus candidatos no pleito municipal. Na distribuição interna dos recursos deliberada pela comissão executiva nacional, o montante repassado às candidaturas femininas ficou abaixo do patamar mínimo exigido pela legislação eleitoral, sob a justificativa de que a região Sul possuía maior incidência de candidaturas masculinas com forte potencial competitivo. Um grupo de filiadas descontentes acionou a Justiça Eleitoral para sanar a irregularidade. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A distribuição dos recursos do Fundo Especial de Financiamento de Campanha é matéria interna corporis dos partidos políticos, sendo lícita a alocação integral em candidaturas masculinas caso o diretório nacional assim decida por maioria absoluta.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O percentual obrigatório de recursos públicos destinados às mulheres deve corresponder estritamente a cinquenta por cento do FEFC recebido pela agremiação partidária, sem margem para flexibilização regional.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Os partidos políticos são obrigados a destinar o percentual mínimo de trinta por cento do montante do Fundo Especial de Financiamento de Campanha para o financiamento das campanhas de candidatas mulheres, proporcionalmente ao total de candidaturas.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A obrigatoriedade de repasse de verbas do Fundo Partidário e do FEFC para candidaturas femininas restringe-se apenas ao tempo de propaganda eleitoral gratuita no rádio e na televisão, não alcançando recursos financeiros.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Partidos Políticos, Federações, Registro e Financiamento de Campanha"
+      ],
+      "comentario": "Gabarito: Letra C. De acordo com o art. 19, inciso IV, da Lei nº 9.096/1995 e as teses fixadas pelo Supremo Tribunal Federal e TSE, os partidos políticos devem destinar o percentual mínimo de 30% dos recursos do Fundo Especial de Financiamento de Campanha (FEFC), bem como do Fundo Partidário, para o financiamento das campanhas de candidatas mulheres, devendo a distribuição ser proporcional ao número de candidatas lançadas. As demais alternativas falham ao desconsiderar a vinculação legal, tratar a matéria como interna corporis ou estabelecer percentuais equivocados.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.096/1995",
+          "autores": "Artigo 19 e Jurisprudência STF/TSE"
+        }
+      ]
+    },
+    {
+      "vinheta": "Descompatibilização e Afastamento de Servidores Públicos para Fins Eleitorais",
+      "enunciado": "Mário, servidor público estatutário do Município Alfa, ocupante exclusivamente de cargo em comissão, filiou-se a partido político e teve seu nome apontado em convenção partidária para disputar o cargo de Vereador nas próximas eleições municipais. O cargo de Mário não possui natureza de chefia, direção ou assessoramento que envolva autoridade sobre a máquina pública. Preocupado com as exigências da legislação eleitoral quanto à necessidade de afastamento de suas funções para garantir a lisura do pleito e a paridade de armas, Mário buscou orientação jurídica especializada sobre o prazo e a modalidade de desincompatibilização aplicáveis ao seu vínculo jurídico específico com a administração pública. Diante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Mário deverá afastar-se de suas funções de cargo em comissão até três meses antes do pleito, com direito à percepção de sua remuneração integral durante o período de afastamento.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O servidor na situação de Mário deve exonerar-se em caráter definitivo do cargo em comissão até seis meses antes da data das eleições municipais para regularizar sua candidatura.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Por ocupar cargo em comissão, Mário está dispensado da desincompatibilização formal, sendo suficiente apenas a abstenção de uso de bens públicos em benefício de sua campanha eleitoral.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A legislação eleitoral exige o afastamento de Mário até quatro meses antes do pleito, sendo vedada a percepção de qualquer remuneração durante o período de afastamento.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Partidos Políticos, Federações, Registro e Financiamento de Campanha"
+      ],
+      "comentario": "Gabarito: Letra A. Conforme o Art. 1º, inciso II, alínea 'l', da Lei Complementar nº 64/1990, o servidor público, estatutário ou não, que ocupar cargo em comissão, deve afastar-se de suas funções até três meses antes do pleito para concorrer ao cargo de Vereador. O afastamento é temporário e garante a percepção dos vencimentos integrais, conforme entendimento consolidado pelo Tribunal Superior Eleitoral. As teses que sugerem a dispensa de desincompatibilização ignoram o dever legal de afastamento para ocupantes de cargos comissionados. As teses que indicam prazos de quatro ou seis meses estão em desacordo com a literalidade da Lei de Inelegibilidades, que estabelece o prazo de três meses para o cargo de Vereador, e a exigência de exoneração definitiva é juridicamente incorreta, pois a lei prevê o afastamento do exercício das funções, não a extinção do vínculo.",
+      "referencias": [
+        {
+          "titulo": "Lei Complementar nº 64/1990 (Lei de Inelegibilidades)",
+          "autores": "Art. 1º, inciso II, alínea 'l'"
+        }
+      ]
+    },
+    {
       "vinheta": "Propaganda Eleitoral Antecipada",
       "enunciado": "Durante o período de pré-campanha para as eleições municipais no Município Delta, o pré-candidato a prefeito, Sr. Arnaldo, organizou um evento público em praça aberta, no qual distribuiu camisetas com o nome de sua chapa e pediu explicitamente votos aos presentes, prometendo melhorias imediatas na rede de saúde local caso fosse eleito.\n\nO Ministério Público Eleitoral, ao tomar conhecimento da conduta, questionou a legalidade do ato, considerando que o período de propaganda eleitoral oficial ainda não havia iniciado.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
       "nivel": "facil",
@@ -1445,6 +2965,246 @@
       ]
     },
     {
+      "vinheta": "Crimes Eleitorais — Compra de Votos (Art. 299 do Código Eleitoral)",
+      "enunciado": "Durante o período de campanha eleitoral para o pleito municipal no Município de Delta, Carlos, candidato ao cargo de vereador, ofereceu a quantia de duzentos reais em espécie a um eleitor local, solicitando expressamente em troca o voto deste para as eleições que se aproximavam, conduta esta realizada após o início oficial da propaganda e sem qualquer cláusula de exclusão de punibilidade.\n\nA conduta de Carlos foi integralmente filmada por um cidadão que passava pelo local, o qual encaminhou o material probatório diretamente ao Ministério Público Eleitoral para as providências cabíveis.\n\nDiante dessa situação fática, considerando o disposto na legislação eleitoral regente, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Carlos praticou o crime de corrupção eleitoral, tipificado no Código Eleitoral, consistente em dar, oferecer ou prometer vantagem a eleitor para obter-lhe o voto.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A conduta descrita configura crime de captação ilícita de sufrágio, cuja sanção penal privativa de liberdade é aplicada em dobro aos candidatos.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O ato praticado por Carlos caracteriza propaganda eleitoral antecipada extemporânea, passível de multa, desde que realizada antes do período oficial.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O candidato cometeu infração exclusivamente de natureza administrativa e civil-eleitoral, sujeitando-se unicamente à multa pecuniária e cassação do registro.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Propaganda Eleitoral, Ações Eleitorais e Justiça Eleitoral"
+      ],
+      "comentario": "Gabarito: Letra A. A conduta de dar, oferecer, prometer ou solicitar qualquer bem ou vantagem ao eleitor com o fim de obter-lhe o voto configura o crime de corrupção eleitoral, previsto expressamente no Artigo 299 do Código Eleitoral. Trata-se de crime formal e de atividade, que se consuma independentemente da efetiva obtenção do voto. A tese de que seria apenas infração administrativa é falsa porque o fato preenche todos os elementos do tipo penal incriminador eleitoral. A captação ilícita de sufrágio possui natureza de ação eleitoral autônoma (Art. 41-A da Lei nº 9.504/97), que coexiste com a esfera penal da corrupção eleitoral, mas não se confunde com o tipo penal puro do Código Eleitoral. Por fim, o caso não trata de propaganda extemporânea, mas de efetiva compra de votos.",
+      "referencias": [
+        {
+          "titulo": "Código Eleitoral",
+          "autores": "Art. 299"
+        }
+      ]
+    },
+    {
+      "vinheta": "Propaganda Eleitoral na Rádio e na TV — Horário Gratuito",
+      "enunciado": "A emissora de rádio local do Município de Gamma foi devidamente notificada pela Justiça Eleitoral para iniciar a transmissão da propaganda eleitoral gratuita referente ao primeiro turno das eleições municipais, conforme o plano de mídia aprovado, sem que houvesse qualquer excludente de força maior.\n\nContudo, a direção da emissora deixou injustificadamente de veicular a propaganda de um determinado partido político no horário destinado, gerando prejuízos à divulgação das propostas daquela legenda no pleito.\n\nProcurado pela direção partidária afetada, assinale a opção que apresenta, corretamente, a consequência jurídica aplicável à conduta da emissora de rádio.",
+      "nivel": "facil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O partido político poderá exigir indenização por danos morais coletivos diretamente na esfera cível comum, sendo vedada qualquer sanção eleitoral.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A rádio sofrerá a perda definitiva da concessão pública de radiodifusão, decretada imediatamente pelo Tribunal Superior Eleitoral em caráter irrecorrível.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A emissora incorrerá em crime de desobediência qualificada pelo resultado, com pena de reclusão aplicável aos diretores responsáveis.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A emissora ficará sujeita ao pagamento de multa e, no caso de reincidência, à suspensão da transmissão da sua programação por até vinte e quatro horas.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Propaganda Eleitoral, Ações Eleitorais e Justiça Eleitoral"
+      ],
+      "comentario": "Gabarito: Letra D. Nos termos da Lei nº 9.504/97, a veiculação de propaganda eleitoral gratuita no rádio e na televisão obedece a regras rígidas. O descumprimento injustificado das normas relativas à transmissão por parte das emissoras sujeita-as ao pagamento de multa e, em caso de reincidência, à suspensão da programação por até vinte e quatro horas, conforme previsão expressa na legislação regente. A perda definitiva da concessão não é penalidade automática para a primeira falha de transmissão, e as demais alternativas trazem sanções cíveis ou penais descabidas para a hipótese legal específica descrita.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.504/1997",
+          "autores": "Art. 56"
+        }
+      ]
+    },
+    {
+      "vinheta": "Pesquisas Eleitorais — Registro e Requisitos Obrigatórios",
+      "enunciado": "Uma empresa especializada em opinião pública realizou uma pesquisa de intenção de voto para o cargo de prefeito em determinado município, com vistas a divulgar os resultados na imprensa local durante a campanha, tendo efetuado a veiculação em canal aberto de comunicação.\n\nNo entanto, a entidade divulgou os dados numéricos do levantamento sem o prévio registro das informações exigidas pela legislação eleitoral perante a Justiça Eleitoral, omitindo dados metodológicos essenciais.\n\nDiante dessa situação irregular, assinale a opção que indica corretamente a consequência jurídica imposta aos responsáveis pela divulgação da pesquisa.",
+      "nivel": "facil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A divulgação irregular acarreta a imediata anulação do pleito municipal, com a consequente realização de novas eleições em trinta dias.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Encontram-se sujeitos exclusivamente à advertência por escrito expedida pelo juiz eleitoral, sem incidência de sanções pecuniárias.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Sujeitam-se ao pagamento de multa no valor previsto em lei, caracterizando a conduta como crime punível com detenção.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Os responsáveis sofrem apenas sanção administrativa corporativa, vedada a aplicação de multa pecuniária pela Justiça Eleitoral.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Propaganda Eleitoral, Ações Eleitorais e Justiça Eleitoral"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme o Art. 33, § 3º, da Lei nº 9.504/97, a divulgação de pesquisa eleitoral sem o prévio registro das informações exigidas perante a Justiça Eleitoral sujeita os responsáveis à multa, além de configurar crime punível com detenção. A legislação eleitoral pune severamente a inobservância das normas de registro de pesquisas para evitar a manipulação do eleitorado. As demais alternativas estão incorretas por abrandarem indevidamente a sanção legal ou preverem consequências desproporcionais e inexistentes no ordenamento, como a anulação da eleição.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.504/1997",
+          "autores": "Art. 33, § 3º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Organização da Justiça Eleitoral — Composição dos Tribunais Regionais Eleitorais",
+      "enunciado": "O Tribunal Regional Eleitoral (TRE) de determinado Estado da Federação encontrava-se em processo regular de renovação de seus membros na classe dos juízes de direito, em virtude do término do biênio legal de atuação de um dos ocupantes.\n\nUm magistrado de carreira da Justiça Estadual, preenchendo todos os requisitos constitucionais e legais exigidos para a investidura, foi devidamente escolhido para compor o respectivo colegiado regional eleitoral.\n\nConsiderando a disciplina constitucional sobre a composição dos Tribunais Regionais Eleitorais, assinale a opção correta.",
+      "nivel": "facil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O TRE compor-se-á, entre outros membros, de dois juízes de direito, escolhidos pelo Tribunal de Justiça do respectivo Estado.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O colegiado regional eleitoral é formado exclusivamente por ministros do Supremo Tribunal Federal designados pelo Presidente da República.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Os juízes de direito integrantes do TRE são eleitos diretamente pelos servidores públicos concursados lotados na respectiva Secretaria Eleitoral.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A composição do Tribunal Regional Eleitoral exige a participação exclusiva de advogados indicados em lista tríplice pelo Conselho Federal da OAB.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Propaganda Eleitoral, Ações Eleitorais e Justiça Eleitoral"
+      ],
+      "comentario": "Gabarito: Letra A. A Constituição Federal estabelece, no Art. 120, § 1º, que os Tribunais Regionais Eleitorais compõem-se mediante eleição pelo voto secreto de dois juízes dentre os desembargadores do Tribunal de Justiça e de dois juízes de direito, escolhidos pelo mesmo Tribunal de Justiça. As demais opções divergem frontalmente do texto constitucional, que detalha com precisão a estrutura mista e plural dos TREs, incluindo desembargadores, juízes de direito, juízes federais e advogados.",
+      "referencias": [
+        {
+          "titulo": "Constituição Federal de 1988",
+          "autores": "Art. 120, § 1º, inciso I"
+        }
+      ]
+    },
+    {
+      "vinheta": "Recurso Contra Expedição de Diploma (RCED) — Cabimento",
+      "enunciado": "Após a realização das eleições gerais e o encerramento do processo de apuração, o candidato vitorioso ao cargo de deputado estadual teve seu diploma devidamente expedido pela Justiça Eleitoral competente.\n\nNo entanto, após a diplomação, constatou-se de forma inequívoca que o referido candidato era inelegível em razão de causa superveniente que o atingia, configurando hipótese legal de cabimento de impugnação específica pós-eleitoral.\n\nProcurado por um partido político legitimado para ajuizar a medida cabível para questionar a expedição do diploma, assinale a opção correta sobre o instrumento processual adequado.",
+      "nivel": "facil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O instrumento processual adequado é o Recurso Contra Expedição de Diploma (RCED), cabível perante o Tribunal Eleitoral competente.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A ação adequada para o caso é exclusivamente a Ação de Impugnação de Mandato Eletivo (AIME), ajuizada antes da diplomação.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O candidato eleito só pode ter seu diploma cassado por meio de Mandado de Segurança impetrado perante o Supremo Tribunal Federal.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A única medida cabível para impugnar a diplomação nesta fase é a Ação Popular cível perante a Justiça Comum Estadual.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Propaganda Eleitoral, Ações Eleitorais e Justiça Eleitoral"
+      ],
+      "comentario": "Gabarito: Letra A. O Recurso Contra Expedição de Diploma (RCED), regulado pelo Art. 262 do Código Eleitoral, é a ação eleitoral impugnatória cabível após a diplomação, sendo interposto perante o Tribunal Eleitoral competente, fundamentando-se, entre outras hipóteses, em inelegibilidade superveniente ou constitucional. A AIME (Ação de Impugnação de Mandato Eletivo) combate abuso de poder econômico, corrupção ou fraude, enquanto a AIRC antecede a diplomação. A Ação Popular e o Mandado de Segurança não substituem as ações eleitorais próprias previstas na legislação específica.",
+      "referencias": [
+        {
+          "titulo": "Código Eleitoral",
+          "autores": "Art. 262"
+        }
+      ]
+    },
+    {
+      "vinheta": "Representação por Conduta Vedada a Agentes Públicos",
+      "enunciado": "O Município Beta encontra-se em pleno período eleitoral para o cargo de Prefeito. O atual gestor, visando promover sua candidatura à reeleição, autorizou a distribuição gratuita de cestas básicas por meio de um programa social que não existia anteriormente no orçamento municipal, não foi instituído por lei específica e não estava em execução orçamentária no exercício anterior, utilizando-se da estrutura da Secretaria de Assistência Social. Um partido político da oposição, ao tomar conhecimento da prática, procura você, na qualidade de advogado(a), para questionar a licitude da conduta do gestor à luz da legislação eleitoral vigente e da proteção à igualdade de oportunidades no pleito. À luz da Lei nº 9.504/1997, assinale a afirmativa correta.",
+      "nivel": "facil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A prática configura conduta vedada apenas se for comprovado o pedido explícito de votos durante a entrega dos benefícios, uma vez que a execução de programas assistenciais, ainda que novos, é considerada atividade discricionária e essencial do Poder Executivo municipal.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A conduta é permitida, desde que a distribuição das cestas básicas seja realizada de forma impessoal, sem a presença do candidato no ato da entrega e sem a menção ao seu nome ou número de urna, visto que a impessoalidade afasta a configuração de abuso de poder político.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A conduta é vedada, pois é proibido aos agentes públicos realizar, em ano eleitoral, a distribuição gratuita de bens, valores ou benefícios por parte da Administração Pública, exceto nos casos de calamidade pública, estado de emergência ou programas sociais autorizados em lei e já em execução orçamentária no exercício anterior.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A conduta é lícita, desde que o gestor público solicite autorização prévia da Justiça Eleitoral e comprove, por meio de parecer técnico, a carência da população atendida e a disponibilidade orçamentária para a manutenção do programa social, suprindo a ausência de lei específica.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Propaganda Eleitoral, Ações Eleitorais e Justiça Eleitoral"
+      ],
+      "comentario": "Gabarito: Letra C. A conduta descrita configura violação ao Art. 73, § 10, da Lei nº 9.504/1997. A norma veda expressamente a distribuição gratuita de bens, valores ou benefícios por parte da Administração Pública em ano eleitoral, salvo em casos de calamidade pública, estado de emergência ou programas sociais que já estejam em execução orçamentária no exercício anterior e que sejam autorizados em lei. A vedação é objetiva e visa proteger a igualdade de chances entre os candidatos, não dependendo de pedido de votos (elemento subjetivo) ou de autorização judicial para ser considerada ilícita. A ausência de lei prévia e a criação de programa novo no ano do pleito tornam a conduta ilegal, independentemente da forma de execução ou da ausência de menção ao nome do candidato.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.504/1997",
+          "autores": "Art. 73, § 10"
+        }
+      ]
+    },
+    {
       "vinheta": "Ação de Impugnação de Registro de Candidatura (AIRC)",
       "enunciado": "O candidato José, ao registrar sua candidatura para o cargo de Prefeito do Município Beta, teve contra si proposta uma Ação de Impugnação de Registro de Candidatura (AIRC) por um partido político coligado, sob o argumento de inelegibilidade decorrente de rejeição de contas públicas. Após o regular processamento da ação em primeira instância, o juiz eleitoral julgou procedente o pedido e indeferiu o registro de candidatura de José. Inconformado, José pretende interpor o recurso cabível para reverter a decisão. Considerando que a decisão foi publicada em sessão, assinale a afirmativa correta à luz da Lei Complementar nº 64/90.",
       "nivel": "medio",
@@ -1641,6 +3401,246 @@
         {
           "titulo": "Lei nº 9.504/97",
           "autores": "Artigo 39, § 5º, II"
+        }
+      ]
+    },
+    {
+      "vinheta": "Competência dos Juízes Eleitorais e o Poder de Polícia",
+      "enunciado": "No Município Beta, durante o período de campanha eleitoral, o Juiz Eleitoral da 1ª Zona, no exercício de seu poder de polícia, determinou a retirada de diversas faixas e cartazes de um candidato a vereador, sob o fundamento de que estavam instaladas em bens de uso comum, em desconformidade com a legislação eleitoral.\n\nO candidato, inconformado com a decisão administrativa do magistrado proferida no curso do pleito de 2026, procurou você, como advogado, para questionar qual seria o meio processual adequado para impugnar o ato praticado pelo Juiz Eleitoral no exercício do poder de polícia, visando à reversão da medida de retirada do material de propaganda.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Contra atos de poder de polícia do juiz eleitoral, cabe reclamação constitucional ao Tribunal Superior Eleitoral, por se tratar de usurpação de competência administrativa do Poder Executivo municipal.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Tratando-se de ato de poder de polícia, não cabe qualquer espécie de recurso, devendo a parte interessada ajuizar uma ação anulatória com pedido de tutela de urgência diretamente no Tribunal Regional Eleitoral.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O ato praticado pelo juiz eleitoral no exercício do poder de polícia é de natureza administrativa, sendo o recurso cabível o recurso eleitoral previsto no Código Eleitoral, a ser interposto no prazo de 3 dias.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "O meio processual adequado é a representação por propaganda irregular, visto que o poder de polícia eleitoral não permite a atuação de ofício do magistrado sem provocação prévia do Ministério Público.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Propaganda Eleitoral, Ações Eleitorais e Justiça Eleitoral"
+      ],
+      "comentario": "Gabarito: Letra C. Nos termos do Art. 41 da Lei nº 9.504/97, a fiscalização da propaganda eleitoral é exercida por juízes eleitorais designados pelos Tribunais Regionais Eleitorais. Conforme a jurisprudência consolidada do TSE, os atos praticados pelo magistrado no exercício do poder de polícia têm natureza administrativa e, contra eles, cabe recurso eleitoral ao respectivo Tribunal Regional Eleitoral, no prazo de 3 dias, conforme o rito do Art. 265 do Código Eleitoral. As teses concorrentes são falsas pois admitem incorretamente a ausência de via recursal própria, exigem representação quando há atuação de ofício permitida por lei ou propõem reclamação constitucional incabível.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.504/1997 e Código Eleitoral",
+          "autores": "Art. 41 da Lei 9.504/97 e Art. 265 do CE"
+        }
+      ]
+    },
+    {
+      "vinheta": "Ação de Impugnação de Mandato Eletivo (AIME)",
+      "enunciado": "O candidato eleito ao cargo de Prefeito no Município Gama foi devidamente diplomado após a apuração dos votos no pleito de 2026. Exatamente dez dias após a diplomação, o Ministério Público Eleitoral descobriu provas robustas de que o candidato utilizou-se de abuso do poder econômico e corrupção para obter votos, fatos não conhecidos durante o processo de registro de candidatura.\n\nO promotor eleitoral deseja ingressar com a medida judicial cabível para a cassação do mandato do referido prefeito, observando o prazo decadencial estabelecido pela Constituição Federal para essa espécie de ação.\n\nAssinale a opção que indica corretamente o prazo para o ajuizamento da Ação de Impugnação de Mandato Eletivo (AIME).",
+      "nivel": "medio",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A AIME pode ser proposta a qualquer tempo durante o mandato eletivo, desde que surjam fatos novos que comprovem a prática de abuso de poder econômico.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O prazo decadencial para a propositura da AIME é de 30 dias contados da publicação do resultado oficial da eleição pelo Tribunal Regional Eleitoral competente.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O prazo é de 5 dias após a diplomação, seguindo o rito das representações por condutas vedadas, visando a celeridade do processo eleitoral e a segurança jurídica.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O prazo para o ajuizamento da AIME é de 15 dias, contados da data da diplomação do candidato eleito, sob pena de decadência do direito de ação.",
+          "is_correta": true
+        }
+      ],
+      "topicos": [
+        "Propaganda Eleitoral, Ações Eleitorais e Justiça Eleitoral"
+      ],
+      "comentario": "Gabarito: Letra D. A Ação de Impugnação de Mandato Eletivo (AIME) possui previsão constitucional no Art. 14, § 10, da CRFB/88. O prazo para sua propositura é de 15 (quinze) dias contados da diplomação do candidato eleito, sob pena de decadência, conforme consolidado pela jurisprudência do TSE e pela LC nº 64/90. As demais opções incorrem em erro ao estabelecer prazos diversos, contagem a partir de marcos temporais inadequados ou prever a imprescritibilidade/propositura a qualquer tempo.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil",
+          "autores": "Art. 14, § 10, da CRFB/88"
+        }
+      ]
+    },
+    {
+      "vinheta": "Crimes Eleitorais - Boca de Urna",
+      "enunciado": "No dia das eleições de 2026, em determinado colégio eleitoral, o eleitor Marcos foi flagrado distribuindo santinhos de um candidato e utilizando alto-falante para promover propaganda de sua preferência política nas proximidades da seção eleitoral, tentando convencer outros eleitores a votar em seu candidato, conduta essa encerrada imediatamente pela autoridade policial.\n\nDiante do flagrante, a polícia militar conduziu Marcos à delegacia. O advogado de Marcos questiona se a conduta praticada configura crime eleitoral e qual a natureza da infração perante a legislação vigente.\n\nSobre o caso narrado, à luz do disposto na Lei nº 9.504/97 e no Código Eleitoral, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O comportamento de Marcos é apenas uma infração administrativa, passível de multa, não configurando crime eleitoral, visto que a propaganda no dia da eleição foi descriminalizada.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A conduta de Marcos configura o crime de boca de urna, previsto na Lei nº 9.504/97, sujeitando o infrator à detenção, de seis meses a um ano, com a alternativa de prestação de serviços à comunidade.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "A conduta constitui crime eleitoral de desobediência, punível com reclusão, uma vez que o eleitor desrespeitou as orientações dos mesários sobre o silêncio no dia do pleito.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A prática de distribuir santinhos no dia da eleição é permitida pela legislação eleitoral, desde que não haja aglomeração de pessoas ou uso de carro de som.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Propaganda Eleitoral, Ações Eleitorais e Justiça Eleitoral"
+      ],
+      "comentario": "Gabarito: Letra B. O Art. 39, § 5º, da Lei nº 9.504/97 tipifica expressamente a conduta de realizar propaganda eleitoral no dia da eleição (boca de urna) como crime, punível com detenção de seis meses a um ano, com a alternativa de prestação de serviços à comunidade pelo mesmo período. As teses concorrentes são falsas por afirmarem erroneamente a descriminalização da conduta, confundirem o tipo penal com crime de desobediência ou tratarem a conduta como lícita.",
+      "referencias": [
+        {
+          "titulo": "Lei das Eleições",
+          "autores": "Art. 39, § 5º, da Lei nº 9.504/97"
+        }
+      ]
+    },
+    {
+      "vinheta": "Composição dos Tribunais Regionais Eleitorais",
+      "enunciado": "O Tribunal Regional Eleitoral do Estado Beta (TRE-Beta) está em fase de vacância de um dos cargos destinados à classe dos juristas, em decorrência do término do biênio de um dos membros integrantes, havendo necessidade de preenchimento da vaga. O Presidente do Tribunal iniciou os procedimentos necessários para a formação da lista tríplice.\n\nVocê, como consultor jurídico, é questionado sobre o procedimento de escolha e a origem dos integrantes da classe dos juristas para compor o Tribunal Regional Eleitoral, considerando a disciplina constitucional sobre a matéria.\n\nAssinale a opção que apresenta, corretamente, a orientação jurídica prestada.",
+      "nivel": "medio",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A escolha dos juristas é de competência exclusiva do Tribunal Superior Eleitoral, que deve selecionar nomes de notável saber jurídico e reputação ilibada de qualquer unidade da federação.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A nomeação dos juristas cabe ao Governador do Estado, após sabatina e aprovação pela Assembleia Legislativa, garantindo a representatividade local na Justiça Eleitoral.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Os dois juízes da classe dos juristas são nomeados pelo Presidente da República, a partir de lista tríplice elaborada pelo Tribunal de Justiça do respectivo Estado.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Os membros da classe dos juristas são eleitos diretamente pelos pares, em votação aberta realizada pelos advogados inscritos na seccional da OAB do respectivo Estado.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Propaganda Eleitoral, Ações Eleitorais e Justiça Eleitoral"
+      ],
+      "comentario": "Gabarito: Letra C. Conforme o Art. 120, § 1º, inciso III, da Constituição Federal, os Tribunais Regionais Eleitorais são compostos, dentre outros, por dois juízes, dentre seis advogados de notável saber jurídico e idoneidade, indicados pelo Tribunal de Justiça e nomeados pelo Presidente da República mediante lista tríplice. As demais alternativas falham ao prever eleição direta pela advocacia, competência do TSE ou nomeação por chefe do Executivo estadual.",
+      "referencias": [
+        {
+          "titulo": "Constituição da República Federativa do Brasil",
+          "autores": "Art. 120, § 1º, III, da CRFB/88"
+        }
+      ]
+    },
+    {
+      "vinheta": "Direito de Resposta",
+      "enunciado": "Durante o período de campanha eleitoral de 2026, um candidato a Deputado Estadual foi alvo de uma postagem em rede social, feita por um adversário político, contendo afirmações sabidamente inverídicas e descontextualizadas que atingiram gravemente sua honra e imagem perante o eleitorado.\n\nO candidato ofendido deseja exercer o direito de resposta para retificar as informações falsas, buscando reparação imediata antes da conclusão do pleito mediante requerimento formalizado dentro do prazo legal. Ele indaga sobre o rito e a competência para o processamento dessa pretensão.\n\nDiante dessa situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A competência para processar e julgar o pedido de direito de resposta é exclusiva do Tribunal Regional Eleitoral, em razão da natureza da ofensa perpetrada contra candidato a cargo estadual.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O direito de resposta deve ser exercido perante o juiz eleitoral, seguindo o procedimento previsto na Lei nº 9.504/97, que assegura a celeridade processual na apreciação do pedido.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O pedido de direito de resposta não admite a concessão de tutela de urgência, devendo o magistrado aguardar a manifestação do Ministério Público e a oitiva da parte contrária.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O direito de resposta em redes sociais foi extinto pela legislação eleitoral recente, cabendo ao ofendido apenas o ajuizamento de ação cível de indenização por danos morais.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Propaganda Eleitoral, Ações Eleitorais e Justiça Eleitoral"
+      ],
+      "comentario": "Gabarito: Letra B. O direito de resposta é expressamente garantido pelo Art. 58 da Lei nº 9.504/97. O rito é célere e a competência originária para o julgamento é do juiz eleitoral de primeira instância, sendo plenamente cabível a concessão de tutela de urgência para a pronta remoção do conteúdo ou publicação da resposta. As alternativas falsas incorrem em erro ao afirmar a extinção do direito em redes sociais, deslocar a competência para o TRE ou vedar a concessão de tutelas de urgência no microssistema eleitoral.",
+      "referencias": [
+        {
+          "titulo": "Lei das Eleições",
+          "autores": "Art. 58 da Lei nº 9.504/97"
+        }
+      ]
+    },
+    {
+      "vinheta": "Propaganda Eleitoral na Imprensa Escrita e Divulgação de Matérias Jornalísticas",
+      "enunciado": "Durante o período de campanha eleitoral para o cargo de Prefeito do Município Gama, um jornal impresso local de circulação diária publicou uma matéria jornalística detalhada analisando as propostas econômicas de todos os candidatos registrados, sem que houvesse qualquer pagamento ou remuneração financeira para a veiculação da referida matéria.\n\nUm dos candidatos, inconformado com a forma crítica com que suas propostas foram abordadas pela linha editorial do periódico, ajuizou diretamente perante o Juízo Eleitoral uma representação fundamentada em suposta propaganda eleitoral irregular veiculada em meio impresso.\n\nProcurado para atuar na defesa da empresa jornalística responsável pela publicação, você deve orientar a diretoria sobre o tratamento jurídico conferido pela legislação eleitoral à matéria jornalística na imprensa escrita.\n\nDiante da situação hipotética, assinale a afirmativa correta.",
+      "nivel": "medio",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A publicação de matéria jornalística impressa com análise crítica de candidatos é assegurada pela liberdade de imprensa, não caracterizando propaganda eleitoral irregular, desde que observada a veiculação de pensamento e informação sem pagamento.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Qualquer veículo de imprensa escrita que dedicar espaço diferenciado para analisar propostas de candidatos comete infração eleitoral passível de multa, independentemente de ter havido ou não remuneração financeira pela divulgação.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O jornal impresso possui o dever legal de submeter previamente qualquer matéria de cunho político-eleitoral à fiscalização e autorização do Juiz Eleitoral para evitar o desequilíbrio na disputa entre os candidatos do pleito municipal.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A liberdade de imprensa na cobertura eleitoral é restrita aos jornais diários que possuem registro prévio específico no Tribunal Superior Eleitoral, sendo vedada a menção a nomes de candidatos por periódicos locais de circulação semanal ou quinzenal.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Propaganda Eleitoral, Ações Eleitorais e Justiça Eleitoral"
+      ],
+      "comentario": "Gabarito: Letra A. A veiculação de opiniões favoráveis ou contrárias a candidatos, partidos ou coligações em jornais impressos e demais meios de comunicação social escrita é protegida pelas garantias constitucionais da liberdade de expressão e de imprensa, consoante o art. 57-A e o art. 43 da Lei nº 9.504/1997, desde que não haja propaganda paga ou anúncio publicitário disfarçado de matéria jornalística. Portanto, a crítica editorial legítima e gratuita não configura propaganda eleitoral irregular. As demais opções são incorretas pois impõem restrições e obrigações inexistentes na legislação, como a exigência de censura prévia por juiz eleitoral, a restrição de registro no Tribunal Superior Eleitoral para fins de cobertura ou a proibição de tratamento editorial sem base em remuneração.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.504/1997 (Lei das Eleições)",
+          "autores": "Art. 43 e Art. 57-A"
         }
       ]
     },
@@ -1861,6 +3861,250 @@
         {
           "titulo": "Supremo Tribunal Federal",
           "autores": "Tema 151 da Repercussão Geral"
+        }
+      ]
+    },
+    {
+      "vinheta": "Descompatibilização de Servidor Público para Pleito Eleitoral",
+      "enunciado": "Mário, servidor público estatutário do Município Delta, ocupante de cargo de provimento efetivo, decidiu lançar sua pré-candidatura ao cargo de Vereador nas próximas eleições municipais. Sendo a eleição realizada em outubro, Mário buscou orientação junto ao setor de recursos humanos para saber a data exata em que deveria se afastar de suas funções públicas para cumprir o prazo de descompatibilização exigido pela legislação eleitoral. Após o setor de recursos humanos prestar informações divergentes, o sindicato da categoria procurou você, na qualidade de advogado(a), para esclarecer qual é o prazo correto de afastamento remunerado que se aplica a Mário, considerando sua condição de servidor público municipal efetivo que concorrerá ao cargo de Vereador. À luz da Lei Complementar nº 64/90 e da jurisprudência do Tribunal Superior Eleitoral, assinale a opção que apresenta a orientação jurídica correta.",
+      "nivel": "dificil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Mário deverá afastar-se de suas funções públicas, com direito à percepção dos vencimentos integrais, até três meses antes do pleito eleitoral.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "O servidor público municipal que pretenda concorrer à vereança deve afastar-se do cargo quatro meses antes da data fixada para a realização das eleições, sem direito a remuneração.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "O afastamento de Mário deve ocorrer impreterivelmente até seis meses antes da eleição, com perda total da remuneração durante o período de campanha.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Por ocupar cargo público efetivo, Mário está dispensado do dever de descompatibilização, devendo apenas comunicar o afastamento após a diplomação.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Propaganda Eleitoral, Ações Eleitorais e Justiça Eleitoral"
+      ],
+      "comentario": "Gabarito: Letra A. Nos termos do Art. 1º, inciso II, alínea 'l', da Lei Complementar nº 64/90, o servidor público, estatutário ou não, dos órgãos ou entidades da Administração Pública direta ou indireta que concorrer ao cargo de Vereador deve afastar-se de suas funções até três meses antes do pleito, com direito à percepção dos seus vencimentos integrais. As demais opções trazem prazos equivocados ou dispensam indevidamente o instituto da descompatibilização, contrariando a legislação e a jurisprudência consolidada do Tribunal Superior Eleitoral.",
+      "referencias": [
+        {
+          "titulo": "Lei Complementar nº 64/90",
+          "autores": "Art. 1º, II, l"
+        }
+      ]
+    },
+    {
+      "vinheta": "Direito de Resposta na Propaganda Eleitoral",
+      "enunciado": "Durante a campanha eleitoral para o Governo do Estado Alfa, a coligação majoritária adversária veiculou no horário gratuito de rádio e televisão uma propaganda que atribuía ao candidato da coligação autora fatos notoriamente inverídicos e sabidamente descontextualizados acerca de sua gestão passada. Diante da gravidade da ofensa, a coordenação jurídica da campanha atingida ajuizou representação visando à concessão de direito de resposta. O Tribunal Regional Eleitoral julgou a representação procedente. Inconformada com os limites da condenação, a coligação derrotada no julgamento procurou você para obter parecer sobre a extensão e o modo de cumprimento da sanção de direito de resposta. Assinale a opção que apresenta a orientação jurídica correta quanto ao direito de resposta na propaganda eleitoral gratuita.",
+      "nivel": "dificil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A compensação por ofensa na propaganda gratuita autoriza o demandante a veicular a resposta em bloco diverso, desde que o tempo seja o triplo da ofensa original.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O direito de resposta abrangerá o mesmo bloco da programação, com idêntico tempo ao da ofensa veiculada, observando-se o tempo mínimo de um minuto para a sua transmissão.",
+          "is_correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "O direito de resposta concedido em programa eleitoral gratuito deve ser veiculado no mesmo bloco e horário da ofensa, com duração igual ao dobro do tempo da ofensa.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A resposta dada em rádio ou televisão será veiculada em qualquer horário da grade diária da emissora, respeitando o tempo mínimo de dois minutos.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Propaganda Eleitoral, Ações Eleitorais e Justiça Eleitoral"
+      ],
+      "comentario": "Gabarito: Letra B. De acordo com o art. 58, § 3º, inciso II, da Lei nº 9.504/97, o direito de resposta relativo à propaganda veiculada no rádio e na televisão dar-se-á no mesmo bloco da programação, com idêntico tempo ao da ofensa veiculada, não podendo ser inferior a 1 (um) minuto. As demais alternativas divergem do regramento legal específico ao estipularem tempos desproporcionais, horários alternativos ou regras genéricas que não encontram amparo na legislação eleitoral vigente.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.504/97",
+          "autores": "Art. 58, § 3º, II"
+        }
+      ]
+    },
+    {
+      "vinheta": "Pesquisas Eleitorais e Requisitos de Registro",
+      "enunciado": "A sociedade empresária Opinião Pesquisas Ltda. realizou levantamento de intenção de voto para o cargo de Prefeito no Município Beta. A pesquisa foi contratada por um grupo econômico local e divulgada em um portal de notícias cinco dias antes da realização do primeiro turno. Candidatos da oposição constataram que a referida publicação omitiu informações obrigatórias exigidas pela legislação eleitoral, tais como o valor e a origem dos recursos, o plano amostral e o período de coleta de dados. Diante da repercussão do ilícito, a coligação prejudicada consultou você sobre as consequências jurídicas da divulgação daquela pesquisa. Considerando a Lei nº 9.504/97, assinale a opção que indica corretamente a consequência aplicável à divulgação da pesquisa eleitoral irregular.",
+      "nivel": "dificil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A divulgação de pesquisa sem as informações exigidas por lei constitui crime punível com detenção de seis meses a um ano e multa.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A divulgação de pesquisa sem o prévio registro das informações obrigatórias configura crime punível com reclusão de dois a quatro anos, além de multa.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A omissão de dados cadastrais na publicação de pesquisas eleitorais gera exclusivamente sanção de natureza cível, sem qualquer tipificação penal.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "A ausência de registro prévio perante a Justiça Eleitoral impede a veiculação da pesquisa, mas sua divulgação posterior sujeita os responsáveis apenas a advertência escrita.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Propaganda Eleitoral, Ações Eleitorais e Justiça Eleitoral"
+      ],
+      "comentario": "Gabarito: Letra A. Conforme o art. 33, § 4º, da Lei nº 9.504/97, a divulgação de pesquisa sem o prévio registro das informações obrigatórias ou em desacordo com as exigências legais constitui crime punível com detenção de seis meses a um ano e multa pecuniária. As demais alternativas erram ao tipificar a conduta como crime de reclusão, excluir a natureza penal da conduta ou prever sanções meramente administrativas ou advertência.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.504/97",
+          "autores": "Art. 33, § 4º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Ação de Investigação Judicial Eleitoral (AIJE) — Abuso de Poder",
+      "enunciado": "Durante o período de campanha eleitoral para o Governo do Estado Gama, o candidato incumbente utilizou a estrutura e os veículos de comunicação oficial da administração estadual para promover sua imagem pessoal. A coligação adversária ajuizou perante o Tribunal Regional Eleitoral competente uma Ação de Investigação Judicial Eleitoral (AIJE), fundamentada na prática de abuso de poder político e econômico. O Tribunal julgou a ação procedente, cassando o registro do candidato e declarando sua inelegibilidade. Diante da decisão proferida, a defesa do candidato cassado busca esclarecimentos sobre a eficácia imediata das decisões proferidas em sede de AIJE que determinam a cassação de registro ou de diploma. À luz da jurisprudência do Tribunal Superior Eleitoral, assinale a opção que aponta corretamente a regra aplicável à execução da decisão da AIJE.",
+      "nivel": "dificil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A execução da decisão condenatória proferida em Ação de Investigação Judicial Eleitoral fica obrigatoriamente suspensa até o trânsito em julgado de todos os recursos.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Os efeitos da procedência da AIJE dependem de ratificação pelo Tribunal Superior Eleitoral, não havendo execução provisória de sanção eleitoral.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "As decisões de tribunais regionais eleitorais que importem cassação de registro ou de diploma, tomadas em AIJE, possuem eficácia imediata independentemente do trânsito em julgado.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A cassação de diploma decorrente de abuso de poder só produz efeitos práticos após a diplomação e mediante prévia autorização do Supremo Tribunal Federal.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Propaganda Eleitoral, Ações Eleitorais e Justiça Eleitoral"
+      ],
+      "comentario": "Gabarito: Letra C. De acordo com a jurisprudência pacificada do Tribunal Superior Eleitoral e o art. 224, § 3º, do Código Eleitoral, as decisões proferidas pelos tribunais regionais eleitorais que importem cassação do mandato, do diploma ou do registro de candidatos acarretam a execução imediata da decisão, tão logo publicada, independentemente do trânsito em julgado ou da interposição de recursos. As alternativas restantes são falsas por exigirem trânsito em julgado ou ratificação indevida por instâncias superiores.",
+      "referencias": [
+        {
+          "titulo": "Código Eleitoral",
+          "autores": "Art. 224, § 3º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Crimes Eleitorais — Boca de Urna",
+      "enunciado": "No dia da realização das eleições municipais, na Escola Estadual Alfa, o militante político Cláudio foi flagrado por fiscais distribuindo santinhos e usando vestimenta padronizada com o número e o nome do seu candidato a prefeito, abordando eleitores no momento em que estes se aproximavam das seções eleitorais. Abordado pelas forças de segurança pública, Cláudio tentou justificar sua conduta alegando o exercício regular da liberdade de expressão. Conduzido à autoridade policial para lavratura do auto de prisão em flagrante, o caso foi encaminhado ao advogado da coligação. Diante da situação fática narrada, o advogado consultou o estatuto penal eleitoral para definir a capitulação penal correta. Assinale a opção que aponta corretamente o crime eleitoral configurado pela conduta de Cláudio.",
+      "nivel": "dificil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A conduta de Cláudio caracteriza o crime de propaganda de boca de urna, tipificado no Art. 39, § 5º, da Lei nº 9.504/97, com penas de detenção e multa.",
+          "is_correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "A propaganda realizada no dia da eleição constitui infração administrativa de natureza puramente pecuniária, não havendo tipificação penal para a conduta.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A abordagem a eleitores no local de votação configura o crime de corrupção eleitoral ativa, sendo insuscetível de fiança em qualquer circunstância.",
+          "is_correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "O uso de vestimenta padronizada e a distribuição de propaganda no dia do pleito configuram o crime de aliciamento de eleitores, punido com reclusão.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Propaganda Eleitoral, Ações Eleitorais e Justiça Eleitoral"
+      ],
+      "comentario": "Gabarito: Letra A. Conforme o art. 39, § 5º, da Lei nº 9.504/97, constituem crimes, no dia da eleição, o uso de vestimenta ou adornos padronizados pelos partidários, bem como a distribuição de santinhos, panfletos e a prática de 'boca de urna', com penas de detenção de seis meses a um ano e multa. As demais opções trazem classificações penais equivocadas ou reduzem o crime a mero ilícito administrativo, ignorando a tipificação expressa na legislação eleitoral.",
+      "referencias": [
+        {
+          "titulo": "Lei nº 9.504/97",
+          "autores": "Art. 39, § 5º"
+        }
+      ]
+    },
+    {
+      "vinheta": "Representação por propaganda eleitoral irregular em bens públicos e uso vedado de bens móveis",
+      "enunciado": "No Município de Ômega, o candidato ao cargo de Prefeito, Bruno, utilizou, durante a campanha eleitoral, um veículo de propriedade de uma fundação municipal para realizar carreatas, adesivando o automóvel com propaganda eleitoral de sua chapa. Paralelamente, em um ginásio de esportes de propriedade do Município, a equipe de campanha de Bruno instalou faixas de grande porte com sua fotografia e número de urna, alegando que o local estava sendo utilizado para um evento privado previamente autorizado pela administração municipal.\n\nO Ministério Público Eleitoral, ao tomar ciência dos fatos, ajuizou Representação Eleitoral com base no Art. 73 da Lei nº 9.504/97, pleiteando a aplicação de multa e a cassação do registro de candidatura de Bruno. Bruno, então, busca sua consultoria jurídica para esclarecer as consequências jurídicas imediatas decorrentes do uso do bem público e da propaganda no ginásio.\n\nDiante dessa situação hipotética, considerando os limites das condutas vedadas aos agentes públicos em campanhas eleitorais, assinale a afirmativa correta.",
+      "nivel": "dificil",
+      "area": "Direito Eleitoral",
+      "fonte": "Inédita — Padrão FGV / 48º Exame OAB",
+      "ano": 2026,
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O rito da representação por conduta vedada é incompatível com a imposição de qualquer sanção pecuniária, sendo o procedimento do Art. 73 da Lei nº 9.504/97 restrito exclusivamente à cassação de registro, independentemente da gravidade da conduta praticada pelo candidato.",
+          "is_correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "A instalação de faixas e cartazes em ginásio municipal é amplamente permitida, desde que haja autorização prévia da administração pública, pois o uso de bens públicos para fins de campanha eleitoral não configura conduta vedada quando o espaço é cedido para eventos privados.",
+          "is_correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "A utilização de bem móvel pertencente a fundação municipal em benefício de candidato configura conduta vedada prevista na Lei nº 9.504/97, sujeitando o infrator às sanções cabíveis, visto que as fundações públicas integram a administração indireta e se submetem às restrições eleitorais.",
+          "is_correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "A utilização de veículos de fundação municipal para carreatas não configura conduta vedada, pois as fundações possuem personalidade jurídica de direito privado, não se submetendo às vedações impostas aos agentes públicos da administração direta e indireta.",
+          "is_correta": false
+        }
+      ],
+      "topicos": [
+        "Propaganda Eleitoral, Ações Eleitorais e Justiça Eleitoral"
+      ],
+      "comentario": "Gabarito: Letra C. O Art. 73, inciso I, da Lei nº 9.504/97 veda aos agentes públicos ceder ou usar, em benefício de candidato, bens móveis ou imóveis pertencentes à administração direta ou indireta, o que inclui as fundações públicas, cujos bens e serviços se submetem integralmente às restrições da legislação eleitoral. A afirmativa correta aponta que a utilização do veículo da fundação configura conduta vedada. As demais opções são falsas porque a cessão de bens públicos para propaganda é vedada independentemente de autorização para eventos privados (já que bens públicos não podem ser utilizados em benefício de candidaturas), o rito da representação admite aplicação de multa cumulada com outras sanções e as fundações públicas integram a administração indireta, sujeitando-se às vedações da lei eleitoral.",
+      "referencias": [
+        {
+          "titulo": "Lei das Eleições (Lei nº 9.504/1997)",
+          "autores": "Art. 73, I e § 4º"
+        },
+        {
+          "titulo": "Jurisprudência do TSE",
+          "autores": "Recurso Ordinário em AIJE nº 0601557-45"
         }
       ]
     }
